@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Macro VE</title>
+  <meta name="description" content="Indicadores macroeconómicos de Venezuela: inflación, tipo de cambio, crédito, liquidez, bancos, PIB y más.">
+  <meta name="theme-color" content="#0b2a5b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Macro VE">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <div class="offline" id="offline">Sin conexión · mostrando los últimos datos guardados</div>
+  <header class="appbar">
+    <div class="appbar-row">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-5 4 3 8-8"/><path d="M15 7h5v5"/></svg>
+        </div>
+        <div><h1>Macro VE</h1><small id="actualizado">Cargando…</small></div>
+      </div>
+      <button class="iconbtn" id="tema" aria-label="Cambiar tema claro/oscuro">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+      </button>
+    </div>
+  </header>
+  <nav class="subtabs" id="subtabs" aria-label="Subsecciones" hidden><div class="subtabs-in" role="tablist" id="subtabs-in"></div></nav>
+  <main id="main">
+    <div class="banner" id="instalar">
+      <span>📲 Instala <b>Macro VE</b> en tu teléfono</span>
+      <button id="btn-instalar">Instalar</button><button class="x" id="cerrar-instalar" aria-label="Cerrar">✕</button>
+    </div>
+    <div id="contenido"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
+  </main>
+  <nav class="nav" aria-label="Secciones"><div class="nav-in" id="nav"></div></nav>
+  <script src="app.js"></script>
+</body>
+</html>
