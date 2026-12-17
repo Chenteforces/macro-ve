@@ -1,0 +1,456 @@
+/* Macro VE — app. Dibuja lo que define data/datos.json (generado por scripts/exportar_app.py). */
+'use strict';
+
+const MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+const ROM = ['I', 'II', 'III', 'IV'];
+const ICONOS = {
+  home: '<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>',
+  precios: '<path d="M20 12l-8 8-9-9V3h8z"/><circle cx="7.5" cy="7.5" r="1.5"/>',
+  dinero: '<rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 10v4M18 10v4"/>',
+  bancos: '<path d="M3 10l9-6 9 6"/><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8"/><path d="M3 20h18"/>',
+  economia: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+};
+
+const S = { datos: null, sec: 0, sub: {}, rangos: {}, bancosTodos: false };
+
+// ------------------------------------------------------------------ utilidades
+const $ = (sel) => document.querySelector(sel);
+const el = (tag, attrs = {}, html = '') => {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+  if (html) e.innerHTML = html;
+  return e;
+};
+const svgEl = (tag, attrs = {}) => {
+  const e = document.createElementNS('http://www.w3.org/2000/svg', tag);
+  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+  return e;
+};
+const nfCache = {};
+const nf = (v, dec = 1) => {
+  if (v === null || v === undefined || Number.isNaN(v)) return '–';
+  const k = dec;
+  nfCache[k] = nfCache[k] || new Intl.NumberFormat('es-VE', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  return nfCache[k].format(v).replace('-', '−');
+};
+const fecha = (iso) => { const [y, m, d] = iso.split('-').map(Number); return new Date(y, m - 1, d); };
+function etiqueta(d, freq, corto = false) {
+  const y = d.getFullYear(), m = d.getMonth();
+  if (freq === 'trimestral') return `${ROM[Math.floor(m / 3)]}T-${corto ? String(y).slice(2) : y}`;
+  if (freq === 'mensual') return `${MESES[m]}-${corto ? String(y).slice(2) : y}`;
+  return `${String(d.getDate()).padStart(2, '0')}-${MESES[m]}-${corto ? String(y).slice(2) : y}`;
+}
+const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const color = (slot) => css(`--s${slot}`) || '#257de0';
+const guardar = (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* sin almacenamiento */ } };
+const leer = (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+
+function ticksBonitos(min, max, n = 5) {
+  if (min === max) { const d = Math.abs(min) || 1; min -= d * 0.1; max += d * 0.1; }
+  const paso0 = (max - min) / n;
+  const mag = Math.pow(10, Math.floor(Math.log10(paso0)));
+  const f = paso0 / mag;
+  const paso = (f >= 5 ? 10 : f >= 2 ? 5 : f >= 1 ? 2 : 1) * mag;
+  const ini = Math.floor(min / paso) * paso, fin = Math.ceil(max / paso) * paso;
+  const t = [];
+  for (let x = ini; x <= fin + paso / 2; x += paso) t.push(Math.round(x / paso) * paso);
+  return { ticks: t, min: ini, max: fin, paso };
+}
+const decEje = (paso) => (paso >= 1 ? 0 : paso >= 0.1 ? 1 : 2);
+
+// ------------------------------------------------------------------ carga
+async function cargar() {
+  try {
+    const r = await fetch('data/datos.json', { cache: 'no-cache' });
+    if (!r.ok) throw new Error(r.status);
+    S.datos = await r.json();
+  } catch (e) {
+    $('#contenido').innerHTML = '<div class="card"><h4>No se pudieron cargar los datos</h4><p class="fuente">Revisa tu conexión y vuelve a abrir la app.</p></div>';
+    return;
+  }
+  const g = S.datos.generado || '';
+  const [d, h] = g.split(' ');
+  $('#actualizado').textContent = d ? `Actualizado ${etiqueta(fecha(d), 'diaria')} ${(h || '').slice(0, 5)}` : '';
+  leerRuta();
+  dibujarNav();
+  dibujar();
+}
+
+// ------------------------------------------------------------------ navegación
+function leerRuta() {
+  const [sec, sub] = location.hash.replace('#', '').split('/');
+  const secs = S.datos.secciones;
+  const i = secs.findIndex((x) => x.id === sec);
+  if (i >= 0) {
+    S.sec = i;
+    const j = secs[i].subs.findIndex((x) => x.id === sub);
+    if (j >= 0) S.sub[secs[i].id] = j;
+  }
+}
+function irA(i, j) {
+  const sec = S.datos.secciones[i];
+  S.sec = i;
+  if (j !== undefined) S.sub[sec.id] = j;
+  const sub = sec.subs[S.sub[sec.id] || 0];
+  history.replaceState(null, '', `#${sec.id}/${sub.id}`);
+  dibujarNav();
+  dibujar();
+  window.scrollTo({ top: 0 });
+}
+function dibujarNav() {
+  const nav = $('#nav');
+  nav.innerHTML = '';
+  S.datos.secciones.forEach((s, i) => {
+    const b = el('button', { type: 'button', 'aria-label': s.nombre });
+    if (i === S.sec) b.setAttribute('aria-current', 'page');
+    b.innerHTML = `<span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${ICONOS[s.icono] || ''}</svg></span>${s.nombre}`;
+    b.onclick = () => irA(i);
+    nav.appendChild(b);
+  });
+}
+
+// ------------------------------------------------------------------ contenido
+function dibujar() {
+  const sec = S.datos.secciones[S.sec];
+  const j = S.sub[sec.id] || 0;
+  const tabs = $('#subtabs'), tin = $('#subtabs-in');
+  tin.innerHTML = '';
+  tabs.hidden = sec.subs.length < 2;
+  sec.subs.forEach((sb, k) => {
+    const c = el('button', { class: 'chip', role: 'tab', 'aria-selected': String(k === j), type: 'button' }, sb.titulo);
+    c.onclick = () => irA(S.sec, k);
+    tin.appendChild(c);
+  });
+  const sub = sec.subs[j];
+  const cont = $('#contenido');
+  cont.innerHTML = '';
+  const t = el('div', { class: 'sec-title' }, `<h2>${sub.titulo}</h2>${sub.mes ? `<span>Ranking ${sub.mes}</span>` : ''}`);
+  cont.appendChild(t);
+  cont.appendChild(kpis(sub.kpis));
+  if (sub.claves && sub.claves.length) {
+    cont.appendChild(el('section', { class: 'claves' }, `<h3>Claves</h3><ul>${sub.claves.map((c) => `<li>${c}</li>`).join('')}</ul>`));
+  }
+  if (sub.tabla) cont.appendChild(tablaBancos(sub.tabla));
+  sub.graficos.forEach((g, k) => cont.appendChild(tarjeta(g, `${sub.id}-${k}`)));
+  if (sub.fuente) cont.appendChild(el('p', { class: 'fuente' }, `Fuente: ${sub.fuente}`));
+  requestAnimationFrame(redibujarGraficos);
+}
+
+function kpis(lista) {
+  const w = el('section', { class: 'kpis' });
+  lista.forEach((k) => {
+    const c = el('div', { class: `kpi${k.x ? ' hero' : ''}` });
+    const cls = k.g === 1 ? 'good' : k.g === -1 ? 'bad' : '';
+    const flecha = k.s === 1 ? '▲ ' : k.s === -1 ? '▼ ' : '';
+    c.innerHTML = `<div class="kpi-t">${k.t}</div>` +
+      (k.v !== '–' ? `<div class="kpi-v num">${k.v}<span class="u">${k.u || ''}</span></div>` : '') +
+      (k.d ? `<div class="kpi-d ${cls}">${flecha}${k.d}</div>` : '') +
+      (k.n ? `<div class="kpi-n">${k.n}</div>` : '');
+    w.appendChild(c);
+  });
+  return w;
+}
+
+function tablaBancos(filas) {
+  const card = el('section', { class: 'card' });
+  card.innerHTML = '<div class="card-h"><div><h4>Ranking por cartera</h4><p>MM US$ · cuota de mercado · Δ cuota 12 meses</p></div></div>';
+  const ul = el('ul', { class: 'bank-list' });
+  const max = Math.max(...filas.map((f) => f.c || 0));
+  const n = S.bancosTodos ? filas.length : 10;
+  filas.slice(0, n).forEach((f) => {
+    const dq = f.dq === null || f.dq === undefined ? '' : `<span class="${f.dq >= 0 ? 'pos' : 'neg'}">${f.dq >= 0 ? '▲' : '▼'} ${nf(Math.abs(f.dq), 1)} pp</span>`;
+    const li = el('li', { class: 'bank' });
+    li.innerHTML = `<span class="r">${f.r}</span><span class="nm">${f.b}</span><span class="val num">${nf(f.c, 1)}</span>` +
+      `<span class="bar"><span style="width:${(100 * (f.c || 0) / max).toFixed(1)}%"></span></span>` +
+      `<span class="meta num"><span>Cuota ${nf(f.q, 1)}%</span>${dq}<span>Real 12m ${f.vr === null ? '–' : nf(f.vr, 0) + '%'}</span><span>Cart./captac. ${f.ck === null ? '–' : nf(f.ck, 0) + '%'}</span></span>`;
+    ul.appendChild(li);
+  });
+  card.appendChild(ul);
+  if (filas.length > 10) {
+    const b = el('button', { class: 'more', type: 'button' }, S.bancosTodos ? 'Ver menos' : `Ver los ${filas.length} bancos`);
+    b.onclick = () => { S.bancosTodos = !S.bancosTodos; dibujar(); };
+    card.appendChild(b);
+  }
+  return card;
+}
+
+// ------------------------------------------------------------------ tarjetas de gráficos
+const RANGOS = { '1A': 1, '2A': 2, '3A': 3, '5A': 5, Todo: 100 };
+function tarjeta(g, clave) {
+  const card = el('section', { class: 'card' });
+  const h = el('div', { class: 'card-h' }, `<div><h4>${g.titulo}</h4><p>${g.sub}</p></div>`);
+  if (g.tipo !== 'hbar') {
+    const r = el('div', { class: 'ranges', role: 'group', 'aria-label': 'Periodo' });
+    const actual = S.rangos[clave] || g.rango || '3A';
+    Object.keys(RANGOS).forEach((k) => {
+      const b = el('button', { type: 'button', 'aria-pressed': String(k === actual) }, k);
+      b.onclick = () => {
+        S.rangos[clave] = k;
+        r.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+        dibujarGrafico(card.querySelector('.chart'), g, clave);
+      };
+      r.appendChild(b);
+    });
+    h.appendChild(r);
+  }
+  card.appendChild(h);
+  const ch = el('div', { class: 'chart', 'data-clave': clave });
+  ch._cfg = g;
+  card.appendChild(ch);
+  if (g.series && g.series.length > 1) {
+    const lg = el('div', { class: 'legend' });
+    g.series.forEach((s, i) => lg.appendChild(el('span', {}, `<i style="background:${color(s.color || i + 1)}"></i>${s.nombre}`)));
+    card.appendChild(lg);
+  }
+  return card;
+}
+function redibujarGraficos() {
+  document.querySelectorAll('.chart').forEach((c) => dibujarGrafico(c, c._cfg, c.dataset.clave));
+}
+
+function datosSerie(id, rango) {
+  const s = S.datos.series[id];
+  if (!s) return { x: [], y: [] };
+  let x = s.f.map(fecha), y = s.v;
+  const anios = RANGOS[rango] || 100;
+  if (anios < 100 && x.length) {
+    const fin = x[x.length - 1];
+    const corte = new Date(fin.getFullYear() - anios, fin.getMonth(), fin.getDate());
+    const i = x.findIndex((d) => d > corte);
+    x = x.slice(Math.max(0, i)); y = y.slice(Math.max(0, i));
+  }
+  return { x, y };
+}
+
+function dibujarGrafico(cont, g, clave) {
+  cont.innerHTML = '';
+  if (g.tipo === 'hbar') return barrasH(cont, g);
+  const rango = S.rangos[clave] || g.rango || '3A';
+  const series = g.series.map((s, i) => ({ ...s, ...datosSerie(s.id, rango), col: color(s.color || i + 1) }))
+    .filter((s) => s.x.length);
+  if (!series.length) { cont.innerHTML = '<p class="fuente">Sin datos</p>'; return; }
+  if (g.tipo === 'barra') barras(cont, g, series); else lineas(cont, g, series);
+}
+
+// ------------------------------------------------------------------ líneas
+function lineas(cont, g, series) {
+  const W = Math.max(280, cont.clientWidth), H = 230;
+  const m = { l: 44, r: 52, t: 12, b: 26 };
+  const iw = W - m.l - m.r, ih = H - m.t - m.b;
+  const xs = series.flatMap((s) => s.x.map((d) => d.getTime()));
+  const ys = series.flatMap((s) => s.y);
+  if (g.ref !== null && g.ref !== undefined) ys.push(g.ref);
+  if (g.cero) ys.push(0);
+  const x0 = Math.min(...xs), x1 = Math.max(...xs);
+  const yt = ticksBonitos(Math.min(...ys), Math.max(...ys), 4);
+  const X = (t) => m.l + (x1 === x0 ? iw / 2 : (t - x0) / (x1 - x0) * iw);
+  const Y = (v) => m.t + ih - (v - yt.min) / (yt.max - yt.min) * ih;
+  const svg = svgEl('svg', { viewBox: `0 0 ${W} ${H}`, height: H, role: 'img', 'aria-label': g.titulo });
+  const dEje = decEje(yt.paso);
+  yt.ticks.forEach((t) => {
+    svg.appendChild(svgEl('line', { x1: m.l, x2: W - m.r, y1: Y(t), y2: Y(t), stroke: t === 0 && g.cero ? css('--axis') : css('--grid'), 'stroke-width': 1 }));
+    const tx = svgEl('text', { x: m.l - 6, y: Y(t) + 4, 'text-anchor': 'end', 'font-size': 10.5, fill: css('--ink-3') });
+    tx.textContent = nf(t, dEje); svg.appendChild(tx);
+  });
+  if (g.ref !== null && g.ref !== undefined) {
+    svg.appendChild(svgEl('line', { x1: m.l, x2: W - m.r, y1: Y(g.ref), y2: Y(g.ref), stroke: css('--ink-3'), 'stroke-dasharray': '3 3' }));
+    const tr = svgEl('text', { x: m.l + 4, y: Y(g.ref) - 4, 'font-size': 10, fill: css('--ink-3') });
+    tr.textContent = g.refTxt || ''; svg.appendChild(tr);
+  }
+  // eje x: 4-5 marcas
+  const nT = Math.max(2, Math.min(5, Math.floor(iw / 75)));
+  const span = (x1 - x0) / 864e5 / 365;
+  for (let k = 0; k <= nT; k++) {
+    const t = x0 + (x1 - x0) * k / nT;
+    const d = new Date(t);
+    const lab = g.freq === 'trimestral' ? etiqueta(d, 'trimestral', true) : span > 3.5 ? String(d.getFullYear()) : etiqueta(d, 'mensual', true);
+    const tx = svgEl('text', { x: X(t), y: H - 6, 'text-anchor': k === 0 ? 'start' : k === nT ? 'end' : 'middle', 'font-size': 10.5, fill: css('--ink-3') });
+    tx.textContent = lab; svg.appendChild(tx);
+  }
+  // líneas + último valor
+  const etiquetasY = [];
+  series.forEach((s) => {
+    const d = s.x.map((x, i) => `${i ? 'L' : 'M'}${X(x.getTime()).toFixed(1)},${Y(s.y[i]).toFixed(1)}`).join('');
+    svg.appendChild(svgEl('path', { d, fill: 'none', stroke: s.col, 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }));
+    const lx = X(s.x[s.x.length - 1].getTime()), ly = Y(s.y[s.y.length - 1]);
+    svg.appendChild(svgEl('circle', { cx: lx, cy: ly, r: 3.5, fill: s.col, stroke: css('--surface'), 'stroke-width': 2 }));
+    etiquetasY.push({ y: ly, v: s.y[s.y.length - 1], col: s.col, x: lx });
+  });
+  etiquetasY.sort((a, b) => a.y - b.y);
+  for (let i = 1; i < etiquetasY.length; i++) if (etiquetasY[i].y - etiquetasY[i - 1].y < 13) etiquetasY[i].y = etiquetasY[i - 1].y + 13;
+  etiquetasY.forEach((e) => {
+    const t = svgEl('text', { x: e.x + 7, y: e.y + 4, 'font-size': 11, 'font-weight': 700, fill: css('--ink') });
+    t.textContent = nf(e.v, g.dec); svg.appendChild(t);
+  });
+  cont.appendChild(svg);
+  tooltip(cont, svg, g, series, (d) => X(d.getTime()), Y, m, H);
+}
+
+// ------------------------------------------------------------------ barras verticales (con etiqueta de valor)
+function barras(cont, g, series) {
+  const W = Math.max(280, cont.clientWidth), H = 250;
+  const cats = [...new Set(series.flatMap((s) => s.x.map((d) => d.getTime())))].sort((a, b) => a - b);
+  const nS = series.length, nB = cats.length * nS;
+  const iw0 = W - 40 - 8;
+  const anchoBarra = iw0 / cats.length / nS * 0.78;
+  const rotar = nB > 12;
+  const etiquetaTodas = anchoBarra >= 8.5;
+  const m = { l: 40, r: 8, t: rotar ? 34 : 18, b: 30 };
+  const iw = W - m.l - m.r, ih = H - m.t - m.b;
+  const ys = series.flatMap((s) => s.y).concat([0]);
+  const yt = ticksBonitos(Math.min(...ys), Math.max(...ys), 4);
+  const Y = (v) => m.t + ih - (v - yt.min) / (yt.max - yt.min) * ih;
+  const banda = iw / cats.length, gap = banda * 0.22, bw = (banda - gap) / nS;
+  const svg = svgEl('svg', { viewBox: `0 0 ${W} ${H}`, height: H, role: 'img', 'aria-label': g.titulo });
+  const dEje = decEje(yt.paso);
+  yt.ticks.forEach((t) => {
+    svg.appendChild(svgEl('line', { x1: m.l, x2: W - m.r, y1: Y(t), y2: Y(t), stroke: t === 0 ? css('--axis') : css('--grid') }));
+    const tx = svgEl('text', { x: m.l - 6, y: Y(t) + 4, 'text-anchor': 'end', 'font-size': 10.5, fill: css('--ink-3') });
+    tx.textContent = nf(t, dEje); svg.appendChild(tx);
+  });
+  const fs = rotar ? 9.5 : 10.5;
+  series.forEach((s, si) => {
+    const mapa = new Map(s.x.map((d, i) => [d.getTime(), s.y[i]]));
+    const ultimo = s.x[s.x.length - 1].getTime();
+    cats.forEach((c, ci) => {
+      const v = mapa.get(c);
+      if (v === undefined || v === null) return;
+      const x = m.l + ci * banda + gap / 2 + si * bw;
+      const y0 = Y(0), y1 = Y(v);
+      const alto = Math.abs(y1 - y0);
+      const r = Math.min(3, bw / 2, alto / 2);
+      const top = Math.min(y0, y1);
+      // barra con extremo redondeado (lado del dato), base recta sobre el eje
+      const p = v >= 0
+        ? `M${x},${y0}V${top + r}Q${x},${top} ${x + r},${top}H${x + bw - r}Q${x + bw},${top} ${x + bw},${top + r}V${y0}Z`
+        : `M${x},${y0}V${top + alto - r}Q${x},${top + alto} ${x + r},${top + alto}H${x + bw - r}Q${x + bw},${top + alto} ${x + bw},${top + alto - r}V${y0}Z`;
+      svg.appendChild(svgEl('path', { d: p, fill: s.col }));
+      if (etiquetaTodas || c === ultimo) {
+        const cx = x + bw / 2;
+        const ty = v >= 0 ? y1 - 4 : y1 + 4;
+        const t = rotar
+          ? svgEl('text', { x: cx, y: ty, transform: `rotate(-90 ${cx} ${ty})`, 'text-anchor': v >= 0 ? 'start' : 'end', 'dominant-baseline': 'central', 'font-size': fs, fill: css('--ink-2'), 'font-weight': 600 })
+          : svgEl('text', { x: cx, y: v >= 0 ? ty : ty + 9, 'text-anchor': 'middle', 'font-size': fs, fill: css('--ink-2'), 'font-weight': 600 });
+        t.textContent = nf(v, g.dec); svg.appendChild(t);
+      }
+    });
+  });
+  // etiquetas de categoría (saltando para que no se encimen)
+  const cada = Math.max(1, Math.ceil(cats.length / Math.floor(iw / 46)));
+  cats.forEach((c, ci) => {
+    if ((cats.length - 1 - ci) % cada) return;
+    const tx = svgEl('text', { x: m.l + ci * banda + banda / 2, y: H - 8, 'text-anchor': 'middle', 'font-size': 10, fill: css('--ink-3') });
+    tx.textContent = etiqueta(new Date(c), g.freq, true); svg.appendChild(tx);
+  });
+  cont.appendChild(svg);
+  tooltip(cont, svg, g, series, (d) => m.l + cats.indexOf(d.getTime()) * banda + banda / 2, Y, m, H, cats);
+}
+
+// ------------------------------------------------------------------ barras horizontales
+function barrasH(cont, g) {
+  const W = Math.max(280, cont.clientWidth), fila = 26;
+  const H = g.cats.length * fila + 8;
+  const lw = Math.min(170, W * 0.44);
+  const vmin = Math.min(0, ...g.vals), vmax = Math.max(0, ...g.vals);
+  const x0 = lw + 12, x1 = W - 46;
+  const X = (v) => x0 + (v - vmin) / ((vmax - vmin) || 1) * (x1 - x0);
+  const svg = svgEl('svg', { viewBox: `0 0 ${W} ${H}`, height: H, role: 'img', 'aria-label': g.titulo });
+  if (vmin < 0) svg.appendChild(svgEl('line', { x1: X(0), x2: X(0), y1: 0, y2: H, stroke: css('--axis') }));
+  g.cats.forEach((c, i) => {
+    const v = g.vals[i], y = 4 + i * fila;
+    const nom = svgEl('text', { x: lw, y: y + fila / 2 + 1, 'text-anchor': 'end', 'dominant-baseline': 'central', 'font-size': 11.5, fill: css('--ink-2') });
+    nom.textContent = c.length > 26 ? c.slice(0, 25) + '…' : c;
+    const tt = svgEl('title'); tt.textContent = c; nom.appendChild(tt);
+    svg.appendChild(nom);
+    const xa = X(Math.min(0, v)), xb = X(Math.max(0, v));
+    svg.appendChild(svgEl('rect', { x: xa, y: y + 5, width: Math.max(1, xb - xa), height: fila - 10, rx: 3, fill: v < 0 ? color(8) : color(1) }));
+    // negativos: la etiqueta va a la derecha del eje cero para no encimarse con el nombre
+    const t = svgEl('text', { x: v < 0 ? X(0) + 4 : xb + 4, y: y + fila / 2 + 1, 'text-anchor': 'start', 'dominant-baseline': 'central', 'font-size': 11, 'font-weight': 700, fill: v < 0 ? css('--down') : css('--ink') });
+    t.textContent = nf(v, g.dec); svg.appendChild(t);
+  });
+  cont.appendChild(svg);
+}
+
+// ------------------------------------------------------------------ tooltip táctil
+function tooltip(cont, svg, g, series, Xf, Y, m, H, cats) {
+  const tip = el('div', { class: 'tip' });
+  cont.appendChild(tip);
+  const guia = svgEl('line', { y1: m.t, y2: H - m.b, stroke: css('--ink-3'), 'stroke-dasharray': '2 3', opacity: 0 });
+  svg.appendChild(guia);
+  const puntos = series.map((s) => { const c = svgEl('circle', { r: 4, fill: s.col, stroke: css('--surface'), 'stroke-width': 2, opacity: 0 }); svg.appendChild(c); return c; });
+  const base = cats ? cats.map((t) => new Date(t)) : series.reduce((a, s) => (s.x.length > a.length ? s.x : a), []);
+  const mover = (ev) => {
+    const rect = svg.getBoundingClientRect();
+    const px = (ev.clientX - rect.left) * (svg.viewBox.baseVal.width / rect.width);
+    let best = 0, bd = Infinity;
+    base.forEach((d, i) => { const dd = Math.abs(Xf(d) - px); if (dd < bd) { bd = dd; best = i; } });
+    const d = base[best];
+    const x = Xf(d);
+    guia.setAttribute('x1', x); guia.setAttribute('x2', x); guia.setAttribute('opacity', 1);
+    let html = `<b>${etiqueta(d, g.freq === 'semanal' ? 'diaria' : g.freq)}</b>`;
+    series.forEach((s, i) => {
+      let k = -1;
+      for (let j = s.x.length - 1; j >= 0; j--) if (s.x[j] <= d) { k = j; break; }
+      const exacto = k >= 0 && (cats ? s.x[k].getTime() === d.getTime() : true);
+      if (exacto) {
+        puntos[i].setAttribute('cx', cats ? x : Xf(s.x[k])); puntos[i].setAttribute('cy', Y(s.y[k])); puntos[i].setAttribute('opacity', cats ? 0 : 1);
+        html += `<br><i style="background:${s.col}"></i>${s.nombre}: <b>${nf(s.y[k], g.dec)}</b>`;
+      } else puntos[i].setAttribute('opacity', 0);
+    });
+    tip.innerHTML = html;
+    tip.classList.add('on');
+    const escala = rect.width / svg.viewBox.baseVal.width;
+    const left = x * escala;
+    const tw = tip.offsetWidth;
+    tip.style.left = `${Math.min(Math.max(0, left - tw / 2), rect.width - tw)}px`;
+    tip.style.top = '-6px';
+  };
+  const salir = () => { tip.classList.remove('on'); guia.setAttribute('opacity', 0); puntos.forEach((p) => p.setAttribute('opacity', 0)); };
+  svg.addEventListener('pointermove', mover);
+  svg.addEventListener('pointerdown', mover);
+  svg.addEventListener('pointerleave', salir);
+  svg.addEventListener('pointercancel', salir);
+}
+
+// ------------------------------------------------------------------ tema, instalación, offline
+function aplicarTema(t) {
+  if (t) document.documentElement.setAttribute('data-theme', t); else document.documentElement.removeAttribute('data-theme');
+  const oscuro = t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  document.querySelector('meta[name="theme-color"]').setAttribute('content', oscuro ? '#0d2347' : '#0b2a5b');
+}
+aplicarTema(leer('tema'));
+$('#tema').onclick = () => {
+  const actual = document.documentElement.getAttribute('data-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  const nuevo = actual === 'dark' ? 'light' : 'dark';
+  guardar('tema', nuevo); aplicarTema(nuevo); if (S.datos) redibujarGraficos();
+};
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { if (S.datos) redibujarGraficos(); });
+
+let eventoInstalar = null;
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault(); eventoInstalar = e;
+  if (leer('instalar-cerrado') !== '1') $('#instalar').classList.add('on');
+});
+$('#btn-instalar').onclick = async () => {
+  if (eventoInstalar) { eventoInstalar.prompt(); await eventoInstalar.userChoice; eventoInstalar = null; }
+  $('#instalar').classList.remove('on');
+};
+$('#cerrar-instalar').onclick = () => { $('#instalar').classList.remove('on'); guardar('instalar-cerrado', '1'); };
+const esIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
+const instalada = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+if (esIOS && !instalada && leer('instalar-cerrado') !== '1') {
+  $('#instalar').querySelector('span').innerHTML = '📲 Para instalar: toca <b>Compartir</b> y luego <b>Agregar a inicio</b>';
+  $('#btn-instalar').style.display = 'none';
+  $('#instalar').classList.add('on');
+}
+const marcarOffline = () => $('#offline').classList.toggle('on', !navigator.onLine);
+window.addEventListener('online', marcarOffline); window.addEventListener('offline', marcarOffline); marcarOffline();
+
+let tRes;
+window.addEventListener('resize', () => { clearTimeout(tRes); tRes = setTimeout(() => S.datos && redibujarGraficos(), 150); });
+window.addEventListener('hashchange', () => { if (S.datos) { leerRuta(); dibujarNav(); dibujar(); } });
+
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+}
+cargar();
