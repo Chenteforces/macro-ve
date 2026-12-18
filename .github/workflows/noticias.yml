@@ -1,5 +1,6 @@
 # Portal de noticias Macro VE: cada ~30 minutos busca noticias económicas de Venezuela, la IA gratuita de
-# GitHub Models redacta las importantes y se avisa al teléfono (ntfy). Corre en la nube: no necesita el PC.
+# Google Gemini redacta las importantes y se avisa al teléfono (ntfy). Corre en la nube: no necesita el PC.
+# Secretos del repositorio: GEMINI_API_KEY (obligatorio) y NTFY_TOPIC (avisos al teléfono).
 name: Noticias
 
 on:
@@ -12,7 +13,6 @@ on:
 
 permissions:
   contents: write
-  models: read
   pages: write
 
 concurrency:
@@ -36,7 +36,7 @@ jobs:
 
       - name: Buscar y redactar noticias
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           APP_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
         run: python noticias/noticias.py
