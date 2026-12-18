@@ -354,7 +354,7 @@ def filtrar(candidatos, publicadas, estado):
                       for i, x in enumerate(candidatos))
     previas = "\n".join(f"- {n['titular']}" for n in publicadas[:30]) or "(ninguna)"
     res = ia([{"role": "system", "content": SISTEMA_FILTRO},
-              {"role": "user", "content": f"NOTAS YA PUBLICADAS:\n{previas}\n\nTITULARES NUEVOS:\n{lista}"}], estado, 2500)
+              {"role": "user", "content": f"NOTAS YA PUBLICADAS:\n{previas}\n\nTITULARES NUEVOS:\n{lista}"}], estado, 5000)
     salida = {}
     for r in res.get("items", []):
         try:
