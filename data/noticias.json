@@ -2,50 +2,6 @@
  "generado": "2026-12-18T15:29+00:00",
  "notas": [
   {
-   "titular": "AN aprueba 356 artículos del Proyecto de Reforma del Código Orgánico Tributario",
-   "bajada": "El parlamento avanza en la revisión del marco legal que regula la recaudación y los deberes formales de los contribuyentes.",
-   "cuerpo": [
-    "La Asamblea Nacional (AN) completó la aprobación de 356 artículos correspondientes al Proyecto de Reforma del Código Orgánico Tributario.",
-    "Este proceso legislativo busca actualizar las normativas vigentes en materia fiscal, ajustando los procedimientos de control y recaudación tributaria en el país."
-   ],
-   "importa": "La reforma podría impactar la recaudación del SENIAT, que alcanzó 1.410 millones de US$ en noviembre de 2026, afectando la carga fiscal de las empresas.",
-   "dato": {
-    "v": "356",
-    "t": "Número de artículos aprobados"
-   },
-   "solo_titular": true,
-   "id": "e371175f2b96",
-   "categoria": "Fiscal",
-   "puntaje": 9,
-   "fuente": "Notitarde",
-   "url": "https://www.notitarde.com.ve/pais/112322/an-aprueba-356-articulos-del-proyecto-de-reforma-del-codigo-organico-tributario",
-   "publicado": "2026-12-18T15:28+00:00",
-   "generado": "2026-12-18T15:29+00:00",
-   "original": "AN aprueba 356 artículos del Proyecto de Reforma del Código Orgánico Tributario"
-  },
-  {
-   "titular": "BCV inyectará más de 1.600 millones de dólares al mercado cambiario en diciembre",
-   "bajada": "La autoridad monetaria busca contener la presión sobre el tipo de cambio al cierre del año con una oferta récord de divisas.",
-   "cuerpo": [
-    "El Banco Central de Venezuela (BCV) anunció una intervención cambiaria superior a los 1.600 millones de dólares para el mes de diciembre. Esta medida busca incrementar la oferta de divisas en el mercado local.",
-    "El objetivo principal de esta inyección masiva es frenar la tendencia alcista del dólar y estabilizar la cotización de la moneda extranjera frente al bolívar."
-   ],
-   "importa": "Esta intervención busca reducir la brecha cambiaria, que al 18 de diciembre se sitúa en 14,1%, mitigando presiones inflacionarias de fin de año.",
-   "dato": {
-    "v": "1.600 millones de US$",
-    "t": "Monto de la inyección cambiaria"
-   },
-   "solo_titular": true,
-   "id": "bc131faced42",
-   "categoria": "Cambiario",
-   "puntaje": 10,
-   "fuente": "Noticia al Dia",
-   "url": "https://noticialdia.com/economia/n-mil-600-millones-de-dolares-al-mercado-cambiario/",
-   "publicado": "2026-12-18T15:18+00:00",
-   "generado": "2026-12-18T15:29+00:00",
-   "original": "Al cierre de diciembre el BCV inyectará más de 1.600 millones de dólares al mercado cambiario"
-  },
-  {
    "titular": "Fitch Ratings valora normalización financiera de Venezuela con organismos multilaterales",
    "bajada": "La calificadora destaca el pago de deuda al BID y acuerdos con la CAF como pasos positivos para el perfil crediticio de estas instituciones.",
    "cuerpo": [
@@ -66,25 +22,6 @@
    "publicado": "2026-12-18T14:34+00:00",
    "generado": "2026-12-18T15:29+00:00",
    "original": "Fitch Ratings destaca el impacto positivo de los acuerdos con Venezuela en el BID y la CAF"
-  },
-  {
-   "titular": "Asdrúbal Oliveros prevé cambios en el crédito bancario para 2027",
-   "bajada": "El economista estima que una posible flexibilización del encaje legal dinamizaría el financiamiento bancario el próximo año.",
-   "cuerpo": [
-    "El economista Asdrúbal Oliveros proyecta una transformación significativa en el sector crediticio para 2027, fundamentada en una eventual reducción del encaje legal por parte del BCV.",
-    "Esta medida, de concretarse, permitiría a la banca ampliar su capacidad de otorgar préstamos, un factor determinante para el crecimiento del sector privado."
-   ],
-   "importa": "Un aumento en la cartera de crédito, que al 4 de diciembre era de 4.571 millones de US$, es vital para sostener el crecimiento del PIB (7,4% al IIIT-2026).",
-   "dato": null,
-   "solo_titular": true,
-   "id": "3fbcfbd94960",
-   "categoria": "Finanzas y banca",
-   "puntaje": 9,
-   "fuente": "El Cooperante",
-   "url": "https://elcooperante.com/asdrubal-oliveros-preve-un-cambio-importante-en-el-credito-en-2027-ante-posible-reduccion-del-encaje-legal/",
-   "publicado": "2026-12-18T14:14+00:00",
-   "generado": "2026-12-18T15:29+00:00",
-   "original": "Asdrúbal Oliveros prevé \"un cambio importante\" en el crédito en 2027 ante posible reducción del encaje legal"
   },
   {
    "titular": "Ejecutivo firma contrato de participación productiva con empresas internacionales",
