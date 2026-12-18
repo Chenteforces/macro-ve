@@ -1,6 +1,6 @@
 /* Service worker: la app abre sin conexión; los datos se piden a la red primero y, si falla, se usa la copia. */
-const VERSION = 'macrove-v2';
-const SHELL = ['./', 'index.html', 'app.css', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png',
+const VERSION = 'macrove-v3';
+const SHELL = ['./', 'index.html', 'app.css', 'variante.css', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png',
   'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
