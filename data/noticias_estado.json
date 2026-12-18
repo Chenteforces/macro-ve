@@ -176,57 +176,69 @@
   "78cb92e6b6c8": "2026-12-18T15:36+00:00",
   "b207fcac3096": "2026-12-18T15:36+00:00",
   "19eefefb25c5": "2026-12-18T15:36+00:00",
-  "5044c14e3523": "2026-12-18T15:36+00:00"
+  "5044c14e3523": "2026-12-18T15:36+00:00",
+  "e3fcdb694386": "2026-12-18T15:40+00:00",
+  "5cf6fc648375": "2026-12-18T15:40+00:00",
+  "60a7f2ee428f": "2026-12-18T15:40+00:00",
+  "fba5563ebe87": "2026-12-18T15:40+00:00",
+  "27b8de7c850b": "2026-12-18T15:40+00:00",
+  "2dc8ee3752b3": "2026-12-18T15:40+00:00",
+  "5494e60e65bb": "2026-12-18T15:40+00:00",
+  "bfb35ae71c80": "2026-12-18T15:40+00:00",
+  "e7cba16c0f5c": "2026-12-18T15:40+00:00",
+  "0c572c198b27": "2026-12-18T15:40+00:00",
+  "13c4fcfbe965": "2026-12-18T15:40+00:00",
+  "156472980ef7": "2026-12-18T15:40+00:00",
+  "45e389d460c8": "2026-12-18T15:40+00:00",
+  "867f301d46c1": "2026-12-18T15:40+00:00",
+  "26c733523259": "2026-12-18T15:40+00:00",
+  "2a4b269b39b7": "2026-12-18T15:40+00:00",
+  "43c896472780": "2026-12-18T15:40+00:00",
+  "87c9f1624420": "2026-12-18T15:40+00:00",
+  "31325e543956": "2026-12-18T15:40+00:00",
+  "740e648d0969": "2026-12-18T15:40+00:00",
+  "9a5ee445ae01": "2026-12-18T15:40+00:00",
+  "cdf28909c861": "2026-12-18T15:40+00:00",
+  "ce2386ac36c5": "2026-12-18T15:40+00:00",
+  "94945ef36253": "2026-12-18T15:40+00:00",
+  "90f2148701d5": "2026-12-18T15:40+00:00",
+  "95be53dea38d": "2026-12-18T15:40+00:00",
+  "9a835e659822": "2026-12-18T15:40+00:00",
+  "558e325bf583": "2026-12-18T15:40+00:00",
+  "fa2d4ecf4447": "2026-12-18T15:40+00:00",
+  "b499b7add866": "2026-12-18T15:40+00:00",
+  "0834f1c568aa": "2026-12-18T15:40+00:00",
+  "ba94fb9de43b": "2026-12-18T15:40+00:00",
+  "e227e4d35def": "2026-12-18T15:40+00:00",
+  "d37b6f379c36": "2026-12-18T15:40+00:00",
+  "161bb4656fc6": "2026-12-18T15:40+00:00",
+  "d847449ba18c": "2026-12-18T15:40+00:00",
+  "48b389a0ee3d": "2026-12-18T15:40+00:00",
+  "da3b3f0ad122": "2026-12-18T15:40+00:00",
+  "9af29efabf5c": "2026-12-18T15:40+00:00",
+  "68e972fa202e": "2026-12-18T15:40+00:00",
+  "7eff6ddcb5f1": "2026-12-18T15:40+00:00",
+  "1a65f33c8532": "2026-12-18T15:40+00:00",
+  "747cb518dc94": "2026-12-18T15:40+00:00",
+  "835bf9280454": "2026-12-18T15:40+00:00",
+  "e95b9cde25b2": "2026-12-18T15:40+00:00",
+  "14492306992a": "2026-12-18T15:40+00:00",
+  "0e438709e593": "2026-12-18T15:40+00:00",
+  "8460de47a08e": "2026-12-18T15:40+00:00",
+  "efacb97b4378": "2026-12-18T15:40+00:00",
+  "008abf12fdb6": "2026-12-18T15:40+00:00",
+  "f484757328ed": "2026-12-18T15:40+00:00",
+  "f531652bc4bf": "2026-12-18T15:40+00:00",
+  "e842d849c32f": "2026-12-18T15:40+00:00",
+  "522cd6b6512e": "2026-12-18T15:40+00:00",
+  "82dc1fea847a": "2026-12-18T15:40+00:00",
+  "ea1d22191a13": "2026-12-18T15:40+00:00",
+  "498da0bc01c3": "2026-12-18T15:40+00:00",
+  "53e06fe639c0": "2026-12-18T15:40+00:00",
+  "850aaf0128d8": "2026-12-18T15:40+00:00",
+  "78fa076a5003": "2026-12-18T15:40+00:00"
  },
  "pendientes": [
-  {
-   "id": "a02597bc7a51",
-   "titulo": "SENIAT impulsa alivio fiscal para el año 2027",
-   "fuente": "Noticias Barquisimeto",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQjloYVlXWmlIckFjeGc4bzgtSjNsb3Izc0lyYnUwR3ZKNHN4NXdhYjhxTnV0TldITldjd3dZcGpSOFRFNEU3ajFUVkgxQXp5UTNTMHpPc29fenRnZ0w0VUFFQnpVRUJZRlFGamVEOV8yWkNUaFhnZlAycUVjR1VUNFRIYlRLenBPT2s4?oc=5",
-   "fecha": "2026-12-18T02:03+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 9,
-   "categoria": "Fiscal",
-   "relacionados": []
-  },
-  {
-   "id": "abc5487160f2",
-   "titulo": "Delcy Rodríguez anuncia llegada de repuestos a Termozulia para recuperar 600 megavatios",
-   "fuente": "Prensa Oriente",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPanpGRDFHT0E2Yks5YllWM3ZsQXV1YWstM3RpazZJUk96VUpDMktjM24yeVQ2ajVtS1dXa3Q3SjU4X1MzemZxQnVvTElNTEFPdHhPSkpLWEhzNUowdE1mVXdKalViSUFVYU5kN2QzNy1CakF3ZHdFTW5qa3dRZGFTWmRxTms3T25lRktMOTlvQ3lMRmtCYmtXV2t4bmxCSkZKMUpETkFDN0FTZE5CcEgxXzMteklRejJTbFBrRVFwcy03TlJtRXc?oc=5",
-   "fecha": "2026-12-18T01:44+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 9,
-   "categoria": "Petróleo y energía",
-   "relacionados": []
-  },
-  {
-   "id": "12ab99617149",
-   "titulo": "¿Quién es Daniella Cabello, la hija de Diosdado Cabello que EE. UU. sacó de la lista Ofac?",
-   "fuente": "Minuto60",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV2RxLXFJWm9VUUhIb2ZlWDlSZkUzR0FkVHRMM2loRDFOdEFZTDNUQWNQS0t1YWxfcTNWeVVUcnVWX0RJVEY3QU42d2lnRnF0NTVvMFpnVXhHTndQVzhQSVF3YmtIc2VnVU54RGRnbHNOdDBBbFdtdDREMkgzT0c5WXJ2TExVTVhQWWpZWnQwZE0yV25ydnpCYVplQU5VUQ?oc=5",
-   "fecha": "2026-12-18T01:41+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 9,
-   "categoria": "Internacional",
-   "relacionados": []
-  },
-  {
-   "id": "59253fd2b4fa",
-   "titulo": "Departamento de Energía de EE UU reporta que las importaciones de crudo venezolano se triplicaron desde enero",
-   "fuente": "Noticia al Dia",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQd0NhQ1lfMUIwMU9NdzFLcUdIbDFkMnFFeXhFZ3kxRU9BZkk1YUhXak9Bam5IWE05OXVZNG1oenNaQUlNdER5aEVJU21FWUhFMUFOaWZMLVowVERGNGZCbUxCZDU4TU1hQlRzMEtxQmlTOGhqWjk0T1NmMEhCMldsSnp3d0c3bDdLUDc2QS1tbFM5enVGdUVlbHd2UWZIU0RIeEV5UjBxQ05WclhTeTJoOTVhMndXdTR3VHN1SFR3UnlHOERSR0JLVWpEa21KRGJETzdpcmtLV2w?oc=5",
-   "fecha": "2026-12-18T01:28+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 9,
-   "categoria": "Petróleo y energía",
-   "relacionados": []
-  },
   {
    "id": "2621a8af51cc",
    "titulo": "EEUU busca ampliar envíos de petróleo venezolano a China tras once meses sin ventas significativas",
@@ -324,6 +336,84 @@
    ]
   },
   {
+   "id": "fba5563ebe87",
+   "titulo": "Chris Wright asegura que no hay ventas significativas de crudo venezolano a China",
+   "fuente": "TalCual Digital",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGc5RGFhaVdiVXdwMEdRMjdDaUZ2U1pUT0JpMmxtYXIzVWdNS3NDYnpoTlhidlJMS1V0bHVpNGc2Y0x2ZHhHOXJINFZVRFNvSnA4aGUzZHAxMWlZT241ZTBLT3BqVkpla0c1N1lfdmNMTm5YR3JuN3VmUnZOZmtYWmpHNXpJMlN6TlRoWUk3RzNBLWIyb1BTb25tZ0g4WHlNY21aSDhUdmdBeDluN3BBVVk0NTNydHhLTUE?oc=5",
+   "fecha": "2026-12-17T23:36+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 9,
+   "categoria": "Petróleo y energía",
+   "relacionados": [
+    "Secretario de Energía de EE. UU. asegura que les “encantaría ver” más petróleo estadounidense y venezolano rumbo a China (Howl.Link)",
+    "Estados Unidos mantiene conversaciones preliminares para enviar petróleo a China para su refinación: secretario de Energía (El Nuevo Herald)",
+    "¡ESTRATEGIA ENERGÉTICA! Chris Wright afirma que EE. UU. busca mayor envío de petróleo venezolano a China (Howl.Link)",
+    "Secretario de Energía de EE. UU. afirma que a Trump «le encantaría ver» más petróleo venezolano hacia China (El Cooperante)",
+    "Donald Trump quiere que más petróleo venezolano llegue a China, según Chris Wright (LaPatilla.com)",
+    "A EE.UU. le «encantaría ver» que más petróleo estadounidense y venezolano llegue a China, dice el secretario Wright (AlbertoNews)"
+   ],
+   "alternas": [
+    {
+     "titulo": "Secretario de Energía de EE. UU. asegura que les “encantaría ver” más petróleo estadounidense y venezolano rumbo a China",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBzdGdqaEhmZ21Rdll4Ni03RTRhMGtndGhSdnJvOG1ERUw1TmtCcXdVSlJxd085WjA0RmJ3?oc=5",
+     "fuente": "Howl.Link"
+    },
+    {
+     "titulo": "Estados Unidos mantiene conversaciones preliminares para enviar petróleo a China para su refinación: secretario de Energía",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMHZQaTZpNnVHdDEtQjhuVTJ4c2J5czI0V3lJSVR5T21aUEZxWDc3T2plR0tiMmpURF8xOWdRVUlEZlFRNldvTUtGWS1tYnBNdXNxUmRxV2wzV2VKUEloVlZNa056ZjlEUDVGb1l2VDJFbmdCTXhKaGhQbVgtRTZ4QQ?oc=5",
+     "fuente": "El Nuevo Herald"
+    },
+    {
+     "titulo": "¡ESTRATEGIA ENERGÉTICA! Chris Wright afirma que EE. UU. busca mayor envío de petróleo venezolano a China",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5waGdMUkdJY1RXWFBhamRRaGFjYXlKOUlyVlQzRVpNRUJoUzFUODVWM0RHcWZwb2p2SUtN?oc=5",
+     "fuente": "Howl.Link"
+    },
+    {
+     "titulo": "Secretario de Energía de EE. UU. afirma que a Trump «le encantaría ver» más petróleo venezolano hacia China",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRXVQVWhvaVBzTTdMaUZ5QXhEczh0R0dfR2s1OE1abEx5YTliZWU3UHo4YnU3X0xybFJTMmZwN3NkcXo1d2p3alFza3JBdFhhdVNFT1ZTdGo2Y2dQLWdxdmN4eHo2ejREQXJlZlA1aURUakxfSk03T2lQMURDV0RIQnpEWmZSVUY2WDNrcUpTUlVpX3A2bzFMbzVtbm1Wb3B5QU1oUlM4Z0RvMl9Ka1hCdUd1ZW8xbDczNzUtRFFLTkVEeGhJRXVLTA?oc=5",
+     "fuente": "El Cooperante"
+    },
+    {
+     "titulo": "Donald Trump quiere que más petróleo venezolano llegue a China, según Chris Wright",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSDZLN185c0RiM1VlV3hJWGIxdEdZQXBqbDhtTWYtRER4TlM4TGhUT1pyRmd3QmR5anE2QWpjYWR5OHA3UWNPWnlORVdkZGc5UzhabUhTSXUybVFqVWR6VklUQm1XYzlkUmhGZU9uRU03LXlsWFZnMFdpcGJSOFV4MG9SbVVGMXJfX05LcmhMeUlPdU5uOVNwSzRKZGIxbVB1bTB0Y0hvLW5GeExHcGZhbnpjWEMwdw?oc=5",
+     "fuente": "LaPatilla.com"
+    },
+    {
+     "titulo": "A EE.UU. le «encantaría ver» que más petróleo estadounidense y venezolano llegue a China, dice el secretario Wright",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNGpteWxISDkxblFUZkV0NThEZnJxUDlzQzM3dkNLZlRXZHpNeEsxa01icExZVXhYTHBrVmxRZXRkaE5LRTItZlVFTzJwcTZsYWJWVFJQM0pUY0xweVhuRFpFbVNGWnFySnB4dHMyMHEzcmZ2R2hzUXE5RXMzeTBWZ0o1M3F4N3ZCdTlNbzU0RU9nN3JqcTV2cWJHLTVOXzJWRUdXWC1Oc01vQTl6UVZDS0o5WHBtRVRWZEc2WFJ0MlE2V01XZl9lSDNrVWsyWThwZExhbDNRbDI0Z0RDLXBpR3BJS3gwTUxLMWxVS0h1bk44VFdFbjRv?oc=5",
+     "fuente": "AlbertoNews"
+    }
+   ]
+  },
+  {
+   "id": "95be53dea38d",
+   "titulo": "Dólar BCV se ubica en Bs. 940,77 para este viernes 18 de diciembre",
+   "fuente": "El Regional del Zulia",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZm1ma0l0dW4xODM2Zm9sRElXMjlzTzVsSlVUSEYxaG5WQWxLQ3BXV2hWQ1RuVGJBcDhwVGk4ZjJuaEQ4MUVfTENsN1hOc3lzSmVqWjVZWkZ1bEtMLXpnQ2xTTXNNZFI4WWRIZ0dfVnUxWXZiT0RqUHlSRkl5U2U3NndjSzJHdXNWMWtKZDg2d3BjalZaQzZHa3JNNklxTHZJSXRZZg?oc=5",
+   "fecha": "2026-12-17T22:08+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 9,
+   "categoria": "Cambiario",
+   "relacionados": [
+    "Tasa de Cambio BCV 18 de diciembre de 2026: 940,7704 Bs/USD (+0,091%) (Finanzas Digital)",
+    "BCV sitúa el valor del dólar oficial en 940,77 y el euro en 1.006,78 bolívares respectivamente (AlbertoNews)"
+   ],
+   "alternas": [
+    {
+     "titulo": "Tasa de Cambio BCV 18 de diciembre de 2026: 940,7704 Bs/USD (+0,091%)",
+     "url": "https://finanzasdigital.com/tasa-de-cambio-bcv-18-diciembre-2026/",
+     "fuente": "Finanzas Digital"
+    },
+    {
+     "titulo": "BCV sitúa el valor del dólar oficial en 940,77 y el euro en 1.006,78 bolívares respectivamente",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaTN1VzIzZFQwS0JPeGNuNThZTDRLX0tkX09TSVJUSm90Y19Zd1VCeU84TzNkOXRSdkYtM0NkdmZiVmlMNmYzbDRjRmtRVlc2enpCTGFDdFVvcTNhc3dTVkk0ckVSTzdMaGtQdlo2eWlWQXpDeUtFY1BGTnhuX09hQkp2RTZSeFVRSVNTS284b1JOWXRtQWlZV1N5MllWZGRUbnpObC1ZNFotYUNaR0pwNXdVWmk3NjRla2J0bkwxSElYbnVKNmlpX3FDN0RyU0VxdVprRw?oc=5",
+     "fuente": "AlbertoNews"
+    }
+   ]
+  },
+  {
    "id": "26fdf38c8567",
    "titulo": "Francisco Matheus estima que cerca del 70% de las negociaciones petroleras ya son contratos con PDVSA",
    "fuente": "EL UNIVERSAL",
@@ -414,16 +504,40 @@
    "puntaje": 8,
    "categoria": "Petróleo y energía",
    "relacionados": []
+  },
+  {
+   "id": "156472980ef7",
+   "titulo": "Venezuela prevé alcanzar un PIB de 200.000 millones de dólares para el año 2036",
+   "fuente": "diarioeloriental.com",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY2F6VWxTQzJNSWhTQnB4bzdoRS1EeGtheEZ2dzVlcFByY1E0LUlRRVJoMDd6b0hUS3Atd1RlWURPdVZKaXVlR29BaVp1SktKb1hwNXl2b1hlbVotT0NUR1ZrcFNUalNhN1J4MlV3SEhKOFRZbGNqTFZnbFdkQ1B4UmdrZkhkeEluaDJyU255YzhrcnlZZVNnMzZ0NE9Bb0xDNHVvTlhNOWV1Ym9qcmc?oc=5",
+   "fecha": "2026-12-17T23:09+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 8,
+   "categoria": "Política económica",
+   "relacionados": []
+  },
+  {
+   "id": "45e389d460c8",
+   "titulo": "GeoPark proyecta Ebitda ajustado de hasta 400 millones de dólares en 2027",
+   "fuente": "El Nacional",
+   "url": "https://www.elnacional.com/2026/12/geopark-proyecta-ebitda-ajustado-de-hasta-400-millones-de-dolares-en-2027/",
+   "fecha": "2026-12-17T23:05+00:00",
+   "resumen": "La petrolera apunta a una producción de entre 36.000 y 42.500 boepd en 2027 y a 1.000 millones de dólares de Ebitda ajustado en 2030 con operaciones en Venezuela, Argentina y Colombia. The post GeoPark proyecta Ebitda ajustado de hasta 400 millones de dólares en 2027 appeared first on EL NACIONAL .",
+   "gn": false,
+   "puntaje": 8,
+   "categoria": "Petróleo y energía",
+   "relacionados": []
   }
  ],
  "cuota": {
   "fecha": "2026-12-18",
-  "llamadas": 14,
-  "notas": 11
+  "llamadas": 18,
+  "notas": 15
  },
  "ultima": {
-  "hora": "2026-12-18T15:36+00:00",
-  "titulares": 343,
+  "hora": "2026-12-18T15:40+00:00",
+  "titulares": 339,
   "nuevos": 60,
   "redactadas": 4,
   "avisos": 4,
@@ -431,17 +545,15 @@
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "15:36:47 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "15:36:47 343 titulares recientes; 60 nuevos a evaluar; 15 pendientes",
-   "15:36:47 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "15:36:50 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "15:37:04 No se pudo leer el artículo ('NoneType' object has no attribute 'get'): BCV abre mesa de trabajo con tesoreros de la banca para coor",
-   "15:37:04 No se pudo leer el artículo ('NoneType' object has no attribute 'get'): BCV instala mesa técnica con la banca nacional para fortalec",
-   "15:37:10 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "15:37:18 Nota (9): EE. UU. retira a Daniella Cabello de la lista de sancionados de la OFAC",
-   "15:37:18 Nota (9): EE. UU. levanta sanciones contra la ministra de Turismo, Daniella Cabello",
-   "15:37:18 Nota (9): BCV y Comité de Tesoreros instalan mesa técnica de coordinación financiera",
-   "15:37:18 Nota (9): BCV y banca nacional coordinan políticas para el Plan Venezuela Renace"
+   "15:40:15 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "15:40:15 339 titulares recientes; 60 nuevos a evaluar; 15 pendientes",
+   "15:40:15 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "15:40:16 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "15:40:29 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "15:40:38 Nota (9): SENIAT anuncia reforma tributaria para 2027 con alivios fiscales",
+   "15:40:38 Nota (9): Gobierno anuncia llegada de repuestos para planta Termozulia",
+   "15:40:38 Nota (9): EE. UU. retira a Daniella Cabello de la lista de sancionados de la OFAC",
+   "15:40:38 Nota (9): EE. UU. reporta triplicación de importaciones de crudo venezolano desde enero"
   ]
  }
 }

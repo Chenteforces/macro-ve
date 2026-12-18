@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T15:36+00:00",
+ "generado": "2026-12-18T15:40+00:00",
  "notas": [
   {
    "titular": "AN avanza en la reforma del Código Orgánico Tributario",
@@ -223,6 +223,91 @@
    "publicado": "2026-12-18T02:40+00:00",
    "generado": "2026-12-18T15:36+00:00",
    "original": "BCV abre mesa de trabajo con tesoreros de la banca para coordinar políticas monetarias"
+  },
+  {
+   "titular": "SENIAT anuncia reforma tributaria para 2027 con alivios fiscales",
+   "bajada": "El plan contempla la eliminación de multas, intereses y aportes parafiscales, además de un umbral de exención de 700 euros.",
+   "cuerpo": [
+    "El superintendente del SENIAT, Román Maniglia, presentó la Reforma Tributaria 2027 bajo el Plan Venezuela Renace. La propuesta incluye la eliminación de multas e intereses para quienes se adhieran a una amnistía fiscal, buscando iniciar el ejercicio con parámetros definidos.",
+    "El esquema propone anclar la Unidad Tributaria al tipo de cambio oficial del BCV y reducir la carga parafiscal en áreas como ciencia, tecnología y turismo, lo que representaría una rebaja de entre 7,5 % y 11 %. Asimismo, se establece un umbral de exención para quienes perciban el equivalente a 700 euros."
+   ],
+   "importa": "La reducción de la carga fiscal podría incentivar la formalización económica y mejorar el flujo de caja de las empresas, impactando positivamente en la recaudación que alcanzó 1.410 MM US$ en noviembre de 2026.",
+   "dato": {
+    "v": "700 euros",
+    "t": "umbral de exención de declaración"
+   },
+   "solo_titular": false,
+   "id": "a02597bc7a51",
+   "categoria": "Fiscal",
+   "puntaje": 9,
+   "fuente": "Noticias Barquisimeto",
+   "url": "https://www.noticiasbarquisimeto.com/seniat-impulsa-alivio-fiscal-para-el-ano-2027/",
+   "publicado": "2026-12-18T02:03+00:00",
+   "generado": "2026-12-18T15:40+00:00",
+   "original": "SENIAT impulsa alivio fiscal para el año 2027"
+  },
+  {
+   "titular": "Gobierno anuncia llegada de repuestos para planta Termozulia",
+   "bajada": "La presidenta Delcy Rodríguez informó que los nuevos componentes permitirán recuperar 600 megavatios de capacidad eléctrica.",
+   "cuerpo": [
+    "La presidenta de Venezuela, Delcy Rodríguez, anunció el 16 de diciembre la recepción de repuestos para la planta termoeléctrica Termozulia. El equipamiento, proveniente de la empresa alemana Siemens, está destinado a mejorar la operatividad de la infraestructura.",
+    "Según la información oficial, la incorporación de estos componentes permitirá recuperar 600 megavatios de capacidad de generación para el Sistema Eléctrico Nacional. No se ofrecieron detalles sobre el cronograma de instalación de las piezas."
+   ],
+   "importa": "La estabilización del suministro eléctrico es un factor crítico para la operatividad industrial y comercial, influyendo en la productividad necesaria para sostener el crecimiento del PIB, que registró un 7,4 % en el IIIT-2026.",
+   "dato": {
+    "v": "600 megavatios",
+    "t": "capacidad de generación a recuperar"
+   },
+   "solo_titular": false,
+   "id": "abc5487160f2",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Prensa Oriente",
+   "url": "https://prensaoriente.com.ve/2026/12/18/delcy-rodriguez-anuncia-llegada-de-repuestos-a-termozulia-para-recuperar-600-megavatios",
+   "publicado": "2026-12-18T01:44+00:00",
+   "generado": "2026-12-18T15:40+00:00",
+   "original": "Delcy Rodríguez anuncia llegada de repuestos a Termozulia para recuperar 600 megavatios"
+  },
+  {
+   "titular": "EE. UU. retira a Daniella Cabello de la lista de sancionados de la OFAC",
+   "bajada": "La ministra de Turismo fue excluida de la lista de la Oficina de Control de Activos Extranjeros del Departamento del Tesoro estadounidense.",
+   "cuerpo": [
+    "Daniella Cabello, actual ministra de Turismo de Venezuela, fue retirada de la lista de sancionados de la Oficina de Control de Activos Extranjeros (OFAC) del Departamento del Tesoro de Estados Unidos. La medida levanta el bloqueo de bienes y la prohibición de realizar negocios con ella.",
+    "La funcionaria había sido incluida en la lista el 27 de noviembre de 2024. Previamente, en 2026, las autoridades estadounidenses también retiraron de este listado a Delcy Rodríguez y Jorge Rodríguez."
+   ],
+   "importa": "La flexibilización de sanciones individuales puede incidir en la percepción de riesgo país y en las posibilidades de intermediación financiera internacional para el sector público.",
+   "dato": null,
+   "solo_titular": false,
+   "id": "12ab99617149",
+   "categoria": "Internacional",
+   "puntaje": 9,
+   "fuente": "Minuto60",
+   "url": "https://www.minuto60.com/mundo/quien-es-daniella-cabello-hija-diosdado-que-salio-lista-ofac/21162",
+   "publicado": "2026-12-18T01:41+00:00",
+   "generado": "2026-12-18T15:40+00:00",
+   "original": "¿Quién es Daniella Cabello, la hija de Diosdado Cabello que EE. UU. sacó de la lista Ofac?"
+  },
+  {
+   "titular": "EE. UU. reporta triplicación de importaciones de crudo venezolano desde enero",
+   "bajada": "El Departamento de Energía estadounidense informó que el flujo de petróleo desde Venezuela se ha multiplicado por tres durante 2026.",
+   "cuerpo": [
+    "El Departamento de Energía de Estados Unidos comunicó el 17 de diciembre que las importaciones de crudo venezolano se han triplicado desde enero de 2026. El organismo indicó que este flujo contribuye al suministro energético y a la seguridad regional.",
+    "La información fue difundida a través de canales institucionales sin precisar volúmenes diarios, condiciones contractuales o líneas base mensuales de comparación."
+   ],
+   "importa": "El incremento en las exportaciones de crudo es fundamental para la entrada de divisas al país, lo cual es determinante para la estabilidad de la tasa de cambio oficial, situada en 940,77 Bs/US$ al 18 de diciembre de 2026.",
+   "dato": {
+    "v": "3x",
+    "t": "aumento de importaciones de crudo"
+   },
+   "solo_titular": false,
+   "id": "59253fd2b4fa",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Noticia al Dia",
+   "url": "https://noticialdia.com/al-dia/departamento-de-energia-de-ee-uu-reporta-que-las-importaciones-de-crudo-venezolano-se-triplicaron-desde-enero/",
+   "publicado": "2026-12-18T01:28+00:00",
+   "generado": "2026-12-18T15:40+00:00",
+   "original": "Departamento de Energía de EE UU reporta que las importaciones de crudo venezolano se triplicaron desde enero"
   }
  ]
 }
