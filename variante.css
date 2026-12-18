@@ -1,0 +1,93 @@
+/* Variante D — estilo "banco central": gris institucional, títulos azul, cifras en verde, franja azul en Inicio,
+   barra inferior con círculo activo. Inspirada en el estilo de la app de indicadores del BCCR (sin su marca). */
+:root {
+  --bg: #eceef1; --surface: #ffffff; --surface-2: #e4e7ec; --ink: #1b1f24; --ink-2: #3f4650; --ink-3: #636b76;
+  --line: rgba(27, 31, 36, .1); --bar: #ffffff; --accent: #0f4c8a; --title: #0f4c8a; --fig: #1a7a34;
+  --shadow: none; --radius: 6px;
+  --sans: "Roboto", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1216; --surface: #171b21; --surface-2: #20252d; --ink: #eceff3; --ink-2: #b6bdc7; --ink-3: #8a929d;
+    --line: rgba(236, 239, 243, .1); --bar: #171b21; --accent: #6aa8ec; --title: #8cbcf2; --fig: #5ccf7d;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1216; --surface: #171b21; --surface-2: #20252d; --ink: #eceff3; --ink-2: #b6bdc7; --ink-3: #8a929d;
+  --line: rgba(236, 239, 243, .1); --bar: #171b21; --accent: #6aa8ec; --title: #8cbcf2; --fig: #5ccf7d;
+}
+
+/* encabezado blanco, marca en azul */
+.appbar { color: var(--title); border-bottom: 3px solid color-mix(in srgb, var(--title) 22%, transparent); }
+.brand-logo { background: var(--title); border-radius: 50%; }
+.brand-logo svg { stroke: #fff; }
+.brand h1 { font-weight: 700; letter-spacing: 0; }
+.brand small { color: var(--ink-3); }
+.iconbtn { color: var(--title); border: 0; }
+
+/* franja azul de Inicio */
+.franja { background: #0d3a6e; color: #fff; margin: 0 -16px; padding: 24px 16px 24px; }
+.franja h2 { margin: 0 0 8px; font-size: 30px; line-height: 1.15; font-weight: 700; }
+.franja p { margin: 0; font-size: 14px; line-height: 22px; color: rgba(255, 255, 255, .88); max-width: 34rem; }
+.con-franja .sec-title { display: none; }
+.con-franja .kpis { margin-top: 20px; }
+
+.sec-title h2 { color: var(--title); font-size: 28px; font-weight: 700; }
+.subtabs-in { border-radius: 8px; }
+.chip { border-radius: 6px; }
+.chip[aria-selected="true"] { background: #0d3a6e; color: #fff; }
+
+/* cifras sin tarjetas, dos columnas, número en verde, etiqueta en negrita debajo */
+.kpis { column-gap: 20px; row-gap: 24px; }
+.kpis > .kpi, .kpis > .kpi:first-child {
+  grid-column: auto; background: none; border: 0; border-radius: 0; padding: 0;
+  display: grid; grid-template-columns: 1fr auto; grid-template-areas: "v ir" "t t" "n n" "d d"; row-gap: 2px; align-items: center; align-content: start;
+}
+.kpis > .kpi:last-child:nth-child(even) { grid-column: auto; }
+.kpis > .kpi .kpi-v, .kpis > .kpi:first-child .kpi-v { grid-area: v; color: var(--fig); font-size: 26px; font-weight: 700; }
+.kpi-v .u { color: var(--fig); opacity: .75; font-weight: 500; }
+.kpi-t { grid-area: t; color: var(--ink); font-weight: 700; font-size: 14px; margin-top: 4px; }
+.kpi-n { grid-area: n; color: var(--ink-2); font-size: 13px; }
+.kpi-d { grid-area: d; font-size: 12px; color: var(--ink-3); }
+.kpi-d.good, .kpi-d.bad { color: var(--ink-3); }
+.kpi .ir { grid-area: ir; color: var(--title); width: 20px; height: 20px; }
+.kpi[data-ir] { cursor: pointer; }
+
+/* bloques planos con borde fino */
+.claves, .card, .nota { border-radius: 6px; border: 1px solid var(--line); }
+.claves h3, .card-h h4 { color: var(--title); font-weight: 700; }
+.nota h3 { color: var(--ink); font-weight: 700; }
+.nota-meta .cat { color: var(--title); font-weight: 700; }
+.nota .leer, .nota .src { color: var(--title); font-weight: 700; }
+
+/* lista de indicadores: mosaicos como la app del banco central */
+.intro { margin: 20px 0 4px; }
+.intro h2 { margin: 0 0 8px; color: var(--title); font-size: 30px; line-height: 1.15; font-weight: 700; }
+.intro p { margin: 0; font-size: 14px; line-height: 22px; color: var(--ink-2); }
+.grupo { margin: 24px 0 12px; font-size: 13px; line-height: 16px; font-weight: 700; color: var(--ink-2); }
+.tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+@media (min-width: 640px) { .tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.tile {
+  display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px; min-height: 172px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 20px 12px 12px; cursor: pointer;
+  color: var(--ink); font: inherit; box-shadow: 0 1px 2px rgba(0, 0, 0, .05); transition: background-color .15s var(--ease);
+}
+.tile:active { background: var(--surface-2); }
+.tile .ico { width: 44px; height: 44px; color: var(--title); margin-bottom: 8px; }
+.tile .tt { font-size: 16px; line-height: 20px; font-weight: 700; }
+.tile .tv { font-size: 15px; font-weight: 700; color: var(--fig); margin-top: 4px; }
+.tile .tv small { font-size: 11px; font-weight: 500; opacity: .8; }
+.tile .tn { font-size: 12px; line-height: 16px; color: var(--ink-3); }
+.tile .ir { width: 20px; height: 20px; color: var(--title); margin-top: auto; padding-top: 4px; }
+.volver { display: inline-flex; align-items: center; gap: 4px; margin: 16px 0 0 -4px; padding: 4px 8px 4px 4px; border: 0; background: none; color: var(--title); font: 700 14px/20px var(--sans); cursor: pointer; }
+.volver svg { width: 20px; height: 20px; }
+.volver + .sec-title { margin-top: 4px; }
+
+/* barra inferior: tres botones, círculo azul relleno en el activo */
+.nav-in { grid-template-columns: repeat(3, 1fr); max-width: 480px; }
+.nav { background: var(--surface); backdrop-filter: none; -webkit-backdrop-filter: none; }
+.nav button { color: var(--ink-2); }
+.nav button[aria-current="page"] { color: var(--title); font-weight: 700; }
+.nav .pill { width: 40px; height: 40px; padding: 0; border-radius: 50%; }
+.nav button[aria-current="page"] .pill { background: #0d3a6e; color: #fff; transform: translateY(-6px); box-shadow: 0 4px 10px rgba(13, 58, 110, .3); }
+.nav button svg { width: 20px; height: 20px; }
