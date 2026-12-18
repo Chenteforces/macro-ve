@@ -377,9 +377,41 @@
   "9831ee48b7db": "2026-12-18T18:48+00:00",
   "448d41819c65": "2026-12-18T18:48+00:00",
   "747743bf3d0b": "2026-12-18T18:48+00:00",
-  "7a88c3278155": "2026-12-18T18:48+00:00"
+  "7a88c3278155": "2026-12-18T18:48+00:00",
+  "1e8a15f7a314": "2026-12-18T19:45+00:00",
+  "91f98219fd17": "2026-12-18T19:45+00:00",
+  "9ea599727aa1": "2026-12-18T19:45+00:00",
+  "cb24f6a57f0c": "2026-12-18T19:45+00:00",
+  "0a67f389afe6": "2026-12-18T19:45+00:00",
+  "dbd3d8aeccfc": "2026-12-18T19:45+00:00",
+  "391cf88b9325": "2026-12-18T19:45+00:00",
+  "88bb1cf0d694": "2026-12-18T19:45+00:00",
+  "e1cf5192c4a5": "2026-12-18T19:45+00:00",
+  "0a00567fbd05": "2026-12-18T19:45+00:00",
+  "ccb409d1eece": "2026-12-18T19:45+00:00",
+  "7c6f86970794": "2026-12-18T19:45+00:00",
+  "11a22268d694": "2026-12-18T19:45+00:00",
+  "66da1a42fd18": "2026-12-18T19:45+00:00",
+  "284298bc0ebc": "2026-12-18T19:45+00:00",
+  "f6a1a2a6ffa1": "2026-12-18T19:45+00:00",
+  "d2834069cebf": "2026-12-18T19:45+00:00",
+  "1fbe9e87884a": "2026-12-18T19:45+00:00",
+  "ed60e6cfd946": "2026-12-18T19:45+00:00",
+  "547b149a5092": "2026-12-18T19:45+00:00"
  },
  "pendientes": [
+  {
+   "id": "1e8a15f7a314",
+   "titulo": "BCV planea iniciar una reducción gradual del encaje legal, según Asdrúbal Oliveros",
+   "fuente": "Descifrado",
+   "url": "https://www.descifrado.com/2026/12/18/bcv-planea-iniciar-una-reduccion-gradual-del-encaje-legal-segun-asdrubal-oliveros/",
+   "fecha": "2026-12-18T19:31+00:00",
+   "resumen": "El economista Asdrúbal Oliveros adelantó que el Banco Central de Venezuela (BCV) estaría considerando un cambio importante en su política monetaria para el 2027. «Una de las señales más relevantes para el sistema financiero venezolano de cara a 2027 proviene del Banco Central de Venezuela. En recientes reuniones con la banca, el ente emisor ha […] La entrada BCV planea iniciar una reducción gradua",
+   "gn": false,
+   "puntaje": 10,
+   "categoria": "Finanzas y banca",
+   "relacionados": []
+  },
   {
    "id": "7a88c3278155",
    "titulo": "Bloomberg: acreedores piden al gobierno venezolano iniciar conversaciones para reestructurar compromisos de deuda",
@@ -579,6 +611,51 @@
    "relacionados": []
   },
   {
+   "id": "91f98219fd17",
+   "titulo": "La refinadora tailandesa Tipco Asphalt busca un acuerdo de suministro para importar crudo venezolano, pero los recursos siguen sin llegar al ciudadano de a pie",
+   "fuente": "Howl.link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1VSWl3c09kc181UGkwWHZnVHJ2c2E0RFQ4LWprRjNzaWwzV2NnX0VMWTlmOGt4bnN5Y0NV?oc=5",
+   "fecha": "2026-12-18T19:30+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 8,
+   "categoria": "Petróleo y energía",
+   "relacionados": [
+    "Tipco Asphalt de Tailandia busca un acuerdo para importar petróleo venezolano y asegurar suministro: Reuters (HispanoPost)"
+   ],
+   "alternas": [
+    {
+     "titulo": "Tipco Asphalt de Tailandia busca un acuerdo para importar petróleo venezolano y asegurar suministro: Reuters",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObW5qNEF3V1Y1LU1zcGdtaTM2ZThxZF8zSjhqSFdhU3NRMGFHRk5vaUlBYl92ZE5hVmt6ckl4YjUxV0hiVEdSdEhpcmd4eWZPX0FXM2J0d3hsTWYxZjk3V1NicWc3V3ZsVTBrZnZSVWt0TVloR3JGRk9HN3V5V3VuemdLVVhfM0c2bW4tWTdlYUpDR0lONUtjbEZmZnVVR25uVWdpUDFNYWpjMXc3Rl9zalc1WUxWMThWajJEU2luamVCUGNVTDdjU2ctbTk?oc=5",
+     "fuente": "HispanoPost"
+    }
+   ]
+  },
+  {
+   "id": "dbd3d8aeccfc",
+   "titulo": "‘Intentan ocultar su destino final’: Buques con petróleo venezolano cambian su rumbo y ya no van a China",
+   "fuente": "El Financiero",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNGZ5WG9VMHBIWkw3U2l4N213SThPUHhDVXZreWVBaDBQcWpLdE9tNjl6QWI2eF9xS0hxVmVNeW01Qmtpcko2aGlveU1MeEZXQzVFbnBxZmZlOGktYTFselZKRWVmMF9VNEQ4aGMtdmZrS1c0U0RxMjE5TG5ZV2RkUm5zSk1YeXZORmtlUjYzY3FSaFRoR0NaUEtFSFN4WDVtNV94VC1GTmNXNmVjVTVuTVF3ZmpVcTBnNHo5QVhYRjF3WGJ6LW9oWURXd3lDOUl3NFVUUUpsb0ZZQU1SQUF5eklkb0JwZw?oc=5",
+   "fecha": "2026-12-18T19:06+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 8,
+   "categoria": "Petróleo y energía",
+   "relacionados": []
+  },
+  {
+   "id": "0a00567fbd05",
+   "titulo": "Fitch avaló el pago de la deuda venezolana con el BID, pero advirtió sobre los atrasos con la CAF",
+   "fuente": "LaPatilla.com",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOX3B3RTlSU2U5OWhLY2gwVkt6ZjZyd2RzZzNhajBtaHk1ejI4RDd0SkcxR0pKT2dpYlplUGR0QmZSWW5vVTJvQjV5TkVwUkJNcXFyWnJZQ05hN21zNU0zT0JIRVNYTUZvNHZpbnZfRV8zRlgtRXRtdVd0NzJTR0J1UjRRYWNnb2xqYWZrTk4tMjMybTZVNmNNczJ2WXpQVDNneHprRlQ5N195dzBfV0RXNi1PcjdNTHlzVTAyVGR3STd6cXgwODBDb0Vn?oc=5",
+   "fecha": "2026-12-18T18:34+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 8,
+   "categoria": "Internacional",
+   "relacionados": []
+  },
+  {
    "id": "e9886d3a93ed",
    "titulo": "Empresa tailandesa Tipco negocia acuerdos para comprar petróleo venezolano",
    "fuente": "El Cooperante",
@@ -631,93 +708,28 @@
      "fuente": "La Verdad de Monagas"
     }
    ]
-  },
-  {
-   "id": "590ca2740ae3",
-   "titulo": "La refinería tailandesa Tipco Asphalt busca un acuerdo para comprar crudo venezolano",
-   "fuente": "LaPatilla.com",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV0VwSFo3ZHdpcDYzYjlaejNUN01NTE1uZW1yMWozVGFrcWRlNWJ3V2VSMVMwVWJKQkd4Q2U2blZiSEh1MTZybzhLd2NOR3djWEhaQjk2WHN3Rlgtc214NG1weHN2YmowcWZRTUpHRXk2dVowbU5jTFRsU0tDaHdOQzhqSzdPbldNLUp6RGIyX2owcUVINll4NW1LSzdhVFROaGN3dXItbHFlNThPM2ZaOFlQb2pDaE5oUWc?oc=5",
-   "fecha": "2026-12-18T17:08+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 8,
-   "categoria": "Petróleo y energía",
-   "relacionados": [
-    "Tailandés Tipco busca un acuerdo para importar crudo venezolano: fuentes (Yahoo)"
-   ],
-   "alternas": [
-    {
-     "titulo": "Tailandés Tipco busca un acuerdo para importar crudo venezolano: fuentes",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQkkwZ05mSV8zWGRWWWhva2FreVNIa0lDMGlhbXpaWnpMay1sODhFVDJyZDgwWkpmUHZmckd3c2xhUlc2ejU1UmZGTF9DOXNFLVFVc3R6eVZKWGt2eGRxQzg5bUtpUVJubEFvNDI1eFE0RFJwTzdJSTFyMl9MLVMzd2lSTDNGZXBOUG45NDVmWlpPZnItSldxeWRLR0Q?oc=5",
-     "fuente": "Yahoo"
-    }
-   ]
-  },
-  {
-   "id": "b79922aca6c9",
-   "titulo": "Embajador Jorge Jaller destaca avances para reactivar el gasoducto binacional Antonio Ricaurte",
-   "fuente": "EL UNIVERSAL",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOUk0dnlzbEN3aWY1dk14ZVJUUW5aNjQ0U2xMblFVTDNWUlBJWVJVSUlPV2dvS0J0a3ltQ2lDZU82Y1hwNjlOMlQ5U2RLQ0t6NlhyUk9SaDlNMXI2aGJieXdmUGMwV294TjNKUHhZQUlDWHRZTlpVaFNqMGdiTG9leTJRdEZyR0Nkc3RYdHMzRWhqLU96SHZHaGN0NjVIbU5USGdlam5EV21oNkJWUjhhZjZQX1A2WjZpM1RXX0RtUUYtdnRpaXBiM1JVWlJGbkFRcXJxdA?oc=5",
-   "fecha": "2026-12-18T17:03+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 8,
-   "categoria": "Petróleo y energía",
-   "relacionados": []
-  },
-  {
-   "id": "fe4e4cece481",
-   "titulo": "Bloomberg: petroleros con crudo venezolano varían su destino en medio de expectativas por compras de China",
-   "fuente": "El Cooperante",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM2NJWU4zTE9UbThXMkJWMDZJMldUc2RoV0hFZzZBellxX2pBOWt0LXhJRGxxYWtwc1lXWHNmWnVsWko2cWRWcU15c1BwSUI0dWZabV8xTXRqb0tpRTNtZHh4eHFuaUZZVUlJUjQtTWhGUXBwRHgweG9Nb2ZxX2dRUjBwaGpacWVOaWpMblB6Q3k0NjdWeXN0Q1hxM0RWV2dfem1rV2JIYlZ5dGF6WHJfLUJKSzg4RTVET0FXV29xN3dVY2pVUXVUNDNJYw?oc=5",
-   "fecha": "2026-12-18T16:39+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 8,
-   "categoria": "Petróleo y energía",
-   "relacionados": []
-  },
-  {
-   "id": "05d433c422ea",
-   "titulo": "Petroleros con crudo venezolano con destino a China cambian de rumbo",
-   "fuente": "LaRepublica.co",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXcwdGgwRHo1eU5WZ3BYU0hNMU01ek9pb3lQTUIzMFMtRU9nOWJCSENWZ1l1UmFqS25qVlVSS1FNRHJKRlRFTHN1SzhkYUk5a1VkRDdOOG01eEtObVdCM2t4ZVlnbGRFa1lmV0k4Y3ZRNFlQOU44UUpxanhHNVhteUFKNFUzNlpvelJXVGVDNWNURmJ1cEZiZUpaQ3hDMmxONkljTnZYWmNrYzAtcjQ4LU1QZWNnNWxo0gG4AUFVX3lxTE95bzY0M25yUXlEZXoyY3RBYXUzbzlvbEJyMUoxV3k4c2ZyM2FpTWw4ODRhZEhnTTBrdGs2MWNuWlprSGpIMk0zWExwWTNZRlpJZVoyazA2STJQdHdqenZQUUpHN1B6RmZYd242bV9ibnBfdTBVeXlHQXVfYmI3bU1Ud3N2dXlRNDU2YnFaZ2RPb0NCc083SFllQlZvRlluTFBWdVhnekt0V3JzaEotVzVlMG5yS3dBOTY?oc=5",
-   "fecha": "2026-12-18T15:58+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 8,
-   "categoria": "Petróleo y energía",
-   "relacionados": [
-    "Tanqueros con crudo venezolano que iban a China cambiaron de rumbo hacia el sudeste asiático (LaPatilla.com)"
-   ],
-   "alternas": [
-    {
-     "titulo": "Tanqueros con crudo venezolano que iban a China cambiaron de rumbo hacia el sudeste asiático",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcVhNLWU0bG9lbFUtRWw1eFBHODVhZ0FUX2VVUkdKVTFBalZpUDU4YjN3WHRldnJDVFBNNHZYd3VtQkpCc2RRTkJMcVMyUHRGWUhxdUFHRDNRd3VIVWx0TWRuVnpOM1p4bmp1NmE5ZERVZzB4cGZlTmt4OXpYWmxhWGhLRm43a3RZMWctV0RxZlgteldaam1YNlRIZXZyQWRTX0J2OC1iS0RRdm01WXJ3WDlTalVIXzhJYXRoYmVWT1pUNEUt?oc=5",
-     "fuente": "LaPatilla.com"
-    }
-   ]
   }
  ],
  "cuota": {
   "fecha": "2026-12-18",
-  "llamadas": 26,
+  "llamadas": 27,
   "notas": 20
  },
  "ultima": {
-  "hora": "2026-12-18T18:48+00:00",
-  "titulares": 332,
-  "nuevos": 21,
+  "hora": "2026-12-18T19:45+00:00",
+  "titulares": 312,
+  "nuevos": 20,
   "redactadas": 0,
   "avisos": 0,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "18:48:07 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "18:48:07 332 titulares recientes; 21 nuevos a evaluar; 15 pendientes",
-   "18:48:07 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "18:48:09 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try "
+   "19:45:16 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "19:45:16 Fuente con problema: GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "19:45:16 312 titulares recientes; 20 nuevos a evaluar; 15 pendientes",
+   "19:45:17 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
