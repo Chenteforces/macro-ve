@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T23:05+00:00",
+ "generado": "2026-12-18T23:44+00:00",
  "notas": [
   {
    "id": "0c5eaefe0234",
@@ -83,6 +83,62 @@
    "url": "https://www.bancaynegocios.com/nabep-la-petrolera-socia-de-ee-uu-en-venezuela-abrira-una-sede-en-texas/",
    "publicado": "2026-12-18T21:33+00:00",
    "generado": "2026-12-18T21:49+00:00",
+   "otros": []
+  },
+  {
+   "id": "146b9af9eee1",
+   "tipo": "titular",
+   "titular": "Los cambios que tendría Venezuela si el bono de guerra pasa a ser salario en 2027",
+   "original": "Los cambios que tendría Venezuela si el bono de guerra pasa a ser salario en 2027",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 8,
+   "fuente": "Minuto60",
+   "url": "https://www.minuto60.com/economia/que-cambia-si-bono-guerra-se-convierte-salario-venezuela/21219",
+   "publicado": "2026-12-18T21:01+00:00",
+   "generado": "2026-12-18T23:44+00:00",
+   "otros": []
+  },
+  {
+   "id": "28a84268d0a8",
+   "tipo": "titular",
+   "titular": "Nabep, socia de EE UU en el petróleo venezolano, abrirá sede en Houston",
+   "original": "Nabep, socia de EE UU en el petróleo venezolano, abrirá sede en Houston",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "El Nacional",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2cwZ3FsRDFvdko4VEhPcms1TlpQYVQ1bzhKdmlPeXZ2ajVDajBSNUFxOF9peVc3d1QwR2dPdU1aeWExQlp2enZCaGI2V3RlY3JNUDIwLTY5dFE0YjFHcGxXb2M5UVF4NFU3T21RMkV5czR3bDVieGZQcS1hbzdHZ1gxWW9kV1B2SWVTRTJrN1FIRzA1bFRDQzFNUkcxTWNTNEp0b19IS18?oc=5",
+   "publicado": "2026-12-18T20:31+00:00",
+   "generado": "2026-12-18T23:44+00:00",
+   "otros": []
+  },
+  {
+   "id": "b5e88c20d236",
+   "tipo": "titular",
+   "titular": "Fondos de EEUU miran filial venezolana de Telefónica, valuada hasta en US$375 millones",
+   "original": "Fondos de EEUU miran filial venezolana de Telefónica, valuada hasta en US$375 millones",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 8,
+   "fuente": "BNamericas",
+   "url": "https://www.bnamericas.com/es/noticias/fondos-de-eeuu-miran-filial-venezolana-de-telefonica-valuada-hasta-en-us375-millones",
+   "publicado": "2026-12-18T20:13+00:00",
+   "generado": "2026-12-18T23:44+00:00",
+   "otros": []
+  },
+  {
+   "id": "f6f3769906f1",
+   "tipo": "titular",
+   "titular": "Canasta alimentaria de noviembre superó los 766 dólares: se requieren 5.367 salarios mínimos para pagarla",
+   "original": "Canasta alimentaria de noviembre superó los 766 dólares: se requieren 5.367 salarios mínimos para pagarla",
+   "resumen": "",
+   "categoria": "Precios",
+   "puntaje": 8,
+   "fuente": "El Pitazo",
+   "url": "https://elpitazo.net/economia/canasta-alimentaria-de-noviembre-supero-los-766-dolares-se-requieren-5-367-salarios-minimos-para-pagarla/",
+   "publicado": "2026-12-18T19:51+00:00",
+   "generado": "2026-12-18T23:44+00:00",
    "otros": []
   },
   {
@@ -330,6 +386,20 @@
    "publicado": "2026-12-18T12:02+00:00",
    "generado": "2026-12-18T15:36+00:00",
    "original": "Estados Unidos retira a Daniella Cabello de la lista de sancionados de la OFAC"
+  },
+  {
+   "id": "052a1f52ca63",
+   "tipo": "titular",
+   "titular": "Venezuela y EE. UU. evalúan fortalecer intercambio económico",
+   "original": "Venezuela y EE. UU. evalúan fortalecer intercambio económico",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 9,
+   "fuente": "Yvke Mundial",
+   "url": "https://radiomundial.com.ve/venezuela-eeuu-reunion-plasencia-fogel-intercambio-economico/",
+   "publicado": "2026-12-18T04:32+00:00",
+   "generado": "2026-12-18T23:44+00:00",
+   "otros": []
   },
   {
    "titular": "EE. UU. levanta sanciones contra la ministra de Turismo, Daniella Cabello",
