@@ -167,6 +167,43 @@ def url_real_gn(url):
     return json.loads(json.loads(r.text.split("\n\n")[1])[0][2])[1]
 
 
+def extraer(sopa) -> str:
+    """Texto del artículo probando, en orden: datos estructurados (articleBody), párrafos del <article>,
+    párrafos de toda la página, bloques de texto del contenedor principal y la descripción de la página."""
+    def articlebody(obj):
+        if isinstance(obj, dict):
+            if isinstance(obj.get("articleBody"), str):
+                return obj["articleBody"]
+            return next((b for v in obj.values() if (b := articlebody(v))), "")
+        if isinstance(obj, list):
+            return next((b for v in obj if (b := articlebody(v))), "")
+        return ""
+    for s in sopa.find_all("script", type="application/ld+json"):
+        try:
+            b = limpiar_html(articlebody(json.loads(s.string or "")))
+            if len(b) > 300:
+                return b
+        except Exception:
+            pass
+    meta = ""
+    for prop in ("og:description", "description", "twitter:description"):
+        m = sopa.find("meta", attrs={"property": prop}) or sopa.find("meta", attrs={"name": prop})
+        if m and len(m.get("content", "")) > len(meta):
+            meta = m["content"].strip()
+    for t in sopa(["script", "style", "nav", "footer", "aside", "form", "header", "noscript"]):
+        t.decompose()
+    candidatos = []
+    for raiz in [sopa.find("article"), sopa]:
+        if raiz is not None:
+            candidatos.append("\n".join(p for p in (x.get_text(" ", strip=True) for x in raiz.find_all("p")) if len(p) > 40))
+    cont = sopa.select_one("[itemprop=articleBody], .entry-content, .post-content, .article-body, .td-post-content, "
+                           ".single-content, .content-article, .nota-contenido, .cuerpo, #content")
+    if cont is not None:
+        candidatos.append(re.sub(r"\n\s*\n+", "\n", cont.get_text("\n", strip=True)))
+    mejor = max(candidatos, key=len, default="")
+    return mejor if len(mejor) >= 300 else (mejor + "\n" + meta).strip()
+
+
 def texto_articulo(item):
     url = item["url"]
     try:
@@ -175,11 +212,7 @@ def texto_articulo(item):
             item["url"] = url
         r = requests.get(url, headers={"User-Agent": UA}, timeout=25, verify=False)
         sopa = BeautifulSoup(r.content, "lxml")
-        for t in sopa(["script", "style", "nav", "footer", "aside", "form", "header"]):
-            t.decompose()
-        raiz = sopa.find("article") or sopa
-        parrafos = [p.get_text(" ", strip=True) for p in raiz.find_all("p")]
-        texto = "\n".join(p for p in parrafos if len(p) > 50)
+        texto = extraer(sopa)
         # páginas de verificación anti-robots, muros de cookies o de pago: no sirven como fuente
         if re.search(r"solving a .{0,10}puzzle|enable javascript|just a moment|captcha|verify you are human|suscr[ií]bete para (leer|continuar)",
                      texto[:600], re.I):
@@ -290,7 +323,12 @@ dirigida a economistas. Recibirás una o varias NOTICIAS numeradas; para CADA un
 en español, a partir de su propio ARTÍCULO FUENTE (no mezcles información entre noticias).
 Reglas estrictas:
 - Usa SOLO hechos y cifras presentes en el ARTÍCULO FUENTE de esa noticia o en DATOS DE CONTEXTO. No inventes cifras,
-  fechas, nombres ni citas. Si algo no está en el material, no lo digas. Si solo hay titular, escribe 1 párrafo breve.
+  fechas, nombres ni citas. Si algo no está en el material, no lo digas.
+- Tampoco atribuyas motivos, objetivos, causas ni consecuencias ("busca frenar...", "récord", "para estabilizar...")
+  que el material no diga explícitamente.
+- Si el ARTÍCULO FUENTE es "(solo se dispone del titular)": escribe UN solo párrafo que cuente lo que dice el titular
+  atribuyéndolo al medio ("según reporta ..."), sin agregar nada más; "bajada" solo con información del titular;
+  "importa" solo puede relacionarlo con un valor de DATOS DE CONTEXTO, en condicional, o quedar vacío.
 - Escribe con tus propias palabras; no copies frases largas del artículo.
 - "cuerpo": 2 o 3 párrafos cortos (máx. ~60 palabras cada uno): qué pasó, el dato, quién lo dice.
 - "importa": 1-2 frases sobre por qué importa para la economía venezolana (efecto en precios, tipo de cambio, crédito,
@@ -331,6 +369,12 @@ def redactar_lote(items, estado):
     bloques, textos = [], []
     for k, item in enumerate(items):
         texto = texto_articulo(item)
+        # sin texto legible: se prueba con otro medio que publicó la misma noticia (y se cita ese medio)
+        for alt in item.get("alternas", []) if len(texto) < 300 else []:
+            t = texto_articulo(alt)
+            if len(t) >= 300:
+                texto, item["url"], item["fuente"] = t, alt["url"], alt["fuente"]
+                break
         if len(texto) < 300:
             texto = ((item.get("resumen") or "") + "\n" + texto).strip()
         texto = texto[:3500]
@@ -417,6 +461,7 @@ def main():
                 x.setdefault("relacionados", [])
                 if isinstance(rep, int) and 0 <= rep < i:  # la primera aparición se queda con los titulares hermanos
                     lote[rep].setdefault("relacionados", []).append(f"{x['titulo']} ({x['fuente']})")
+                    lote[rep].setdefault("alternas", []).append({k2: x[k2] for k2 in ("titulo", "url", "fuente")})
                 if x["puntaje"] >= UMBRAL and not p.get("ya_publicada") and not (isinstance(rep, int) and rep < i):
                     elegidos.append(x)
     except SinCuota as e:
@@ -430,6 +475,10 @@ def main():
         if any(parecidas(x["titulo"], y["titulo"]) for y in lote):
             continue
         (lote if len(lote) < cupo else pendientes).append(x)
+    for x in lote:  # otras versiones de la misma noticia en esta corrida (respaldo si su página no se puede leer)
+        urls = {a["url"] for a in x.get("alternas", [])}
+        x["alternas"] = (x.get("alternas", []) + [{k2: y[k2] for k2 in ("titulo", "url", "fuente")} for y in items
+                         if y["id"] != x["id"] and y["url"] not in urls and parecidas(y["titulo"], x["titulo"])])[:4]
     redactadas = []
     if lote:
         try:
