@@ -9,9 +9,12 @@ const ICONOS = {
   dinero: '<rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 10v4M18 10v4"/>',
   bancos: '<path d="M3 10l9-6 9 6"/><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8"/><path d="M3 20h18"/>',
   economia: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+  noticias: '<path d="M4 5h13v14a1 1 0 001 1H5a1 1 0 01-1-1z"/><path d="M17 9h3v10a1 1 0 01-2 0"/><path d="M7 9h7M7 12.5h7M7 16h4"/>',
 };
+const CATS = ['Cambiario', 'Precios', 'Petróleo y energía', 'Finanzas y banca', 'Fiscal', 'Comercio exterior',
+  'Política económica', 'Empresas e inversión', 'Internacional'];
 
-const S = { datos: null, sec: 0, sub: {}, rangos: {}, bancosTodos: false };
+const S = { datos: null, sec: 0, sub: {}, rangos: {}, bancosTodos: false, noticias: [], notaAbierta: null, vistoPrevio: '' };
 
 // ------------------------------------------------------------------ utilidades
 const $ = (sel) => document.querySelector(sel);
@@ -71,10 +74,34 @@ async function cargar() {
   const g = S.datos.generado || '';
   const [d, h] = g.split(' ');
   $('#actualizado').textContent = d ? `Actualizado ${etiqueta(fecha(d), 'diaria')} ${(h || '').slice(0, 5)}` : '';
+  // sección de noticias (sus datos vienen aparte, de data/noticias.json, que actualiza la nube cada ~30 min)
+  S.datos.secciones.splice(1, 0, { id: 'noticias', nombre: 'Noticias', icono: 'noticias', especial: true, subs: [{ id: 'todas', titulo: 'Todas' }] });
+  S.vistoPrevio = leer('noticias-visto') || '';
+  S.visto = S.vistoPrevio;
   leerRuta();
   dibujarNav();
   dibujar();
+  cargarNoticias();
 }
+
+async function cargarNoticias() {
+  try {
+    const r = await fetch('data/noticias.json', { cache: 'no-cache' });
+    if (!r.ok) throw new Error(r.status);
+    S.noticias = (await r.json()).notas || [];
+  } catch (e) { return; }
+  S.noticias.sort((a, b) => (b.publicado || '').localeCompare(a.publicado || ''));
+  const sec = S.datos.secciones.find((x) => x.id === 'noticias');
+  const presentes = new Set(S.noticias.map((n) => n.categoria));
+  sec.subs = [{ id: 'todas', titulo: 'Todas' }].concat(CATS.filter((c) => presentes.has(c)).map((c) => ({ id: slug(c), titulo: c, cat: c })));
+  dibujarNav();
+  if (enNoticias()) dibujar();
+}
+const slug = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-');
+const enNoticias = () => S.datos && S.datos.secciones[S.sec].id === 'noticias';
+const noLeidas = () => (S.visto ? S.noticias.filter((n) => (n.generado || '') > S.visto).length : 0);
+// al volver a la app (p. ej. desde un aviso) se buscan noticias nuevas
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && S.datos) cargarNoticias(); });
 
 // ------------------------------------------------------------------ navegación
 function leerRuta() {
@@ -85,6 +112,7 @@ function leerRuta() {
     S.sec = i;
     const j = secs[i].subs.findIndex((x) => x.id === sub);
     if (j >= 0) S.sub[secs[i].id] = j;
+    else if (sec === 'noticias' && sub) { S.notaAbierta = sub; S.sub.noticias = 0; } // enlace de un aviso
   }
 }
 function irA(i, j) {
@@ -103,7 +131,8 @@ function dibujarNav() {
   S.datos.secciones.forEach((s, i) => {
     const b = el('button', { type: 'button', 'aria-label': s.nombre });
     if (i === S.sec) b.setAttribute('aria-current', 'page');
-    b.innerHTML = `<span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${ICONOS[s.icono] || ''}</svg></span>${s.nombre}`;
+    const nl = s.id === 'noticias' && i !== S.sec ? noLeidas() : 0;
+    b.innerHTML = `<span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${ICONOS[s.icono] || ''}</svg>${nl ? `<span class="badge">${nl > 9 ? '9+' : nl}</span>` : ''}</span>${s.nombre}`;
     b.onclick = () => irA(i);
     nav.appendChild(b);
   });
@@ -121,10 +150,11 @@ function dibujar() {
     c.onclick = () => irA(S.sec, k);
     tin.appendChild(c);
   });
-  const sub = sec.subs[j];
+  const sub = sec.subs[j] || sec.subs[0];
   const cont = $('#contenido');
   cont.innerHTML = '';
-  const t = el('div', { class: 'sec-title' }, `<h2>${sub.titulo}</h2>${sub.mes ? `<span>Ranking ${sub.mes}</span>` : ''}`);
+  if (sec.especial) { dibujarNoticias(cont, sub); return; }
+  const t = el('div',{ class: 'sec-title' }, `<h2>${sub.titulo}</h2>${sub.mes ? `<span>Ranking ${sub.mes}</span>` : ''}`);
   cont.appendChild(t);
   cont.appendChild(kpis(sub.kpis));
   if (sub.claves && sub.claves.length) {
@@ -134,6 +164,67 @@ function dibujar() {
   sub.graficos.forEach((g, k) => cont.appendChild(tarjeta(g, `${sub.id}-${k}`)));
   if (sub.fuente) cont.appendChild(el('p', { class: 'fuente' }, `Fuente: ${sub.fuente}`));
   requestAnimationFrame(redibujarGraficos);
+}
+
+// ------------------------------------------------------------------ noticias
+const esc = (t) => String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const diaCcs = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Caracas' }).format(d);
+const horaCcs = (d) => new Intl.DateTimeFormat('es-VE', { timeZone: 'America/Caracas', hour: 'numeric', minute: '2-digit' }).format(d);
+function etiquetaDia(d) {
+  const hoy = diaCcs(new Date()), ayer = diaCcs(new Date(Date.now() - 864e5)), k = diaCcs(d);
+  if (k === hoy) return 'Hoy';
+  if (k === ayer) return 'Ayer';
+  const [y, m, dd] = k.split('-').map(Number);
+  return `${dd} de ${['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'][m - 1]}${y !== new Date().getFullYear() ? ' ' + y : ''}`;
+}
+function hace(d) {
+  const min = (Date.now() - d.getTime()) / 6e4;
+  if (min < 1) return 'ahora';
+  if (min < 60) return `hace ${Math.round(min)} min`;
+  if (min < 24 * 60) return `hace ${Math.round(min / 60)} h`;
+  return horaCcs(d);
+}
+
+function dibujarNoticias(cont, sub) {
+  cont.appendChild(el('div', { class: 'sec-title' }, `<h2>Noticias</h2><span>Más recientes primero</span>`));
+  const lista = S.noticias.filter((n) => !sub.cat || n.categoria === sub.cat);
+  if (!lista.length) {
+    cont.appendChild(el('div', { class: 'vacio' }, S.noticias.length ? 'No hay noticias en esta categoría.'
+      : 'Todavía no hay noticias publicadas.<br>El portal revisa las fuentes cada 30 minutos.'));
+    return;
+  }
+  let diaActual = '';
+  lista.forEach((n) => {
+    const f = new Date(n.publicado);
+    const dia = etiquetaDia(f);
+    if (dia !== diaActual) { cont.appendChild(el('div', { class: 'dia' }, dia)); diaActual = dia; }
+    const art = el('article', { class: `nota${n.puntaje >= 9 ? ' destacada' : ''}${S.notaAbierta === n.id ? ' abierta' : ''}`, id: `n-${n.id}` });
+    const nueva = (n.generado || '') > S.vistoPrevio && S.vistoPrevio;
+    const url = /^https?:\/\//.test(n.url || '') ? n.url : '';
+    art.innerHTML =
+      `<div class="nota-meta"><span class="cat">${esc(n.categoria)}</span><span>${esc(hace(f))} · ${esc(n.fuente)}</span>${nueva ? '<span class="nueva">NUEVA</span>' : ''}</div>` +
+      `<h3>${esc(n.titular)}</h3>` + (n.bajada ? `<p class="bajada">${esc(n.bajada)}</p>` : '') +
+      (n.dato && n.dato.v ? `<div class="dato"><b>${esc(n.dato.v)}</b><span>${esc(n.dato.t)}</span></div>` : '') +
+      `<div class="det">${(n.cuerpo || []).map((p) => `<p>${esc(p)}</p>`).join('')}` +
+      (n.importa ? `<div class="importa"><b>Por qué importa</b>${esc(n.importa)}</div>` : '') +
+      (url ? `<a class="src" href="${esc(url)}" target="_blank" rel="noopener">Leer en ${esc(n.fuente)} ↗</a>` : '') +
+      `<p class="ia">Nota redactada con IA a partir de ${esc(n.fuente)}${n.solo_titular ? ' (solo con el titular disponible)' : ''}. Verifica las cifras en la fuente original.</p></div>` +
+      `<button class="leer" type="button">${S.notaAbierta === n.id ? 'Cerrar' : 'Leer nota'}</button>`;
+    art.querySelector('.leer').onclick = () => {
+      const abierta = art.classList.toggle('abierta');
+      art.querySelector('.leer').textContent = abierta ? 'Cerrar' : 'Leer nota';
+    };
+    cont.appendChild(art);
+  });
+  cont.appendChild(el('p', { class: 'fuente' }, 'Se revisan medios venezolanos y Google Noticias cada ~30 min. Las notas las redacta una IA a partir de la fuente enlazada y del último dato de la base Macro VE; pueden contener errores.'));
+  // marcar como leídas
+  const max = S.noticias.reduce((a, n) => ((n.generado || '') > a ? n.generado : a), '');
+  if (max) { S.visto = max; guardar('noticias-visto', max); }
+  if (S.notaAbierta) {
+    const destino = document.getElementById(`n-${S.notaAbierta}`);
+    if (destino) requestAnimationFrame(() => destino.scrollIntoView({ block: 'start' }));
+    S.notaAbierta = null;
+  }
 }
 
 function kpis(lista) {
