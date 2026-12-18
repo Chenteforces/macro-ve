@@ -158,12 +158,35 @@ main { max-width: 880px; margin: 0 auto; padding: 6px 16px 0; }
   backdrop-filter: saturate(180%) blur(14px); -webkit-backdrop-filter: saturate(180%) blur(14px);
   border-top: 1px solid var(--line); display: flex; justify-content: center;
 }
-.nav-in { display: grid; grid-template-columns: repeat(5, 1fr); width: 100%; max-width: 560px; }
+.nav-in { display: grid; grid-template-columns: repeat(6, 1fr); width: 100%; max-width: 600px; }
 .nav button { border: 0; background: none; color: var(--ink-3); font: inherit; font-size: 11px; font-weight: 600; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; cursor: pointer; }
 .nav button svg { width: 23px; height: 23px; }
 .nav button[aria-current="page"] { color: var(--brand-2); }
 .nav button[aria-current="page"] .pill { background: color-mix(in srgb, var(--brand-2) 14%, transparent); }
-.nav .pill { padding: 3px 16px; border-radius: 999px; display: grid; place-items: center; }
+.nav .pill { padding: 3px 13px; border-radius: 999px; display: grid; place-items: center; position: relative; }
+.nav .badge { position: absolute; top: -3px; right: 3px; min-width: 17px; height: 17px; padding: 0 4px; border-radius: 999px; background: var(--down); color: #fff; font-size: 10.5px; font-weight: 750; line-height: 17px; text-align: center; border: 2px solid var(--surface); box-sizing: content-box; }
+
+/* ---------- noticias */
+.dia { font-size: 12px; font-weight: 750; text-transform: uppercase; letter-spacing: .8px; color: var(--ink-3); margin: 18px 4px 8px; }
+.nota { background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); margin: 0 0 10px; padding: 13px 15px 12px; border: 1px solid transparent; scroll-margin-top: 130px; }
+.nota.destacada { border-color: color-mix(in srgb, var(--accent) 55%, transparent); }
+.nota-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 8px; font-size: 11.5px; color: var(--ink-3); }
+.nota-meta .cat { font-weight: 700; color: var(--brand-2); background: color-mix(in srgb, var(--brand-2) 11%, transparent); padding: 2px 8px; border-radius: 999px; }
+.nota-meta .nueva { font-weight: 750; color: #fff; background: var(--down); padding: 1px 7px; border-radius: 999px; font-size: 10.5px; letter-spacing: .3px; }
+.nota h3 { font-size: 16.5px; line-height: 1.3; margin: 8px 0 4px; font-weight: 720; letter-spacing: -.1px; }
+.nota .bajada { margin: 0; font-size: 14px; color: var(--ink-2); }
+.nota .dato { display: flex; align-items: baseline; gap: 8px; margin: 10px 0 2px; padding: 8px 11px; background: var(--surface-2); border-radius: 10px; }
+.nota .dato b { font-size: 18px; font-weight: 750; letter-spacing: -.3px; white-space: nowrap; }
+.nota .dato span { font-size: 12.5px; color: var(--ink-2); }
+.nota .leer { border: 0; background: none; padding: 8px 0 0; font: inherit; font-size: 13px; font-weight: 650; color: var(--accent); cursor: pointer; }
+.nota .det { display: none; margin-top: 8px; border-top: 1px solid var(--line); padding-top: 10px; }
+.nota.abierta .det { display: block; }
+.nota .det p { margin: 0 0 9px; font-size: 14.5px; line-height: 1.5; }
+.nota .importa { background: color-mix(in srgb, var(--accent) 9%, transparent); border-left: 3px solid var(--accent); border-radius: 8px; padding: 9px 11px; margin: 4px 0 10px; font-size: 14px; }
+.nota .importa b { display: block; font-size: 11.5px; text-transform: uppercase; letter-spacing: .7px; color: var(--accent); margin-bottom: 2px; }
+.nota .src { display: inline-block; font-size: 13px; font-weight: 650; color: var(--accent); text-decoration: none; }
+.nota .ia { font-size: 11px; color: var(--ink-3); margin: 8px 0 0; }
+.vacio { text-align: center; color: var(--ink-3); font-size: 14px; padding: 30px 16px; }
 
 /* ---------- avisos */
 .banner { display: none; align-items: center; gap: 10px; background: var(--surface); box-shadow: var(--shadow); border-radius: 14px; padding: 10px 12px; margin: 10px 0 0; font-size: 13px; }
