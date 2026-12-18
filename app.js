@@ -98,65 +98,156 @@ async function cargarNoticias() {
   if (enNoticias()) dibujar();
 }
 const slug = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-');
-const enNoticias = () => S.datos && S.datos.secciones[S.sec].id === 'noticias';
+const enNoticias = () => S.datos && S.vista === 'noticias';
 const noLeidas = () => (S.visto ? S.noticias.filter((n) => (n.generado || '') > S.visto).length : 0);
 // al volver a la app (p. ej. desde un aviso) se buscan noticias nuevas
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && S.datos) cargarNoticias(); });
 
 // ------------------------------------------------------------------ navegación
+// Tres vistas, como la app de indicadores de un banco central:
+//   #inicio                 franja + resumen del día
+//   #indicadores            lista de indicadores en mosaicos
+//   #<seccion>/<indicador>  página de un indicador (con "volver a Indicadores")
+//   #noticias[/<categoria|nota>]
+const GRUPOS = [
+  { titulo: 'Precios y tipo de cambio', ids: ['inflacion', 'cambio'] },
+  { titulo: 'Monetario y financiero', ids: ['liquidez', 'credito', 'tasas', 'bancos'] },
+  { titulo: 'Actividad, fiscal y sector externo', ids: ['pib', 'fiscal', 'reservas', 'externo'] },
+];
+const NOMBRES = { tasas: 'Tasas de interés', externo: 'Sector externo', fiscal: 'Recaudación fiscal', pib: 'PIB y actividad' };
+const ICONOS_IND = {
+  inflacion: '<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>',
+  cambio: '<path d="M12 2v20"/><path d="M17 6H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/>',
+  liquidez: '<path d="M12 2.7l5.7 5.7a8 8 0 11-11.4 0z"/>',
+  credito: '<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/>',
+  tasas: '<path d="M19 5L5 19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/>',
+  bancos: '<path d="M3 10l9-6 9 6"/><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8"/><path d="M3 20h18"/>',
+  pib: '<path d="M2 20h20"/><path d="M4 20V10l5 3v-3l5 3V6h6v14"/>',
+  fiscal: '<path d="M5 2h14v20l-3-2-2 2-2-2-2 2-2-2-3 2z"/><path d="M9 7h6M9 11h6M9 15h4"/>',
+  reservas: '<path d="M3 20l2-6h6l2 6z"/><path d="M11 20l2-6h6l2 6z"/><path d="M7 14l2-6h6l2 6"/>',
+  externo: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/>',
+};
+const NAV = [
+  { vista: 'inicio', nombre: 'Inicio', icono: ICONOS.home, hash: '#inicio' },
+  { vista: 'indicadores', nombre: 'Indicadores', icono: '<path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/>', hash: '#indicadores' },
+  { vista: 'noticias', nombre: 'Noticias', icono: ICONOS.noticias, hash: '#noticias' },
+];
+const idxSec = (id) => S.datos.secciones.findIndex((x) => x.id === id);
+
 function leerRuta() {
-  const [sec, sub] = location.hash.replace('#', '').split('/');
+  const [a, b] = location.hash.replace('#', '').split('/');
   const secs = S.datos.secciones;
-  const i = secs.findIndex((x) => x.id === sec);
-  if (i >= 0) {
-    S.sec = i;
-    const j = secs[i].subs.findIndex((x) => x.id === sub);
-    if (j >= 0) S.sub[secs[i].id] = j;
-    else if (sec === 'noticias' && sub) { S.notaAbierta = sub; S.sub.noticias = 0; } // enlace de un aviso
+  if (a === 'indicadores') { S.vista = 'indicadores'; return; }
+  if (a === 'noticias') {
+    S.vista = 'noticias'; S.sec = idxSec('noticias');
+    const j = secs[S.sec].subs.findIndex((x) => x.id === b);
+    if (j >= 0) S.sub.noticias = j;
+    else if (b && b !== 'todas') { S.notaAbierta = b; S.sub.noticias = 0; } // enlace de un aviso
+    return;
   }
+  const i = idxSec(a);
+  if (i > 0 && !secs[i].especial) {
+    S.vista = 'detalle'; S.sec = i;
+    const j = secs[i].subs.findIndex((x) => x.id === b);
+    S.sub[a] = Math.max(0, j);
+    return;
+  }
+  S.vista = 'inicio'; S.sec = idxSec('inicio');
 }
-function irA(i, j) {
+// navegar: cambia el hash (el botón "atrás" del teléfono funciona); el evento hashchange dibuja
+function navegar(hash) {
+  if (location.hash === hash) { leerRuta(); dibujarNav(); dibujar(); return; }
+  location.hash = hash;
+}
+function irA(i, j) {  // usado por las pestañas de categorías de noticias
   const sec = S.datos.secciones[i];
-  S.sec = i;
-  if (j !== undefined) S.sub[sec.id] = j;
-  const sub = sec.subs[S.sub[sec.id] || 0];
-  history.replaceState(null, '', `#${sec.id}/${sub.id}`);
-  dibujarNav();
-  dibujar();
+  const sub = sec.subs[j || 0];
+  history.replaceState(null, '', sec.id === 'noticias' ? `#noticias/${sub.id}` : `#${sec.id}/${sub.id}`);
+  leerRuta(); dibujarNav(); dibujar();
   window.scrollTo({ top: 0 });
 }
 function dibujarNav() {
   const nav = $('#nav');
   nav.innerHTML = '';
-  S.datos.secciones.forEach((s, i) => {
-    const b = el('button', { type: 'button', 'aria-label': s.nombre });
-    if (i === S.sec) b.setAttribute('aria-current', 'page');
-    const nl = s.id === 'noticias' && i !== S.sec ? noLeidas() : 0;
-    b.innerHTML = `<span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${ICONOS[s.icono] || ''}</svg>${nl ? `<span class="badge">${nl > 9 ? '9+' : nl}</span>` : ''}</span>${s.nombre}`;
-    b.onclick = () => irA(i);
+  const activa = S.vista === 'detalle' ? 'indicadores' : S.vista;
+  NAV.forEach((n) => {
+    const b = el('button', { type: 'button', 'aria-label': n.nombre });
+    if (n.vista === activa) b.setAttribute('aria-current', 'page');
+    const nl = n.vista === 'noticias' && activa !== 'noticias' ? noLeidas() : 0;
+    b.innerHTML = `<span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${n.icono}</svg>${nl ? `<span class="badge">${nl > 9 ? '9+' : nl}</span>` : ''}</span>${n.nombre}`;
+    b.onclick = () => navegar(n.hash);
     nav.appendChild(b);
+  });
+}
+
+function dibujarIndicadores(cont) {
+  cont.appendChild(el('section', { class: 'intro' }, '<h2>Indicadores</h2><p>Elige un indicador para ver su último dato, las claves del momento y su evolución histórica.</p>'));
+  const porId = {};
+  S.datos.secciones.forEach((s) => { if (!s.especial && s.id !== 'inicio') s.subs.forEach((sb) => { porId[sb.id] = { sec: s.id, sub: sb }; }); });
+  GRUPOS.forEach((g) => {
+    const items = g.ids.filter((id) => porId[id]);
+    if (!items.length) return;
+    cont.appendChild(el('h3', { class: 'grupo' }, g.titulo));
+    const grid = el('div', { class: 'tiles' });
+    items.forEach((id) => {
+      const { sec, sub } = porId[id];
+      const k = (sub.kpis || [])[0];
+      const t = el('button', { type: 'button', class: 'tile' },
+        `<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONOS_IND[id] || ''}</svg>` +
+        `<span class="tt">${NOMBRES[id] || sub.titulo}</span>` +
+        (k && k.v !== '–' ? `<span class="tv num">${k.v} <small>${k.u || ''}</small></span><span class="tn">${k.t}</span>` : '') +
+        '<svg class="ir" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>');
+      t.onclick = () => navegar(`#${sec}/${id}`);
+      grid.appendChild(t);
+    });
+    cont.appendChild(grid);
   });
 }
 
 // ------------------------------------------------------------------ contenido
 function dibujar() {
-  const sec = S.datos.secciones[S.sec];
-  const j = S.sub[sec.id] || 0;
-  const tabs = $('#subtabs'), tin = $('#subtabs-in');
-  tin.innerHTML = '';
-  tabs.hidden = sec.subs.length < 2;
-  sec.subs.forEach((sb, k) => {
-    const c = el('button', { class: 'chip', role: 'tab', 'aria-selected': String(k === j), type: 'button' }, sb.titulo);
-    c.onclick = () => irA(S.sec, k);
-    tin.appendChild(c);
-  });
-  const sub = sec.subs[j] || sec.subs[0];
   const cont = $('#contenido');
   cont.innerHTML = '';
+  cont.classList.remove('con-franja');
+  const tabs = $('#subtabs'), tin = $('#subtabs-in');
+  tin.innerHTML = '';
+  tabs.hidden = true;
+  if (S.vista === 'indicadores') { dibujarIndicadores(cont); return; }
+  const sec = S.datos.secciones[S.sec];
+  const j = S.sub[sec.id] || 0;
+  if (S.vista === 'noticias') {  // solo noticias usa pestañas (categorías)
+    tabs.hidden = sec.subs.length < 2;
+    sec.subs.forEach((sb, k) => {
+      const c = el('button', { class: 'chip', role: 'tab', 'aria-selected': String(k === j), type: 'button' }, sb.titulo);
+      c.onclick = () => irA(S.sec, k);
+      tin.appendChild(c);
+    });
+  }
+  const sub = sec.subs[j] || sec.subs[0];
   if (sec.especial) { dibujarNoticias(cont, sub); return; }
-  const t = el('div',{ class: 'sec-title' }, `<h2>${sub.titulo}</h2>${sub.mes ? `<span>Ranking ${sub.mes}</span>` : ''}`);
+  if (S.vista === 'detalle') {
+    const v = el('button', { type: 'button', class: 'volver' }, '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>Indicadores');
+    v.onclick = () => navegar('#indicadores');
+    cont.appendChild(v);
+  }
+  const t = el('div',{ class: 'sec-title' }, `<h2>${S.vista === 'detalle' ? (NOMBRES[sub.id] || sub.titulo) : sub.titulo}</h2>${sub.mes ? `<span>Ranking ${sub.mes}</span>` : ''}`);
   cont.appendChild(t);
   cont.appendChild(kpis(sub.kpis));
+  cont.classList.toggle('con-franja', sec.id === 'inicio');
+  if (sec.id === 'inicio') {
+    cont.insertBefore(el('section', { class: 'franja' }, '<h2>Indicadores económicos de Venezuela</h2><p>El último dato de inflación, tipo de cambio, crédito, reservas y actividad, con su contexto. Toca una cifra para ver su detalle.</p>'), cont.firstChild);
+    // cada cifra lleva a su sección
+    const destino = [[/inflaci/i, 'precios', 'inflacion'], [/d[oó]lar|brecha/i, 'precios', 'cambio'], [/reservas/i, 'economia', 'reservas'],
+      [/cr[eé]dito|cartera/i, 'dinero', 'credito'], [/pib/i, 'economia', 'pib'], [/seniat|recaud/i, 'economia', 'fiscal']];
+    cont.querySelectorAll('.kpi').forEach((k) => {
+      const t = k.querySelector('.kpi-t').textContent;
+      const d = destino.find(([re]) => re.test(t));
+      if (!d) return;
+      k.dataset.ir = '1';
+      k.insertAdjacentHTML('beforeend', '<svg class="ir" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>');
+      k.onclick = () => navegar(`#${d[1]}/${d[2]}`);
+    });
+  }
   if (sub.claves && sub.claves.length) {
     cont.appendChild(el('section', { class: 'claves' }, `<h3>Claves</h3><ul>${sub.claves.map((c) => `<li>${c}</li>`).join('')}</ul>`));
   }
@@ -198,11 +289,11 @@ function dibujarNoticias(cont, sub) {
     const f = new Date(n.publicado);
     const dia = etiquetaDia(f);
     if (dia !== diaActual) { cont.appendChild(el('div', { class: 'dia' }, dia)); diaActual = dia; }
-    const art = el('article', { class: `nota${n.puntaje >= 9 ? ' destacada' : ''}${S.notaAbierta === n.id ? ' abierta' : ''}`, id: `n-${n.id}` });
+    const art = el('article', { class: `nota${n.puntaje >= 10 ? ' destacada' : ''}${S.notaAbierta === n.id ? ' abierta' : ''}`, id: `n-${n.id}` });
     const nueva = (n.generado || '') > S.vistoPrevio && S.vistoPrevio;
     const url = /^https?:\/\//.test(n.url || '') ? n.url : '';
     art.innerHTML =
-      `<div class="nota-meta"><span class="cat">${esc(n.categoria)}</span><span>${esc(hace(f))} · ${esc(n.fuente)}</span>${nueva ? '<span class="nueva">NUEVA</span>' : ''}</div>` +
+      `<div class="nota-meta"><span class="cat">${esc(n.categoria)}</span><span>${esc(hace(f))} · ${esc(n.fuente)}</span>${nueva ? '<span class="nueva">Nueva</span>' : ''}</div>` +
       `<h3>${esc(n.titular)}</h3>` + (n.bajada ? `<p class="bajada">${esc(n.bajada)}</p>` : '') +
       (n.dato && n.dato.v ? `<div class="dato"><b>${esc(n.dato.v)}</b><span>${esc(n.dato.t)}</span></div>` : '') +
       `<div class="det">${(n.cuerpo || []).map((p) => `<p>${esc(p)}</p>`).join('')}` +
@@ -507,7 +598,7 @@ function tooltip(cont, svg, g, series, Xf, Y, m, H, cats) {
 function aplicarTema(t) {
   if (t) document.documentElement.setAttribute('data-theme', t); else document.documentElement.removeAttribute('data-theme');
   const oscuro = t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
-  document.querySelector('meta[name="theme-color"]').setAttribute('content', oscuro ? '#0d2347' : '#0b2a5b');
+  document.querySelector('meta[name="theme-color"]').setAttribute('content', oscuro ? '#07080d' : '#0b2a5b');
 }
 aplicarTema(leer('tema'));
 $('#tema').onclick = () => {
@@ -530,7 +621,7 @@ $('#cerrar-instalar').onclick = () => { $('#instalar').classList.remove('on'); g
 const esIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
 const instalada = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
 if (esIOS && !instalada && leer('instalar-cerrado') !== '1') {
-  $('#instalar').querySelector('span').innerHTML = '📲 Para instalar: toca <b>Compartir</b> y luego <b>Agregar a inicio</b>';
+  $('#instalar').querySelector('span').textContent = 'Para instalar: Compartir y luego Agregar a inicio';
   $('#btn-instalar').style.display = 'none';
   $('#instalar').classList.add('on');
 }
@@ -539,7 +630,7 @@ window.addEventListener('online', marcarOffline); window.addEventListener('offli
 
 let tRes;
 window.addEventListener('resize', () => { clearTimeout(tRes); tRes = setTimeout(() => S.datos && redibujarGraficos(), 150); });
-window.addEventListener('hashchange', () => { if (S.datos) { leerRuta(); dibujarNav(); dibujar(); } });
+window.addEventListener('hashchange', () => { if (S.datos) { leerRuta(); dibujarNav(); dibujar(); if (!S.notaAbierta) window.scrollTo({ top: 0 }); } });
 
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
