@@ -1,6 +1,68 @@
 {
- "generado": "2026-12-18T15:29+00:00",
+ "generado": "2026-12-18T15:33+00:00",
  "notas": [
+  {
+   "titular": "AN avanza en la reforma del Código Orgánico Tributario",
+   "bajada": "El parlamento ha aprobado 356 artículos del proyecto de reforma orientado a la automatización tributaria.",
+   "cuerpo": [
+    "La Asamblea Nacional aprobó 356 artículos correspondientes al Proyecto de Reforma del Código Orgánico Tributario. El diputado José Gregorio Vielma Mora indicó que la iniciativa se centra en la automatización de los sistemas de la administración tributaria mediante el uso de información cifrada."
+   ],
+   "importa": "La modernización de los sistemas de recaudación podría influir en la eficiencia de los ingresos fiscales, que en noviembre de 2026 alcanzaron los 1.410 millones de dólares.",
+   "dato": {
+    "v": "356 artículos",
+    "t": "artículos aprobados"
+   },
+   "solo_titular": true,
+   "id": "e371175f2b96",
+   "categoria": "Fiscal",
+   "puntaje": 9,
+   "fuente": "Notitarde",
+   "url": "https://www.notitarde.com.ve/pais/112322/an-aprueba-356-articulos-del-proyecto-de-reforma-del-codigo-organico-tributario",
+   "publicado": "2026-12-18T15:28+00:00",
+   "generado": "2026-12-18T15:33+00:00",
+   "original": "AN aprueba 356 artículos del Proyecto de Reforma del Código Orgánico Tributario"
+  },
+  {
+   "titular": "BCV proyecta inyectar más de 1.600 millones de dólares en diciembre",
+   "bajada": "El ente emisor busca cerrar el año con una oferta cambiaria superior a los 20.000 millones de dólares para contener la brecha cambiaria.",
+   "cuerpo": [
+    "El Banco Central de Venezuela (BCV) prevé inyectar más de 1.600 millones de dólares al mercado cambiario al cierre de diciembre de 2026. Esta cifra se suma a los 19.282,51 millones de dólares colocados entre enero y el 11 de diciembre, principalmente mediante intervención directa.",
+    "La estrategia, alimentada por ingresos petroleros, busca atender la demanda de divisas de fin de año. Según reportes, la tasa oficial se situó en 940,7704 Bs/USD el 18 de diciembre, mientras las reservas internacionales cerraron la semana del 11 de diciembre en 12.046 millones de dólares."
+   ],
+   "importa": "La intervención masiva busca moderar la brecha cambiaria, que se sitúa en 14,1% al 18 de diciembre, y estabilizar el tipo de cambio oficial frente a la presión de demanda estacional.",
+   "dato": {
+    "v": "1.600 millones de dólares",
+    "t": "inyección proyectada para diciembre"
+   },
+   "solo_titular": false,
+   "id": "bc131faced42",
+   "categoria": "Cambiario",
+   "puntaje": 10,
+   "fuente": "Noticia al Dia",
+   "url": "https://noticialdia.com/economia/n-mil-600-millones-de-dolares-al-mercado-cambiario/",
+   "publicado": "2026-12-18T15:18+00:00",
+   "generado": "2026-12-18T15:33+00:00",
+   "original": "Al cierre de diciembre el BCV inyectará más de 1.600 millones de dólares al mercado cambiario"
+  },
+  {
+   "titular": "EE. UU. explora acuerdos privados para suministro de crudo a China",
+   "bajada": "Washington y Pekín mantienen conversaciones preliminares para facilitar contratos comerciales de suministro energético entre empresas privadas.",
+   "cuerpo": [
+    "El secretario de Energía de Estados Unidos, Chris Wright, informó que la administración estadounidense evalúa fomentar el envío de crudo hacia China mediante acuerdos entre compañías privadas. El funcionario aclaró que no se trata de pactos entre gobiernos, sino de condiciones marco para aprovechar la capacidad de refinación china.",
+    "Wright señaló que, tras los eventos del 3 de enero, no se han registrado ventas significativas de petróleo venezolano hacia China. Actualmente, las conversaciones se encuentran en una fase inicial sin estimaciones oficiales sobre volúmenes de exportación."
+   ],
+   "importa": "La posible reactivación de flujos de crudo hacia China bajo esquemas privados podría impactar los ingresos petroleros del país y la dinámica de las exportaciones nacionales.",
+   "dato": null,
+   "solo_titular": false,
+   "id": "b5148bd16dd5",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Descifrado",
+   "url": "https://www.descifrado.com/2026/12/18/eeuu-negocia-acuerdos-para-vender-mas-petroleo-venezolano-a-china/",
+   "publicado": "2026-12-18T15:18+00:00",
+   "generado": "2026-12-18T15:33+00:00",
+   "original": "Washington promueve acuerdos privados para vender crudo venezolano a Pekín"
+  },
   {
    "titular": "Fitch Ratings valora normalización financiera de Venezuela con organismos multilaterales",
    "bajada": "La calificadora destaca el pago de deuda al BID y acuerdos con la CAF como pasos positivos para el perfil crediticio de estas instituciones.",
@@ -63,6 +125,28 @@
    "publicado": "2026-12-18T13:22+00:00",
    "generado": "2026-12-18T15:29+00:00",
    "original": "PDVSA reporta exportación promedio mensual de 22 millones de barriles de crudo"
+  },
+  {
+   "titular": "Reliance Industries y Repsol invertirán en bloques del Orinoco",
+   "bajada": "El conglomerado indio y la petrolera española se alían para elevar la producción en el Cinturón del Orinoco a 210.000 barriles diarios.",
+   "cuerpo": [
+    "Reliance Industries, Repsol y una empresa estatal india acordaron desarrollar los bloques Carabobo 1 Centro y Norte. El proyecto, que requiere una inversión estimada de 7.500 millones de dólares, busca incrementar la producción de crudo pesado de 7.000 a 210.000 barriles diarios.",
+    "La alianza operará a través de una empresa conjunta para la producción y comercialización del hidrocarburo. Reliance, que ya importa crudo venezolano para sus refinerías en India, busca ampliar su presencia en el sector mediante esta asociación con PDVSA."
+   ],
+   "importa": "Esta inversión extranjera directa es clave para las metas de producción petrolera nacional, factor determinante para el crecimiento del PIB, que registró un 7,4% en el IIIT-2026.",
+   "dato": {
+    "v": "7.500 millones de dólares",
+    "t": "inversión estimada del proyecto"
+   },
+   "solo_titular": false,
+   "id": "56749d82ec9d",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Forbes Argentina",
+   "url": "https://www.forbesargentina.com/millonarios/el-hombre-mas-rico-asia-apuesta-petroleo-venezolano-megaproyecto-us-7500-millones-n104850",
+   "publicado": "2026-12-18T13:08+00:00",
+   "generado": "2026-12-18T15:33+00:00",
+   "original": "El hombre más rico de Asia apuesta por el petróleo venezolano con un megaproyecto de US$ 7.500 millones"
   }
  ]
 }

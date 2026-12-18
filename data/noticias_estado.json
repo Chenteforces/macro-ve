@@ -56,18 +56,111 @@
   "99b3e5287aeb": "2026-12-18T15:29+00:00",
   "5bf993a45216": "2026-12-18T15:29+00:00",
   "5f2947fa9b67": "2026-12-18T15:29+00:00",
-  "f636378fdd47": "2026-12-18T15:29+00:00"
+  "f636378fdd47": "2026-12-18T15:29+00:00",
+  "26fdf38c8567": "2026-12-18T15:33+00:00",
+  "e371175f2b96": "2026-12-18T15:33+00:00",
+  "e4a129e47ba8": "2026-12-18T15:33+00:00",
+  "b5148bd16dd5": "2026-12-18T15:33+00:00",
+  "bc131faced42": "2026-12-18T15:33+00:00",
+  "834265cbc69c": "2026-12-18T15:33+00:00",
+  "3fbcfbd94960": "2026-12-18T15:33+00:00",
+  "91ab36873bc4": "2026-12-18T15:33+00:00",
+  "158bfcf0bc64": "2026-12-18T15:33+00:00",
+  "18a9ea798be1": "2026-12-18T15:33+00:00",
+  "96fa6a96e214": "2026-12-18T15:33+00:00",
+  "c371cae1c770": "2026-12-18T15:33+00:00",
+  "e3e1aabed16d": "2026-12-18T15:33+00:00",
+  "856c7f0efd5a": "2026-12-18T15:33+00:00",
+  "5b237dcc9bc7": "2026-12-18T15:33+00:00",
+  "21e855304db7": "2026-12-18T15:33+00:00",
+  "e488cddcac30": "2026-12-18T15:33+00:00",
+  "f0871529d5a5": "2026-12-18T15:33+00:00",
+  "fb833183827f": "2026-12-18T15:33+00:00",
+  "808302821d84": "2026-12-18T15:33+00:00",
+  "49ad34332cb0": "2026-12-18T15:33+00:00",
+  "957fa2991d01": "2026-12-18T15:33+00:00",
+  "7b63f74062a7": "2026-12-18T15:33+00:00",
+  "2f6e187338a1": "2026-12-18T15:33+00:00",
+  "8dc7a675231e": "2026-12-18T15:33+00:00",
+  "3a8e826d07d8": "2026-12-18T15:33+00:00",
+  "d6d7ad4e41fb": "2026-12-18T15:33+00:00",
+  "491ef3222aeb": "2026-12-18T15:33+00:00",
+  "660a5c3947a7": "2026-12-18T15:33+00:00",
+  "7b38a46ecaf9": "2026-12-18T15:33+00:00",
+  "6e9a2737c5c1": "2026-12-18T15:33+00:00",
+  "52564bb2539d": "2026-12-18T15:33+00:00",
+  "6c7b22b73c37": "2026-12-18T15:33+00:00",
+  "255a60f7a073": "2026-12-18T15:33+00:00",
+  "b8ed3a38a5a1": "2026-12-18T15:33+00:00",
+  "c6f5dc44048f": "2026-12-18T15:33+00:00",
+  "5c0450bac36b": "2026-12-18T15:33+00:00",
+  "60277a03bf0f": "2026-12-18T15:33+00:00",
+  "a678912a528e": "2026-12-18T15:33+00:00",
+  "f5defe7cc63a": "2026-12-18T15:33+00:00",
+  "f1213802c8e9": "2026-12-18T15:33+00:00",
+  "cc3e00efa8ae": "2026-12-18T15:33+00:00",
+  "95061af4b656": "2026-12-18T15:33+00:00",
+  "153db6c6fbcc": "2026-12-18T15:33+00:00",
+  "97fe1a16dd93": "2026-12-18T15:33+00:00",
+  "3aa012745475": "2026-12-18T15:33+00:00",
+  "e13be89dab1e": "2026-12-18T15:33+00:00",
+  "d4744664a3f4": "2026-12-18T15:33+00:00",
+  "2e681cede152": "2026-12-18T15:33+00:00",
+  "ae358c9edc8d": "2026-12-18T15:33+00:00",
+  "3b6d1913d8d4": "2026-12-18T15:33+00:00",
+  "08d71a6c3913": "2026-12-18T15:33+00:00",
+  "f9e3c64f53ef": "2026-12-18T15:33+00:00",
+  "e2dad8344b65": "2026-12-18T15:33+00:00",
+  "cb9826dda836": "2026-12-18T15:33+00:00",
+  "0b9e05e90a46": "2026-12-18T15:33+00:00",
+  "5584fc424374": "2026-12-18T15:33+00:00",
+  "d24ace07f29d": "2026-12-18T15:33+00:00",
+  "5a195092c970": "2026-12-18T15:33+00:00",
+  "d425e02e9372": "2026-12-18T15:33+00:00"
  },
  "pendientes": [
   {
-   "id": "56749d82ec9d",
-   "titulo": "El hombre más rico de Asia apuesta por el petróleo venezolano con un megaproyecto de US$ 7.500 millones",
-   "fuente": "Forbes Argentina",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZTNlZkhIWlphc2h5OS1tdzlYT054V1oxZi1fNVhyTjhXN3VkaTBZSjVrOVlhUUVhZW0zVGdwMFBHSmt1WHZtYmV3SjJSaENNZlZaZVA4SjFFOFZvckNfYzVPMC02UkhGX3A5bWRaa2MtSll2UlFzOHZfTDBweE8tYWVnaVRza2pQcTNOTWQ5THdQMDZEaS11S1hQdWx3eGhYcWpNVXJjOXFPMzZhR3RhOUVrZnYtblIyVTJhaElrV3NJeDRqWGVRaHdJMXp5QdIB0wFBVV95cUxPMldNWW9NWEh3TFdPenZ6MjJCYk5wRzlqdGZndkQ5dUQ0QXhlVE53WlplUnhOaTYtMlNZdUtZanFGT1p2dG5mNEZwZzAxVkVrNE5nRDdUd1pTVWVwOTAwcTlUNGhMajN2Z21lNmRoR2tBUTlId3doVUdJNzliR3NuNGVpVTlsTzRDR196OHNLYVJrMnhPOE9aOUdoVUs1R0J5NDlnRjFldGdHZmcwckYtU05rb3ZTNjBNU1BiWF9WRWJMR0lDYjBxdHUxc2M5Qk0zYndr?oc=5",
-   "fecha": "2026-12-18T13:08+00:00",
+   "id": "808302821d84",
+   "titulo": "Estados Unidos retira a Daniella Cabello de la lista de sancionados de la OFAC",
+   "fuente": "Reporte Confidencial",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2a1VfNk01QVB3U2FHdkxnTHkxb3hLTUFsNHdLcUtYcWtIZHE2TjI1WXROLXNtZ3BkSzVEeHZRSzJxblFRMEdXbHNYQktYcmRSU1JkY2dKQ21UZldFNkFtcDVMWG9NaTZ4UmNuS0dmM1PSAXZBVV95cUxOUEk2QkNQdFljS0Yxem14ZHBCMWtVT0w1XzRzR19jcEdqa0d6QU05RzRSLXY0QVNBTzByZUFUM0VsTVhvZnpxR1h0RENxN0RxOTQ2MURaRXZ6MjZYV2xNbnFJekxsVGhWdkNTWDJGS0ZHU0ZSOGtB?oc=5",
+   "fecha": "2026-12-18T12:02+00:00",
    "resumen": "",
    "gn": true,
    "puntaje": 9,
+   "categoria": "Política económica",
+   "relacionados": [
+    "EE. UU. retira las sanciones contra la ministra venezolana de Turismo, hija de Diosdado Cabello (Canal 9 Bío Bío Televisión)",
+    "EEUU retira a Daniella Cabello de la lista de sancionados de la Ofac (Aporrea)",
+    "EE. UU. levanta sanciones financieras a Daniella Cabello, ministra en Venezuela (El Seis - Canal 6)"
+   ],
+   "alternas": [
+    {
+     "titulo": "EE. UU. retira las sanciones contra la ministra venezolana de Turismo, hija de Diosdado Cabello",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRnRNTDJOYU9BZTJRNEVnU2JGZUJEOGZSTkZtY2YwbXoydnBqSlp0N29SMTNUTkx0SlY0dW1xSmF2V0hpTWQ5TXZaT0N1eUFVUWhnSmExWkNrRjViV3RNLWI3dTAyS2lOMGdQZ21hRG5abl9OQW04Y0lyV1VjeUkzTEY0dlhnT2NlRFRzclc0el9feVV6ZDQzbkRKbk5ydGRndHFuV1VHcl95VUxhbWxMdHRvLVA0V0hEaDFuQnpRRjZSZ1hEVkgzNFBWQQ?oc=5",
+     "fuente": "Canal 9 Bío Bío Televisión"
+    },
+    {
+     "titulo": "EEUU retira a Daniella Cabello de la lista de sancionados de la Ofac",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JUm5NbjRRQmRQWDFUOGlxcmRfQlhweWhwTWEwQlJiUjF5c0ZMMlp0WG5QYmlFM3dydGdQdnJjZzlRWVN2UExuOHQyc3Q3dmVBR0VQNVoycC3SAV5BVV95cUxNdzN2b0llTFNpZXFFdWgxcXVsbXhfdXNtbUpTaDE3dXhhcEkwQTByX29XLTFodFNTWF9KVjl2cktKUFZFVVJrRE9XN3lZamJfOVR2WDRFWTg3clVzcGRB?oc=5",
+     "fuente": "Aporrea"
+    },
+    {
+     "titulo": "EE. UU. levanta sanciones financieras a Daniella Cabello, ministra en Venezuela",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQmk2LUp5V0JaSk5PRWhxUGU1Z2tPUGRyNGxuZDlpbmlhWU05RWN2U2VqRVBfaUpCb3gzYk9wcDZzOGhLU0pueWFCY2x0WmRfODB0bWlMbmUtaEhHeG5ocjVJQ2Fhcks4cEM5djY4NHZ0WUdHOGdxVEpweWRMY0xmWnByc0tWNUdzUlB4c3dpaUVsU1VBaUxBNmNvTkZ1VEU3bndTVVpn?oc=5",
+     "fuente": "El Seis - Canal 6"
+    }
+   ]
+  },
+  {
+   "id": "26fdf38c8567",
+   "titulo": "Francisco Matheus estima que cerca del 70% de las negociaciones petroleras ya son contratos con PDVSA",
+   "fuente": "EL UNIVERSAL",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWnRMdG0tTHNPa2dVYm1ZUFMtMWI4aUpad1RoTWxoTm1BVXJLRWlfRm9UVWZvUlp1aTZ5ajVlWDRpVXhwVlNYYXdHNnFPVEM2eGdORF9fU2doT1U5SlRMM0J2b2tWaHBteXBMM3BFdWhfbWt1RXFQVEFEQk1wTWRuWDdjZW1UUm43a2tNQkctNHdqUE5OdzNDVWhNQXBhY21yYjctR0tOTFBvd2R3QzNoMUZTQTFBY1NPeWhtN00zLVFNeDVVU0x2UUhpbXBvWlpnUEl1OA?oc=5",
+   "fecha": "2026-12-18T15:29+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 8,
    "categoria": "Petróleo y energía",
    "relacionados": []
   },
@@ -126,6 +219,18 @@
    "relacionados": [
     "Embajador Maniglia destaca convenios de Venezuela en materia de hidrocarburos (Ciudad MCY)"
    ]
+  },
+  {
+   "id": "3fbcfbd94960",
+   "titulo": "Asdrúbal Oliveros prevé \"un cambio importante\" en el crédito en 2027 ante posible reducción del encaje legal",
+   "fuente": "El Cooperante",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdDZ4RXFyUWN6aWtCUXVaZkdNYnFoUlJyNW9iZ0tRMkpwTjlERzZ4cDdwQkJ5Yk9pUUMtLXlhYmdWdXNhSVNmenNCRW0zc3NiYWJxbWtMOC0xZmpJYTZiS2FKeGYyTkFPdHAwWFpfamdzcjB0VTVMQ1JWQzA4RWhjZzg5MldWNUd0RHRHNk1CSGZDSGtWdXl1UXFDUUNEMU5QWGF3Mk0wM1B1Q1FZTGo0SjgtVGxCanM0ZVRweG5kTTgtTU9KVHhxb2NyOFU?oc=5",
+   "fecha": "2026-12-18T14:14+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 8,
+   "categoria": "Finanzas y banca",
+   "relacionados": []
   },
   {
    "id": "3f1309a39a45",
@@ -188,94 +293,81 @@
    "relacionados": []
   },
   {
-   "id": "4b2b17384a6b",
-   "titulo": "Conindustria cierra 2026 destacando el esfuerzo del sector y plantea cuatro prioridades urgentes para 2027",
-   "fuente": "Descifrado",
-   "url": "https://www.descifrado.com/2026/12/18/conindustria-cierra-2026-destacando-el-esfuerzo-del-sector-y-plantea-cuatro-prioridades-urgentes-para-2027/",
-   "fecha": "2026-12-18T15:27+00:00",
-   "resumen": "La Confederación Venezolana de Industriales (Conindustria) presentó su balance de cierre correspondiente al año 2026, en el que reconoció la resistencia del sector manufacturero privado frente a un entorno complejo y delineó una hoja de ruta con cuatro exigencias estructurales consideradas urgentes para impulsar la producción nacional durante 2027. Le puede interesar: Delegación de negocios […] La",
-   "gn": false,
-   "puntaje": 7,
-   "categoria": "Empresas e inversión",
-   "relacionados": []
-  },
-  {
-   "id": "11b228fb74b8",
-   "titulo": "Pagan el Ingreso Integral de diciembre y bono especial de Fin de Año a los trabajadores jubilados",
-   "fuente": "La Verdad - La Verdad",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeEMtenhKS3dxVVFuVU16cDlRRXdZVlN2QUttT01uZWNqTkhVa0NzektTWU1MbUs3UDdyYmxRcjI5MnFmWVhQcVpZZm04LTgzRlowYWZiNVVEaGd6ak5vbTVkUWNkai1nOGN5NTNxSEN1YVVsVnhXN1JuZDAzVkc4NTZaNjQ3SV9JSHU4eXRRanJ3bzdUSERKQ2xrTjhTVU0xeTF3dnZJMHYyZTRDLU4ya0tRLW93dncyM19Z?oc=5",
-   "fecha": "2026-12-18T15:22+00:00",
+   "id": "5b237dcc9bc7",
+   "titulo": "Bloomberg: Buques con petróleo venezolano que se dirigían a China cambian de rumbo hacia el sudeste asiático",
+   "fuente": "Banca y Negocios",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMGtRSW1mSDdFaGYyRzQwVGNtYzM5Sl95OE11bEMxXzVNOVY2Rm1HNno4cGZOcFR2NnYtS09HelpJVG9MaEFOVDFEa1UzTER4NVVObl9vM2ZYei02QjlDRl90SWRGcU9fTTNzbVk3ak5Xd3hsTEhfOXFPWUpZYmVMcVRBUllnSnJKaHpNdDA1SFVTcm1KVnlJdi1ibXNULVFORUtFWlVaQlVBVG5UaUdPNzVuYXZPbDV1ZlRSX3ZWTWp0NmZzTVFoeDJ4MWtKQU5MWXdlaWVn?oc=5",
+   "fecha": "2026-12-18T12:18+00:00",
    "resumen": "",
    "gn": true,
-   "puntaje": 7,
-   "categoria": "Fiscal",
+   "puntaje": 8,
+   "categoria": "Petróleo y energía",
    "relacionados": [
-    "Pagan «Ingreso Integral de los Trabajadores» de diciembre y «Bono Especial de Fin de Año» a jubilado (Diario La Calle)"
+    "Buques petroleros con crudo venezolano que se dirigían a China desvían su rumbo hacia el sudeste asiático (AlbertoNews)",
+    "Petroleros con crudo venezolano que iban a China cambian de rumbo hacia el sudeste asiático (Bloomberg Línea)"
+   ],
+   "alternas": [
+    {
+     "titulo": "Buques petroleros con crudo venezolano que se dirigían a China desvían su rumbo hacia el sudeste asiático",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQkYyOXBuemlaY3ZlVlF4bDd5UTE3dmwyWUQxN3BTQzBCRmVPdDM0bHBjZG5UNjFvQmI0SHRZQ3g0b3FNZnVEZmZjUnVNYjdFbUhtNDFWRTFmSUZBRFJYX21mTDdGWDllbVZEN1BtUkE0T1pfS0g5R0lUR0pMRXUtUzVIdGJfb1JhSjFCOEFneEdHVG1UYkFpYnJjeEhUc244Sy1xa2xGT1cta05iUlZFc2doT20zOGJ4SmVYVG5ENVdPdEJRRklYMGFXeXRJTGFhbkpNT3hrLWdYdw?oc=5",
+     "fuente": "AlbertoNews"
+    },
+    {
+     "titulo": "Petroleros con crudo venezolano que iban a China cambian de rumbo hacia el sudeste asiático",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSXgwajFkbXB0YzZrc1pfS25KLUZuZllVLUhnVlhkZHRKUFV2QkNtQ29FY1VwbVI0cFJDaEgta3FDZXN2aVExMllpYXVvTndwOWFrOGVJNGdkWEVNaFpZSjAxVDZaTm95Q2J4TTcyLV9oR0ROQk1hWlBLWnBremYxOWJMZ0l3c2RIaEU3c250SnFZaGRocHpScUg4R1p3elB2QVp1TUMyWWUtY2cyUVJoYVdtQkJ4Rl9zXzg2NXJubWJ4QkJ6a3o0WTRSQWZLbGdtNTNDb1NwbldWQ2p2NGFfX9IB9AFBVV95cUxOMWRoa3JWLWlGTy11Vm5DWDliRTNpM0dNVXN6NkNjeTgweUZudmc1b2hZa0tlQjFJSE13UTh1QzNvVkxpWEZiQ1JEdkVUQmYzSUlUaEEtZGU4dm9VNHlHSzVxMFRiZWlPYnpiOHUtNUN6VFByTU80TWxnbzZ0cjNONk1KWnl5ZjB0OExWVDNPYnItblhuUC1OX3oyc2J5b0dxNjR2ajlNUUtvNlo2TkdDeVloQ05vdzY1SXJ1enJWNGtHZEI3YWY3R0ZoVHdUM0hNMFlLakNYbWYtVGFVU3NtODFTWWxTaHQ2TWtFb3BrT3drTzNQ?oc=5",
+     "fuente": "Bloomberg Línea"
+    }
    ]
   },
   {
-   "id": "511914383183",
-   "titulo": "Néstor Olleros: «Bajar la inflación mensual no significa recuperación si el sueldo no alcanza para comprar más",
-   "fuente": "Monitoreamos",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONkFjTW5GX2UwSUNZSkpETS1XZUdiNE9pMEhkaEVOSXBMeV9WWWphYlhlemZCM1F6djFNc0EwdjFpclFfd0dTMy1iaS1ROUhOYUVoQVFjaFlqV2c4VTY4ODl6eC1GWkVmZFdrTkdhMExvWUVfeEVvUHdaS0UxT041M0xqQlhwa1RmOVNZUEhucjFGR3U1UFlKQ25STzltVTQwdjljR0ZYUW93ZHdOZFp3M195NkI5MDhoRUVsRndpR1p3blZCbGZRcno2VnlRUGphMjlfTjhyc1h5cGc?oc=5",
-   "fecha": "2026-12-18T15:03+00:00",
+   "id": "fb833183827f",
+   "titulo": "BCV y banca abren mesa técnica: ¿habrá giro monetario en 2027?",
+   "fuente": "Curadas.com",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcU9wM3UxYTNORUpWZThueVl0VmdhR0lHSTZOODdoTUY1Skt3Q2VVeXBIVU1jNG9tX0tkWE5Kb0ZadzRBaEduNHJqRFR3VU9fYzZpX2VFdnQ1eWxTT29iRWtMR1RyYjdDRmlZZHlnQWRXUGZqSVRXRWNveFBuQng0QXFiWm94bWFKQU5j?oc=5",
+   "fecha": "2026-12-18T12:03+00:00",
    "resumen": "",
    "gn": true,
-   "puntaje": 7,
-   "categoria": "Precios",
+   "puntaje": 8,
+   "categoria": "Finanzas y banca",
    "relacionados": []
   },
   {
-   "id": "8f634a86d5dc",
-   "titulo": "Wingo proyecta cerrar 2026 con récord de 4,2 millones de pasajeros",
-   "fuente": "Informe Aéreo Noticias",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUS1vZ3FJbjh4WUNkZHlHdkRpZWFDcDVPcmw3RzBKT0lrS2dlNUpEdTFaS1BLaHB4cWczOTZoX0MwSm1XVi0xd0NGanlNcGN2SkZhNC01cEdFT1RfVzZnRTc4U0J4NDU4VkxwandwVGxuczhOQWF3S2lBWldjUjVvZjlvMmVEUGIzcXphUC01ZWRrbUpHRVZNakRkZU5OaV83UXhyUg?oc=5",
-   "fecha": "2026-12-18T14:28+00:00",
+   "id": "491ef3222aeb",
+   "titulo": "Gobierno se acerca al petróleo venezolano vía EE. UU. mientras esquiva ruidos con Rodríguez",
+   "fuente": "El Espectador",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbVNlZjNNSV9Yemprb0lqWklKTmt3ZDU5WksxVzBFTEk5RGZxNTZKQkgyZEh6eElzSVoyNzc3QV9wV0pxYWZlVW55TENqZ21oeHNSNml5TktxRzUzY2lucWtOVUVjOUQxd3VoTlhvWXItYWJjVlMydWZLWEhYa3JfRGhnTnNUVkZUUnBINW4yMkhITDdTVHEyQXRTY0FGRVJZT2xxRzRqdklJRUtYMWFVVnU1VlpITlVfMUowLXpJSFBGRzNiM2ZDMFFIUjNtOENDaGtHS1Fid2JpeGFCdHZqNWZwY2tpUWl0dnRaT1NkVHXSAYQCQVVfeXFMUG5TSHlvT0JSU3REQlpZM3pHN3pxdUVXWWt3Y2RSbVRnZHdhZ3pkbkdLQVFON3ZSUnZVMmtWVzJYS2g0RWJDbEJGREs4djFOM2E1aGRoRGpQN2VEeDd1Ql9MRENPbF81WnJXQjJVcGtZdzI1aks3bTI4LU5Rc3hQN2FfOXN0NjN5QUI0ODZvVzJuRVY4VnVfSGNKM1Z5TTZxMnhlYmlDanNJczltNHpxbi1LZjZFdlZXZjBwNzZVbmV4RXFEa0xBaDBpS0tOVUlCczk4NUpPZzRQQ2hZS2Y3eXpISzNqRmhkXzBTUUNOUlZfUDBpUURCLVpuUGxmaGNKenZXaEQ?oc=5",
+   "fecha": "2026-12-18T11:02+00:00",
    "resumen": "",
    "gn": true,
-   "puntaje": 7,
-   "categoria": "Comercio exterior",
-   "relacionados": []
-  },
-  {
-   "id": "1c7c96af7a36",
-   "titulo": "Julio César Gil defendió el precio del petróleo venezolano en tres continentes",
-   "fuente": "EL UNIVERSAL",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUVdqOFFjcFVDWUNHckhndjBMVEZPRk9rQ0h1dWpGaURTRTJZR0hRbkx6ZU1IRUdfXzNvNHRRckRwZkxyVTUwMF85TV9oc2NOSm5OSC1sMEppZlliRXVjZDZSa0pabnZwblFFa2dhMWxZZXE3RGtMLUZEWlZRWlVFRWswblpFTlpGaG81Y2VlRUczS29mNXU0MFAtZExYeXJqa1JPMkpSalJuMDlVWmJZd0dxS1owVVBGX211QV9oWnBYLTN0?oc=5",
-   "fecha": "2026-12-18T13:36+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
+   "puntaje": 8,
    "categoria": "Petróleo y energía",
    "relacionados": []
   }
  ],
  "cuota": {
   "fecha": "2026-12-18",
-  "llamadas": 6,
-  "notas": 3
+  "llamadas": 10,
+  "notas": 7
  },
  "ultima": {
-  "hora": "2026-12-18T15:29+00:00",
+  "hora": "2026-12-18T15:33+00:00",
   "titulares": 340,
   "nuevos": 60,
-  "redactadas": 6,
-  "avisos": 0,
+  "redactadas": 4,
+  "avisos": 4,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "15:29:28 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "15:29:28 340 titulares recientes; 60 nuevos a evaluar; 0 pendientes",
-   "15:29:29 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "15:29:29 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "15:29:49 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "15:29:58 Nota (10): BCV inyectará más de 1.600 millones de dólares al mercado cambiario en diciembre",
-   "15:29:58 Nota (9): AN aprueba 356 artículos del Proyecto de Reforma del Código Orgánico Tributario",
-   "15:29:58 Nota (9): Fitch Ratings valora normalización financiera de Venezuela con organismos multilaterales",
-   "15:29:58 Nota (9): Asdrúbal Oliveros prevé cambios en el crédito bancario para 2027",
-   "15:29:58 Nota (9): Ejecutivo firma contrato de participación productiva con empresas internacionales",
-   "15:29:58 Nota (9): PDVSA mantiene exportación promedio de 22 millones de barriles mensuales"
+   "15:33:35 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "15:33:35 340 titulares recientes; 60 nuevos a evaluar; 15 pendientes",
+   "15:33:35 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "15:33:52 Respuesta no JSON de gemini-3.5-flash-lite",
+   "15:34:12 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "15:34:20 Nota (10): BCV proyecta inyectar más de 1.600 millones de dólares en diciembre",
+   "15:34:20 Nota (9): AN avanza en la reforma del Código Orgánico Tributario",
+   "15:34:20 Nota (9): EE. UU. explora acuerdos privados para suministro de crudo a China",
+   "15:34:20 Nota (9): Reliance Industries y Repsol invertirán en bloques del Orinoco"
   ]
  }
 }
