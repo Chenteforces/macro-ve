@@ -424,7 +424,20 @@
   "578d4e804c78": "2026-12-18T20:38+00:00",
   "1586e6f218dc": "2026-12-18T20:38+00:00",
   "ccec91242764": "2026-12-18T20:38+00:00",
-  "a28da6c611c0": "2026-12-18T20:38+00:00"
+  "a28da6c611c0": "2026-12-18T20:38+00:00",
+  "2d32e93ca803": "2026-12-18T21:06+00:00",
+  "146b9af9eee1": "2026-12-18T21:06+00:00",
+  "fbaa12c137bc": "2026-12-18T21:06+00:00",
+  "ce315f5000be": "2026-12-18T21:06+00:00",
+  "4b40da9140d3": "2026-12-18T21:06+00:00",
+  "456ddb40d437": "2026-12-18T21:06+00:00",
+  "531538a3f93d": "2026-12-18T21:06+00:00",
+  "b5e88c20d236": "2026-12-18T21:06+00:00",
+  "2c2e5721839c": "2026-12-18T21:06+00:00",
+  "0bf1310cc450": "2026-12-18T21:06+00:00",
+  "c1dc453e905f": "2026-12-18T21:06+00:00",
+  "0756a3d44151": "2026-12-18T21:06+00:00",
+  "89718d9f484a": "2026-12-18T21:06+00:00"
  },
  "pendientes": [
   {
@@ -638,6 +651,18 @@
    "relacionados": []
   },
   {
+   "id": "146b9af9eee1",
+   "titulo": "Los cambios que tendría Venezuela si el bono de guerra pasa a ser salario en 2027",
+   "fuente": "Minuto60",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQamNVbTRaenhDQkF4NEVhejF6UUo4aXBzZkR5YUdSOFhpYV9ONW5WcTVPV09UT21tRzNBX2l3c1F5cmllYlR3azhBT0paN1J0Z01EejFaYmRheDFPcFhzU01jYWJRQ3ZNdG9PTHg4cXllRWRwTlNmcDZXODl6ZlpjZEczeDdMcjgzWnpBMi03OWc0OWtvSnBxVm8ya1k?oc=5",
+   "fecha": "2026-12-18T21:01+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 8,
+   "categoria": "Fiscal",
+   "relacionados": []
+  },
+  {
    "id": "28a84268d0a8",
    "titulo": "Nabep, socia de EE UU en el petróleo venezolano, abrirá sede en Houston",
    "fuente": "El Nacional",
@@ -647,6 +672,18 @@
    "gn": true,
    "puntaje": 8,
    "categoria": "Petróleo y energía",
+   "relacionados": []
+  },
+  {
+   "id": "b5e88c20d236",
+   "titulo": "Fondos de EEUU miran filial venezolana de Telefónica, valuada hasta en US$375 millones",
+   "fuente": "BNamericas",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ0FmOE5PZTRhaGRiTXI0akNwaW4wMUJSTkdjTEVDcHM1WFhsdTNnTHpIUThBRWZkRGZFLXdpcE5yRkM5Qm9aT0kyTXh0bEJNN2ZkVklOMmFlSWRSUDNmOGRocU9nVUcwekZGNmR4NmxmckhfMUJ1NWxKU29iemlBdW5BeHNiRWZ0UGdEb1NPS3ctMjlEZElWY2w0UUpKaVdySzVoZVF2MXJtd0RhZndjcVpDbUczOUFUSjV6ajQ3UDA?oc=5",
+   "fecha": "2026-12-18T20:13+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 8,
+   "categoria": "Empresas e inversión",
    "relacionados": []
   },
   {
@@ -693,50 +730,28 @@
      "fuente": "HispanoPost"
     }
    ]
-  },
-  {
-   "id": "512aba827998",
-   "titulo": "Reuters: refinadora tailandesa negocia compras de petróleo venezolano a largo plazo",
-   "fuente": "2001 Online",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN1ZDZExLRFJDNjJQSm1YaWNqRnZrcVh4RDNmUTdFcmcwcGJVblZheFIyZ0otSk9LZXVXWWE5aXFvU0IzQ1p1UHkzSWtsVWtvOUdlOXlxcUVhNDN2TlozSmV0NVFzWGVieWhzal9UdEk0S1p6SngzLV9ibE15YXNqZUxsVzNEcjF5NkpjMUZ2NUFKeXA5UTdkcGluU01WZHBLNFhRd2RiT3JXLUtlLW9EOTV2dmtudzAwdm5HMlFFWl96YzRKY3BsV1Nqaw?oc=5",
-   "fecha": "2026-12-18T19:10+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 8,
-   "categoria": "Petróleo y energía",
-   "relacionados": []
-  },
-  {
-   "id": "dbd3d8aeccfc",
-   "titulo": "‘Intentan ocultar su destino final’: Buques con petróleo venezolano cambian su rumbo y ya no van a China",
-   "fuente": "El Financiero",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNGZ5WG9VMHBIWkw3U2l4N213SThPUHhDVXZreWVBaDBQcWpLdE9tNjl6QWI2eF9xS0hxVmVNeW01Qmtpcko2aGlveU1MeEZXQzVFbnBxZmZlOGktYTFselZKRWVmMF9VNEQ4aGMtdmZrS1c0U0RxMjE5TG5ZV2RkUm5zSk1YeXZORmtlUjYzY3FSaFRoR0NaUEtFSFN4WDVtNV94VC1GTmNXNmVjVTVuTVF3ZmpVcTBnNHo5QVhYRjF3WGJ6LW9oWURXd3lDOUl3NFVUUUpsb0ZZQU1SQUF5eklkb0JwZw?oc=5",
-   "fecha": "2026-12-18T19:06+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 8,
-   "categoria": "Petróleo y energía",
-   "relacionados": []
   }
  ],
  "cuota": {
   "fecha": "2026-12-18",
-  "llamadas": 28,
+  "llamadas": 29,
   "notas": 20
  },
  "ultima": {
-  "hora": "2026-12-18T20:38+00:00",
-  "titulares": 329,
-  "nuevos": 27,
+  "hora": "2026-12-18T21:06+00:00",
+  "titulares": 313,
+  "nuevos": 13,
   "redactadas": 0,
   "avisos": 0,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "20:38:12 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "20:38:12 329 titulares recientes; 27 nuevos a evaluar; 15 pendientes",
-   "20:38:12 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "21:06:59 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "21:06:59 Fuente con problema: GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "21:06:59 313 titulares recientes; 13 nuevos a evaluar; 15 pendientes",
+   "21:06:59 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
