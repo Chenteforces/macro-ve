@@ -437,105 +437,30 @@
   "0bf1310cc450": "2026-12-18T21:06+00:00",
   "c1dc453e905f": "2026-12-18T21:06+00:00",
   "0756a3d44151": "2026-12-18T21:06+00:00",
-  "89718d9f484a": "2026-12-18T21:06+00:00"
+  "89718d9f484a": "2026-12-18T21:06+00:00",
+  "7b2c71a832f8": "2026-12-18T21:49+00:00",
+  "c2a08ed76b17": "2026-12-18T21:49+00:00",
+  "afca256c6b7b": "2026-12-18T21:49+00:00",
+  "fe5a67388193": "2026-12-18T21:49+00:00",
+  "0052e2e425fe": "2026-12-18T21:49+00:00",
+  "063e71220b18": "2026-12-18T21:49+00:00",
+  "d5a127f187cb": "2026-12-18T21:49+00:00",
+  "deba054c2b3e": "2026-12-18T21:49+00:00",
+  "0c0d8c756a0d": "2026-12-18T21:49+00:00",
+  "dd15f0a03a2c": "2026-12-18T21:49+00:00",
+  "b565220107fc": "2026-12-18T21:49+00:00",
+  "fd17e33ae407": "2026-12-18T21:49+00:00",
+  "7c568590dddf": "2026-12-18T21:49+00:00",
+  "a2f6127740aa": "2026-12-18T21:49+00:00",
+  "139e719ad1c5": "2026-12-18T21:49+00:00",
+  "6c7115315414": "2026-12-18T21:49+00:00",
+  "465ac8b22f20": "2026-12-18T21:49+00:00",
+  "a2574754fa37": "2026-12-18T21:49+00:00",
+  "3d51f4bfd53d": "2026-12-18T21:49+00:00",
+  "01f78a41e252": "2026-12-18T21:49+00:00",
+  "b764f9a0f200": "2026-12-18T21:49+00:00"
  },
  "pendientes": [
-  {
-   "id": "1e8a15f7a314",
-   "titulo": "BCV planea iniciar una reducción gradual del encaje legal, según Asdrúbal Oliveros",
-   "fuente": "Descifrado",
-   "url": "https://www.descifrado.com/2026/12/18/bcv-planea-iniciar-una-reduccion-gradual-del-encaje-legal-segun-asdrubal-oliveros/",
-   "fecha": "2026-12-18T19:31+00:00",
-   "resumen": "El economista Asdrúbal Oliveros adelantó que el Banco Central de Venezuela (BCV) estaría considerando un cambio importante en su política monetaria para el 2027. «Una de las señales más relevantes para el sistema financiero venezolano de cara a 2027 proviene del Banco Central de Venezuela. En recientes reuniones con la banca, el ente emisor ha […] La entrada BCV planea iniciar una reducción gradua",
-   "gn": false,
-   "puntaje": 10,
-   "categoria": "Finanzas y banca",
-   "relacionados": []
-  },
-  {
-   "id": "7a88c3278155",
-   "titulo": "Bloomberg: acreedores piden al gobierno venezolano iniciar conversaciones para reestructurar compromisos de deuda",
-   "fuente": "El Nacional",
-   "url": "https://www.elnacional.com/2026/12/bloomberg-acreedores-piden-al-gobierno-venezolano-iniciar-conversaciones-para-reestructurar-compromisos-de-deuda/",
-   "fecha": "2026-12-17T17:11+00:00",
-   "resumen": "El cálculo de la deuda externa fijado en 237.500 millones de dólares \"merece ser discutido\", según el Comité de Acreedores de Venezuela. The post Bloomberg: acreedores piden al gobierno venezolano iniciar conversaciones para reestructurar compromisos de deuda appeared first on EL NACIONAL .",
-   "gn": false,
-   "puntaje": 10,
-   "categoria": "Política económica",
-   "relacionados": []
-  },
-  {
-   "id": "d4772dce96c9",
-   "titulo": "EE. UU. levanta sanciones de la OFAC a Daniella Cabello",
-   "fuente": "Prensa Oriente",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeG8xM3VxbXJyM1NZZkZEd2NFZUtJc2lHR185RzJhVzMtc3hqSUU3QTBSU1V0cTJMVDVMNEZoUm9laHAyd2pRR19tbThTWWxzUmtkcVI2MUJSdWNyX1I5VVRuZHdrTUM3MER0NmtBZHpuUW5uZm1RMVg4M1ZjZ0c4WmxlTjVQUURGbi1MbjBTQl9tMkIwTjZNbA?oc=5",
-   "fecha": "2026-12-18T00:48+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 9,
-   "categoria": "Internacional",
-   "relacionados": [
-    "Daniella Cabello sale de la lista de sancionados de EE.UU. (Cubanos por el Mundo)",
-    "EU levanta sanciones financieras a ministra de Turismo de Venezuela, Daniella Cabello (MVS Noticias)",
-    "EE.UU. levanta sanciones a la ministra de Turismo de Venezuela e hija de Diosdado Cabello (El Nacional — La voz de todos)",
-    "Estados Unidos retiró sanciones contra hija de Diosdado Cabello que había sido incluida en la OFAC (Noticias Caracol)"
-   ],
-   "alternas": [
-    {
-     "titulo": "Daniella Cabello sale de la lista de sancionados de EE.UU.",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuN1owa1E3NHg1ZUhkaS1kVG1CMDQyUmhQZ2lWRm5qSzBLanRFZ2p0bjY2cTlyNE9ZX0t2S09vWXRZUlNWeUJaZnNNbF9VNGlaelFDdmZiOWRGN0RjWHhGV0RYYXJvaGNwWDlTV3JZZw?oc=5",
-     "fuente": "Cubanos por el Mundo"
-    },
-    {
-     "titulo": "EU levanta sanciones financieras a ministra de Turismo de Venezuela, Daniella Cabello",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNXNiTi1hZTJXcTg2VVRHVzdOTnZ4dFZHMFN1LUVVVXNjUVpEQkt4bVRTbF9jeDJtb2FUWjdtTUFocldrQjVYcTBwb2wxRjVYbS1HbU5seEtRRnQ5MkdSWmlqeUVfeDNkUjZpT0stUmhoejFORnVjdW1DVU13THVmV093QkFtaW5Dak5WWlB6dFd2eV9mcjRzTjd2U0JpVWFQNWg2RzdTcjg1VE5ad3lLRF9acEMyYzU4MGx5THVmaFFiaHFBcVFnZk9EYjNnbEFnZFBj?oc=5",
-     "fuente": "MVS Noticias"
-    },
-    {
-     "titulo": "EE.UU. levanta sanciones a la ministra de Turismo de Venezuela e hija de Diosdado Cabello",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQWlZWm5jTkwxQ19uUHJOLVhSSXlPNnlNSEY2akxXd0QyMFphT1Ria0tkalVqaU1CQnZDSHRkMFBlN0hNUXFXTXYzcTlCWjFFU0tRQ2tYNTBLcVdScnRPZ1RsNEt1QkZWaTdGdDZYRi1sSDUzdVFmdV9ldGdLelQtSEFOMmJZdDh0UG9fbHNWc051TkRVeS1oRmZDQXVxNWE1bUJxYXVpekR4TVB0aDNERDNYYlZyRzR1cmfSAb8BQVVfeXFMTUVqSllCYzU2WlZVQkgzVlA4R2RTV3RXTG9VU1FfWTk0NFVZS0lqNW5aVXVUOXpPa0tudGFyU05WNFRWLWhEQXpDSWF0ZFRxZ2JNbzNTNDNnanFURE1MalpJbGhHZ1hDM1pWR2dIbGtDbVlpMVp4aVBRT3lLd3ZIRWlmcnFfZ0NYYWxpbUxQb0xWUU9ISlpoXzNsc2htc1JBbno1VmFsVlZjN3Rqc2t4TlZ0RExFbDJUZ2JqWUpIaWc?oc=5",
-     "fuente": "El Nacional — La voz de todos"
-    },
-    {
-     "titulo": "Estados Unidos retiró sanciones contra hija de Diosdado Cabello que había sido incluida en la OFAC",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVkRTR1ZaMFM1SkRFN1lRd0kxQU5UaGRpRG4yYmhlX3dvaEpCOEFYZ2FHUUE5S1VUQWIzQ3FaRHhLRFk1YUJTU1prVXdsNW9qdmN6WkFCeERUZDNWVTlQV0c1ekRxamFXWmIwZGZMeF9ncDJ5YnpwZ1dKSzJIWFp5OG4tT3Y0UXZ2Q1BTWE5hTG9Pcy1Ob19Zd1l5MjJpd1hWb0ZlcTNHdTJDblRSNlRGVk9lTFlsaWxreGpRWW44bTFpNkV2RTBtZGJjblpwMktFaDgzX0FwdlrSAeYBQVVfeXFMTUctMXR6dEt4VmZaMXZpZDR0WjlpR240bnRoQ2VyMFlqZW9xRVZZdi1wYm1McW5aaENpd09KdEw3Y2hCb2pjb2ptWkQxQV9Ed3pfV2tkVnJCeDE1cG1CVVo2ZEdtS2ZHYmpYaW1IVF9OOTk1bWRuR1J5Y1p0dVRfVWJKazJSQUczUGVCNXkxR0RuQnRyY0dYbkZaMjBZUDdUTlprbzhnZU5pd1V1Y0JCc1pYTzFZeTlpS2pOdXZkUmJ0aG96bkt3Ul95NkVpRXNxZnNpRmdzdW1GU0lfMnhmdDRxVmV3UlE?oc=5",
-     "fuente": "Noticias Caracol"
-    }
-   ]
-  },
-  {
-   "id": "d4d8f30b2007",
-   "titulo": "EEUU negocia acuerdo para aumentar las ventas de petróleo venezolano a China",
-   "fuente": "Banca y Negocios",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOUluVjJFVE5WenNxZS0weUJWbk9MUEhVelA2MHV4S1ZybzBSSmVDMXVaQkxKVk55c1VjV01IeklPUzZKd1FoQTY2c0pBb3h2ZDlZTXJRTDBJRzdXUVdDNmZvU2ZWTzFHMDhSaG9FNGRJN0FHMUNMbjlHSkVEMXlQOFF4TE40djFOS1dWRUhpUXdRWFVVTHFhdWllaWNWSkxLNkVzei1PNU1SSGFY?oc=5",
-   "fecha": "2026-12-18T00:33+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 9,
-   "categoria": "Petróleo y energía",
-   "relacionados": [
-    "EU mantiene conversaciones preliminares para enviar petróleo a China para su refinación (El Economista)",
-    "EEUU mantiene diálogos preliminares con China sobre exportaciones de crudo (Finanzas Digital)",
-    "A EE.UU. le \"encantaría ver\" que más petróleo venezolano y estadounidense llegue a China, dice Wright (Notitarde)"
-   ],
-   "alternas": [
-    {
-     "titulo": "EU mantiene conversaciones preliminares para enviar petróleo a China para su refinación",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNTlISDhUd0lNVWdMaVo0OG5pZmFIcGw0V3diQjlKaXFabHJBSldvMWtIdFRFaXV1OG5Yd2RoZ0VySjQ3R05ZSkxPZ0JQMHQ2bXA5RmxqSVhLc0dEdVZuLTNnTk1MaTY0bzg4T3BXOXBiWUU0QUY3c3BMQk9mT3o3NFN4eFJNejF4VzltM0hza09qZjRpSmM4OE1RbHVOTGJnakhWWTVacHktYVZMcXRBQ0VrM3IyQmZETDBVaFQ4dEMtNHhtc0pnRDdYdm1IZTjSAdQBQVVfeXFMTlBpanpGODJkLXl5eGllZjRCcmhDZ1dMMFV0ZzJHclcwLVRWSEg5NjNGUTBIQ3FvUWR6Ykx5QWpORVJ0RW9ZeUlGRE1La25fdnNpVk5Wa2JQT1ZDOS10djRVNzUtYXZZTzhmdU0xM1JrM1FIeWhaRnNOSmhMNmxKVkcyclkyT3hHVUYwVEYxbVN2SVF2YjRkNU9xTGNndHFpOUZ2RWd3dll6MDBLVGljSWctN0xDWjE4cnBqcE90c0gzMHJTcnFwY0FabUJpRUNWMVphcS0?oc=5",
-     "fuente": "El Economista"
-    },
-    {
-     "titulo": "EEUU mantiene diálogos preliminares con China sobre exportaciones de crudo",
-     "url": "https://finanzasdigital.com/eeuu-mantiene-dialogos-preliminares-con-china-sobre-exportaciones-de-crudo/",
-     "fuente": "Finanzas Digital"
-    },
-    {
-     "titulo": "A EE.UU. le \"encantaría ver\" que más petróleo venezolano y estadounidense llegue a China, dice Wright",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWkFGT0dRWFB0RDB0WU5tTzJhV1Ffa2hhYjdrN0o0SnlLcTQwMlNKLXdaU3BDVU1ZM2FOMHdkSldKam1LSl8zWWpGdVhwY0xVaS03czI3VE5CVXB0Q1BaNXhFM0hHUzM0ZG8ySlByTWE4ajBIUWFuSnpOb1E4UmExNkZVT2Raa2swa0pZRVlkTlF2M1VsXy1hdV9aY3hxTmFZRjVkMm03RlNUcUdyQzRBU1dPWHlGMlI3Nmh3STlBYlI0X2laalM4bU9CRDd3dEtvcGxv?oc=5",
-     "fuente": "Notitarde"
-    }
-   ]
-  },
   {
    "id": "fba5563ebe87",
    "titulo": "Chris Wright asegura que no hay ventas significativas de crudo venezolano a China",
@@ -687,18 +612,6 @@
    "relacionados": []
   },
   {
-   "id": "c05e05f03d57",
-   "titulo": "Nabep, la petrolera socia de Estados Unidos en Venezuela, abrirá una sede en Houston, Texas",
-   "fuente": "AlbertoNews",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVThVcmlzUk12Z2NrUlpoLTRoZU8yYnotMjBIbWJ4SnhVQkVmVnpPbjBsNDdCUHlZU1VRM2EtZFpCNmhtMmJjMHlsd1ROQmVXRGpBZzAwaEh6bWtyX1VKdTluZ1c2cEM5YzhaZGxwa3c2UXV6djVGT0l3VkZYelpsX1pXUWxnUjlMTjRWcHlPOE45MGs0MnM0N24wUEpmSlM4NTJDR0RJbk5PVjV1STdrTnFyUnphOFhEaVZPcDkwbw?oc=5",
-   "fecha": "2026-12-18T20:04+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 8,
-   "categoria": "Petróleo y energía",
-   "relacionados": []
-  },
-  {
    "id": "f6f3769906f1",
    "titulo": "Canasta alimentaria de noviembre superó los 766 dólares: se requieren 5.367 salarios mínimos para pagarla",
    "fuente": "El Pitazo",
@@ -730,28 +643,100 @@
      "fuente": "HispanoPost"
     }
    ]
+  },
+  {
+   "id": "7b2c71a832f8",
+   "titulo": "N58: el primer banco digital de Venezuela lanza su aplicación móvil",
+   "fuente": "El Estímulo",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdi00NE5JR1V5c1lzVzlIR0gtTUJHR1gwZDkwTEhEblR4YjluY0FYeENzdS1zMzZCRkZuRVFXVlZPQTdQMWNNMkV0VDVTREt6N2E3TmIwZmVSWmRfX2NCXy1LdGxhZEFmZHFRMVFhM2xsS3NlSW8tT3RmbDVRTm41bnRPUjN3NzVGSllWZjFkb09sRnBmeGdtQ1F4QQ?oc=5",
+   "fecha": "2026-12-18T21:39+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 7,
+   "categoria": "Finanzas y banca",
+   "relacionados": []
+  },
+  {
+   "id": "0c0d8c756a0d",
+   "titulo": "Índice Bursátil Caracas cayó 3,90% en la semana y cerró en 8.918,26 puntos",
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/bolsa-de-valores-de-caracas-18-diciembre-2026/",
+   "fecha": "2026-12-18T21:17+00:00",
+   "resumen": "El Índice Bursátil Caracas cayó 3,90% en la semana y cerró en 8.918,26 puntos. Protinal lideró las negociaciones en la bolsa venezolana.",
+   "gn": false,
+   "puntaje": 7,
+   "categoria": "Finanzas y banca",
+   "relacionados": []
+  },
+  {
+   "id": "fd17e33ae407",
+   "titulo": "Stellantis celebra 76 años en Venezuela con nuevos lanzamientos y proyecciones para el 2027",
+   "fuente": "2001 Online",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZHQ0YmNtMEY0R2JjTlpVMmYyaV90V0k5SVgxUmxvZHgteUs0aUFpZ0laQmVDei1tVDBQVWdXYUtxNURIdlpnaHRyV0I0S19abWhUQ3lXNEFnNXlNT3VxTmN5WFk2MnY1dWJiN25iVkpBd2xpRTN4aVJ1aEtYeGJ1cU1HcFJfX081U0VEMU9JVHBMWEp5akNrcl9HQWlkVF9RcklQTHd2UUpOVDJOdjZuWDhTSmhyUVdVOGk5d1RLVmxHQzdTS2RQNm9VeWJrUQ?oc=5",
+   "fecha": "2026-12-18T20:00+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 7,
+   "categoria": "Empresas e inversión",
+   "relacionados": [
+    "Departamento del Tesoro levanta sanciones contra la ministra Daniella Cabello (La Otra Versión)"
+   ],
+   "alternas": [
+    {
+     "titulo": "Departamento del Tesoro levanta sanciones contra la ministra Daniella Cabello",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb0t1WW5XU21uTWJaWk1HSkFYUHZLSkV4bmw5bHQtTTZpTHJnR0xJZlVxaV9MWEM4dGtpNkxFdFhmNDJ1SVc4UmJoZmtpanZqeFpTUEJYcG9uQWNDRHFXeUZLNUs0UGlNdEw4NVRZWTktRDZxNnNvZGoxYzdNWnRPYVVYMmg3MEoxb181cnkwNXA0Z3phajh5NlFTa1BpempZUjRSU000MA?oc=5",
+     "fuente": "La Otra Versión"
+    }
+   ]
+  },
+  {
+   "id": "139e719ad1c5",
+   "titulo": "Realizan jornada para entrega de tarjetas de crédito en esta red de supermercados: fechas y horarios",
+   "fuente": "2001 Online",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNmhBRGw3MFdEeVlqdmF2ZGdlSzA2Uk55YzRkYzFIQ1pad3lOSXdNZk9haVRNYVYxNW40c3FBYzJ0RzRENVZ3SFFySFF1YktaU2lMQS16NlhNNzVtbjN4Ny01YVo4U3p6U0RneXRXdXZzOHJpMTJYMjVpcWFWZjBSRW5adXh4QWRjVFpiNWFsT2pOUnVNRHJhRWFtSmpDZ2RxWG02UFJ0QjJVUVluQ3VBODJ4MjBlUEUzMVd0dFVTeUhDRXZOTVMyVUtYRFgxdThIcldWbDFBemtpV0NCT0dCMQ?oc=5",
+   "fecha": "2026-12-18T19:05+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 7,
+   "categoria": "Finanzas y banca",
+   "relacionados": []
+  },
+  {
+   "id": "465ac8b22f20",
+   "titulo": "Chile enviará su primera misión comercial oficial a Venezuela en enero de 2027",
+   "fuente": "El Informador Venezuela",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMnFISjNEcmp1ZzdrTFl6ZUhFZGlEY3NmQkdwSTNQb1BQaU1BQWxzdTRwa3ZNY0NWUnE4Nkl5V1d3Z0pfN2NydVYzTDNJTl85bHZoZmhHM2VUVDlHLXZkeUJUWG8wdW9NWWhnQkJaSVZhOUhFUF91Q0lLMVc0T1paQzd3c0NzaTFnUkdKQ2RrZENrUHphdWZTcWRXcmIxT3FlQU1MaW5GcVBESU56elFlcE5xUDMtNnp0aVZrelQ1V3FEMHFNU1Fj?oc=5",
+   "fecha": "2026-12-18T19:01+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 7,
+   "categoria": "Comercio exterior",
+   "relacionados": []
   }
  ],
  "cuota": {
   "fecha": "2026-12-18",
-  "llamadas": 29,
-  "notas": 20
+  "llamadas": 30,
+  "notas": 25
  },
  "ultima": {
-  "hora": "2026-12-18T21:06+00:00",
-  "titulares": 313,
-  "nuevos": 13,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2026-12-18T21:49+00:00",
+  "titulares": 329,
+  "nuevos": 21,
+  "redactadas": 5,
+  "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "21:06:59 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "21:06:59 Fuente con problema: GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "21:06:59 313 titulares recientes; 13 nuevos a evaluar; 15 pendientes",
-   "21:06:59 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "21:49:46 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "21:49:46 329 titulares recientes; 21 nuevos a evaluar; 15 pendientes",
+   "21:49:46 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "21:49:59 Titular (10): BCV planea iniciar una reducción gradual del encaje legal, según Asdrúbal Oliveros",
+   "21:49:59 Titular (10): Bloomberg: acreedores piden al gobierno venezolano iniciar conversaciones para reestructur",
+   "21:50:00 Titular (9): NABEP, la petrolera socia de EE.UU. en Venezuela, abrirá una sede en Texas",
+   "21:50:00 Titular (9): EE. UU. levanta sanciones de la OFAC a Daniella Cabello",
+   "21:50:00 Titular (9): EEUU negocia acuerdo para aumentar las ventas de petróleo venezolano a China"
   ]
  }
 }

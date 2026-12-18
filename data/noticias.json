@@ -1,6 +1,34 @@
 {
- "generado": "2026-12-18T17:37+00:00",
+ "generado": "2026-12-18T21:49+00:00",
  "notas": [
+  {
+   "id": "063e71220b18",
+   "tipo": "titular",
+   "titular": "NABEP, la petrolera socia de EE.UU. en Venezuela, abrirá una sede en Texas",
+   "original": "NABEP, la petrolera socia de EE.UU. en Venezuela, abrirá una sede en Texas",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Banca y Negocios",
+   "url": "https://www.bancaynegocios.com/nabep-la-petrolera-socia-de-ee-uu-en-venezuela-abrira-una-sede-en-texas/",
+   "publicado": "2026-12-18T21:33+00:00",
+   "generado": "2026-12-18T21:49+00:00",
+   "otros": []
+  },
+  {
+   "id": "1e8a15f7a314",
+   "tipo": "titular",
+   "titular": "BCV planea iniciar una reducción gradual del encaje legal, según Asdrúbal Oliveros",
+   "original": "BCV planea iniciar una reducción gradual del encaje legal, según Asdrúbal Oliveros",
+   "resumen": "El economista Asdrúbal Oliveros adelantó que el Banco Central de Venezuela (BCV) estaría considerando un cambio importante en su política monetaria para el 2027. «Una de las señales más relevantes para el sistema financi",
+   "categoria": "Finanzas y banca",
+   "puntaje": 10,
+   "fuente": "Descifrado",
+   "url": "https://www.descifrado.com/2026/12/18/bcv-planea-iniciar-una-reduccion-gradual-del-encaje-legal-segun-asdrubal-oliveros/",
+   "publicado": "2026-12-18T19:31+00:00",
+   "generado": "2026-12-18T21:49+00:00",
+   "otros": []
+  },
   {
    "titular": "El BCV efectúa una nueva intervención cambiaria en diciembre",
    "bajada": "El Banco Central de Venezuela ejecutó una operación de inyección de divisas en la banca este mes de diciembre.",
@@ -414,6 +442,56 @@
    "publicado": "2026-12-18T00:53+00:00",
    "generado": "2026-12-18T16:39+00:00",
    "original": "Exportaciones petroleras de Venezuela a EE UU caen casi 40% y bajan al cuarto lugar"
+  },
+  {
+   "id": "d4772dce96c9",
+   "tipo": "titular",
+   "titular": "EE. UU. levanta sanciones de la OFAC a Daniella Cabello",
+   "original": "EE. UU. levanta sanciones de la OFAC a Daniella Cabello",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 9,
+   "fuente": "Prensa Oriente",
+   "url": "https://prensaoriente.com.ve/2026/12/18/ee-uu-levanta-sanciones-de-la-ofac-a-daniella-cabello",
+   "publicado": "2026-12-18T00:48+00:00",
+   "generado": "2026-12-18T21:49+00:00",
+   "otros": [
+    "Daniella Cabello sale de la lista de sancionados de EE.UU. (Cubanos por el Mundo)",
+    "EU levanta sanciones financieras a ministra de Turismo de Venezuela, Daniella Cabello (MVS Noticias)",
+    "EE.UU. levanta sanciones a la ministra de Turismo de Venezuela e hija de Diosdado Cabello (El Nacional — La voz de todos)"
+   ]
+  },
+  {
+   "id": "d4d8f30b2007",
+   "tipo": "titular",
+   "titular": "EEUU negocia acuerdo para aumentar las ventas de petróleo venezolano a China",
+   "original": "EEUU negocia acuerdo para aumentar las ventas de petróleo venezolano a China",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Banca y Negocios",
+   "url": "https://www.bancaynegocios.com/eeuu-negocia-acuerdo-para-aumentar-las-ventas-de-petroleo-venezolano-a-china/",
+   "publicado": "2026-12-18T00:33+00:00",
+   "generado": "2026-12-18T21:49+00:00",
+   "otros": [
+    "EU mantiene conversaciones preliminares para enviar petróleo a China para su refinación (El Economista)",
+    "EEUU mantiene diálogos preliminares con China sobre exportaciones de crudo (Finanzas Digital)",
+    "A EE.UU. le \"encantaría ver\" que más petróleo venezolano y estadounidense llegue a China, dice Wright (Notitarde)"
+   ]
+  },
+  {
+   "id": "7a88c3278155",
+   "tipo": "titular",
+   "titular": "Bloomberg: acreedores piden al gobierno venezolano iniciar conversaciones para reestructurar compromisos de deuda",
+   "original": "Bloomberg: acreedores piden al gobierno venezolano iniciar conversaciones para reestructurar compromisos de deuda",
+   "resumen": "El cálculo de la deuda externa fijado en 237.500 millones de dólares \"merece ser discutido\", según el Comité de Acreedores de Venezuela. The post Bloomberg: acreedores piden al gobierno venezolano iniciar conversaciones ",
+   "categoria": "Política económica",
+   "puntaje": 10,
+   "fuente": "El Nacional",
+   "url": "https://www.elnacional.com/2026/12/bloomberg-acreedores-piden-al-gobierno-venezolano-iniciar-conversaciones-para-reestructurar-compromisos-de-deuda/",
+   "publicado": "2026-12-17T17:11+00:00",
+   "generado": "2026-12-18T21:49+00:00",
+   "otros": []
   }
  ]
 }
