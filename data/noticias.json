@@ -1,6 +1,28 @@
 {
- "generado": "2026-12-18T16:39+00:00",
+ "generado": "2026-12-18T17:37+00:00",
  "notas": [
+  {
+   "titular": "El BCV efectúa una nueva intervención cambiaria en diciembre",
+   "bajada": "El Banco Central de Venezuela ejecutó una operación de inyección de divisas en la banca este mes de diciembre.",
+   "cuerpo": [
+    "El Banco Central de Venezuela llevó a cabo una nueva intervención cambiaria en el mercado financiero, según reportó una fuente a Bitácora Económica. Con esta acción, el organismo suma 13 operaciones de este tipo en lo que va del mes de diciembre.",
+    "La institución no divulgó el monto monetario exacto correspondiente a dicha inyección de divisas. La divisa estadounidense registró un incremento de 1,32% en los primeros 18 días del mes, pasando de 940,77 bolívares por dólar."
+   ],
+   "importa": "Impacta directamente la estabilidad del tipo de cambio oficial, registrado en 940,77 Bs/US$ al 18 de diciembre de 2026, frente a una brecha cambiaria de 14,1% con el mercado paralelo.",
+   "dato": {
+    "v": "1,32%",
+    "t": "avance de la divisa estadounidense en los primeros 18 días de diciembre"
+   },
+   "solo_titular": false,
+   "id": "ea28f6c14c4a",
+   "categoria": "Cambiario",
+   "puntaje": 9,
+   "fuente": "Aporrea",
+   "url": "https://www.aporrea.org/economia/n427602.html",
+   "publicado": "2026-12-18T17:32+00:00",
+   "generado": "2026-12-18T17:37+00:00",
+   "original": "BCV realizÃ³ intervenciÃ³n cambiaria buscando estabilizar el precio del dÃ³lar"
+  },
   {
    "titular": "Ejecutivo anuncia aspectos de la reforma tributaria 2027",
    "bajada": "El Seniat detalla medidas de la reforma tributaria 2027 que incluyen amnistía fiscal, digitalización y reducción de cargas.",
