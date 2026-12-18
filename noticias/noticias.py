@@ -1,14 +1,14 @@
-"""Portal de noticias económicas de Venezuela (corre en GitHub Actions cada ~30 min).
+"""Portal de noticias económicas de Venezuela (corre en GitHub Actions cada ~15 min).
 
 1. Lee feeds RSS de medios económicos venezolanos y búsquedas de Google News.
-2. Descarta lo ya visto y las repetidas (mismo titular normalizado).
+2. Descarta lo ya visto y las repetidas (mismo titular normalizado o muy parecido).
 3. La IA (Google Gemini, plan gratuito) puntúa en UNA consulta la importancia de los titulares nuevos.
-4. Para las importantes, baja el texto del artículo y la IA redacta en OTRA consulta notas breves (titular,
-   dato, por qué importa, contexto) usando SOLO el artículo y los últimos datos de data/datos.json.
-5. Guarda data/noticias.json (más reciente primero) y avisa al teléfono vía ntfy.
+4. Publica los titulares más importantes (hasta 5 por corrida) tal cual, con su medio y el enlace a la noticia
+   original. No se redacta nada: la IA solo filtra y clasifica.
+5. Guarda data/noticias.json (más reciente primero) y envía UN aviso al teléfono por corrida vía ntfy.
 
 Variables de entorno: GEMINI_API_KEY (clave gratuita de aistudio.google.com), NTFY_TOPIC (opcional, avisos),
-IA_MODELOS (opcional, modelos a usar separados por coma), IA_MAX_DIA (tope de consultas diarias, 90),
+IA_MODELOS (opcional, modelos a usar separados por coma), IA_MAX_DIA (tope de consultas diarias, 200),
 APP_URL (URL pública de la app), NOTICIAS_DIR (carpeta data/; por defecto ./data).
 Uso local de prueba:  python noticias.py --sin-avisos
 """
@@ -36,10 +36,10 @@ NOTAS_F, ESTADO_F, DATOS_F = DATA / "noticias.json", DATA / "noticias_estado.jso
 APP_URL = os.environ.get("APP_URL", "").rstrip("/") + "/"
 API_GEMINI = "https://generativelanguage.googleapis.com/v1beta"  # Google Gemini, plan gratuito
 
-UMBRAL = 7              # puntaje mínimo (0-10) para redactar
-MAX_POR_CORRIDA = 4     # notas redactadas por corrida (en UNA sola consulta a la IA)
-MAX_NOTAS_DIA = 20      # notas por día (UTC)
-MAX_LLAMADAS_DIA = int(os.environ.get("IA_MAX_DIA", "90"))  # tope propio de consultas a la IA por día
+UMBRAL = 6              # puntaje mínimo (0-10) para publicar un titular
+MAX_POR_CORRIDA = 5     # titulares publicados por corrida (los más importantes)
+MAX_NOTAS_DIA = 120     # titulares por día (UTC)
+MAX_LLAMADAS_DIA = int(os.environ.get("IA_MAX_DIA", "200"))  # tope propio de consultas a la IA por día
 VENTANA_H = 36          # solo noticias publicadas en las últimas N horas
 CONSERVAR = 300         # notas guardadas en noticias.json
 
@@ -153,7 +153,7 @@ def recolectar():
     return list(unicos.values()), errores
 
 
-# ---------------------------------------------------------------- texto del artículo
+# ---------------------------------------------------------------- enlace real de Google Noticias
 def url_real_gn(url):
     gid = url.split("/articles/")[1].split("?")[0]
     p = requests.get(f"https://news.google.com/rss/articles/{gid}", headers={"User-Agent": UA}, timeout=20)
@@ -167,63 +167,7 @@ def url_real_gn(url):
     return json.loads(json.loads(r.text.split("\n\n")[1])[0][2])[1]
 
 
-def extraer(sopa) -> str:
-    """Texto del artículo probando, en orden: datos estructurados (articleBody), párrafos del <article>,
-    párrafos de toda la página, bloques de texto del contenedor principal y la descripción de la página."""
-    def articlebody(obj):
-        if isinstance(obj, dict):
-            if isinstance(obj.get("articleBody"), str):
-                return obj["articleBody"]
-            return next((b for v in obj.values() if (b := articlebody(v))), "")
-        if isinstance(obj, list):
-            return next((b for v in obj if (b := articlebody(v))), "")
-        return ""
-    for s in sopa.find_all("script", type="application/ld+json"):
-        try:
-            b = limpiar_html(articlebody(json.loads(s.string or "")))
-            if len(b) > 300:
-                return b
-        except Exception:
-            pass
-    meta = ""
-    for prop in ("og:description", "description", "twitter:description"):
-        m = sopa.find("meta", attrs={"property": prop}) or sopa.find("meta", attrs={"name": prop})
-        if m and len(m.get("content", "")) > len(meta):
-            meta = m["content"].strip()
-    for t in sopa(["script", "style", "nav", "footer", "aside", "form", "header", "noscript"]):
-        t.decompose()
-    candidatos = []
-    for raiz in [sopa.find("article"), sopa]:
-        if raiz is not None:
-            candidatos.append("\n".join(p for p in (x.get_text(" ", strip=True) for x in raiz.find_all("p")) if len(p) > 40))
-    cont = sopa.select_one("[itemprop=articleBody], .entry-content, .post-content, .article-body, .td-post-content, "
-                           ".single-content, .content-article, .nota-contenido, .cuerpo, #content")
-    if cont is not None:
-        candidatos.append(re.sub(r"\n\s*\n+", "\n", cont.get_text("\n", strip=True)))
-    mejor = max(candidatos, key=len, default="")
-    return mejor if len(mejor) >= 300 else (mejor + "\n" + meta).strip()
-
-
-def texto_articulo(item):
-    url = item["url"]
-    try:
-        if "news.google.com" in url:
-            url = url_real_gn(url)
-            item["url"] = url
-        r = requests.get(url, headers={"User-Agent": UA}, timeout=25, verify=False)
-        sopa = BeautifulSoup(r.content, "lxml")
-        texto = extraer(sopa)
-        # páginas de verificación anti-robots, muros de cookies o de pago: no sirven como fuente
-        if re.search(r"solving a .{0,10}puzzle|enable javascript|just a moment|captcha|verify you are human|suscr[ií]bete para (leer|continuar)",
-                     texto[:600], re.I):
-            return ""
-        return texto[:6000]
-    except Exception as e:
-        log(f"No se pudo leer el artículo ({str(e)[:60]}): {item['titulo'][:60]}")
-        return ""
-
-
-# ---------------------------------------------------------------- IA (GitHub Models)
+# ---------------------------------------------------------------- IA (Google Gemini)
 class SinCuota(Exception):
     pass
 
@@ -318,41 +262,10 @@ Marca "repetida_de" con el índice de otro titular de la lista que cuente LA MIS
 si coincide con alguna de las notas ya publicadas que se te listan. Asigna "categoria" de esta lista: """ + ", ".join(CATEGORIAS) + """.
 Responde SOLO JSON: {"items":[{"i":0,"puntaje":0,"categoria":"...","repetida_de":null,"ya_publicada":false}, ...]}"""
 
-SISTEMA_REDACTOR = """Eres comunicador social especializado en economía venezolana y escribes para una app de indicadores
-dirigida a economistas. Recibirás una o varias NOTICIAS numeradas; para CADA una redacta una nota breve, clara y neutral
-en español, a partir de su propio ARTÍCULO FUENTE (no mezcles información entre noticias).
-Reglas estrictas:
-- Usa SOLO hechos y cifras presentes en el ARTÍCULO FUENTE de esa noticia o en DATOS DE CONTEXTO. No inventes cifras,
-  fechas, nombres ni citas. Si algo no está en el material, no lo digas.
-- Tampoco atribuyas motivos, objetivos, causas ni consecuencias ("busca frenar...", "récord", "para estabilizar...")
-  que el material no diga explícitamente.
-- Si el ARTÍCULO FUENTE es "(solo se dispone del titular)": escribe UN solo párrafo que cuente lo que dice el titular
-  atribuyéndolo al medio ("según reporta ..."), sin agregar nada más; "bajada" solo con información del titular;
-  "importa" solo puede relacionarlo con un valor de DATOS DE CONTEXTO, en condicional, o quedar vacío.
-- Escribe con tus propias palabras; no copies frases largas del artículo.
-- "cuerpo": 2 o 3 párrafos cortos (máx. ~60 palabras cada uno): qué pasó, el dato, quién lo dice.
-- "importa": 1-2 frases sobre por qué importa para la economía venezolana (efecto en precios, tipo de cambio, crédito,
-  ingresos petroleros, etc.). Puedes relacionarlo con DATOS DE CONTEXTO citando el valor y su fecha.
-- "dato": la cifra principal de la noticia {"v": "valor con unidad", "t": "qué es"} o null si no hay cifra.
-- "titular": máx. 90 caracteres, informativo, sin clickbait. "bajada": una frase de máx. 160 caracteres.
-- Unidades explícitas (Bs, US$, %, barriles diarios) y fechas tal como aparecen.
-Responde SOLO JSON: {"notas":[{"k":0,"titular":"","bajada":"","cuerpo":["",""],"importa":"","dato":null}, ...]}
-con un elemento por noticia, usando en "k" su número."""
-
-
-def contexto_macro():
-    d = leer_json(DATOS_F, {})
-    try:
-        kpis = d["secciones"][0]["subs"][0]["kpis"]
-        return "\n".join(f"- {k['t']}: {k['v']} {k.get('u', '')} ({k.get('n', '')})" for k in kpis if k.get("v") not in (None, "–"))
-    except Exception:
-        return "(sin datos de contexto)"
-
-
 def filtrar(candidatos, publicadas, estado):
     lista = "\n".join(f"[{i}] ({x['fuente']}) {x['titulo']}" + (f" — {x['resumen'][:160]}" if x['resumen'] else "")
                       for i, x in enumerate(candidatos))
-    previas = "\n".join(f"- {n['titular']}" for n in publicadas[:30]) or "(ninguna)"
+    previas = "\n".join(f"- {n.get('original') or n['titular']}" for n in publicadas[:40]) or "(ninguna)"
     res = ia([{"role": "system", "content": SISTEMA_FILTRO},
               {"role": "user", "content": f"NOTAS YA PUBLICADAS:\n{previas}\n\nTITULARES NUEVOS:\n{lista}"}], estado, 5000)
     salida = {}
@@ -364,43 +277,14 @@ def filtrar(candidatos, publicadas, estado):
     return salida
 
 
-def redactar_lote(items, estado):
-    """Redacta varias notas en UNA consulta. Devuelve {índice: nota}."""
-    bloques, textos = [], []
-    for k, item in enumerate(items):
-        texto = texto_articulo(item)
-        # sin texto legible: se prueba con otro medio que publicó la misma noticia (y se cita ese medio)
-        for alt in item.get("alternas", []) if len(texto) < 300 else []:
-            t = texto_articulo(alt)
-            if len(t) >= 300:
-                texto, item["url"], item["fuente"] = t, alt["url"], alt["fuente"]
-                break
-        if len(texto) < 300:
-            texto = ((item.get("resumen") or "") + "\n" + texto).strip()
-        texto = texto[:3500]
-        textos.append(texto)
-        bloques.append(f"=== NOTICIA {k} ===\nTITULAR ORIGINAL: {item['titulo']}\nMEDIO: {item['fuente']}\nFECHA: {item['fecha']}\n"
-                       f"OTROS TITULARES SOBRE LO MISMO: {'; '.join(item.get('relacionados', [])) or 'ninguno'}\n"
-                       f"ARTÍCULO FUENTE:\n{texto or '(solo se dispone del titular)'}")
-    material = ("\n\n".join(bloques) + "\n\n=== DATOS DE CONTEXTO (base Macro VE, oficiales salvo que diga lo contrario) ===\n"
-                + contexto_macro())
-    res = ia([{"role": "system", "content": SISTEMA_REDACTOR}, {"role": "user", "content": material}], estado, 900 * len(items) + 500)
-    salida = {}
-    for n in res.get("notas", []) if isinstance(res, dict) else []:
+def enlace_directo(x):
+    """Los enlaces de Google Noticias se cambian por el del medio (si falla, queda el de Google, que igual redirige)."""
+    if "news.google.com" in x["url"]:
         try:
-            k = int(n.get("k"))
-        except (TypeError, ValueError):
-            continue
-        cuerpo = n.get("cuerpo") or []
-        if isinstance(cuerpo, str):
-            cuerpo = [p for p in cuerpo.split("\n") if p.strip()]
-        if not (0 <= k < len(items)) or not n.get("titular") or not cuerpo:
-            continue
-        dato = n.get("dato") if isinstance(n.get("dato"), dict) and n["dato"].get("v") else None
-        salida[k] = {"titular": str(n["titular"]).strip()[:120], "bajada": str(n.get("bajada") or "").strip()[:220],
-                     "cuerpo": [str(p).strip() for p in cuerpo][:4], "importa": str(n.get("importa") or "").strip(),
-                     "dato": dato, "solo_titular": len(textos[k]) < 300}
-    return salida
+            x["url"] = url_real_gn(x["url"])
+        except Exception:
+            pass
+    return x["url"]
 
 
 # ---------------------------------------------------------------- avisos (ntfy)
@@ -409,15 +293,23 @@ EMOJI = {"Cambiario": "currency_exchange", "Precios": "shopping_cart", "Petróle
          "Política económica": "scroll", "Empresas e inversión": "factory", "Internacional": "globe_with_meridians"}
 
 
-def avisar(nota):
+def avisar(nuevas):
+    """UN solo aviso por corrida con los titulares nuevos (el más importante primero)."""
     topic = os.environ.get("NTFY_TOPIC", "").strip()
-    if not topic or "--sin-avisos" in sys.argv:
+    if not nuevas or not topic or "--sin-avisos" in sys.argv:
         return False
+    nuevas = sorted(nuevas, key=lambda n: n["puntaje"], reverse=True)
+    top = nuevas[0]
+    if len(nuevas) == 1:
+        titulo, mensaje = top["titular"], f"{top['fuente']} · {top['categoria']}"
+    else:
+        titulo = f"{len(nuevas)} noticias económicas nuevas"
+        mensaje = "\n".join(f"• {n['titular']} ({n['fuente']})" for n in nuevas)
     try:
         r = requests.post("https://ntfy.sh/", timeout=20, json={
-            "topic": topic, "title": nota["titular"], "message": nota["bajada"] or nota["importa"][:200],
-            "click": f"{APP_URL}#noticias/{nota['id']}", "tags": [EMOJI.get(nota["categoria"], "newspaper")],
-            "priority": 4 if nota["puntaje"] >= 9 else 3})
+            "topic": topic, "title": titulo[:200], "message": mensaje[:1500],
+            "click": f"{APP_URL}#noticias/{top['id']}", "tags": [EMOJI.get(top["categoria"], "newspaper")],
+            "priority": 4 if top["puntaje"] >= 9 else 3})
         return r.ok
     except Exception as e:
         log(f"Aviso no enviado: {str(e)[:80]}")
@@ -469,48 +361,29 @@ def main():
 
     # más importantes primero; entre iguales, más recientes
     elegidos.sort(key=lambda x: (x.get("puntaje", 0), x["fecha"]), reverse=True)
-    cupo = min(MAX_POR_CORRIDA if not primera else 6, MAX_NOTAS_DIA - estado["cuota"]["notas"])
+    cupo = max(0, min(MAX_POR_CORRIDA if not primera else 10, MAX_NOTAS_DIA - estado["cuota"]["notas"]))
     lote, pendientes = [], []
     for x in elegidos:
-        if any(parecidas(x["titulo"], y["titulo"]) for y in lote):
+        if any(parecidas(x["titulo"], y["titulo"]) for y in lote) or any(parecidas(x["titulo"], n.get("original", "")) for n in notas[:80]):
             continue
         (lote if len(lote) < cupo else pendientes).append(x)
-    for x in lote:  # otras versiones de la misma noticia en esta corrida (respaldo si su página no se puede leer)
-        urls = {a["url"] for a in x.get("alternas", [])}
-        x["alternas"] = (x.get("alternas", []) + [{k2: y[k2] for k2 in ("titulo", "url", "fuente")} for y in items
-                         if y["id"] != x["id"] and y["url"] not in urls and parecidas(y["titulo"], x["titulo"])])[:4]
-    redactadas = []
-    if lote:
-        try:
-            escritas = redactar_lote(lote, estado)
-        except SinCuota as e:
-            log(f"Redacción detenida: {e}")
-            escritas = None
-        except Exception as e:
-            log(f"Error al redactar: {str(e)[:120]}")
-            escritas = {}
-        if escritas is None:
-            pendientes = lote + pendientes
-        else:
-            for k, x in enumerate(lote):
-                n = escritas.get(k)
-                if not n:
-                    log(f"Sin nota para: {x['titulo'][:70]}")
-                    continue
-                n.update({"id": x["id"], "categoria": x["categoria"], "puntaje": x["puntaje"], "fuente": x["fuente"],
-                          "url": x["url"], "publicado": x["fecha"], "generado": ahora.isoformat(timespec="minutes"),
-                          "original": x["titulo"]})
-                redactadas.append(n)
-                estado["cuota"]["notas"] += 1
-                log(f"Nota ({x['puntaje']}): {n['titular']}")
+    redactadas = []  # titulares publicados en esta corrida
+    for x in lote:
+        n = {"id": x["id"], "tipo": "titular", "titular": x["titulo"], "original": x["titulo"],
+             "resumen": (x.get("resumen") or "")[:220], "categoria": x["categoria"], "puntaje": x["puntaje"],
+             "fuente": x["fuente"], "url": enlace_directo(x), "publicado": x["fecha"],
+             "generado": ahora.isoformat(timespec="minutes"),
+             "otros": [r for r in x.get("relacionados", [])][:3]}
+        redactadas.append(n)
+        estado["cuota"]["notas"] += 1
+        log(f"Titular ({x['puntaje']}): {x['titulo'][:90]}")
     # pendientes: se reintentan en la próxima corrida mientras sigan siendo recientes
     limite = ahora - dt.timedelta(hours=VENTANA_H)
     estado["pendientes"] = [p for p in pendientes if dt.datetime.fromisoformat(p["fecha"]) >= limite][:15]
 
     avisos = 0
     if not primera:  # la primera corrida carga el histórico reciente sin bombardear el teléfono
-        for n in sorted(redactadas, key=lambda n: n["publicado"]):
-            avisos += avisar(n)
+        avisos = int(avisar(redactadas))
 
     notas = sorted(redactadas + notas, key=lambda n: n["publicado"], reverse=True)[:CONSERVAR]
     if redactadas or not NOTAS_F.exists():
@@ -520,7 +393,7 @@ def main():
     estado["ultima"] = {"hora": ahora.isoformat(timespec="minutes"), "titulares": len(items), "nuevos": len(nuevos),
                         "redactadas": len(redactadas), "avisos": avisos, "fuentes_con_error": errores, "log": log_lineas[-30:]}
     guardar_json(ESTADO_F, estado)
-    log(f"Listo: {len(redactadas)} nota(s) nueva(s), {avisos} aviso(s), llamadas IA hoy {estado['cuota']['llamadas']}")
+    log(f"Listo: {len(redactadas)} titular(es) nuevo(s), {avisos} aviso(s), llamadas IA hoy {estado['cuota']['llamadas']}")
 
 
 if __name__ == "__main__":
