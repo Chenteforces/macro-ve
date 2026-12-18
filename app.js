@@ -138,6 +138,7 @@ function leerRuta() {
   const [a, b] = location.hash.replace('#', '').split('/');
   const secs = S.datos.secciones;
   if (a === 'indicadores') { S.vista = 'indicadores'; return; }
+  if (a === 'calculadora') { S.vista = 'calculadora'; return; }
   if (a === 'noticias') {
     S.vista = 'noticias'; S.sec = idxSec('noticias');
     const j = secs[S.sec].subs.findIndex((x) => x.id === b);
@@ -169,7 +170,7 @@ function irA(i, j) {  // usado por las pestañas de categorías de noticias
 function dibujarNav() {
   const nav = $('#nav');
   nav.innerHTML = '';
-  const activa = S.vista === 'detalle' ? 'indicadores' : S.vista;
+  const activa = S.vista === 'detalle' || S.vista === 'calculadora' ? 'indicadores' : S.vista;
   NAV.forEach((n) => {
     const b = el('button', { type: 'button', 'aria-label': n.nombre });
     if (n.vista === activa) b.setAttribute('aria-current', 'page');
@@ -184,10 +185,18 @@ function dibujarIndicadores(cont) {
   cont.appendChild(el('section', { class: 'intro' }, '<h2>Indicadores</h2><p>Elige un indicador para ver su último dato, las claves del momento y su evolución histórica.</p>'));
   const porId = {};
   S.datos.secciones.forEach((s) => { if (!s.especial && s.id !== 'inicio') s.subs.forEach((sb) => { porId[sb.id] = { sec: s.id, sub: sb }; }); });
-  GRUPOS.forEach((g) => {
+  GRUPOS.forEach((g, gi) => {
     const items = g.ids.filter((id) => porId[id]);
     if (!items.length) return;
     cont.appendChild(el('h3', { class: 'grupo' }, g.titulo));
+    if (gi === 0 && S.datos.series.tc_d) {
+      const c = el('button', { type: 'button', class: 'tile-calc' },
+        '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15v4M8 19h.01M12 19h.01"/></svg>' +
+        '<span><span class="tt">Calculadora cambiaria</span><span class="tn">Convierte Bs ↔ US$ al oficial BCV y al paralelo, en cualquier fecha</span></span>' +
+        '<svg class="ir" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>');
+      c.onclick = () => navegar('#calculadora');
+      cont.appendChild(c);
+    }
     const grid = el('div', { class: 'tiles' });
     items.forEach((id) => {
       const { sec, sub } = porId[id];
@@ -204,6 +213,97 @@ function dibujarIndicadores(cont) {
   });
 }
 
+// ------------------------------------------------------------------ calculadora cambiaria
+// Tasa vigente en una fecha: el último dato publicado en esa fecha o antes (fines de semana y feriados).
+function tasaEn(id, iso) {
+  const s = S.datos.series[id];
+  if (!s || !s.f.length || iso < s.f[0]) return null;
+  let lo = 0, hi = s.f.length - 1;
+  while (lo < hi) { const m = (lo + hi + 1) >> 1; if (s.f[m] <= iso) lo = m; else hi = m - 1; }
+  return { f: s.f[lo], v: s.v[lo] };
+}
+// "1.234,56", "1234,56", "1234.56" y "18" se leen como números
+function leerMonto(t) {
+  t = String(t || '').trim().replace(/\s/g, '');
+  if (!t) return null;
+  if (t.includes(',')) t = t.replace(/\./g, '').replace(',', '.');
+  else if (/^\d{1,3}(\.\d{3})+$/.test(t)) t = t.replace(/\./g, '');
+  const v = Number(t);
+  return Number.isFinite(v) && v >= 0 ? v : null;
+}
+function dibujarCalculadora(cont) {
+  const tc = S.datos.series.tc_d, ultima = tc.f[tc.f.length - 1];
+  const C = S.calc = S.calc || { moneda: leer('calc-moneda') || 'usd', monto: '', fecha: ultima, fechaFija: false };
+  if (!C.fechaFija) C.fecha = ultima;
+  const v = el('button', { type: 'button', class: 'volver' }, '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>Indicadores');
+  v.onclick = () => navegar('#indicadores');
+  cont.appendChild(v);
+  cont.appendChild(el('div', { class: 'sec-title' }, '<h2>Calculadora cambiaria</h2>'));
+  const caja = el('section', { class: 'calc' }, `
+    <div class="calc-fila">
+      <label class="campo"><span>Fecha de consulta</span><input id="c-fecha" type="date" min="${tc.f[0]}" max="${ultima}" value="${C.fecha}"></label>
+      <div class="campo"><span>Moneda que tienes</span>
+        <div class="seg" role="radiogroup" aria-label="Moneda que tienes">
+          <button type="button" role="radio" data-m="bs">Bs</button><button type="button" role="radio" data-m="usd">US$</button>
+        </div></div>
+    </div>
+    <label class="campo"><span id="c-lab">Monto</span><input id="c-monto" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value="${esc(C.monto)}"></label>
+    <div class="calc-res" aria-live="polite">
+      <span class="res-lab" id="r-lab"></span>
+      <div class="res-v"><span class="num" id="r-v">–</span><span class="res-u" id="r-u"></span></div>
+      <p class="res-alt" id="r-alt"></p>
+      <p class="res-alt" id="r-usdt"></p>
+    </div>
+    <p class="calc-tasas" id="c-tasas"></p>
+    <div class="calc-bot"><button type="button" class="btn-pri" id="c-act">Actualizar tasas</button><button type="button" class="btn-sec" id="c-limpiar">Limpiar</button></div>
+    <p class="fuente">Oficial: BCV. Paralelo: promedio de referencias de mercado (ve.dolarapi.com), no oficial. Montos en bolívares actuales; las fechas anteriores a las reconversiones usan la serie reexpresada.</p>`);
+  cont.appendChild(caja);
+  const q = (s) => caja.querySelector(s);
+  const calcular = () => {
+    C.monto = q('#c-monto').value;
+    caja.querySelectorAll('.seg button').forEach((b) => b.setAttribute('aria-checked', String(b.dataset.m === C.moneda)));
+    const usd = C.moneda === 'usd';
+    q('#c-lab').textContent = usd ? 'Monto en US$' : 'Monto en Bs';
+    const of = tasaEn('tc_d', C.fecha), pa = tasaEn('par_d', C.fecha);
+    const m = leerMonto(C.monto);
+    if (!of) { q('#c-tasas').textContent = 'No hay tasas para esa fecha.'; return; }
+    const fTxt = etiqueta(fecha(of.f), 'diaria');
+    const aviso = of.f !== C.fecha ? ` (último dato disponible antes del ${etiqueta(fecha(C.fecha), 'diaria')})` : '';
+    q('#c-tasas').innerHTML = `Tasas del ${fTxt}${aviso}: oficial BCV <b class="num">${nf(of.v, 2)}</b>` +
+      (pa ? ` · paralelo <b class="num">${nf(pa.v, 2)}</b>${pa.f !== of.f ? ` (del ${etiqueta(fecha(pa.f), 'diaria')})` : ''} · brecha ${nf((pa.v / of.v - 1) * 100, 1)}%` : '') + ' Bs/US$';
+    const base = pa || of, nomBase = pa ? 'paralelo' : 'oficial BCV';
+    q('#r-lab').textContent = usd ? `Resultado en Bs al ${nomBase}` : `Resultado en US$ al ${nomBase}`;
+    q('#r-u').textContent = usd ? 'Bs' : 'US$';
+    if (m === null) { q('#r-v').textContent = '–'; q('#r-alt').textContent = C.monto ? 'Escribe un monto válido, por ejemplo 1.250,50' : ''; q('#r-usdt').textContent = ''; return; }
+    if (usd) {
+      q('#r-v').textContent = nf(m * base.v, 2);
+      q('#r-alt').innerHTML = pa ? `Al oficial BCV serían <b class="num">${nf(m * of.v, 2)} Bs</b> · diferencia ${nf(m * (pa.v - of.v), 2)} Bs` : '';
+      q('#r-usdt').innerHTML = pa ? `Si te pagan esos US$ en bolívares al BCV, al paralelo equivalen a <b class="num">${nf(m * of.v / pa.v, 2)} US$</b>` : '';
+    } else {
+      q('#r-v').textContent = nf(m / base.v, 2);
+      q('#r-alt').innerHTML = pa ? `Al oficial BCV serían <b class="num">${nf(m / of.v, 2)} US$</b>` : '';
+      q('#r-usdt').textContent = '';
+    }
+  };
+  q('#c-monto').addEventListener('input', calcular);
+  q('#c-fecha').addEventListener('change', (e) => { C.fecha = e.target.value || ultima; C.fechaFija = C.fecha !== ultima; calcular(); });
+  caja.querySelectorAll('.seg button').forEach((b) => (b.onclick = () => { C.moneda = b.dataset.m; guardar('calc-moneda', C.moneda); calcular(); }));
+  q('#c-limpiar').onclick = () => { C.monto = ''; C.fecha = ultima; C.fechaFija = false; q('#c-monto').value = ''; q('#c-fecha').value = ultima; calcular(); q('#c-monto').focus(); };
+  q('#c-act').onclick = async () => {
+    const b = q('#c-act'); b.disabled = true; b.textContent = 'Actualizando…';
+    try {
+      const r = await fetch('data/datos.json', { cache: 'no-cache' });
+      if (!r.ok) throw new Error(r.status);
+      const nuevo = await r.json();
+      S.datos.series = nuevo.series; S.datos.generado = nuevo.generado;
+      const [d, h] = (nuevo.generado || '').split(' ');
+      if (d) $('#actualizado').textContent = `Actualizado ${etiqueta(fecha(d), 'diaria')} ${(h || '').slice(0, 5)}`;
+      dibujar();
+    } catch (e) { b.disabled = false; b.textContent = 'Sin conexión, reintentar'; }
+  };
+  calcular();
+}
+
 // ------------------------------------------------------------------ contenido
 function dibujar() {
   const cont = $('#contenido');
@@ -213,6 +313,7 @@ function dibujar() {
   tin.innerHTML = '';
   tabs.hidden = true;
   if (S.vista === 'indicadores') { dibujarIndicadores(cont); return; }
+  if (S.vista === 'calculadora') { dibujarCalculadora(cont); return; }
   const sec = S.datos.secciones[S.sec];
   const j = S.sub[sec.id] || 0;
   if (S.vista === 'noticias') {  // solo noticias usa pestañas (categorías)
