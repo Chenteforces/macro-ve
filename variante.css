@@ -83,6 +83,14 @@
 .volver svg { width: 20px; height: 20px; }
 .volver + .sec-title { margin-top: 4px; }
 
+/* noticias de solo titular: toda la tarjeta abre la noticia en su medio */
+.nota.titular { padding-bottom: 14px; }
+.tit-link { display: block; color: inherit; text-decoration: none; }
+.tit-link h3 { margin: 6px 0 8px; font-size: 17px; line-height: 24px; }
+.tit-link .src { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; font-weight: 700; color: var(--title); }
+.tit-link .src svg { width: 14px; height: 14px; }
+.tit-link:active h3 { color: var(--title); }
+
 /* acceso a la calculadora en Indicadores */
 .tile-calc {
   display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 12px; width: 100%; margin-bottom: 12px; text-align: left;
