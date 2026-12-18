@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-18T21:49+00:00",
+ "generado": "2026-12-18T22:30+00:00",
  "notas": [
+  {
+   "id": "33fdb247d546",
+   "tipo": "titular",
+   "titular": "Producción petrolera en Venezuela cerró 2026 por debajo de lo esperado, pero analistas prevén repunte para 2027",
+   "original": "Producción petrolera en Venezuela cerró 2026 por debajo de lo esperado, pero analistas prevén repunte para 2027",
+   "resumen": "Grisanti y Rojas analizan la producción petrolera en Venezuela en 2026, el impacto de las sanciones de EE. UU. y las perspectivas para 2027.",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/produccion-petrolera-venezuela-2026-proyecciones-2027-grisanti-rojas/",
+   "publicado": "2026-12-18T22:03+00:00",
+   "generado": "2026-12-18T22:30+00:00",
+   "otros": []
+  },
   {
    "id": "063e71220b18",
    "tipo": "titular",
@@ -478,6 +492,69 @@
     "EEUU mantiene diálogos preliminares con China sobre exportaciones de crudo (Finanzas Digital)",
     "A EE.UU. le \"encantaría ver\" que más petróleo venezolano y estadounidense llegue a China, dice Wright (Notitarde)"
    ]
+  },
+  {
+   "id": "fba5563ebe87",
+   "tipo": "titular",
+   "titular": "Chris Wright asegura que no hay ventas significativas de crudo venezolano a China",
+   "original": "Chris Wright asegura que no hay ventas significativas de crudo venezolano a China",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "TalCual Digital",
+   "url": "https://talcualdigital.com/noticias/chris-wright-asegura-que-no-hay-ventas-significativas-de-crudo-venezolano-a-china/",
+   "publicado": "2026-12-17T23:36+00:00",
+   "generado": "2026-12-18T22:30+00:00",
+   "otros": [
+    "Secretario de Energía de EE. UU. asegura que les “encantaría ver” más petróleo estadounidense y venezolano rumbo a China (Howl.Link)",
+    "Estados Unidos mantiene conversaciones preliminares para enviar petróleo a China para su refinación: secretario de Energía (El Nuevo Herald)",
+    "¡ESTRATEGIA ENERGÉTICA! Chris Wright afirma que EE. UU. busca mayor envío de petróleo venezolano a China (Howl.Link)"
+   ]
+  },
+  {
+   "id": "95be53dea38d",
+   "tipo": "titular",
+   "titular": "Dólar BCV se ubica en Bs. 940,77 para este viernes 18 de diciembre",
+   "original": "Dólar BCV se ubica en Bs. 940,77 para este viernes 18 de diciembre",
+   "resumen": "",
+   "categoria": "Cambiario",
+   "puntaje": 9,
+   "fuente": "El Regional del Zulia",
+   "url": "https://diarioelregionaldelzulia.com/dolar-bcv-se-ubica-en-bs-94077-para-este-viernes-18-de-diciembre/",
+   "publicado": "2026-12-17T22:08+00:00",
+   "generado": "2026-12-18T22:30+00:00",
+   "otros": [
+    "Tasa de Cambio BCV 18 de diciembre de 2026: 940,7704 Bs/USD (+0,091%) (Finanzas Digital)",
+    "BCV sitúa el valor del dólar oficial en 940,77 y el euro en 1.006,78 bolívares respectivamente (AlbertoNews)"
+   ]
+  },
+  {
+   "id": "4b0e620cf6e1",
+   "tipo": "titular",
+   "titular": "Tribunal federal de Delaware deja sin efecto sentencias por casi $243 millones contra PDVSA y Bariven",
+   "original": "Tribunal federal de Delaware deja sin efecto sentencias por casi $243 millones contra PDVSA y Bariven",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 9,
+   "fuente": "Diario La Calle",
+   "url": "https://lacalle.com.ve/tribunal-federal-de-delaware-deja-sin-efecto-sentencias-por-casi-243-millones-contra-pdvsa-y-bariven/",
+   "publicado": "2026-12-17T19:42+00:00",
+   "generado": "2026-12-18T22:30+00:00",
+   "otros": []
+  },
+  {
+   "id": "a7a2a723b2e9",
+   "tipo": "titular",
+   "titular": "Repsol firma con Venezuela y dos socios indios un contrato que triplicará su producción de crudo",
+   "original": "Repsol firma con Venezuela y dos socios indios un contrato que triplicará su producción de crudo",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Diario Socialista",
+   "url": "https://diariosocialista.net/2026/12/17/repsol-firma-con-venezuela-y-dos-socios-indios-un-contrato-que-triplicara-su-produccion-de-crudo/",
+   "publicado": "2026-12-17T18:25+00:00",
+   "generado": "2026-12-18T22:30+00:00",
+   "otros": []
   },
   {
    "id": "7a88c3278155",

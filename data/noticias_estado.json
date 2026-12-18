@@ -458,111 +458,26 @@
   "a2574754fa37": "2026-12-18T21:49+00:00",
   "3d51f4bfd53d": "2026-12-18T21:49+00:00",
   "01f78a41e252": "2026-12-18T21:49+00:00",
-  "b764f9a0f200": "2026-12-18T21:49+00:00"
+  "b764f9a0f200": "2026-12-18T21:49+00:00",
+  "3f2da1ca7a7b": "2026-12-18T22:30+00:00",
+  "022c40ad3845": "2026-12-18T22:30+00:00",
+  "2a239ab78d13": "2026-12-18T22:30+00:00",
+  "d363235ed083": "2026-12-18T22:30+00:00",
+  "2c60a72058d0": "2026-12-18T22:30+00:00",
+  "33fdb247d546": "2026-12-18T22:30+00:00",
+  "bde3d5a8c298": "2026-12-18T22:30+00:00",
+  "b72081f64d33": "2026-12-18T22:30+00:00",
+  "f94f25839644": "2026-12-18T22:30+00:00",
+  "bf546c43c4af": "2026-12-18T22:30+00:00",
+  "874af68be2ba": "2026-12-18T22:30+00:00",
+  "ac101a3c8ddf": "2026-12-18T22:30+00:00",
+  "65daaafb523b": "2026-12-18T22:30+00:00",
+  "b66c37999518": "2026-12-18T22:30+00:00",
+  "11f736512b0d": "2026-12-18T22:30+00:00",
+  "d157f209fbc4": "2026-12-18T22:30+00:00",
+  "8b42bd41574f": "2026-12-18T22:30+00:00"
  },
  "pendientes": [
-  {
-   "id": "fba5563ebe87",
-   "titulo": "Chris Wright asegura que no hay ventas significativas de crudo venezolano a China",
-   "fuente": "TalCual Digital",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGc5RGFhaVdiVXdwMEdRMjdDaUZ2U1pUT0JpMmxtYXIzVWdNS3NDYnpoTlhidlJMS1V0bHVpNGc2Y0x2ZHhHOXJINFZVRFNvSnA4aGUzZHAxMWlZT241ZTBLT3BqVkpla0c1N1lfdmNMTm5YR3JuN3VmUnZOZmtYWmpHNXpJMlN6TlRoWUk3RzNBLWIyb1BTb25tZ0g4WHlNY21aSDhUdmdBeDluN3BBVVk0NTNydHhLTUE?oc=5",
-   "fecha": "2026-12-17T23:36+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 9,
-   "categoria": "Petróleo y energía",
-   "relacionados": [
-    "Secretario de Energía de EE. UU. asegura que les “encantaría ver” más petróleo estadounidense y venezolano rumbo a China (Howl.Link)",
-    "Estados Unidos mantiene conversaciones preliminares para enviar petróleo a China para su refinación: secretario de Energía (El Nuevo Herald)",
-    "¡ESTRATEGIA ENERGÉTICA! Chris Wright afirma que EE. UU. busca mayor envío de petróleo venezolano a China (Howl.Link)",
-    "Secretario de Energía de EE. UU. afirma que a Trump «le encantaría ver» más petróleo venezolano hacia China (El Cooperante)",
-    "Donald Trump quiere que más petróleo venezolano llegue a China, según Chris Wright (LaPatilla.com)",
-    "A EE.UU. le «encantaría ver» que más petróleo estadounidense y venezolano llegue a China, dice el secretario Wright (AlbertoNews)"
-   ],
-   "alternas": [
-    {
-     "titulo": "Secretario de Energía de EE. UU. asegura que les “encantaría ver” más petróleo estadounidense y venezolano rumbo a China",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBzdGdqaEhmZ21Rdll4Ni03RTRhMGtndGhSdnJvOG1ERUw1TmtCcXdVSlJxd085WjA0RmJ3?oc=5",
-     "fuente": "Howl.Link"
-    },
-    {
-     "titulo": "Estados Unidos mantiene conversaciones preliminares para enviar petróleo a China para su refinación: secretario de Energía",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMHZQaTZpNnVHdDEtQjhuVTJ4c2J5czI0V3lJSVR5T21aUEZxWDc3T2plR0tiMmpURF8xOWdRVUlEZlFRNldvTUtGWS1tYnBNdXNxUmRxV2wzV2VKUEloVlZNa056ZjlEUDVGb1l2VDJFbmdCTXhKaGhQbVgtRTZ4QQ?oc=5",
-     "fuente": "El Nuevo Herald"
-    },
-    {
-     "titulo": "¡ESTRATEGIA ENERGÉTICA! Chris Wright afirma que EE. UU. busca mayor envío de petróleo venezolano a China",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5waGdMUkdJY1RXWFBhamRRaGFjYXlKOUlyVlQzRVpNRUJoUzFUODVWM0RHcWZwb2p2SUtN?oc=5",
-     "fuente": "Howl.Link"
-    },
-    {
-     "titulo": "Secretario de Energía de EE. UU. afirma que a Trump «le encantaría ver» más petróleo venezolano hacia China",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRXVQVWhvaVBzTTdMaUZ5QXhEczh0R0dfR2s1OE1abEx5YTliZWU3UHo4YnU3X0xybFJTMmZwN3NkcXo1d2p3alFza3JBdFhhdVNFT1ZTdGo2Y2dQLWdxdmN4eHo2ejREQXJlZlA1aURUakxfSk03T2lQMURDV0RIQnpEWmZSVUY2WDNrcUpTUlVpX3A2bzFMbzVtbm1Wb3B5QU1oUlM4Z0RvMl9Ka1hCdUd1ZW8xbDczNzUtRFFLTkVEeGhJRXVLTA?oc=5",
-     "fuente": "El Cooperante"
-    },
-    {
-     "titulo": "Donald Trump quiere que más petróleo venezolano llegue a China, según Chris Wright",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSDZLN185c0RiM1VlV3hJWGIxdEdZQXBqbDhtTWYtRER4TlM4TGhUT1pyRmd3QmR5anE2QWpjYWR5OHA3UWNPWnlORVdkZGc5UzhabUhTSXUybVFqVWR6VklUQm1XYzlkUmhGZU9uRU03LXlsWFZnMFdpcGJSOFV4MG9SbVVGMXJfX05LcmhMeUlPdU5uOVNwSzRKZGIxbVB1bTB0Y0hvLW5GeExHcGZhbnpjWEMwdw?oc=5",
-     "fuente": "LaPatilla.com"
-    },
-    {
-     "titulo": "A EE.UU. le «encantaría ver» que más petróleo estadounidense y venezolano llegue a China, dice el secretario Wright",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNGpteWxISDkxblFUZkV0NThEZnJxUDlzQzM3dkNLZlRXZHpNeEsxa01icExZVXhYTHBrVmxRZXRkaE5LRTItZlVFTzJwcTZsYWJWVFJQM0pUY0xweVhuRFpFbVNGWnFySnB4dHMyMHEzcmZ2R2hzUXE5RXMzeTBWZ0o1M3F4N3ZCdTlNbzU0RU9nN3JqcTV2cWJHLTVOXzJWRUdXWC1Oc01vQTl6UVZDS0o5WHBtRVRWZEc2WFJ0MlE2V01XZl9lSDNrVWsyWThwZExhbDNRbDI0Z0RDLXBpR3BJS3gwTUxLMWxVS0h1bk44VFdFbjRv?oc=5",
-     "fuente": "AlbertoNews"
-    }
-   ]
-  },
-  {
-   "id": "95be53dea38d",
-   "titulo": "Dólar BCV se ubica en Bs. 940,77 para este viernes 18 de diciembre",
-   "fuente": "El Regional del Zulia",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZm1ma0l0dW4xODM2Zm9sRElXMjlzTzVsSlVUSEYxaG5WQWxLQ3BXV2hWQ1RuVGJBcDhwVGk4ZjJuaEQ4MUVfTENsN1hOc3lzSmVqWjVZWkZ1bEtMLXpnQ2xTTXNNZFI4WWRIZ0dfVnUxWXZiT0RqUHlSRkl5U2U3NndjSzJHdXNWMWtKZDg2d3BjalZaQzZHa3JNNklxTHZJSXRZZg?oc=5",
-   "fecha": "2026-12-17T22:08+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 9,
-   "categoria": "Cambiario",
-   "relacionados": [
-    "Tasa de Cambio BCV 18 de diciembre de 2026: 940,7704 Bs/USD (+0,091%) (Finanzas Digital)",
-    "BCV sitúa el valor del dólar oficial en 940,77 y el euro en 1.006,78 bolívares respectivamente (AlbertoNews)"
-   ],
-   "alternas": [
-    {
-     "titulo": "Tasa de Cambio BCV 18 de diciembre de 2026: 940,7704 Bs/USD (+0,091%)",
-     "url": "https://finanzasdigital.com/tasa-de-cambio-bcv-18-diciembre-2026/",
-     "fuente": "Finanzas Digital"
-    },
-    {
-     "titulo": "BCV sitúa el valor del dólar oficial en 940,77 y el euro en 1.006,78 bolívares respectivamente",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaTN1VzIzZFQwS0JPeGNuNThZTDRLX0tkX09TSVJUSm90Y19Zd1VCeU84TzNkOXRSdkYtM0NkdmZiVmlMNmYzbDRjRmtRVlc2enpCTGFDdFVvcTNhc3dTVkk0ckVSTzdMaGtQdlo2eWlWQXpDeUtFY1BGTnhuX09hQkp2RTZSeFVRSVNTS284b1JOWXRtQWlZV1N5MllWZGRUbnpObC1ZNFotYUNaR0pwNXdVWmk3NjRla2J0bkwxSElYbnVKNmlpX3FDN0RyU0VxdVprRw?oc=5",
-     "fuente": "AlbertoNews"
-    }
-   ]
-  },
-  {
-   "id": "4b0e620cf6e1",
-   "titulo": "Tribunal federal de Delaware deja sin efecto sentencias por casi $243 millones contra PDVSA y Bariven",
-   "fuente": "Diario La Calle",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNclVaRmFKN0FvLTdNQ2I4NVJKZm1RQTZvYlZUNlZ1b0tlZ2NUNjdZcDBOQWQwQVdLMmRIeWxzQmROSHhndnNrRXZwSENlcGx2bW9nMlhlaEdMQnRWblF5Vkdkb3pOMGktbnVCc1ZickY2WnFUTWRuXzlRby1XUUZpQkxhZWhiUXNwUzFLQU5ZVmV4ZFpLTERLaEgtakFLT0ttdG53RkZkYmNkb3JvU1VzLW10MFRtQVJ4dGx1VThkSTIyZw?oc=5",
-   "fecha": "2026-12-17T19:42+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 9,
-   "categoria": "Finanzas y banca",
-   "relacionados": []
-  },
-  {
-   "id": "a7a2a723b2e9",
-   "titulo": "Repsol firma con Venezuela y dos socios indios un contrato que triplicará su producción de crudo",
-   "fuente": "Diario Socialista",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNT3ZkSlF0Wkx6Tkc0X1JxWjJqcG05Ny1sdmJITW5iVUxLTHpfY19lelMtTTl4X1lkV0ZJaXF4Sl9QaGdydnh4Zmk1SXA0WkEycTdJVVE1RkdwQ09QWnJLblczaW1INUt3VVlvX3VYTGF4NmJ6cmp4NXMyWmZHOTA0Y2xGaUxjSjVzeThrMnJSRk01d0RaYmlQNVE1VFd0VEZLVVYweUc3VGd3UGhLUW42cGEwREVXVGltaVZ6T0RZakMwQTRvZFdQUTZmQlNPWm5HRURR?oc=5",
-   "fecha": "2026-12-17T18:25+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 9,
-   "categoria": "Petróleo y energía",
-   "relacionados": []
-  },
   {
    "id": "11931c93b099",
    "titulo": "Ley de Presupuesto 2027 refuerza garantías económicas, modernización tributaria y protección social",
@@ -573,6 +488,18 @@
    "gn": true,
    "puntaje": 9,
    "categoria": "Fiscal",
+   "relacionados": []
+  },
+  {
+   "id": "d363235ed083",
+   "titulo": "Luigi Pisella proyecta un 2027 de crecimiento, pero advierte retrasos en la devolución de empresas expropiadas",
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/perspectivas-economicas-venezuela-2027-luigi-pisella-expropiaciones/",
+   "fecha": "2026-12-18T22:12+00:00",
+   "resumen": "Luigi Pisella analiza las perspectivas económicas de Venezuela 2027, el cierre del PIB, las reformas legales y el retorno de activos.",
+   "gn": false,
+   "puntaje": 8,
+   "categoria": "Empresas e inversión",
    "relacionados": []
   },
   {
@@ -645,6 +572,18 @@
    ]
   },
   {
+   "id": "bde3d5a8c298",
+   "titulo": "Radiografía de la minería y la metalurgia en Venezuela durante 2026",
+   "fuente": "Descifrado",
+   "url": "https://www.descifrado.com/2026/12/18/radiografia-de-la-mineria-y-la-metalurgia-en-venezuela-durante-2026/",
+   "fecha": "2026-12-18T22:02+00:00",
+   "resumen": "La minería y metalurgia venezolana ha experimentado durante 2026 una de las etapas de mayor inquietud institucional y productiva del siglo XXI, consecuencia de la destrucción del sector extractivo y de las industrias provenidas del mismo, donde se ubica la minería y la metalurgia nacional, así lo expone la Sociedad Venezolana de Ingenieros de Minas […] La entrada Radiografía de la minería y la met",
+   "gn": false,
+   "puntaje": 7,
+   "categoria": "Empresas e inversión",
+   "relacionados": []
+  },
+  {
    "id": "7b2c71a832f8",
    "titulo": "N58: el primer banco digital de Venezuela lanza su aplicación móvil",
    "fuente": "El Estímulo",
@@ -669,6 +608,18 @@
    "relacionados": []
   },
   {
+   "id": "65daaafb523b",
+   "titulo": "Venezuela Mobility Ventures debuta en la Bolsa de Caracas con entradas desde 1 dólar",
+   "fuente": "Arepa Tecnológica",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR09HUGhybkFNZDVJQkJLZTZIZ3p1Wk9ZaDNDYVMzUFJLX1dDMDJmZkdJQ1ZkZ1N1ZUdHSmNCVzJxXzdqcXdvQzFMSVNYM1BIbnQwaS1Sekotc1hGbmRSbVVBMnduV2Jsa3pHal9XdW5LVlhKeDl6YTdtNGZNRnRTX0hvX1ZkdHJQQ0gxSE9sSk5BSHlKTE93?oc=5",
+   "fecha": "2026-12-18T20:14+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 7,
+   "categoria": "Finanzas y banca",
+   "relacionados": []
+  },
+  {
    "id": "fd17e33ae407",
    "titulo": "Stellantis celebra 76 años en Venezuela con nuevos lanzamientos y proyecciones para el 2027",
    "fuente": "2001 Online",
@@ -688,6 +639,18 @@
      "fuente": "La Otra Versión"
     }
    ]
+  },
+  {
+   "id": "11f736512b0d",
+   "titulo": "Marcos Hernández López: Las expectativas Venezuela 2027 - LaPatilla.com",
+   "fuente": "Howl.link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1pcUVfQzlPenVyekF5aGFQNVQ0QzJOZDNzMTZCUUZKX1lvSTVFWktVSFlJeFNXMUZ3Ulln?oc=5",
+   "fecha": "2026-12-18T19:51+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 7,
+   "categoria": "Política económica",
+   "relacionados": []
   },
   {
    "id": "139e719ad1c5",
@@ -716,27 +679,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-18",
-  "llamadas": 30,
-  "notas": 25
+  "llamadas": 31,
+  "notas": 30
  },
  "ultima": {
-  "hora": "2026-12-18T21:49+00:00",
-  "titulares": 329,
-  "nuevos": 21,
+  "hora": "2026-12-18T22:30+00:00",
+  "titulares": 337,
+  "nuevos": 17,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "21:49:46 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "21:49:46 329 titulares recientes; 21 nuevos a evaluar; 15 pendientes",
-   "21:49:46 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "21:49:59 Titular (10): BCV planea iniciar una reducción gradual del encaje legal, según Asdrúbal Oliveros",
-   "21:49:59 Titular (10): Bloomberg: acreedores piden al gobierno venezolano iniciar conversaciones para reestructur",
-   "21:50:00 Titular (9): NABEP, la petrolera socia de EE.UU. en Venezuela, abrirá una sede en Texas",
-   "21:50:00 Titular (9): EE. UU. levanta sanciones de la OFAC a Daniella Cabello",
-   "21:50:00 Titular (9): EEUU negocia acuerdo para aumentar las ventas de petróleo venezolano a China"
+   "22:30:15 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "22:30:15 337 titulares recientes; 17 nuevos a evaluar; 15 pendientes",
+   "22:30:15 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "22:30:21 Titular (9): Producción petrolera en Venezuela cerró 2026 por debajo de lo esperado, pero analistas pre",
+   "22:30:22 Titular (9): Chris Wright asegura que no hay ventas significativas de crudo venezolano a China",
+   "22:30:22 Titular (9): Dólar BCV se ubica en Bs. 940,77 para este viernes 18 de diciembre",
+   "22:30:22 Titular (9): Tribunal federal de Delaware deja sin efecto sentencias por casi $243 millones contra PDVS",
+   "22:30:22 Titular (9): Repsol firma con Venezuela y dos socios indios un contrato que triplicará su producción de"
   ]
  }
 }
