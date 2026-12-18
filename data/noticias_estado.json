@@ -356,9 +356,42 @@
   "56e791972250": "2026-12-18T17:37+00:00",
   "c5ffaaa8c727": "2026-12-18T17:37+00:00",
   "9b6ec6c80727": "2026-12-18T17:37+00:00",
-  "11931c93b099": "2026-12-18T17:37+00:00"
+  "11931c93b099": "2026-12-18T17:37+00:00",
+  "59d8574b49e2": "2026-12-18T18:48+00:00",
+  "6fc0dca91df2": "2026-12-18T18:48+00:00",
+  "1dcc8657ac13": "2026-12-18T18:48+00:00",
+  "fe3dde5bd45a": "2026-12-18T18:48+00:00",
+  "4305d885ade9": "2026-12-18T18:48+00:00",
+  "9628080835c1": "2026-12-18T18:48+00:00",
+  "22d7341f55aa": "2026-12-18T18:48+00:00",
+  "e9886d3a93ed": "2026-12-18T18:48+00:00",
+  "1ddd391b59aa": "2026-12-18T18:48+00:00",
+  "4db3f5d2b1de": "2026-12-18T18:48+00:00",
+  "ccb41cc995f5": "2026-12-18T18:48+00:00",
+  "560d6e384e4b": "2026-12-18T18:48+00:00",
+  "662bd1f89060": "2026-12-18T18:48+00:00",
+  "0bf2eef5ccb0": "2026-12-18T18:48+00:00",
+  "7467a353f1e9": "2026-12-18T18:48+00:00",
+  "52902100cba8": "2026-12-18T18:48+00:00",
+  "1b78a076db0b": "2026-12-18T18:48+00:00",
+  "9831ee48b7db": "2026-12-18T18:48+00:00",
+  "448d41819c65": "2026-12-18T18:48+00:00",
+  "747743bf3d0b": "2026-12-18T18:48+00:00",
+  "7a88c3278155": "2026-12-18T18:48+00:00"
  },
  "pendientes": [
+  {
+   "id": "7a88c3278155",
+   "titulo": "Bloomberg: acreedores piden al gobierno venezolano iniciar conversaciones para reestructurar compromisos de deuda",
+   "fuente": "El Nacional",
+   "url": "https://www.elnacional.com/2026/12/bloomberg-acreedores-piden-al-gobierno-venezolano-iniciar-conversaciones-para-reestructurar-compromisos-de-deuda/",
+   "fecha": "2026-12-17T17:11+00:00",
+   "resumen": "El cálculo de la deuda externa fijado en 237.500 millones de dólares \"merece ser discutido\", según el Comité de Acreedores de Venezuela. The post Bloomberg: acreedores piden al gobierno venezolano iniciar conversaciones para reestructurar compromisos de deuda appeared first on EL NACIONAL .",
+   "gn": false,
+   "puntaje": 10,
+   "categoria": "Política económica",
+   "relacionados": []
+  },
   {
    "id": "d4772dce96c9",
    "titulo": "EE. UU. levanta sanciones de la OFAC a Daniella Cabello",
@@ -546,6 +579,27 @@
    "relacionados": []
   },
   {
+   "id": "e9886d3a93ed",
+   "titulo": "Empresa tailandesa Tipco negocia acuerdos para comprar petróleo venezolano",
+   "fuente": "El Cooperante",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQVdCemZQdHgyc1BibHBac2JLTk0tQWRyanlDMmpVVlBlci1YSm9HMS1MRUlRZzN2bUNHOGhWUlVYaDRvQTdXbGFYa3V4N1R4cUowbVFkR0tVeGRqLURrREFOaUsxb21aY3ZRREgxQ1pCQmFuR3FwTHlnYkVjTy1rdk1kVEtlQWM0N0ZMYzFBQnhZUldvb1lCbEZoYTZoOXVvRlE?oc=5",
+   "fecha": "2026-12-18T18:13+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 8,
+   "categoria": "Petróleo y energía",
+   "relacionados": [
+    "Reuters: Refinería tailandesa Tipco negocia acuerdo para importar un millón de barriles mensuales de crudo venezolano (Banca y Negocios)"
+   ],
+   "alternas": [
+    {
+     "titulo": "Reuters: Refinería tailandesa Tipco negocia acuerdo para importar un millón de barriles mensuales de crudo venezolano",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOS3dDMVYwLTBIdDdPWEtCTW1aaDZ2RGNTRHdUN3lOSWZ6UURnS1RkcnpPY0Jia0E2N1VTT1JWU25VWlhwczJiRXN1YmsxdTJGUVI3MVRxZ05YQ0paNnp5R3BEX09vZzNvV0RvNGFMMFR4TmV4SEx0NHhvX1BDMjN3eGlPbzNpTkY4eUJNdE0zVE5kdlhuWV9FaklzZk0zc3g2MXY5TmpoOThfS3JESUEzUWptUkFxMldyWkFmdUdUVGtMQWdpSGZhN2JJbUxLVmNMNGhBbzBWRy1KN0JySmZoX0t3?oc=5",
+     "fuente": "Banca y Negocios"
+    }
+   ]
+  },
+  {
    "id": "0490a650c307",
    "titulo": "#EnVideo📹| Experto petrolero, Carlos Ellis, destaca que la incorporación de nuevas empresas consolida a Venezuela como un actor clave en el suministro energético global. Asimismo, señaló que el país ya suma 91 convenios y proyecta superar los 100 ant",
    "fuente": "Instagram",
@@ -643,54 +697,27 @@
      "fuente": "LaPatilla.com"
     }
    ]
-  },
-  {
-   "id": "26fdf38c8567",
-   "titulo": "Francisco Matheus estima que cerca del 70% de las negociaciones petroleras ya son contratos con PDVSA",
-   "fuente": "EL UNIVERSAL",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWnRMdG0tTHNPa2dVYm1ZUFMtMWI4aUpad1RoTWxoTm1BVXJLRWlfRm9UVWZvUlp1aTZ5ajVlWDRpVXhwVlNYYXdHNnFPVEM2eGdORF9fU2doT1U5SlRMM0J2b2tWaHBteXBMM3BFdWhfbWt1RXFQVEFEQk1wTWRuWDdjZW1UUm43a2tNQkctNHdqUE5OdzNDVWhNQXBhY21yYjctR0tOTFBvd2R3QzNoMUZTQTFBY1NPeWhtN00zLVFNeDVVU0x2UUhpbXBvWlpnUEl1OA?oc=5",
-   "fecha": "2026-12-18T15:29+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 8,
-   "categoria": "Petróleo y energía",
-   "relacionados": []
-  },
-  {
-   "id": "fb7757c3e7c0",
-   "titulo": "Oikos Research: La economía venezolana en 2026",
-   "fuente": "Descifrado",
-   "url": "https://www.descifrado.com/2026/12/18/oikos-research-la-economia-venezolana-en-2026/",
-   "fecha": "2026-12-18T15:16+00:00",
-   "resumen": "Durante 2026 la economía venezolana atestigua cambios derivados de lo sucedido el 3 de enero con la captura y deportación de Nicolás Maduro. Ese hecho es el que ha permitido reconfigurar la situación económica y en alguna manera perfilar un rumbo a partir del Programa Venezuela Renace, no obstante, sus inconsistencias. Le puede interesar: Tres […] La entrada Oikos Research: La economía venezolana ",
-   "gn": false,
-   "puntaje": 8,
-   "categoria": "Política económica",
-   "relacionados": []
   }
  ],
  "cuota": {
   "fecha": "2026-12-18",
-  "llamadas": 24,
+  "llamadas": 26,
   "notas": 20
  },
  "ultima": {
-  "hora": "2026-12-18T17:37+00:00",
-  "titulares": 321,
-  "nuevos": 60,
-  "redactadas": 1,
-  "avisos": 1,
+  "hora": "2026-12-18T18:48+00:00",
+  "titulares": 332,
+  "nuevos": 21,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'PDVSA OR petróleo Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "17:38:03 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "17:38:03 Fuente con problema: GN 'PDVSA OR petróleo Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "17:38:03 321 titulares recientes; 60 nuevos a evaluar; 15 pendientes",
-   "17:38:03 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "17:38:06 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "17:38:26 Nota (9): El BCV efectúa una nueva intervención cambiaria en diciembre"
+   "18:48:07 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "18:48:07 332 titulares recientes; 21 nuevos a evaluar; 15 pendientes",
+   "18:48:07 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "18:48:09 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try "
   ]
  }
 }
