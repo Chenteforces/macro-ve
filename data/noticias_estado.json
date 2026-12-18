@@ -475,33 +475,17 @@
   "b66c37999518": "2026-12-18T22:30+00:00",
   "11f736512b0d": "2026-12-18T22:30+00:00",
   "d157f209fbc4": "2026-12-18T22:30+00:00",
-  "8b42bd41574f": "2026-12-18T22:30+00:00"
+  "8b42bd41574f": "2026-12-18T22:30+00:00",
+  "0c5eaefe0234": "2026-12-18T23:05+00:00",
+  "91eaac6f438f": "2026-12-18T23:05+00:00",
+  "c0a61325e775": "2026-12-18T23:05+00:00",
+  "f7b2b8b57dc3": "2026-12-18T23:05+00:00",
+  "d53de7927510": "2026-12-18T23:05+00:00",
+  "eb0ce020caeb": "2026-12-18T23:05+00:00",
+  "188ee97f9809": "2026-12-18T23:05+00:00",
+  "53be13d29ea2": "2026-12-18T23:05+00:00"
  },
  "pendientes": [
-  {
-   "id": "11931c93b099",
-   "titulo": "Ley de Presupuesto 2027 refuerza garantías económicas, modernización tributaria y protección social",
-   "fuente": "Yvke Mundial",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNjNQeUp0TVJkem5oMF9CTnNSN2xaNVlRWHhVRjhJMjZLSDBLS3VkVm14T0lHdWE0c2g3dVhwQ0JhRVJPMXh2V3FrelBRT0dfR0x2bGVpS3hRNk01cmV4RjdHLXc2dTRMUUptWDVFRnRTQVFFcnQ3SzJlSnNiWTRmbHg1M3dyM1dISXNweTYya1R5VlRBbmI4eUVvUDF0bkcxUnZUT3NXb1Q4NkdManAtWEdSdWQxaTlILWtWa1F4dVUtVHJ4Mmc?oc=5",
-   "fecha": "2026-12-17T17:38+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 9,
-   "categoria": "Fiscal",
-   "relacionados": []
-  },
-  {
-   "id": "d363235ed083",
-   "titulo": "Luigi Pisella proyecta un 2027 de crecimiento, pero advierte retrasos en la devolución de empresas expropiadas",
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/perspectivas-economicas-venezuela-2027-luigi-pisella-expropiaciones/",
-   "fecha": "2026-12-18T22:12+00:00",
-   "resumen": "Luigi Pisella analiza las perspectivas económicas de Venezuela 2027, el cierre del PIB, las reformas legales y el retorno de activos.",
-   "gn": false,
-   "puntaje": 8,
-   "categoria": "Empresas e inversión",
-   "relacionados": []
-  },
   {
    "id": "146b9af9eee1",
    "titulo": "Los cambios que tendría Venezuela si el bono de guerra pasa a ser salario en 2027",
@@ -679,27 +663,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-18",
-  "llamadas": 31,
-  "notas": 30
+  "llamadas": 32,
+  "notas": 35
  },
  "ultima": {
-  "hora": "2026-12-18T22:30+00:00",
-  "titulares": 337,
-  "nuevos": 17,
+  "hora": "2026-12-18T23:05+00:00",
+  "titulares": 324,
+  "nuevos": 8,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "22:30:15 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "22:30:15 337 titulares recientes; 17 nuevos a evaluar; 15 pendientes",
-   "22:30:15 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "22:30:21 Titular (9): Producción petrolera en Venezuela cerró 2026 por debajo de lo esperado, pero analistas pre",
-   "22:30:22 Titular (9): Chris Wright asegura que no hay ventas significativas de crudo venezolano a China",
-   "22:30:22 Titular (9): Dólar BCV se ubica en Bs. 940,77 para este viernes 18 de diciembre",
-   "22:30:22 Titular (9): Tribunal federal de Delaware deja sin efecto sentencias por casi $243 millones contra PDVS",
-   "22:30:22 Titular (9): Repsol firma con Venezuela y dos socios indios un contrato que triplicará su producción de"
+   "23:05:07 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "23:05:07 324 titulares recientes; 8 nuevos a evaluar; 15 pendientes",
+   "23:05:07 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "23:05:13 Titular (9): Ley de Presupuesto 2027 refuerza garantías económicas, modernización tributaria y protecci",
+   "23:05:13 Titular (8): EE. UU. afirma que Trump busca incrementar los envíos de petróleo estadounidense y venezol",
+   "23:05:13 Titular (8): Banco del Tesoro establece alianza con Amerant Bank para recuperar la corresponsalía banca",
+   "23:05:13 Titular (8): Cartera de crédito en Venezuela podría crecer entre 70% y 100% en 2027, según Pedro Pachec",
+   "23:05:13 Titular (8): Luigi Pisella proyecta un 2027 de crecimiento, pero advierte retrasos en la devolución de "
   ]
  }
 }

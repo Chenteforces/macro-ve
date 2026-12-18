@@ -1,6 +1,62 @@
 {
- "generado": "2026-12-18T22:30+00:00",
+ "generado": "2026-12-18T23:05+00:00",
  "notas": [
+  {
+   "id": "0c5eaefe0234",
+   "tipo": "titular",
+   "titular": "EE. UU. afirma que Trump busca incrementar los envíos de petróleo estadounidense y venezolano hacia China",
+   "original": "EE. UU. afirma que Trump busca incrementar los envíos de petróleo estadounidense y venezolano hacia China",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "Confirmado",
+   "url": "https://confirmado.com.ve/ee-uu-afirma-que-trump-busca-incrementar-los-envios-de-petroleo-estadounidense-y-venezolano-hacia-china/",
+   "publicado": "2026-12-18T23:02+00:00",
+   "generado": "2026-12-18T23:05+00:00",
+   "otros": []
+  },
+  {
+   "id": "c0a61325e775",
+   "tipo": "titular",
+   "titular": "Banco del Tesoro establece alianza con Amerant Bank para recuperar la corresponsalía bancaria en EE. UU.",
+   "original": "Banco del Tesoro establece alianza con Amerant Bank para recuperar la corresponsalía bancaria en EE. UU.",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 8,
+   "fuente": "Primera Edición Col",
+   "url": "https://primeraedicioncol.com/banco-del-tesoro-establece-alianza-con-amerant-bank-para-recuperar-la-corresponsalia-bancaria-en-ee-uu/",
+   "publicado": "2026-12-18T22:36+00:00",
+   "generado": "2026-12-18T23:05+00:00",
+   "otros": []
+  },
+  {
+   "id": "f7b2b8b57dc3",
+   "tipo": "titular",
+   "titular": "Cartera de crédito en Venezuela podría crecer entre 70% y 100% en 2027, según Pedro Pacheco",
+   "original": "Cartera de crédito en Venezuela podría crecer entre 70% y 100% en 2027, según Pedro Pacheco",
+   "resumen": "La cartera de crédito en Venezuela podría crecer entre 70% y 100% en 2027, según Pedro Pacheco, presidente de la Asociación Bancaria.",
+   "categoria": "Finanzas y banca",
+   "puntaje": 8,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/cartera-de-credito-venezuela-2027/",
+   "publicado": "2026-12-18T22:32+00:00",
+   "generado": "2026-12-18T23:05+00:00",
+   "otros": []
+  },
+  {
+   "id": "d363235ed083",
+   "tipo": "titular",
+   "titular": "Luigi Pisella proyecta un 2027 de crecimiento, pero advierte retrasos en la devolución de empresas expropiadas",
+   "original": "Luigi Pisella proyecta un 2027 de crecimiento, pero advierte retrasos en la devolución de empresas expropiadas",
+   "resumen": "Luigi Pisella analiza las perspectivas económicas de Venezuela 2027, el cierre del PIB, las reformas legales y el retorno de activos.",
+   "categoria": "Empresas e inversión",
+   "puntaje": 8,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/perspectivas-economicas-venezuela-2027-luigi-pisella-expropiaciones/",
+   "publicado": "2026-12-18T22:12+00:00",
+   "generado": "2026-12-18T23:05+00:00",
+   "otros": []
+  },
   {
    "id": "33fdb247d546",
    "tipo": "titular",
@@ -554,6 +610,20 @@
    "url": "https://diariosocialista.net/2026/12/17/repsol-firma-con-venezuela-y-dos-socios-indios-un-contrato-que-triplicara-su-produccion-de-crudo/",
    "publicado": "2026-12-17T18:25+00:00",
    "generado": "2026-12-18T22:30+00:00",
+   "otros": []
+  },
+  {
+   "id": "11931c93b099",
+   "tipo": "titular",
+   "titular": "Ley de Presupuesto 2027 refuerza garantías económicas, modernización tributaria y protección social",
+   "original": "Ley de Presupuesto 2027 refuerza garantías económicas, modernización tributaria y protección social",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 9,
+   "fuente": "Yvke Mundial",
+   "url": "https://radiomundial.com.ve/ley-de-presupuesto-2027-refuerza-garantias-economicas-modernizacion-tributaria-y-proteccion-social/",
+   "publicado": "2026-12-17T17:38+00:00",
+   "generado": "2026-12-18T23:05+00:00",
    "otros": []
   },
   {
