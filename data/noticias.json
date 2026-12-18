@@ -1,6 +1,28 @@
 {
- "generado": "2026-12-18T15:40+00:00",
+ "generado": "2026-12-18T16:39+00:00",
  "notas": [
+  {
+   "titular": "Ejecutivo anuncia aspectos de la reforma tributaria 2027",
+   "bajada": "El Seniat detalla medidas de la reforma tributaria 2027 que incluyen amnistía fiscal, digitalización y reducción de cargas.",
+   "cuerpo": [
+    "El Ejecutivo nacional anunció la reforma tributaria 2027, la cual contempla medidas para aliviar las cargas fiscales y simplificar procesos en el marco del Plan Venezuela Renace, según informó el Servicio Nacional Integrado de Administración Aduanera y Tributaria (Seniat).",
+    "El plan, dirigido por Román Maniglia, prevé la anulación de multas e intereses mediante una amnistía fiscal, el anclaje de la Unidad Tributaria al tipo de cambio oficial del BCV, la exención de declaración para quienes perciban lo equivalente a 700 euros, y la eliminación de aportes parafiscales con una reducción de entre 7,5 % y 11 % en la carga fiscal."
+   ],
+   "importa": "Esta reforma modifica el entorno de cumplimiento y los costos operativos de las empresas, en un contexto donde la recaudación del SENIAT se ubicó en 1.410 MM US$ en noviembre de 2026.",
+   "dato": {
+    "v": "700 euros",
+    "t": "umbral de declaración exento"
+   },
+   "solo_titular": false,
+   "id": "8ef5a62a1c82",
+   "categoria": "Fiscal",
+   "puntaje": 9,
+   "fuente": "DiarioVea",
+   "url": "https://diariovea.com.ve/en-claves-conozca-los-aspectos-mas-importantes-de-la-reforma-tributaria-2027/",
+   "publicado": "2026-12-18T15:47+00:00",
+   "generado": "2026-12-18T16:39+00:00",
+   "original": "¡En claves! Conozca los aspectos más importantes de la reforma tributaria 2027"
+  },
   {
    "titular": "AN avanza en la reforma del Código Orgánico Tributario",
    "bajada": "El parlamento ha aprobado 356 artículos del proyecto de reforma orientado a la automatización tributaria.",
@@ -62,6 +84,28 @@
    "publicado": "2026-12-18T15:18+00:00",
    "generado": "2026-12-18T15:33+00:00",
    "original": "Washington promueve acuerdos privados para vender crudo venezolano a Pekín"
+  },
+  {
+   "titular": "Asamblea Nacional realiza consulta sobre reforma tributaria",
+   "bajada": "Parlamento y sectores productivos discuten el proyecto de reforma del Código Orgánico Tributario y leyes conexas.",
+   "cuerpo": [
+    "La Asamblea Nacional llevó a cabo una consulta pública sobre el Proyecto de Reforma del Código Orgánico Tributario (COT) en el Palacio Federal Legislativo, con la participación de representantes de gremios, empresas y especialistas.",
+    "Durante la jornada, la Comisión Permanente de Economía, Finanzas y Desarrollo Nacional revisó los 356 artículos aprobados en segunda discusión. El diputado José Gregorio Vielma Mora señaló que la agenda legislativa abarca las reformas de las leyes de Impuesto sobre la Renta y del IVA, además de propuestas de amnistía."
+   ],
+   "importa": "La discusión de estas normativas impacta directamente sobre la estructura impositiva y la formalización de los contribuyentes en el sistema económico nacional.",
+   "dato": {
+    "v": "356 artículos",
+    "t": "revisados del proyecto del COT"
+   },
+   "solo_titular": false,
+   "id": "0627ae158a8b",
+   "categoria": "Fiscal",
+   "puntaje": 9,
+   "fuente": "Correo del Orinoco",
+   "url": "http://www.correodelorinoco.gob.ve/asamblea-nacional-consulta-reforma-tributaria-sectores-productivos/",
+   "publicado": "2026-12-18T14:39+00:00",
+   "generado": "2026-12-18T16:39+00:00",
+   "original": "Asamblea Nacional consulta reforma tributaria con sectores productivos"
   },
   {
    "titular": "Fitch Ratings valora normalización financiera de Venezuela con organismos multilaterales",
@@ -308,6 +352,46 @@
    "publicado": "2026-12-18T01:28+00:00",
    "generado": "2026-12-18T15:40+00:00",
    "original": "Departamento de Energía de EE UU reporta que las importaciones de crudo venezolano se triplicaron desde enero"
+  },
+  {
+   "titular": "EEUU busca ampliar envíos de petróleo venezolano a China",
+   "bajada": "Según reporta Howl.Link, Estados Unidos busca ampliar envíos de petróleo venezolano a China tras once meses sin ventas significativas.",
+   "cuerpo": [
+    "De acuerdo con el medio Howl.Link, Estados Unidos busca ampliar los envíos de petróleo venezolano hacia China tras registrarse un periodo de once meses sin ventas significativas."
+   ],
+   "importa": "Una eventual reactivación de estos flujos podría influir en los ingresos petroleros del país.",
+   "dato": null,
+   "solo_titular": true,
+   "id": "2621a8af51cc",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Howl.Link",
+   "url": "https://t.co/qVzcU09JW9",
+   "publicado": "2026-12-18T01:13+00:00",
+   "generado": "2026-12-18T16:39+00:00",
+   "original": "EEUU busca ampliar envíos de petróleo venezolano a China tras once meses sin ventas significativas"
+  },
+  {
+   "titular": "Exportaciones petroleras de Venezuela a EE UU caen casi 40%",
+   "bajada": "Las importaciones estadounidenses de crudo venezolano bajaron a 234.000 barriles diarios en la semana cerrada el 11 de diciembre de 2026.",
+   "cuerpo": [
+    "Las importaciones estadounidenses de petróleo venezolano cayeron a 234.000 barriles diarios durante la semana cerrada el 11 de diciembre de 2026, lo que representa una disminución cercana al 40 % frente a los siete días previos, según datos preliminares de la Administración de Información Energética de Estados Unidos (EIA).",
+    "El descenso supone una contracción de 153.000 barriles diarios y sitúa a Venezuela en el cuarto puesto entre los proveedores externos de Estados Unidos, por detrás de Canadá, Brasil y Guyana. Informes atribuyen el retroceso a fallas operativas de Pdvsa, tarifas elevadas de transporte y competencia internacional."
+   ],
+   "importa": "Esta contracción en los despachos externos contrasta con la producción reportada de 1.303.000 barriles diarios y evidencia cuellos de botella logísticos que afectan la generación de divisas.",
+   "dato": {
+    "v": "234.000 barriles diarios",
+    "t": "importaciones estadounidenses de petróleo venezolano"
+   },
+   "solo_titular": false,
+   "id": "f108cabd981f",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "El Nacional",
+   "url": "https://www.elnacional.com/2026/12/exportaciones-petroleras-de-venezuela-a-ee-uu-caen-casi-40-y-bajan-al-cuarto-lugar/",
+   "publicado": "2026-12-18T00:53+00:00",
+   "generado": "2026-12-18T16:39+00:00",
+   "original": "Exportaciones petroleras de Venezuela a EE UU caen casi 40% y bajan al cuarto lugar"
   }
  ]
 }
