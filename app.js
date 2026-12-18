@@ -382,7 +382,7 @@ function dibujarNoticias(cont, sub) {
   const lista = S.noticias.filter((n) => !sub.cat || n.categoria === sub.cat);
   if (!lista.length) {
     cont.appendChild(el('div', { class: 'vacio' }, S.noticias.length ? 'No hay noticias en esta categoría.'
-      : 'Todavía no hay noticias publicadas.<br>El portal revisa las fuentes cada 30 minutos.'));
+      : 'Todavía no hay noticias publicadas.<br>El portal revisa las fuentes cada 15 minutos.'));
     return;
   }
   let diaActual = '';
@@ -393,6 +393,15 @@ function dibujarNoticias(cont, sub) {
     const art = el('article', { class: `nota${n.puntaje >= 10 ? ' destacada' : ''}${S.notaAbierta === n.id ? ' abierta' : ''}`, id: `n-${n.id}` });
     const nueva = (n.generado || '') > S.vistoPrevio && S.vistoPrevio;
     const url = /^https?:\/\//.test(n.url || '') ? n.url : '';
+    if (n.tipo === 'titular') {  // solo titular + enlace al medio
+      art.classList.add('titular');
+      art.innerHTML =
+        `<div class="nota-meta"><span class="cat">${esc(n.categoria)}</span><span>${esc(hace(f))}</span>${nueva ? '<span class="nueva">Nueva</span>' : ''}</div>` +
+        `<a class="tit-link" href="${esc(url || '#')}" target="_blank" rel="noopener"><h3>${esc(n.titular)}</h3>` +
+        `<span class="src">${esc(n.fuente)} <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span></a>`;
+      cont.appendChild(art);
+      return;
+    }
     art.innerHTML =
       `<div class="nota-meta"><span class="cat">${esc(n.categoria)}</span><span>${esc(hace(f))} · ${esc(n.fuente)}</span>${nueva ? '<span class="nueva">Nueva</span>' : ''}</div>` +
       `<h3>${esc(n.titular)}</h3>` + (n.bajada ? `<p class="bajada">${esc(n.bajada)}</p>` : '') +
@@ -408,7 +417,7 @@ function dibujarNoticias(cont, sub) {
     };
     cont.appendChild(art);
   });
-  cont.appendChild(el('p', { class: 'fuente' }, 'Se revisan medios venezolanos y Google Noticias cada ~30 min. Las notas las redacta una IA a partir de la fuente enlazada y del último dato de la base Macro VE; pueden contener errores.'));
+  cont.appendChild(el('p', { class: 'fuente' }, 'Se revisan medios venezolanos y Google Noticias cada ~15 min; una IA elige hasta 5 titulares importantes por revisión. Toca un titular para leer la noticia en su medio. Las notas más antiguas fueron redactadas con IA.'));
   // marcar como leídas
   const max = S.noticias.reduce((a, n) => ((n.generado || '') > a ? n.generado : a), '');
   if (max) { S.visto = max; guardar('noticias-visto', max); }
