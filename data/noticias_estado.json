@@ -1,0 +1,26 @@
+{
+ "vistos": {},
+ "pendientes": [],
+ "cuota": {
+  "fecha": "2026-12-18",
+  "llamadas": 2,
+  "notas": 0
+ },
+ "ultima": {
+  "hora": "2026-12-18T14:59+00:00",
+  "titulares": 343,
+  "nuevos": 90,
+  "redactadas": 0,
+  "avisos": 0,
+  "fuentes_con_error": [
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+  ],
+  "log": [
+   "14:59:52 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "14:59:52 343 titulares recientes; 90 nuevos a evaluar; 0 pendientes",
+   "14:59:52 IA openai/gpt-4.1-mini: respuesta inesperada 'OK\\r\\n'",
+   "14:59:52 IA openai/gpt-4o-mini: respuesta inesperada 'OK\\r\\n'",
+   "14:59:52 Filtro detenido: ningún modelo respondió"
+  ]
+ }
+}
