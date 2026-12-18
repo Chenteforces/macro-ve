@@ -397,7 +397,34 @@
   "d2834069cebf": "2026-12-18T19:45+00:00",
   "1fbe9e87884a": "2026-12-18T19:45+00:00",
   "ed60e6cfd946": "2026-12-18T19:45+00:00",
-  "547b149a5092": "2026-12-18T19:45+00:00"
+  "547b149a5092": "2026-12-18T19:45+00:00",
+  "28a84268d0a8": "2026-12-18T20:38+00:00",
+  "715fba7c2ef8": "2026-12-18T20:38+00:00",
+  "9fbfbedaaf16": "2026-12-18T20:38+00:00",
+  "ab900227a92d": "2026-12-18T20:38+00:00",
+  "8d30c46c9c41": "2026-12-18T20:38+00:00",
+  "c7d4da26a90c": "2026-12-18T20:38+00:00",
+  "3ffa70afdb60": "2026-12-18T20:38+00:00",
+  "bcb973225301": "2026-12-18T20:38+00:00",
+  "c05e05f03d57": "2026-12-18T20:38+00:00",
+  "13b04ee3b24b": "2026-12-18T20:38+00:00",
+  "4581b5c1249a": "2026-12-18T20:38+00:00",
+  "3351b1c5e20c": "2026-12-18T20:38+00:00",
+  "f6f3769906f1": "2026-12-18T20:38+00:00",
+  "1af7b11fbc0f": "2026-12-18T20:38+00:00",
+  "41e53861508c": "2026-12-18T20:38+00:00",
+  "f2229f96d140": "2026-12-18T20:38+00:00",
+  "512aba827998": "2026-12-18T20:38+00:00",
+  "9bee2ba749eb": "2026-12-18T20:38+00:00",
+  "b58f9be2a79e": "2026-12-18T20:38+00:00",
+  "19e2edc63e37": "2026-12-18T20:38+00:00",
+  "80210774770c": "2026-12-18T20:38+00:00",
+  "42583bf2b8cf": "2026-12-18T20:38+00:00",
+  "e5707789939c": "2026-12-18T20:38+00:00",
+  "578d4e804c78": "2026-12-18T20:38+00:00",
+  "1586e6f218dc": "2026-12-18T20:38+00:00",
+  "ccec91242764": "2026-12-18T20:38+00:00",
+  "a28da6c611c0": "2026-12-18T20:38+00:00"
  },
  "pendientes": [
   {
@@ -611,6 +638,42 @@
    "relacionados": []
   },
   {
+   "id": "28a84268d0a8",
+   "titulo": "Nabep, socia de EE UU en el petróleo venezolano, abrirá sede en Houston",
+   "fuente": "El Nacional",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2cwZ3FsRDFvdko4VEhPcms1TlpQYVQ1bzhKdmlPeXZ2ajVDajBSNUFxOF9peVc3d1QwR2dPdU1aeWExQlp2enZCaGI2V3RlY3JNUDIwLTY5dFE0YjFHcGxXb2M5UVF4NFU3T21RMkV5czR3bDVieGZQcS1hbzdHZ1gxWW9kV1B2SWVTRTJrN1FIRzA1bFRDQzFNUkcxTWNTNEp0b19IS18?oc=5",
+   "fecha": "2026-12-18T20:31+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 8,
+   "categoria": "Petróleo y energía",
+   "relacionados": []
+  },
+  {
+   "id": "c05e05f03d57",
+   "titulo": "Nabep, la petrolera socia de Estados Unidos en Venezuela, abrirá una sede en Houston, Texas",
+   "fuente": "AlbertoNews",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVThVcmlzUk12Z2NrUlpoLTRoZU8yYnotMjBIbWJ4SnhVQkVmVnpPbjBsNDdCUHlZU1VRM2EtZFpCNmhtMmJjMHlsd1ROQmVXRGpBZzAwaEh6bWtyX1VKdTluZ1c2cEM5YzhaZGxwa3c2UXV6djVGT0l3VkZYelpsX1pXUWxnUjlMTjRWcHlPOE45MGs0MnM0N24wUEpmSlM4NTJDR0RJbk5PVjV1STdrTnFyUnphOFhEaVZPcDkwbw?oc=5",
+   "fecha": "2026-12-18T20:04+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 8,
+   "categoria": "Petróleo y energía",
+   "relacionados": []
+  },
+  {
+   "id": "f6f3769906f1",
+   "titulo": "Canasta alimentaria de noviembre superó los 766 dólares: se requieren 5.367 salarios mínimos para pagarla",
+   "fuente": "El Pitazo",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVE9ZTG9MZEx1SWZ2Rmk5TG9xelFtd3RkaVJSU2lEa2hVajJSQWNVNEF1S0xLNk1mTWlOYlBhT1NjSnhGbVBhWDd1M3l1WFVEREllVUg5MmZFV0swRFBPc2RYOFdrdmhGeDBockM0TVlUMmZzUzVNV2lqTTJDSFZtTjRHVWZhU3JaTXVVQ0lPX2xUUmwtZndUdXpvcEMxanpoZ255VkNzZjV2UXZFTGp3OWgyV25mVlBINWZVWkdYTkN2eXVkX1NtUlZuQlRrRjMw?oc=5",
+   "fecha": "2026-12-18T19:51+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 8,
+   "categoria": "Precios",
+   "relacionados": []
+  },
+  {
    "id": "91f98219fd17",
    "titulo": "La refinadora tailandesa Tipco Asphalt busca un acuerdo de suministro para importar crudo venezolano, pero los recursos siguen sin llegar al ciudadano de a pie",
    "fuente": "Howl.link",
@@ -632,6 +695,18 @@
    ]
   },
   {
+   "id": "512aba827998",
+   "titulo": "Reuters: refinadora tailandesa negocia compras de petróleo venezolano a largo plazo",
+   "fuente": "2001 Online",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN1ZDZExLRFJDNjJQSm1YaWNqRnZrcVh4RDNmUTdFcmcwcGJVblZheFIyZ0otSk9LZXVXWWE5aXFvU0IzQ1p1UHkzSWtsVWtvOUdlOXlxcUVhNDN2TlozSmV0NVFzWGVieWhzal9UdEk0S1p6SngzLV9ibE15YXNqZUxsVzNEcjF5NkpjMUZ2NUFKeXA5UTdkcGluU01WZHBLNFhRd2RiT3JXLUtlLW9EOTV2dmtudzAwdm5HMlFFWl96YzRKY3BsV1Nqaw?oc=5",
+   "fecha": "2026-12-18T19:10+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 8,
+   "categoria": "Petróleo y energía",
+   "relacionados": []
+  },
+  {
    "id": "dbd3d8aeccfc",
    "titulo": "‘Intentan ocultar su destino final’: Buques con petróleo venezolano cambian su rumbo y ya no van a China",
    "fuente": "El Financiero",
@@ -642,94 +717,26 @@
    "puntaje": 8,
    "categoria": "Petróleo y energía",
    "relacionados": []
-  },
-  {
-   "id": "0a00567fbd05",
-   "titulo": "Fitch avaló el pago de la deuda venezolana con el BID, pero advirtió sobre los atrasos con la CAF",
-   "fuente": "LaPatilla.com",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOX3B3RTlSU2U5OWhLY2gwVkt6ZjZyd2RzZzNhajBtaHk1ejI4RDd0SkcxR0pKT2dpYlplUGR0QmZSWW5vVTJvQjV5TkVwUkJNcXFyWnJZQ05hN21zNU0zT0JIRVNYTUZvNHZpbnZfRV8zRlgtRXRtdVd0NzJTR0J1UjRRYWNnb2xqYWZrTk4tMjMybTZVNmNNczJ2WXpQVDNneHprRlQ5N195dzBfV0RXNi1PcjdNTHlzVTAyVGR3STd6cXgwODBDb0Vn?oc=5",
-   "fecha": "2026-12-18T18:34+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 8,
-   "categoria": "Internacional",
-   "relacionados": []
-  },
-  {
-   "id": "e9886d3a93ed",
-   "titulo": "Empresa tailandesa Tipco negocia acuerdos para comprar petróleo venezolano",
-   "fuente": "El Cooperante",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQVdCemZQdHgyc1BibHBac2JLTk0tQWRyanlDMmpVVlBlci1YSm9HMS1MRUlRZzN2bUNHOGhWUlVYaDRvQTdXbGFYa3V4N1R4cUowbVFkR0tVeGRqLURrREFOaUsxb21aY3ZRREgxQ1pCQmFuR3FwTHlnYkVjTy1rdk1kVEtlQWM0N0ZMYzFBQnhZUldvb1lCbEZoYTZoOXVvRlE?oc=5",
-   "fecha": "2026-12-18T18:13+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 8,
-   "categoria": "Petróleo y energía",
-   "relacionados": [
-    "Reuters: Refinería tailandesa Tipco negocia acuerdo para importar un millón de barriles mensuales de crudo venezolano (Banca y Negocios)"
-   ],
-   "alternas": [
-    {
-     "titulo": "Reuters: Refinería tailandesa Tipco negocia acuerdo para importar un millón de barriles mensuales de crudo venezolano",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOS3dDMVYwLTBIdDdPWEtCTW1aaDZ2RGNTRHdUN3lOSWZ6UURnS1RkcnpPY0Jia0E2N1VTT1JWU25VWlhwczJiRXN1YmsxdTJGUVI3MVRxZ05YQ0paNnp5R3BEX09vZzNvV0RvNGFMMFR4TmV4SEx0NHhvX1BDMjN3eGlPbzNpTkY4eUJNdE0zVE5kdlhuWV9FaklzZk0zc3g2MXY5TmpoOThfS3JESUEzUWptUkFxMldyWkFmdUdUVGtMQWdpSGZhN2JJbUxLVmNMNGhBbzBWRy1KN0JySmZoX0t3?oc=5",
-     "fuente": "Banca y Negocios"
-    }
-   ]
-  },
-  {
-   "id": "0490a650c307",
-   "titulo": "#EnVideo📹| Experto petrolero, Carlos Ellis, destaca que la incorporación de nuevas empresas consolida a Venezuela como un actor clave en el suministro energético global. Asimismo, señaló que el país ya suma 91 convenios y proyecta superar los 100 ant",
-   "fuente": "Instagram",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuWFgwV3UwSVREZUNzWU5adi1SbTVDd0R4MzhjNV9ZX3BGeUpRN3pqMkEtWEFzTmxoWWFWUkQ0MGJCVU1IaE1SSWRWOGpudzJaYWNoOC1R?oc=5",
-   "fecha": "2026-12-18T17:20+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 8,
-   "categoria": "Petróleo y energía",
-   "relacionados": []
-  },
-  {
-   "id": "97b393464ea8",
-   "titulo": "La refinadora tailandesa Tipco busca un acuerdo de suministro para importar crudo venezolano, según Reuters",
-   "fuente": "AlbertoNews",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeGRSR0d1Y3RQUFlEOENOV2xsOFlaeFpGck9MOVdMZlo1cGc2eENkWEMta3RhVGptTFpaR3lSb2YtUHJ4Smc4ZlZQMWZ3NDJYYkJEMElDQWxBeHdsS2JLWDE0QnpSMGJNLS1KQVZIZjRuQnJFSmR5Y2FoSVdJUm1Hd1NPTjVqeEtOQnlsdDZGQTcwVHNuWE5YSXphOWNRYW9NekNsNVlsUHExNHY0YUtIdmtSWDB1MmJObGRtLVUzQVNpRWZobVRCUTVQZkhUYlBraUhnd1VlTGlxOTdvby02cVRETV9yMkZpMmd6MjhlUlg?oc=5",
-   "fecha": "2026-12-18T17:14+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 8,
-   "categoria": "Petróleo y energía",
-   "relacionados": [
-    "Venezuela promedió 22 millones de barriles en exportaciones mensuales (La Verdad de Monagas)"
-   ],
-   "alternas": [
-    {
-     "titulo": "Venezuela promedió 22 millones de barriles en exportaciones mensuales",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZXVLX1VRdmFyYXg5MTlFS3VBSWRzOGdtR2xLdHd5TC1FN1E1RFRkcWtaMzFiT2YtcXVOUnlRVDdMZ1R3ckdYeHU0QlNKQzJoVzRoa0FZaEMzaVM2RWhPR2tsdVVabklhb2I2ZzJJRElfX0VRRDFYcHgxMnExVVN3S0ZzRGRQV0cxckFLVnlHeFhEaURiMC1tM0hBSFBUaEhBdE1KY0RKRElaR2tLekVCaNIBtgFBVV95cUxQLUQxakNURmZyUlluY3lkWlpVTUpHRkVjelVZQVlybkJ3R1laVGN0dWZKNU9aOW40UXhOT2ZPbzNyYlBkQ1U3UlplYm9CYVZQRjMxcmJTNk50dWlWVGlHNFhLdUc2MGVoV3JybDNLZ3hZRmVmX0Qwelp5eS1aRUR1MHlHQTh6RUFCMGdROWRiT0VybWkwNTI2SGY3V2N3eTBaTGlqaURocU1ZY0NWMkRDOGFYRGZVQQ?oc=5",
-     "fuente": "La Verdad de Monagas"
-    }
-   ]
   }
  ],
  "cuota": {
   "fecha": "2026-12-18",
-  "llamadas": 27,
+  "llamadas": 28,
   "notas": 20
  },
  "ultima": {
-  "hora": "2026-12-18T19:45+00:00",
-  "titulares": 312,
-  "nuevos": 20,
+  "hora": "2026-12-18T20:38+00:00",
+  "titulares": 329,
+  "nuevos": 27,
   "redactadas": 0,
   "avisos": 0,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "19:45:16 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "19:45:16 Fuente con problema: GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "19:45:16 312 titulares recientes; 20 nuevos a evaluar; 15 pendientes",
-   "19:45:17 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "20:38:12 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "20:38:12 329 titulares recientes; 27 nuevos a evaluar; 15 pendientes",
+   "20:38:12 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
