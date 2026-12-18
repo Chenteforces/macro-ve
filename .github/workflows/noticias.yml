@@ -1,12 +1,13 @@
-# Portal de noticias Macro VE: cada ~30 minutos busca noticias económicas de Venezuela, la IA gratuita de
-# Google Gemini redacta las importantes y se avisa al teléfono (ntfy). Corre en la nube: no necesita el PC.
+# Portal de noticias Macro VE: cada ~15 minutos busca noticias económicas de Venezuela, la IA gratuita de
+# Google Gemini elige las más importantes (hasta 5 por corrida), se publican sus titulares con el enlace al
+# medio y se avisa al teléfono (ntfy). Corre en la nube: no necesita el PC.
 # Secretos del repositorio: GEMINI_API_KEY (obligatorio) y NTFY_TOPIC (avisos al teléfono).
 # Una corrida manual: subir un cambio a este archivo o a noticias/ (dispara el evento push).
 name: Noticias
 
 on:
   schedule:
-    - cron: "7,37 * * * *"
+    - cron: "2,17,32,47 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -35,7 +36,7 @@ jobs:
 
       - run: pip install -r noticias/requirements.txt
 
-      - name: Buscar y redactar noticias
+      - name: Buscar y elegir noticias
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
