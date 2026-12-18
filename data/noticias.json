@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T15:33+00:00",
+ "generado": "2026-12-18T15:36+00:00",
  "notas": [
   {
    "titular": "AN avanza en la reforma del Código Orgánico Tributario",
@@ -147,6 +147,82 @@
    "publicado": "2026-12-18T13:08+00:00",
    "generado": "2026-12-18T15:33+00:00",
    "original": "El hombre más rico de Asia apuesta por el petróleo venezolano con un megaproyecto de US$ 7.500 millones"
+  },
+  {
+   "titular": "EE. UU. retira a Daniella Cabello de la lista de sancionados de la OFAC",
+   "bajada": "La medida elimina el bloqueo de activos y la prohibición de transacciones financieras para la ministra de Turismo en la jurisdicción estadounidense.",
+   "cuerpo": [
+    "El Departamento del Tesoro de Estados Unidos excluyó a Daniella Cabello de la lista de Nacionales Especialmente Designados (SDN) de la Oficina de Control de Activos Extranjeros (OFAC). La funcionaria había sido incluida en dicho registro en noviembre de 2024.",
+    "La notificación oficial, publicada el 17 de diciembre, no detalla las razones de la decisión. Con este levantamiento, quedan sin efecto las restricciones que impedían a ciudadanos y empresas estadounidenses realizar transacciones financieras con ella."
+   ],
+   "importa": "La flexibilización de sanciones personales podría influir en la percepción de riesgo país y en la dinámica de las relaciones financieras internacionales del sector público venezolano.",
+   "dato": null,
+   "solo_titular": false,
+   "id": "808302821d84",
+   "categoria": "Política económica",
+   "puntaje": 9,
+   "fuente": "Reporte Confidencial",
+   "url": "https://reporteconfidencial.info/2026/12/18/daniella-cabello-2/",
+   "publicado": "2026-12-18T12:02+00:00",
+   "generado": "2026-12-18T15:36+00:00",
+   "original": "Estados Unidos retira a Daniella Cabello de la lista de sancionados de la OFAC"
+  },
+  {
+   "titular": "EE. UU. levanta sanciones contra la ministra de Turismo, Daniella Cabello",
+   "bajada": "La medida se enmarca en el contexto de cambios políticos tras la captura de Nicolás Maduro y la apertura de sectores estratégicos a capital privado.",
+   "cuerpo": [
+    "El Departamento del Tesoro estadounidense levantó las sanciones contra Daniella Cabello, actual ministra de Turismo. La funcionaria estaba sancionada desde 2024 por su vinculación con la reelección de Nicolás Maduro.",
+    "El reporte destaca que esta acción ocurre tras la captura de Maduro en enero de 2026. Actualmente, el gobierno interino de Delcy Rodríguez mantiene la apertura de los sectores petrolero, minero y eléctrico a la inversión privada."
+   ],
+   "importa": "La progresiva eliminación de sanciones personales y económicas es un factor clave en la actual política de apertura hacia capitales privados en sectores estratégicos.",
+   "dato": null,
+   "solo_titular": false,
+   "id": "b586b8d5be9e",
+   "categoria": "Internacional",
+   "puntaje": 9,
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/estados-unidos/eeuu-levanta-sanciones-contra-hija-de-poderoso-ministro-del-interior-de-venezuela-nid18122026/",
+   "publicado": "2026-12-18T03:35+00:00",
+   "generado": "2026-12-18T15:36+00:00",
+   "original": "EEUU levanta sanciones contra hija de poderoso ministro del Interior de Venezuela"
+  },
+  {
+   "titular": "BCV y Comité de Tesoreros instalan mesa técnica de coordinación financiera",
+   "bajada": "El ente emisor y la banca nacional establecieron un espacio de trabajo para armonizar la política monetaria y fortalecer el sistema financiero.",
+   "cuerpo": [
+    "El Banco Central de Venezuela (BCV) y el Comité de Tesoreros de la banca nacional instalaron una mesa técnica el 17 de diciembre. El objetivo es coordinar la operatividad y el intercambio de información entre ambas partes.",
+    "La instancia busca armonizar los lineamientos de la política monetaria con la dinámica diaria de las instituciones bancarias, analizando las principales variables financieras del país para preservar la estabilidad del sistema."
+   ],
+   "importa": "La coordinación técnica es fundamental para la gestión de la liquidez y el control de la brecha cambiaria, que se ubicó en 14,1 % al 18 de diciembre de 2026.",
+   "dato": null,
+   "solo_titular": true,
+   "id": "0304d0b61971",
+   "categoria": "Finanzas y banca",
+   "puntaje": 9,
+   "fuente": "Noticias Venevisión",
+   "url": "https://noticiasvenevision.com/noticias/nacional/bcv-y-comite-de-tesoreros-instalan-mesa-tecnica-para-coordinar-operatividad-y-fortalecer-el-mercado-monetario",
+   "publicado": "2026-12-18T02:51+00:00",
+   "generado": "2026-12-18T15:36+00:00",
+   "original": "BCV y Comité de Tesoreros instalan mesa técnica para coordinar operatividad y fortalecer el mercado monetario"
+  },
+  {
+   "titular": "BCV y banca nacional coordinan políticas para el Plan Venezuela Renace",
+   "bajada": "La mesa técnica busca fortalecer la confianza en la moneda nacional y acompañar los objetivos de crecimiento productivo del país.",
+   "cuerpo": [
+    "El BCV y el Comité de Tesoreros de la banca nacional establecieron canales permanentes de articulación técnica. Esta iniciativa forma parte de la agenda de diálogo institucional del ente emisor.",
+    "El organismo destacó que este trabajo conjunto acompaña el Plan Venezuela Renace, con el fin de consolidar la confianza en el bolívar y fomentar el crecimiento productivo nacional."
+   ],
+   "importa": "El fortalecimiento de la confianza en la moneda nacional es un objetivo central frente a una inflación interanual de 306,8 % registrada en noviembre de 2026.",
+   "dato": null,
+   "solo_titular": false,
+   "id": "9e11c3dce407",
+   "categoria": "Finanzas y banca",
+   "puntaje": 9,
+   "fuente": "La Prensa de Monagas",
+   "url": "https://laprensademonagas.com/bcv-instala-mesa-tecnica-con-el-comite-de-tesoreros-de-la-banca-nacional/",
+   "publicado": "2026-12-18T02:40+00:00",
+   "generado": "2026-12-18T15:36+00:00",
+   "original": "BCV abre mesa de trabajo con tesoreros de la banca para coordinar políticas monetarias"
   }
  ]
 }

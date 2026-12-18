@@ -116,39 +116,210 @@
   "5584fc424374": "2026-12-18T15:33+00:00",
   "d24ace07f29d": "2026-12-18T15:33+00:00",
   "5a195092c970": "2026-12-18T15:33+00:00",
-  "d425e02e9372": "2026-12-18T15:33+00:00"
+  "d425e02e9372": "2026-12-18T15:33+00:00",
+  "5ffce18e9803": "2026-12-18T15:36+00:00",
+  "0a1493023dce": "2026-12-18T15:36+00:00",
+  "896bfbea20ce": "2026-12-18T15:36+00:00",
+  "3115b9331ce0": "2026-12-18T15:36+00:00",
+  "abc8af56656c": "2026-12-18T15:36+00:00",
+  "b586b8d5be9e": "2026-12-18T15:36+00:00",
+  "25b307cc9676": "2026-12-18T15:36+00:00",
+  "f26b68885b4f": "2026-12-18T15:36+00:00",
+  "e4977bf05fb5": "2026-12-18T15:36+00:00",
+  "9c7a9b5c7a8f": "2026-12-18T15:36+00:00",
+  "0304d0b61971": "2026-12-18T15:36+00:00",
+  "c1b6f7b6b9b1": "2026-12-18T15:36+00:00",
+  "159850b966d6": "2026-12-18T15:36+00:00",
+  "9e11c3dce407": "2026-12-18T15:36+00:00",
+  "8986c40b45ab": "2026-12-18T15:36+00:00",
+  "83ca10d954ea": "2026-12-18T15:36+00:00",
+  "9042a85cba09": "2026-12-18T15:36+00:00",
+  "67b7b4121da6": "2026-12-18T15:36+00:00",
+  "19508ec48a41": "2026-12-18T15:36+00:00",
+  "a02597bc7a51": "2026-12-18T15:36+00:00",
+  "5e5841afae62": "2026-12-18T15:36+00:00",
+  "1c3c7826d8ac": "2026-12-18T15:36+00:00",
+  "a875a91ceed0": "2026-12-18T15:36+00:00",
+  "abc5487160f2": "2026-12-18T15:36+00:00",
+  "12ab99617149": "2026-12-18T15:36+00:00",
+  "381ecc00e013": "2026-12-18T15:36+00:00",
+  "54e7c2ebe43d": "2026-12-18T15:36+00:00",
+  "9ade4df916f0": "2026-12-18T15:36+00:00",
+  "59253fd2b4fa": "2026-12-18T15:36+00:00",
+  "d2d026ba87ee": "2026-12-18T15:36+00:00",
+  "f66a8629a4aa": "2026-12-18T15:36+00:00",
+  "6cbdbe91c049": "2026-12-18T15:36+00:00",
+  "fed5235d96a8": "2026-12-18T15:36+00:00",
+  "68a178169d22": "2026-12-18T15:36+00:00",
+  "2621a8af51cc": "2026-12-18T15:36+00:00",
+  "99a860314e03": "2026-12-18T15:36+00:00",
+  "f108cabd981f": "2026-12-18T15:36+00:00",
+  "d4772dce96c9": "2026-12-18T15:36+00:00",
+  "e2141c99eb30": "2026-12-18T15:36+00:00",
+  "2e5506d84cb6": "2026-12-18T15:36+00:00",
+  "d4d8f30b2007": "2026-12-18T15:36+00:00",
+  "455ee3c7a00e": "2026-12-18T15:36+00:00",
+  "cbadded5b65a": "2026-12-18T15:36+00:00",
+  "62f59ad26b02": "2026-12-18T15:36+00:00",
+  "de4bca55a207": "2026-12-18T15:36+00:00",
+  "53237cf02bde": "2026-12-18T15:36+00:00",
+  "2e411bcf31a5": "2026-12-18T15:36+00:00",
+  "a0872af1f9e8": "2026-12-18T15:36+00:00",
+  "c211a311bac7": "2026-12-18T15:36+00:00",
+  "aebc2c617716": "2026-12-18T15:36+00:00",
+  "fa8dd14e4bbb": "2026-12-18T15:36+00:00",
+  "75ce689bda4c": "2026-12-18T15:36+00:00",
+  "f54f1f9c2ed1": "2026-12-18T15:36+00:00",
+  "1c753d61623e": "2026-12-18T15:36+00:00",
+  "13e5aad4a990": "2026-12-18T15:36+00:00",
+  "c63c6eece3c5": "2026-12-18T15:36+00:00",
+  "78cb92e6b6c8": "2026-12-18T15:36+00:00",
+  "b207fcac3096": "2026-12-18T15:36+00:00",
+  "19eefefb25c5": "2026-12-18T15:36+00:00",
+  "5044c14e3523": "2026-12-18T15:36+00:00"
  },
  "pendientes": [
   {
-   "id": "808302821d84",
-   "titulo": "Estados Unidos retira a Daniella Cabello de la lista de sancionados de la OFAC",
-   "fuente": "Reporte Confidencial",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2a1VfNk01QVB3U2FHdkxnTHkxb3hLTUFsNHdLcUtYcWtIZHE2TjI1WXROLXNtZ3BkSzVEeHZRSzJxblFRMEdXbHNYQktYcmRSU1JkY2dKQ21UZldFNkFtcDVMWG9NaTZ4UmNuS0dmM1PSAXZBVV95cUxOUEk2QkNQdFljS0Yxem14ZHBCMWtVT0w1XzRzR19jcEdqa0d6QU05RzRSLXY0QVNBTzByZUFUM0VsTVhvZnpxR1h0RENxN0RxOTQ2MURaRXZ6MjZYV2xNbnFJekxsVGhWdkNTWDJGS0ZHU0ZSOGtB?oc=5",
-   "fecha": "2026-12-18T12:02+00:00",
+   "id": "a02597bc7a51",
+   "titulo": "SENIAT impulsa alivio fiscal para el año 2027",
+   "fuente": "Noticias Barquisimeto",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQjloYVlXWmlIckFjeGc4bzgtSjNsb3Izc0lyYnUwR3ZKNHN4NXdhYjhxTnV0TldITldjd3dZcGpSOFRFNEU3ajFUVkgxQXp5UTNTMHpPc29fenRnZ0w0VUFFQnpVRUJZRlFGamVEOV8yWkNUaFhnZlAycUVjR1VUNFRIYlRLenBPT2s4?oc=5",
+   "fecha": "2026-12-18T02:03+00:00",
    "resumen": "",
    "gn": true,
    "puntaje": 9,
-   "categoria": "Política económica",
+   "categoria": "Fiscal",
+   "relacionados": []
+  },
+  {
+   "id": "abc5487160f2",
+   "titulo": "Delcy Rodríguez anuncia llegada de repuestos a Termozulia para recuperar 600 megavatios",
+   "fuente": "Prensa Oriente",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPanpGRDFHT0E2Yks5YllWM3ZsQXV1YWstM3RpazZJUk96VUpDMktjM24yeVQ2ajVtS1dXa3Q3SjU4X1MzemZxQnVvTElNTEFPdHhPSkpLWEhzNUowdE1mVXdKalViSUFVYU5kN2QzNy1CakF3ZHdFTW5qa3dRZGFTWmRxTms3T25lRktMOTlvQ3lMRmtCYmtXV2t4bmxCSkZKMUpETkFDN0FTZE5CcEgxXzMteklRejJTbFBrRVFwcy03TlJtRXc?oc=5",
+   "fecha": "2026-12-18T01:44+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 9,
+   "categoria": "Petróleo y energía",
+   "relacionados": []
+  },
+  {
+   "id": "12ab99617149",
+   "titulo": "¿Quién es Daniella Cabello, la hija de Diosdado Cabello que EE. UU. sacó de la lista Ofac?",
+   "fuente": "Minuto60",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV2RxLXFJWm9VUUhIb2ZlWDlSZkUzR0FkVHRMM2loRDFOdEFZTDNUQWNQS0t1YWxfcTNWeVVUcnVWX0RJVEY3QU42d2lnRnF0NTVvMFpnVXhHTndQVzhQSVF3YmtIc2VnVU54RGRnbHNOdDBBbFdtdDREMkgzT0c5WXJ2TExVTVhQWWpZWnQwZE0yV25ydnpCYVplQU5VUQ?oc=5",
+   "fecha": "2026-12-18T01:41+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 9,
+   "categoria": "Internacional",
+   "relacionados": []
+  },
+  {
+   "id": "59253fd2b4fa",
+   "titulo": "Departamento de Energía de EE UU reporta que las importaciones de crudo venezolano se triplicaron desde enero",
+   "fuente": "Noticia al Dia",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQd0NhQ1lfMUIwMU9NdzFLcUdIbDFkMnFFeXhFZ3kxRU9BZkk1YUhXak9Bam5IWE05OXVZNG1oenNaQUlNdER5aEVJU21FWUhFMUFOaWZMLVowVERGNGZCbUxCZDU4TU1hQlRzMEtxQmlTOGhqWjk0T1NmMEhCMldsSnp3d0c3bDdLUDc2QS1tbFM5enVGdUVlbHd2UWZIU0RIeEV5UjBxQ05WclhTeTJoOTVhMndXdTR3VHN1SFR3UnlHOERSR0JLVWpEa21KRGJETzdpcmtLV2w?oc=5",
+   "fecha": "2026-12-18T01:28+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 9,
+   "categoria": "Petróleo y energía",
+   "relacionados": []
+  },
+  {
+   "id": "2621a8af51cc",
+   "titulo": "EEUU busca ampliar envíos de petróleo venezolano a China tras once meses sin ventas significativas",
+   "fuente": "Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0tcjhjV3MwSTItT1p0TlZfc0Zaem5MZXVJNG1Fc3BPQ294MXYyOTY2SGRVZk1jdzNDekR3?oc=5",
+   "fecha": "2026-12-18T01:13+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 9,
+   "categoria": "Petróleo y energía",
+   "relacionados": []
+  },
+  {
+   "id": "f108cabd981f",
+   "titulo": "Exportaciones petroleras de Venezuela a EE UU caen casi 40% y bajan al cuarto lugar",
+   "fuente": "El Nacional",
+   "url": "https://www.elnacional.com/2026/12/exportaciones-petroleras-de-venezuela-a-ee-uu-caen-casi-40-y-bajan-al-cuarto-lugar/",
+   "fecha": "2026-12-18T00:53+00:00",
+   "resumen": "Las compras estadounidenses retrocedieron a 234.000 barriles diarios en la semana del 11 de diciembre por calidad de crudo, fletes y competencia regional. The post Exportaciones petroleras de Venezuela a EE UU caen casi 40% y bajan al cuarto lugar appeared first on EL NACIONAL .",
+   "gn": false,
+   "puntaje": 9,
+   "categoria": "Petróleo y energía",
+   "relacionados": []
+  },
+  {
+   "id": "d4772dce96c9",
+   "titulo": "EE. UU. levanta sanciones de la OFAC a Daniella Cabello",
+   "fuente": "Prensa Oriente",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeG8xM3VxbXJyM1NZZkZEd2NFZUtJc2lHR185RzJhVzMtc3hqSUU3QTBSU1V0cTJMVDVMNEZoUm9laHAyd2pRR19tbThTWWxzUmtkcVI2MUJSdWNyX1I5VVRuZHdrTUM3MER0NmtBZHpuUW5uZm1RMVg4M1ZjZ0c4WmxlTjVQUURGbi1MbjBTQl9tMkIwTjZNbA?oc=5",
+   "fecha": "2026-12-18T00:48+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 9,
+   "categoria": "Internacional",
    "relacionados": [
-    "EE. UU. retira las sanciones contra la ministra venezolana de Turismo, hija de Diosdado Cabello (Canal 9 Bío Bío Televisión)",
-    "EEUU retira a Daniella Cabello de la lista de sancionados de la Ofac (Aporrea)",
-    "EE. UU. levanta sanciones financieras a Daniella Cabello, ministra en Venezuela (El Seis - Canal 6)"
+    "Daniella Cabello sale de la lista de sancionados de EE.UU. (Cubanos por el Mundo)",
+    "EU levanta sanciones financieras a ministra de Turismo de Venezuela, Daniella Cabello (MVS Noticias)",
+    "EE.UU. levanta sanciones a la ministra de Turismo de Venezuela e hija de Diosdado Cabello (El Nacional — La voz de todos)",
+    "Estados Unidos retiró sanciones contra hija de Diosdado Cabello que había sido incluida en la OFAC (Noticias Caracol)"
    ],
    "alternas": [
     {
-     "titulo": "EE. UU. retira las sanciones contra la ministra venezolana de Turismo, hija de Diosdado Cabello",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRnRNTDJOYU9BZTJRNEVnU2JGZUJEOGZSTkZtY2YwbXoydnBqSlp0N29SMTNUTkx0SlY0dW1xSmF2V0hpTWQ5TXZaT0N1eUFVUWhnSmExWkNrRjViV3RNLWI3dTAyS2lOMGdQZ21hRG5abl9OQW04Y0lyV1VjeUkzTEY0dlhnT2NlRFRzclc0el9feVV6ZDQzbkRKbk5ydGRndHFuV1VHcl95VUxhbWxMdHRvLVA0V0hEaDFuQnpRRjZSZ1hEVkgzNFBWQQ?oc=5",
-     "fuente": "Canal 9 Bío Bío Televisión"
+     "titulo": "Daniella Cabello sale de la lista de sancionados de EE.UU.",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuN1owa1E3NHg1ZUhkaS1kVG1CMDQyUmhQZ2lWRm5qSzBLanRFZ2p0bjY2cTlyNE9ZX0t2S09vWXRZUlNWeUJaZnNNbF9VNGlaelFDdmZiOWRGN0RjWHhGV0RYYXJvaGNwWDlTV3JZZw?oc=5",
+     "fuente": "Cubanos por el Mundo"
     },
     {
-     "titulo": "EEUU retira a Daniella Cabello de la lista de sancionados de la Ofac",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JUm5NbjRRQmRQWDFUOGlxcmRfQlhweWhwTWEwQlJiUjF5c0ZMMlp0WG5QYmlFM3dydGdQdnJjZzlRWVN2UExuOHQyc3Q3dmVBR0VQNVoycC3SAV5BVV95cUxNdzN2b0llTFNpZXFFdWgxcXVsbXhfdXNtbUpTaDE3dXhhcEkwQTByX29XLTFodFNTWF9KVjl2cktKUFZFVVJrRE9XN3lZamJfOVR2WDRFWTg3clVzcGRB?oc=5",
-     "fuente": "Aporrea"
+     "titulo": "EU levanta sanciones financieras a ministra de Turismo de Venezuela, Daniella Cabello",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNXNiTi1hZTJXcTg2VVRHVzdOTnZ4dFZHMFN1LUVVVXNjUVpEQkt4bVRTbF9jeDJtb2FUWjdtTUFocldrQjVYcTBwb2wxRjVYbS1HbU5seEtRRnQ5MkdSWmlqeUVfeDNkUjZpT0stUmhoejFORnVjdW1DVU13THVmV093QkFtaW5Dak5WWlB6dFd2eV9mcjRzTjd2U0JpVWFQNWg2RzdTcjg1VE5ad3lLRF9acEMyYzU4MGx5THVmaFFiaHFBcVFnZk9EYjNnbEFnZFBj?oc=5",
+     "fuente": "MVS Noticias"
     },
     {
-     "titulo": "EE. UU. levanta sanciones financieras a Daniella Cabello, ministra en Venezuela",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQmk2LUp5V0JaSk5PRWhxUGU1Z2tPUGRyNGxuZDlpbmlhWU05RWN2U2VqRVBfaUpCb3gzYk9wcDZzOGhLU0pueWFCY2x0WmRfODB0bWlMbmUtaEhHeG5ocjVJQ2Fhcks4cEM5djY4NHZ0WUdHOGdxVEpweWRMY0xmWnByc0tWNUdzUlB4c3dpaUVsU1VBaUxBNmNvTkZ1VEU3bndTVVpn?oc=5",
-     "fuente": "El Seis - Canal 6"
+     "titulo": "EE.UU. levanta sanciones a la ministra de Turismo de Venezuela e hija de Diosdado Cabello",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQWlZWm5jTkwxQ19uUHJOLVhSSXlPNnlNSEY2akxXd0QyMFphT1Ria0tkalVqaU1CQnZDSHRkMFBlN0hNUXFXTXYzcTlCWjFFU0tRQ2tYNTBLcVdScnRPZ1RsNEt1QkZWaTdGdDZYRi1sSDUzdVFmdV9ldGdLelQtSEFOMmJZdDh0UG9fbHNWc051TkRVeS1oRmZDQXVxNWE1bUJxYXVpekR4TVB0aDNERDNYYlZyRzR1cmfSAb8BQVVfeXFMTUVqSllCYzU2WlZVQkgzVlA4R2RTV3RXTG9VU1FfWTk0NFVZS0lqNW5aVXVUOXpPa0tudGFyU05WNFRWLWhEQXpDSWF0ZFRxZ2JNbzNTNDNnanFURE1MalpJbGhHZ1hDM1pWR2dIbGtDbVlpMVp4aVBRT3lLd3ZIRWlmcnFfZ0NYYWxpbUxQb0xWUU9ISlpoXzNsc2htc1JBbno1VmFsVlZjN3Rqc2t4TlZ0RExFbDJUZ2JqWUpIaWc?oc=5",
+     "fuente": "El Nacional — La voz de todos"
+    },
+    {
+     "titulo": "Estados Unidos retiró sanciones contra hija de Diosdado Cabello que había sido incluida en la OFAC",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVkRTR1ZaMFM1SkRFN1lRd0kxQU5UaGRpRG4yYmhlX3dvaEpCOEFYZ2FHUUE5S1VUQWIzQ3FaRHhLRFk1YUJTU1prVXdsNW9qdmN6WkFCeERUZDNWVTlQV0c1ekRxamFXWmIwZGZMeF9ncDJ5YnpwZ1dKSzJIWFp5OG4tT3Y0UXZ2Q1BTWE5hTG9Pcy1Ob19Zd1l5MjJpd1hWb0ZlcTNHdTJDblRSNlRGVk9lTFlsaWxreGpRWW44bTFpNkV2RTBtZGJjblpwMktFaDgzX0FwdlrSAeYBQVVfeXFMTUctMXR6dEt4VmZaMXZpZDR0WjlpR240bnRoQ2VyMFlqZW9xRVZZdi1wYm1McW5aaENpd09KdEw3Y2hCb2pjb2ptWkQxQV9Ed3pfV2tkVnJCeDE1cG1CVVo2ZEdtS2ZHYmpYaW1IVF9OOTk1bWRuR1J5Y1p0dVRfVWJKazJSQUczUGVCNXkxR0RuQnRyY0dYbkZaMjBZUDdUTlprbzhnZU5pd1V1Y0JCc1pYTzFZeTlpS2pOdXZkUmJ0aG96bkt3Ul95NkVpRXNxZnNpRmdzdW1GU0lfMnhmdDRxVmV3UlE?oc=5",
+     "fuente": "Noticias Caracol"
+    }
+   ]
+  },
+  {
+   "id": "d4d8f30b2007",
+   "titulo": "EEUU negocia acuerdo para aumentar las ventas de petróleo venezolano a China",
+   "fuente": "Banca y Negocios",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOUluVjJFVE5WenNxZS0weUJWbk9MUEhVelA2MHV4S1ZybzBSSmVDMXVaQkxKVk55c1VjV01IeklPUzZKd1FoQTY2c0pBb3h2ZDlZTXJRTDBJRzdXUVdDNmZvU2ZWTzFHMDhSaG9FNGRJN0FHMUNMbjlHSkVEMXlQOFF4TE40djFOS1dWRUhpUXdRWFVVTHFhdWllaWNWSkxLNkVzei1PNU1SSGFY?oc=5",
+   "fecha": "2026-12-18T00:33+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 9,
+   "categoria": "Petróleo y energía",
+   "relacionados": [
+    "EU mantiene conversaciones preliminares para enviar petróleo a China para su refinación (El Economista)",
+    "EEUU mantiene diálogos preliminares con China sobre exportaciones de crudo (Finanzas Digital)",
+    "A EE.UU. le \"encantaría ver\" que más petróleo venezolano y estadounidense llegue a China, dice Wright (Notitarde)"
+   ],
+   "alternas": [
+    {
+     "titulo": "EU mantiene conversaciones preliminares para enviar petróleo a China para su refinación",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNTlISDhUd0lNVWdMaVo0OG5pZmFIcGw0V3diQjlKaXFabHJBSldvMWtIdFRFaXV1OG5Yd2RoZ0VySjQ3R05ZSkxPZ0JQMHQ2bXA5RmxqSVhLc0dEdVZuLTNnTk1MaTY0bzg4T3BXOXBiWUU0QUY3c3BMQk9mT3o3NFN4eFJNejF4VzltM0hza09qZjRpSmM4OE1RbHVOTGJnakhWWTVacHktYVZMcXRBQ0VrM3IyQmZETDBVaFQ4dEMtNHhtc0pnRDdYdm1IZTjSAdQBQVVfeXFMTlBpanpGODJkLXl5eGllZjRCcmhDZ1dMMFV0ZzJHclcwLVRWSEg5NjNGUTBIQ3FvUWR6Ykx5QWpORVJ0RW9ZeUlGRE1La25fdnNpVk5Wa2JQT1ZDOS10djRVNzUtYXZZTzhmdU0xM1JrM1FIeWhaRnNOSmhMNmxKVkcyclkyT3hHVUYwVEYxbVN2SVF2YjRkNU9xTGNndHFpOUZ2RWd3dll6MDBLVGljSWctN0xDWjE4cnBqcE90c0gzMHJTcnFwY0FabUJpRUNWMVphcS0?oc=5",
+     "fuente": "El Economista"
+    },
+    {
+     "titulo": "EEUU mantiene diálogos preliminares con China sobre exportaciones de crudo",
+     "url": "https://finanzasdigital.com/eeuu-mantiene-dialogos-preliminares-con-china-sobre-exportaciones-de-crudo/",
+     "fuente": "Finanzas Digital"
+    },
+    {
+     "titulo": "A EE.UU. le \"encantaría ver\" que más petróleo venezolano y estadounidense llegue a China, dice Wright",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWkFGT0dRWFB0RDB0WU5tTzJhV1Ffa2hhYjdrN0o0SnlLcTQwMlNKLXdaU3BDVU1ZM2FOMHdkSldKam1LSl8zWWpGdVhwY0xVaS03czI3VE5CVXB0Q1BaNXhFM0hHUzM0ZG8ySlByTWE4ajBIUWFuSnpOb1E4UmExNkZVT2Raa2swa0pZRVlkTlF2M1VsXy1hdV9aY3hxTmFZRjVkMm03RlNUcUdyQzRBU1dPWHlGMlI3Nmh3STlBYlI0X2laalM4bU9CRDd3dEtvcGxv?oc=5",
+     "fuente": "Notitarde"
     }
    ]
   },
@@ -243,115 +414,16 @@
    "puntaje": 8,
    "categoria": "Petróleo y energía",
    "relacionados": []
-  },
-  {
-   "id": "920541056572",
-   "titulo": "Presupuesto 2027 de la Universidad de las Comunas y la UNES triplica al de la UCV, según OBU",
-   "fuente": "Descifrado",
-   "url": "https://www.descifrado.com/2026/12/18/presupuesto-2027-de-la-universidad-de-las-comunas-y-la-unes-triplica-al-de-la-ucv-segun-obu/",
-   "fecha": "2026-12-18T13:58+00:00",
-   "resumen": "El director del Observatorio de Universidades, Carlos Meléndez, informó que el Estado venezolano destina apenas el 0,57 % del Producto Interno Bruto (PIB) al sector de educación superior, una asignación que, según advirtió, podría generar escenarios de «inestabilidad». En declaraciones al programa A Tiempo de Unión Radio, el especialista señaló que los recursos para cubrir […] La entrada Presupues",
-   "gn": false,
-   "puntaje": 8,
-   "categoria": "Fiscal",
-   "relacionados": []
-  },
-  {
-   "id": "bb3f62715a1c",
-   "titulo": "Dos petroleros venezolanos cambian sus rutas tras anunciar entregas de crudo a China",
-   "fuente": "Diario Versión Final",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbHg3Wl84dElKUVJUT1JpWGtybW4zMDJnaWNVWjEzQ21aLVh6bVNFMlVkam5wbGNUMWVnTTAwcFBOWnNIQlFqTmhRTTRzU1RRckRVTDZLeHlwWkJtWGpVbzRtY2ZsRk9mZjcxMlNsSEhyeXNzOWlwS2pwUVQyd3pwUU5qWnNwM3RIcExWNWJteEpMQm5EekFuN1V4SE5jLThfT0wxRFQ5Rkc1SFRtamlob25UVlFmUWhTTml4eGRRMA?oc=5",
-   "fecha": "2026-12-18T13:01+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 8,
-   "categoria": "Petróleo y energía",
-   "relacionados": []
-  },
-  {
-   "id": "a3cdaa0efb28",
-   "titulo": "Parlamento autoriza su presupuesto para Ejercicio Económico 2027",
-   "fuente": "TVES | Sonríe Contigo",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQXFLbVdEMUtrWElyT2tzb3B5LWNaUHNGZ1FET0pfcjFJX1pkWVZYOFRJd0t4T0hPd29qRkhNekhIX1VSbExfU2ZOaVd0YmVvdDV3TnFWX3RiUXJsMlRONjg4OWJ0eFpmZEZTc0dkSmU0cFVxZUtwSlhaQUxCVTUtampKNmV3WVZwdHpMdVg5bXY3U3c?oc=5",
-   "fecha": "2026-12-18T12:56+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 8,
-   "categoria": "Fiscal",
-   "relacionados": []
-  },
-  {
-   "id": "5bf993a45216",
-   "titulo": "Advierten que crecimiento económico de 2027 requiere frenar financiamiento del gasto desde el BCV",
-   "fuente": "Descifrado",
-   "url": "https://www.descifrado.com/2026/12/18/advierten-que-crecimiento-economico-de-2027-requiere-frenar-financiamiento-del-gasto-desde-el-bcv/",
-   "fecha": "2026-12-18T12:38+00:00",
-   "resumen": "El economista Aarón Olmos estimó que la economía venezolana podría alcanzar en 2027 un crecimiento del Producto Interno Bruto (PIB) cercano a los «dos dígitos» —ubicado entre 10 % y 11 % «si todo sale bien»—, siempre que se cumplan condiciones estrictas como «apegarse a la disciplina fiscal» y cesar el financiamiento del gasto público […] La entrada Advierten que crecimiento económico de 2027 requ",
-   "gn": false,
-   "puntaje": 8,
-   "categoria": "Política económica",
-   "relacionados": []
-  },
-  {
-   "id": "5b237dcc9bc7",
-   "titulo": "Bloomberg: Buques con petróleo venezolano que se dirigían a China cambian de rumbo hacia el sudeste asiático",
-   "fuente": "Banca y Negocios",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMGtRSW1mSDdFaGYyRzQwVGNtYzM5Sl95OE11bEMxXzVNOVY2Rm1HNno4cGZOcFR2NnYtS09HelpJVG9MaEFOVDFEa1UzTER4NVVObl9vM2ZYei02QjlDRl90SWRGcU9fTTNzbVk3ak5Xd3hsTEhfOXFPWUpZYmVMcVRBUllnSnJKaHpNdDA1SFVTcm1KVnlJdi1ibXNULVFORUtFWlVaQlVBVG5UaUdPNzVuYXZPbDV1ZlRSX3ZWTWp0NmZzTVFoeDJ4MWtKQU5MWXdlaWVn?oc=5",
-   "fecha": "2026-12-18T12:18+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 8,
-   "categoria": "Petróleo y energía",
-   "relacionados": [
-    "Buques petroleros con crudo venezolano que se dirigían a China desvían su rumbo hacia el sudeste asiático (AlbertoNews)",
-    "Petroleros con crudo venezolano que iban a China cambian de rumbo hacia el sudeste asiático (Bloomberg Línea)"
-   ],
-   "alternas": [
-    {
-     "titulo": "Buques petroleros con crudo venezolano que se dirigían a China desvían su rumbo hacia el sudeste asiático",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQkYyOXBuemlaY3ZlVlF4bDd5UTE3dmwyWUQxN3BTQzBCRmVPdDM0bHBjZG5UNjFvQmI0SHRZQ3g0b3FNZnVEZmZjUnVNYjdFbUhtNDFWRTFmSUZBRFJYX21mTDdGWDllbVZEN1BtUkE0T1pfS0g5R0lUR0pMRXUtUzVIdGJfb1JhSjFCOEFneEdHVG1UYkFpYnJjeEhUc244Sy1xa2xGT1cta05iUlZFc2doT20zOGJ4SmVYVG5ENVdPdEJRRklYMGFXeXRJTGFhbkpNT3hrLWdYdw?oc=5",
-     "fuente": "AlbertoNews"
-    },
-    {
-     "titulo": "Petroleros con crudo venezolano que iban a China cambian de rumbo hacia el sudeste asiático",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSXgwajFkbXB0YzZrc1pfS25KLUZuZllVLUhnVlhkZHRKUFV2QkNtQ29FY1VwbVI0cFJDaEgta3FDZXN2aVExMllpYXVvTndwOWFrOGVJNGdkWEVNaFpZSjAxVDZaTm95Q2J4TTcyLV9oR0ROQk1hWlBLWnBremYxOWJMZ0l3c2RIaEU3c250SnFZaGRocHpScUg4R1p3elB2QVp1TUMyWWUtY2cyUVJoYVdtQkJ4Rl9zXzg2NXJubWJ4QkJ6a3o0WTRSQWZLbGdtNTNDb1NwbldWQ2p2NGFfX9IB9AFBVV95cUxOMWRoa3JWLWlGTy11Vm5DWDliRTNpM0dNVXN6NkNjeTgweUZudmc1b2hZa0tlQjFJSE13UTh1QzNvVkxpWEZiQ1JEdkVUQmYzSUlUaEEtZGU4dm9VNHlHSzVxMFRiZWlPYnpiOHUtNUN6VFByTU80TWxnbzZ0cjNONk1KWnl5ZjB0OExWVDNPYnItblhuUC1OX3oyc2J5b0dxNjR2ajlNUUtvNlo2TkdDeVloQ05vdzY1SXJ1enJWNGtHZEI3YWY3R0ZoVHdUM0hNMFlLakNYbWYtVGFVU3NtODFTWWxTaHQ2TWtFb3BrT3drTzNQ?oc=5",
-     "fuente": "Bloomberg Línea"
-    }
-   ]
-  },
-  {
-   "id": "fb833183827f",
-   "titulo": "BCV y banca abren mesa técnica: ¿habrá giro monetario en 2027?",
-   "fuente": "Curadas.com",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcU9wM3UxYTNORUpWZThueVl0VmdhR0lHSTZOODdoTUY1Skt3Q2VVeXBIVU1jNG9tX0tkWE5Kb0ZadzRBaEduNHJqRFR3VU9fYzZpX2VFdnQ1eWxTT29iRWtMR1RyYjdDRmlZZHlnQWRXUGZqSVRXRWNveFBuQng0QXFiWm94bWFKQU5j?oc=5",
-   "fecha": "2026-12-18T12:03+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 8,
-   "categoria": "Finanzas y banca",
-   "relacionados": []
-  },
-  {
-   "id": "491ef3222aeb",
-   "titulo": "Gobierno se acerca al petróleo venezolano vía EE. UU. mientras esquiva ruidos con Rodríguez",
-   "fuente": "El Espectador",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbVNlZjNNSV9Yemprb0lqWklKTmt3ZDU5WksxVzBFTEk5RGZxNTZKQkgyZEh6eElzSVoyNzc3QV9wV0pxYWZlVW55TENqZ21oeHNSNml5TktxRzUzY2lucWtOVUVjOUQxd3VoTlhvWXItYWJjVlMydWZLWEhYa3JfRGhnTnNUVkZUUnBINW4yMkhITDdTVHEyQXRTY0FGRVJZT2xxRzRqdklJRUtYMWFVVnU1VlpITlVfMUowLXpJSFBGRzNiM2ZDMFFIUjNtOENDaGtHS1Fid2JpeGFCdHZqNWZwY2tpUWl0dnRaT1NkVHXSAYQCQVVfeXFMUG5TSHlvT0JSU3REQlpZM3pHN3pxdUVXWWt3Y2RSbVRnZHdhZ3pkbkdLQVFON3ZSUnZVMmtWVzJYS2g0RWJDbEJGREs4djFOM2E1aGRoRGpQN2VEeDd1Ql9MRENPbF81WnJXQjJVcGtZdzI1aks3bTI4LU5Rc3hQN2FfOXN0NjN5QUI0ODZvVzJuRVY4VnVfSGNKM1Z5TTZxMnhlYmlDanNJczltNHpxbi1LZjZFdlZXZjBwNzZVbmV4RXFEa0xBaDBpS0tOVUlCczk4NUpPZzRQQ2hZS2Y3eXpISzNqRmhkXzBTUUNOUlZfUDBpUURCLVpuUGxmaGNKenZXaEQ?oc=5",
-   "fecha": "2026-12-18T11:02+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 8,
-   "categoria": "Petróleo y energía",
-   "relacionados": []
   }
  ],
  "cuota": {
   "fecha": "2026-12-18",
-  "llamadas": 10,
-  "notas": 7
+  "llamadas": 14,
+  "notas": 11
  },
  "ultima": {
-  "hora": "2026-12-18T15:33+00:00",
-  "titulares": 340,
+  "hora": "2026-12-18T15:36+00:00",
+  "titulares": 343,
   "nuevos": 60,
   "redactadas": 4,
   "avisos": 4,
@@ -359,15 +431,17 @@
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "15:33:35 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "15:33:35 340 titulares recientes; 60 nuevos a evaluar; 15 pendientes",
-   "15:33:35 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "15:33:52 Respuesta no JSON de gemini-3.5-flash-lite",
-   "15:34:12 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "15:34:20 Nota (10): BCV proyecta inyectar más de 1.600 millones de dólares en diciembre",
-   "15:34:20 Nota (9): AN avanza en la reforma del Código Orgánico Tributario",
-   "15:34:20 Nota (9): EE. UU. explora acuerdos privados para suministro de crudo a China",
-   "15:34:20 Nota (9): Reliance Industries y Repsol invertirán en bloques del Orinoco"
+   "15:36:47 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "15:36:47 343 titulares recientes; 60 nuevos a evaluar; 15 pendientes",
+   "15:36:47 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "15:36:50 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "15:37:04 No se pudo leer el artículo ('NoneType' object has no attribute 'get'): BCV abre mesa de trabajo con tesoreros de la banca para coor",
+   "15:37:04 No se pudo leer el artículo ('NoneType' object has no attribute 'get'): BCV instala mesa técnica con la banca nacional para fortalec",
+   "15:37:10 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "15:37:18 Nota (9): EE. UU. retira a Daniella Cabello de la lista de sancionados de la OFAC",
+   "15:37:18 Nota (9): EE. UU. levanta sanciones contra la ministra de Turismo, Daniella Cabello",
+   "15:37:18 Nota (9): BCV y Comité de Tesoreros instalan mesa técnica de coordinación financiera",
+   "15:37:18 Nota (9): BCV y banca nacional coordinan políticas para el Plan Venezuela Renace"
   ]
  }
 }
