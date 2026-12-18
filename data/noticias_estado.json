@@ -7,8 +7,8 @@
   "notas": 0
  },
  "ultima": {
-  "hora": "2026-12-18T14:59+00:00",
-  "titulares": 343,
+  "hora": "2026-12-18T15:04+00:00",
+  "titulares": 338,
   "nuevos": 90,
   "redactadas": 0,
   "avisos": 0,
@@ -16,11 +16,9 @@
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "14:59:52 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "14:59:52 343 titulares recientes; 90 nuevos a evaluar; 0 pendientes",
-   "14:59:52 IA openai/gpt-4.1-mini: respuesta inesperada 'OK\\r\\n'",
-   "14:59:52 IA openai/gpt-4o-mini: respuesta inesperada 'OK\\r\\n'",
-   "14:59:52 Filtro detenido: ningún modelo respondió"
+   "15:04:46 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "15:04:46 338 titulares recientes; 90 nuevos a evaluar; 0 pendientes",
+   "15:04:46 Filtro detenido: falta GITHUB_TOKEN"
   ]
  }
 }
