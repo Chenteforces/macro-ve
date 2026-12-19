@@ -640,29 +640,46 @@
   "61c2d6141fad": "2026-12-19T15:34+00:00",
   "42e78b14aacd": "2026-12-19T15:34+00:00",
   "9671aa282028": "2026-12-19T15:34+00:00",
-  "1847bf1a5b1d": "2026-12-19T15:34+00:00"
+  "1847bf1a5b1d": "2026-12-19T15:34+00:00",
+  "2d6a9f795ee7": "2026-12-19T16:15+00:00",
+  "d7a4c1b3a8cf": "2026-12-19T16:15+00:00",
+  "28d71425f891": "2026-12-19T16:15+00:00",
+  "78a2fc1bc1f2": "2026-12-19T16:15+00:00",
+  "fb51a0d40efa": "2026-12-19T16:15+00:00",
+  "ae304782cec7": "2026-12-19T16:15+00:00",
+  "a1e993154577": "2026-12-19T16:15+00:00",
+  "cd04ebfc7c0e": "2026-12-19T16:15+00:00",
+  "5856295e1918": "2026-12-19T16:15+00:00",
+  "973d30480aa2": "2026-12-19T16:15+00:00",
+  "5fd291cba46b": "2026-12-19T16:15+00:00",
+  "018b0ca145fc": "2026-12-19T16:15+00:00",
+  "421ee9baf241": "2026-12-19T16:15+00:00",
+  "eeaaedc5142e": "2026-12-19T16:15+00:00",
+  "55d6b15018fa": "2026-12-19T16:15+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-19",
-  "llamadas": 24,
-  "notas": 45
+  "llamadas": 25,
+  "notas": 49
  },
  "ultima": {
-  "hora": "2026-12-19T15:34+00:00",
-  "titulares": 263,
-  "nuevos": 7,
-  "redactadas": 2,
+  "hora": "2026-12-19T16:15+00:00",
+  "titulares": 259,
+  "nuevos": 15,
+  "redactadas": 4,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "15:34:25 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "15:34:25 263 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
-   "15:34:25 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "15:34:30 Titular (10): Economista Asdrúbal Oliveros señaló que el BCV prevé reducir encaje legal en 2027 para oto",
-   "15:34:31 Titular (6): Reconocida tienda de ropa y calzado abre su tienda más grande en Sabana Grande: detalles"
+   "16:15:13 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "16:15:13 259 titulares recientes; 15 nuevos a evaluar; 0 pendientes",
+   "16:15:14 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "16:15:21 Titular (8): José Guerra: Con el doble de ingresos petroleros, la economía de 2026 no mejoró",
+   "16:15:21 Titular (8): Acuerdo Corpoelec y la turca Karpowership: contempla dos barcazas para aportar 200 megavat",
+   "16:15:21 Titular (8): #EnVideo 📹| Experto petrolero, Henry Linares, destacó el nuevo impulso del acuerdo número ",
+   "16:15:21 Titular (7): Presidente de la Bolsa de Caracas promueve oportunidades de inversión en Venezuela durante"
   ]
  }
 }
