@@ -693,31 +693,44 @@
   "7a6f2020de22": "2026-12-19T18:34+00:00",
   "d5678cb70f6a": "2026-12-19T18:34+00:00",
   "6e76dc90c590": "2026-12-19T18:34+00:00",
-  "6308fa08445a": "2026-12-19T18:34+00:00"
+  "6308fa08445a": "2026-12-19T18:34+00:00",
+  "a58ee6e551aa": "2026-12-19T19:22+00:00",
+  "1e89c9a8db74": "2026-12-19T19:22+00:00",
+  "df71051f3586": "2026-12-19T19:22+00:00",
+  "3e7f35357b95": "2026-12-19T19:22+00:00",
+  "0454bb1a8ec8": "2026-12-19T19:22+00:00",
+  "da6c09d42a72": "2026-12-19T19:22+00:00",
+  "516096a509f8": "2026-12-19T19:22+00:00",
+  "ec1f68b579cd": "2026-12-19T19:22+00:00",
+  "bfeebdab6510": "2026-12-19T19:22+00:00",
+  "e24ee89a1216": "2026-12-19T19:22+00:00",
+  "f087f017411b": "2026-12-19T19:22+00:00",
+  "98b32869421a": "2026-12-19T19:22+00:00",
+  "3e551a21416f": "2026-12-19T19:22+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-19",
-  "llamadas": 29,
-  "notas": 63
+  "llamadas": 30,
+  "notas": 67
  },
  "ultima": {
-  "hora": "2026-12-19T18:34+00:00",
-  "titulares": 246,
-  "nuevos": 12,
+  "hora": "2026-12-19T19:22+00:00",
+  "titulares": 234,
+  "nuevos": 13,
   "redactadas": 4,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "18:34:05 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "18:34:05 246 titulares recientes; 12 nuevos a evaluar; 0 pendientes",
-   "18:34:05 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "18:34:11 Titular (9): Incertidumbre en China: se estancan los envíos de petróleo desde Venezuela",
-   "18:34:11 Titular (7): #EnVideo📹l Diputado José Gregorio Vielma Mora, integrante de la Comisión Permanente de Eco",
-   "18:34:12 Titular (7): Bajar la inflación mensual en venezuela no significa recuperación si el sueldo no alcanza ",
-   "18:34:12 Titular (6): En imágenes: destruyen más de 32 mil armas en la Sidor para convertirlas en cabillas"
+   "19:22:52 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "19:22:52 234 titulares recientes; 13 nuevos a evaluar; 0 pendientes",
+   "19:22:52 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "19:22:59 Titular (8): WSJ: Alejandro Betancourt propone que Venezuela evalúe su salida de la OPEP",
+   "19:22:59 Titular (7): Trabajadores rechazan pago de $100 como segunda parte de los aguinaldos y exigen bono de f",
+   "19:22:59 Titular (6): El peso fiscal del campo",
+   "19:23:00 Titular (6): Del envío familiar al pago a proveedores: así mueve Dinamicash el dinero entre países"
   ]
  }
 }

@@ -1,6 +1,34 @@
 {
- "generado": "2026-12-19T18:34+00:00",
+ "generado": "2026-12-19T19:22+00:00",
  "notas": [
+  {
+   "id": "a58ee6e551aa",
+   "tipo": "titular",
+   "titular": "WSJ: Alejandro Betancourt propone que Venezuela evalúe su salida de la OPEP",
+   "original": "WSJ: Alejandro Betancourt propone que Venezuela evalúe su salida de la OPEP",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "Banca y Negocios",
+   "url": "https://www.bancaynegocios.com/wsj-alejandro-betancourt-propone-que-venezuela-evalue-su-salida-de-la-opep/",
+   "publicado": "2026-12-19T19:18+00:00",
+   "generado": "2026-12-19T19:22+00:00",
+   "otros": []
+  },
+  {
+   "id": "1e89c9a8db74",
+   "tipo": "titular",
+   "titular": "El peso fiscal del campo",
+   "original": "El peso fiscal del campo",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 6,
+   "fuente": "El Diario Venezuela",
+   "url": "https://eldiario.com/2026/12/19/el-peso-fiscal-del-campo/",
+   "publicado": "2026-12-19T18:35+00:00",
+   "generado": "2026-12-19T19:22+00:00",
+   "otros": []
+  },
   {
    "id": "4a7fa84e0e9f",
    "tipo": "titular",
@@ -239,6 +267,20 @@
    "url": "https://ecosistemag.com/economia-y-finanzas-economia-de-las-olas-recuperacion-desigual-venezuela/",
    "publicado": "2026-12-19T12:53+00:00",
    "generado": "2026-12-19T13:06+00:00",
+   "otros": []
+  },
+  {
+   "id": "bfeebdab6510",
+   "tipo": "titular",
+   "titular": "Del envío familiar al pago a proveedores: así mueve Dinamicash el dinero entre países",
+   "original": "Del envío familiar al pago a proveedores: así mueve Dinamicash el dinero entre países",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 6,
+   "fuente": "https://ecosistemag.com/",
+   "url": "https://ecosistemag.com/economia-y-finanzas-dinamicash-pagos-internacionales/",
+   "publicado": "2026-12-19T11:53+00:00",
+   "generado": "2026-12-19T19:22+00:00",
    "otros": []
   },
   {
@@ -519,6 +561,20 @@
    "url": "https://www.descifrado.com/2026/12/18/distorsiones-de-precios-en-venezuela-un-cafe-mediano-puede-costar-400-o-2-400-bolivares/",
    "publicado": "2026-12-18T23:31+00:00",
    "generado": "2026-12-19T00:16+00:00",
+   "otros": []
+  },
+  {
+   "id": "f087f017411b",
+   "tipo": "titular",
+   "titular": "Trabajadores rechazan pago de $100 como segunda parte de los aguinaldos y exigen bono de fin de año completo",
+   "original": "Trabajadores rechazan pago de $100 como segunda parte de los aguinaldos y exigen bono de fin de año completo",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 7,
+   "fuente": "El Pitazo",
+   "url": "https://elpitazo.net/economia/trabajadores-rechazan-pago-de-100-dolares-como-segunda-parte-de-aguinaldos-exigen-bono-de-fin-de-ano-completo/",
+   "publicado": "2026-12-18T23:17+00:00",
+   "generado": "2026-12-19T19:22+00:00",
    "otros": []
   },
   {
