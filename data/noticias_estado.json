@@ -655,31 +655,38 @@
   "018b0ca145fc": "2026-12-19T16:15+00:00",
   "421ee9baf241": "2026-12-19T16:15+00:00",
   "eeaaedc5142e": "2026-12-19T16:15+00:00",
-  "55d6b15018fa": "2026-12-19T16:15+00:00"
+  "55d6b15018fa": "2026-12-19T16:15+00:00",
+  "350effe1153f": "2026-12-19T16:54+00:00",
+  "d850f1bbb05b": "2026-12-19T16:54+00:00",
+  "e32eb34d61a1": "2026-12-19T16:54+00:00",
+  "ff6f880d26e2": "2026-12-19T16:54+00:00",
+  "0539cbda9c8b": "2026-12-19T16:54+00:00",
+  "85cb23803d79": "2026-12-19T16:54+00:00",
+  "09b7740da4e3": "2026-12-19T16:54+00:00",
+  "3bdcfa122011": "2026-12-19T16:54+00:00",
+  "c54e5e533ffa": "2026-12-19T16:54+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-19",
-  "llamadas": 25,
-  "notas": 49
+  "llamadas": 26,
+  "notas": 51
  },
  "ultima": {
-  "hora": "2026-12-19T16:15+00:00",
-  "titulares": 259,
-  "nuevos": 15,
-  "redactadas": 4,
+  "hora": "2026-12-19T16:54+00:00",
+  "titulares": 255,
+  "nuevos": 9,
+  "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "16:15:13 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "16:15:13 259 titulares recientes; 15 nuevos a evaluar; 0 pendientes",
-   "16:15:14 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "16:15:21 Titular (8): José Guerra: Con el doble de ingresos petroleros, la economía de 2026 no mejoró",
-   "16:15:21 Titular (8): Acuerdo Corpoelec y la turca Karpowership: contempla dos barcazas para aportar 200 megavat",
-   "16:15:21 Titular (8): #EnVideo 📹| Experto petrolero, Henry Linares, destacó el nuevo impulso del acuerdo número ",
-   "16:15:21 Titular (7): Presidente de la Bolsa de Caracas promueve oportunidades de inversión en Venezuela durante"
+   "16:55:02 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "16:55:02 255 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
+   "16:55:02 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "16:55:08 Titular (6): Aerocentro Parque Industrial proyecta más de 1.500 nuevos empleos y 40 empresas con su qui",
+   "16:55:09 Titular (6): Latinoamérica cierra 2026 con bajo crecimiento, Argentina en recesión y Chile en contracci"
   ]
  }
 }
