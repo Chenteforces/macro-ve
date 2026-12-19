@@ -1,6 +1,50 @@
 {
- "generado": "2026-12-19T19:22+00:00",
+ "generado": "2026-12-19T19:58+00:00",
  "notas": [
+  {
+   "id": "4fb92e5f3aec",
+   "tipo": "titular",
+   "titular": "PulsoEmpresarial Cerámica Carabobo evoluciona a Porcelánico Carabobo tras siete décadas de historia industrial",
+   "original": "PulsoEmpresarial Cerámica Carabobo evoluciona a Porcelánico Carabobo tras siete décadas de historia industrial",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "El Impulso",
+   "url": "https://www.elimpulso.com/2026/12/19/pulsoempresarial-ceramica-carabobo-evoluciona-a-porcelanico-carabobo-tras-siete-decadas-de-historia-industrial/",
+   "publicado": "2026-12-19T19:48+00:00",
+   "generado": "2026-12-19T19:58+00:00",
+   "otros": []
+  },
+  {
+   "id": "b82bcaf4aea9",
+   "tipo": "titular",
+   "titular": "BBVA Provincial «Banco del Año 2026» reconocido por Revista The Banker",
+   "original": "BBVA Provincial «Banco del Año 2026» reconocido por Revista The Banker",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "Ciudad Valencia",
+   "url": "https://www.ciudadvalencia.com.ve/bbva-provincial-banco-del-ano-2026-reconocido-por-revista-the-banker/",
+   "publicado": "2026-12-19T19:34+00:00",
+   "generado": "2026-12-19T19:58+00:00",
+   "otros": [
+    "Sectores productivos debaten reforma del Código Orgánico Tributario y agenda fiscal en la Asamblea Nacional (La iguana TV)"
+   ]
+  },
+  {
+   "id": "4cdd9bbcfd1b",
+   "tipo": "titular",
+   "titular": "Venezuela recupera conexión bancaria con EE. UU. y desafía el uso de USDT",
+   "original": "Venezuela recupera conexión bancaria con EE. UU. y desafía el uso de USDT",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 8,
+   "fuente": "CriptoNoticias",
+   "url": "https://www.criptonoticias.com/comunidad/adopcion/venezuela-recupera-conexion-bancaria-ee-uu-desafia-uso/",
+   "publicado": "2026-12-19T19:27+00:00",
+   "generado": "2026-12-19T19:58+00:00",
+   "otros": []
+  },
   {
    "id": "a58ee6e551aa",
    "tipo": "titular",
@@ -27,6 +71,20 @@
    "url": "https://eldiario.com/2026/12/19/el-peso-fiscal-del-campo/",
    "publicado": "2026-12-19T18:35+00:00",
    "generado": "2026-12-19T19:22+00:00",
+   "otros": []
+  },
+  {
+   "id": "b3e74a0036b1",
+   "tipo": "titular",
+   "titular": "El ajuste que propone el Seniat: toca la Unidad Tributaria",
+   "original": "El ajuste que propone el Seniat: toca la Unidad Tributaria",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 9,
+   "fuente": "2001 Online",
+   "url": "https://2001online.com/nacionales/el-ajuste-que-propone-el-seniat-toca-la-unidad-tributaria-20261219141500",
+   "publicado": "2026-12-19T18:21+00:00",
+   "generado": "2026-12-19T19:58+00:00",
    "otros": []
   },
   {
@@ -72,6 +130,20 @@
    "otros": [
     "Transparencia denuncia que el Presupuesto 2027 está lleno de \"opacidad, inconsistencias y evasión de controles\" (Monitoreamos)"
    ]
+  },
+  {
+   "id": "179baa1216d3",
+   "tipo": "titular",
+   "titular": "Panorama para los créditos según la Banca Venezolana: qué deben hacer las empresas en 2027",
+   "original": "Panorama para los créditos según la Banca Venezolana: qué deben hacer las empresas en 2027",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 8,
+   "fuente": "2001 Online",
+   "url": "https://2001online.com/nacionales/panorama-para-los-creditos-segun-la-banca-venezolana-que-deben-hacer-las-empresas-en-2027-20261219133000",
+   "publicado": "2026-12-19T17:36+00:00",
+   "generado": "2026-12-19T19:58+00:00",
+   "otros": []
   },
   {
    "id": "5effeebd52b1",
