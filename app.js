@@ -82,7 +82,7 @@ async function cargar() {
   dibujarNav();
   dibujar();
   cargarNoticias();
-  cargarTasas().then(() => { if (S.tasas && S.vista !== 'noticias' && S.vista !== 'calculadora') dibujar(); });
+  cargarTasas(true).then(() => { if (S.tasas && S.vista !== 'noticias' && S.vista !== 'calculadora') dibujar(); });
 }
 
 async function cargarNoticias() {
@@ -105,7 +105,7 @@ const noLeidas = () => (S.visto ? S.noticias.filter((n) => (n.generado || '') > 
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState !== 'visible' || !S.datos) return;
   cargarNoticias();
-  cargarTasas().then(() => { if (S.tasas && S.vista !== 'noticias' && S.vista !== 'calculadora') dibujar(); });
+  cargarTasas(true).then(() => { if (S.tasas && S.vista !== 'noticias' && S.vista !== 'calculadora') dibujar(); });
 });
 
 // ------------------------------------------------------------------ navegación
