@@ -560,28 +560,29 @@
   "f07595e853cb": "2026-12-19T06:44+00:00",
   "7fdd7b9750c6": "2026-12-19T06:44+00:00",
   "8cc06636aea2": "2026-12-19T06:44+00:00",
-  "6a44c7b9ec61": "2026-12-19T06:44+00:00"
+  "6a44c7b9ec61": "2026-12-19T06:44+00:00",
+  "620598c9cecc": "2026-12-19T07:34+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-19",
-  "llamadas": 9,
-  "notas": 27
+  "llamadas": 10,
+  "notas": 28
  },
  "ultima": {
-  "hora": "2026-12-19T06:44+00:00",
-  "titulares": 308,
-  "nuevos": 5,
+  "hora": "2026-12-19T07:34+00:00",
+  "titulares": 307,
+  "nuevos": 1,
   "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "06:44:46 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "06:44:46 308 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
-   "06:44:46 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "06:44:52 Titular (9): Alejandro Betancourt, el hombre elegido por Trump para resucitar el petróleo venezolano"
+   "07:34:45 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "07:34:45 307 titulares recientes; 1 nuevos a evaluar; 0 pendientes",
+   "07:34:45 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "07:34:51 Titular (7): Cañicultores rechazan que el gobierno insista en importar cuando apenas se está en proceso"
   ]
  }
 }
