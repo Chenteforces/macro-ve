@@ -672,30 +672,41 @@
   "7e32d793c9c7": "2026-12-19T17:27+00:00",
   "e56c531bd673": "2026-12-19T17:27+00:00",
   "24f4cee00052": "2026-12-19T17:27+00:00",
-  "358f6b2ee477": "2026-12-19T17:27+00:00"
+  "358f6b2ee477": "2026-12-19T17:27+00:00",
+  "0d88c83e2666": "2026-12-19T17:56+00:00",
+  "5effeebd52b1": "2026-12-19T17:56+00:00",
+  "0b1c211bd113": "2026-12-19T17:56+00:00",
+  "3c8c27debee7": "2026-12-19T17:56+00:00",
+  "6c138abda13a": "2026-12-19T17:56+00:00",
+  "c2d297698fe3": "2026-12-19T17:56+00:00",
+  "66e1c2f13e9f": "2026-12-19T17:56+00:00",
+  "3097f17957b2": "2026-12-19T17:56+00:00",
+  "c8c7ef07b404": "2026-12-19T17:56+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-19",
-  "llamadas": 27,
-  "notas": 54
+  "llamadas": 28,
+  "notas": 59
  },
  "ultima": {
-  "hora": "2026-12-19T17:27+00:00",
-  "titulares": 256,
-  "nuevos": 8,
-  "redactadas": 3,
+  "hora": "2026-12-19T17:56+00:00",
+  "titulares": 252,
+  "nuevos": 9,
+  "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "17:27:44 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "17:27:44 256 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
-   "17:27:44 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "17:27:51 Titular (9): Presentan detalles de la Reforma Tributaria 2027 ante el sector económico",
-   "17:27:51 Titular (9): Venezuela estrecha lazos con la banca multilateral y avanza en la normalización de sus rel",
-   "17:27:51 Titular (8): EE.UU. impone nuevas sanciones a empresas y funcionarios vinculados a Cuba"
+   "17:56:50 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "17:56:50 252 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
+   "17:56:50 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "17:56:56 Titular (9): Acuerdo por el oro venezolano abre nueva etapa en el litigio de Londres, pero no garantiza",
+   "17:56:57 Titular (9): Venezuela — Venezuela: el Seniat presenta medidas de alivio fiscal, amnistía y digitalizac",
+   "17:56:57 Titular (8): Transparencia Venezuela denuncia «opacidad, inconsistencias y evasión de controles» en el ",
+   "17:56:57 Titular (8): Primer fondo de capital de riesgo de Venezuela debuta en bolsa y capta a 2.200 inversionis",
+   "17:56:58 Titular (7): Chile realizará misión empresarial a Venezuela el 25 y 26 de enero, con el fin de explorar"
   ]
  }
 }
