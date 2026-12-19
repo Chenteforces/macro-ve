@@ -776,31 +776,33 @@
   "7b3e82388ffb": "2026-12-19T22:45+00:00",
   "776cee3036c8": "2026-12-19T22:45+00:00",
   "6c798ef74778": "2026-12-19T22:45+00:00",
-  "efc96f00799f": "2026-12-19T22:45+00:00"
+  "efc96f00799f": "2026-12-19T22:45+00:00",
+  "f9b739dbeeaf": "2026-12-19T23:12+00:00",
+  "11f03aaf3b4b": "2026-12-19T23:12+00:00",
+  "83abfcbd4f2f": "2026-12-19T23:12+00:00",
+  "8d1499a04247": "2026-12-19T23:12+00:00",
+  "fcdbcc49e762": "2026-12-19T23:12+00:00",
+  "b21dc34c61d5": "2026-12-19T23:12+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-19",
-  "llamadas": 36,
+  "llamadas": 37,
   "notas": 89
  },
  "ultima": {
-  "hora": "2026-12-19T22:45+00:00",
-  "titulares": 235,
-  "nuevos": 12,
-  "redactadas": 4,
-  "avisos": 1,
+  "hora": "2026-12-19T23:12+00:00",
+  "titulares": 236,
+  "nuevos": 6,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "22:45:35 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "22:45:35 235 titulares recientes; 12 nuevos a evaluar; 0 pendientes",
-   "22:45:35 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "22:45:42 Titular (8): Economista José Guerra advierte caída de reservas y menor crecimiento económico pese al al",
-   "22:45:42 Titular (7): Cendas – FVM: precio en bolívares de una hallaca en 2026 aumentó 348 % respecto al año pas",
-   "22:45:43 Titular (7): Venezuela presenta en Egipto el plan Venezuela Renace y propone una nueva agenda de cooper",
-   "22:45:43 Titular (7): Contadores respaldan la modernización tributaria y plantean propuestas a las reformas trib"
+   "23:12:39 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "23:12:39 236 titulares recientes; 6 nuevos a evaluar; 0 pendientes",
+   "23:12:40 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
