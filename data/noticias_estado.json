@@ -633,30 +633,36 @@
   "421863fde119": "2026-12-19T15:00+00:00",
   "403eaa39b4a6": "2026-12-19T15:00+00:00",
   "f6118f43ae1a": "2026-12-19T15:00+00:00",
-  "25cb77782109": "2026-12-19T15:00+00:00"
+  "25cb77782109": "2026-12-19T15:00+00:00",
+  "9905b58e378f": "2026-12-19T15:34+00:00",
+  "edb3d1fb0c82": "2026-12-19T15:34+00:00",
+  "e8c5e517222b": "2026-12-19T15:34+00:00",
+  "61c2d6141fad": "2026-12-19T15:34+00:00",
+  "42e78b14aacd": "2026-12-19T15:34+00:00",
+  "9671aa282028": "2026-12-19T15:34+00:00",
+  "1847bf1a5b1d": "2026-12-19T15:34+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-19",
-  "llamadas": 23,
-  "notas": 43
+  "llamadas": 24,
+  "notas": 45
  },
  "ultima": {
-  "hora": "2026-12-19T15:00+00:00",
-  "titulares": 267,
-  "nuevos": 9,
-  "redactadas": 3,
+  "hora": "2026-12-19T15:34+00:00",
+  "titulares": 263,
+  "nuevos": 7,
+  "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "15:00:28 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "15:00:28 267 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
-   "15:00:28 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "15:00:35 Titular (8): Una familia venezolana necesita 766 dólares solo para la alimentación del mes",
-   "15:00:35 Titular (6): Industria del café en Venezuela proyecta cerrar 2026 con 3,8 millones de plantas sembradas",
-   "15:00:35 Titular (6): El rendimiento de arroz de Venezuela en 2026 se ubica 4.790 kilos, 210 kilos menor al cicl"
+   "15:34:25 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "15:34:25 263 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
+   "15:34:25 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "15:34:30 Titular (10): Economista Asdrúbal Oliveros señaló que el BCV prevé reducir encaje legal en 2027 para oto",
+   "15:34:31 Titular (6): Reconocida tienda de ropa y calzado abre su tienda más grande en Sabana Grande: detalles"
   ]
  }
 }
