@@ -82,6 +82,7 @@ async function cargar() {
   dibujarNav();
   dibujar();
   cargarNoticias();
+  cargarTasas().then(() => { if (S.tasas && S.vista !== 'noticias' && S.vista !== 'calculadora') dibujar(); });
 }
 
 async function cargarNoticias() {
@@ -101,7 +102,11 @@ const slug = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCa
 const enNoticias = () => S.datos && S.vista === 'noticias';
 const noLeidas = () => (S.visto ? S.noticias.filter((n) => (n.generado || '') > S.visto).length : 0);
 // al volver a la app (p. ej. desde un aviso) se buscan noticias nuevas
-document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && S.datos) cargarNoticias(); });
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState !== 'visible' || !S.datos) return;
+  cargarNoticias();
+  cargarTasas().then(() => { if (S.tasas && S.vista !== 'noticias' && S.vista !== 'calculadora') dibujar(); });
+});
 
 // ------------------------------------------------------------------ navegación
 // Tres vistas, como la app de indicadores de un banco central:
@@ -213,6 +218,75 @@ function dibujarIndicadores(cont) {
   });
 }
 
+// ------------------------------------------------------------------ tasas en vivo (data/tasas.json, nube cada ~15 min)
+// Binance P2P (promedio compra/venta) = dólar paralelo actual; BCV consultado 3 veces al día con su fecha valor.
+const hoyCcs = () => diaCcs(new Date());
+const URL_BINANCE = 'https://criptoya.com/api/binancep2p/USDT/VES/1';
+async function cargarTasas(enVivo = false) {
+  const pedidos = [fetch('data/tasas.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).catch(() => null)];
+  if (enVivo) pedidos.push(fetch(URL_BINANCE, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).catch(() => null));
+  const [doc, vivo] = await Promise.all(pedidos);
+  if (doc) S.tasas = doc;
+  if (vivo && vivo.bid > 0 && vivo.ask > 0) {
+    const hora = new Date((vivo.time ? vivo.time * 1000 : Date.now()));
+    const b = { compra: vivo.bid, venta: vivo.ask, promedio: (vivo.bid + vivo.ask) / 2, hora: hora.toISOString(), vivo: true };
+    if (vivo.ask < vivo.bid * 0.98) {  // puntas invertidas: anuncio atípico (mismo criterio que la nube)
+      const ref = (S.tasas && S.tasas.binance && S.tasas.binance.promedio) || vivo.bid;
+      b.promedio = Math.abs(vivo.bid - ref) <= Math.abs(vivo.ask - ref) ? vivo.bid : vivo.ask;
+      b.atipico = true;
+    }
+    S.tasas = S.tasas || { bcv: [], binance_hist: [] };
+    if (!S.tasas.binance || new Date(S.tasas.binance.hora) <= hora) S.tasas.binance = b;
+  }
+  aplicarTasas();
+  return Boolean(doc || vivo);
+}
+// tasa oficial vigente en una fecha: la más reciente entre la serie de la base y las consultas al BCV de la nube
+function oficialEn(iso) {
+  const a = tasaEn('tc_d', iso);
+  const lista = ((S.tasas && S.tasas.bcv) || []).filter((x) => x.fecha <= iso).sort((x, y) => (x.fecha < y.fecha ? 1 : -1));
+  const b = lista[0] ? { f: lista[0].fecha, v: lista[0].valor } : null;
+  if (a && b) return b.f >= a.f ? b : a;
+  return a || b;
+}
+// tasa BCV ya publicada con fecha valor posterior a hoy (el BCV suele anunciar la del siguiente día hábil)
+const proximaBCV = () => {
+  const u = oficialEn('9999-12-31');
+  return u && u.f > hoyCcs() ? { fecha: u.f, valor: u.v } : null;
+};
+// paralelo en una fecha: Binance P2P en vivo (hoy), su historial de la nube (últimos ~14 días) o la serie de la base
+function paraleloEn(iso) {
+  const t = S.tasas || {};
+  const b = t.binance;
+  if (b && iso >= diaCcs(new Date(b.hora))) return { f: diaCcs(new Date(b.hora)), v: b.promedio, bin: true, hora: new Date(b.hora), compra: b.compra, venta: b.venta, atipico: b.atipico };
+  const h = (t.binance_hist || []).filter((p) => diaCcs(new Date(p[0])) <= iso);
+  const serie = tasaEn('par_d', iso);
+  if (h.length) {
+    const p = h[h.length - 1], f = diaCcs(new Date(p[0]));
+    if (!serie || f >= serie.f) return { f, v: p[1], bin: true, hora: new Date(p[0]) };
+  }
+  return serie;
+}
+const horaCorta = (d) => `${etiqueta(fecha(diaCcs(d)), 'diaria')} ${horaCcs(d)}`;
+// los indicadores de Inicio y Tipo de cambio muestran las tasas más recientes de la nube
+function aplicarTasas() {
+  if (!S.datos || !S.tasas) return;
+  const of = oficialEn('9999-12-31'), b = S.tasas.binance;  // última tasa BCV publicada, como en la base
+  const ultimaBase = S.datos.series.tc_d.f[S.datos.series.tc_d.f.length - 1];
+  S.datos.secciones.forEach((s) => (s.subs || []).forEach((sub) => (sub.kpis || []).forEach((k) => {
+    if (!k._orig) k._orig = { v: k.v, n: k.n, d: k.d, s: k.s, g: k.g };
+    if (/^(Dólar oficial BCV|Oficial BCV)$/.test(k.t) && of && of.f > ultimaBase) {
+      Object.assign(k, { v: nf(of.v, 2), n: `valor ${etiqueta(fecha(of.f), 'diaria')}`, d: '', s: 0, g: 0 });
+    }
+    if (/^(Dólar paralelo|Paralelo)$/.test(k.t) && b) {
+      Object.assign(k, { v: nf(b.promedio, 2), n: `Binance P2P · ${horaCorta(new Date(b.hora))}`, d: '', s: 0, g: 0 });
+    }
+    if (/^Brecha cambiaria$/.test(k.t) && b && of) {
+      Object.assign(k, { v: nf((b.promedio / of.v - 1) * 100, 1), n: 'Binance P2P / oficial − 1', d: '', s: 0, g: 0 });
+    }
+  })));
+}
+
 // ------------------------------------------------------------------ calculadora cambiaria
 // Tasa vigente en una fecha: el último dato publicado en esa fecha o antes (fines de semana y feriados).
 function tasaEn(id, iso) {
@@ -232,16 +306,17 @@ function leerMonto(t) {
   return Number.isFinite(v) && v >= 0 ? v : null;
 }
 function dibujarCalculadora(cont) {
-  const tc = S.datos.series.tc_d, ultima = tc.f[tc.f.length - 1];
-  const C = S.calc = S.calc || { moneda: leer('calc-moneda') || 'usd', monto: '', fecha: ultima, fechaFija: false };
-  if (!C.fechaFija) C.fecha = ultima;
+  const tc = S.datos.series.tc_d, hoy = hoyCcs();
+  const tope = hoy > tc.f[tc.f.length - 1] ? hoy : tc.f[tc.f.length - 1];
+  const C = S.calc = S.calc || { moneda: leer('calc-moneda') || 'usd', monto: '', fecha: hoy, fechaFija: false };
+  if (!C.fechaFija) C.fecha = hoy;
   const v = el('button', { type: 'button', class: 'volver' }, '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>Indicadores');
   v.onclick = () => navegar('#indicadores');
   cont.appendChild(v);
   cont.appendChild(el('div', { class: 'sec-title' }, '<h2>Calculadora cambiaria</h2>'));
   const caja = el('section', { class: 'calc' }, `
     <div class="calc-fila">
-      <label class="campo"><span>Fecha de consulta</span><input id="c-fecha" type="date" min="${tc.f[0]}" max="${ultima}" value="${C.fecha}"></label>
+      <label class="campo"><span>Fecha de consulta</span><input id="c-fecha" type="date" min="${tc.f[0]}" max="${tope}" value="${C.fecha}"></label>
       <div class="campo"><span>Moneda que tienes</span>
         <div class="seg" role="radiogroup" aria-label="Moneda que tienes">
           <button type="button" role="radio" data-m="bs">Bs</button><button type="button" role="radio" data-m="usd">US$</button>
@@ -256,7 +331,7 @@ function dibujarCalculadora(cont) {
     </div>
     <p class="calc-tasas" id="c-tasas"></p>
     <div class="calc-bot"><button type="button" class="btn-pri" id="c-act">Actualizar tasas</button><button type="button" class="btn-sec" id="c-limpiar">Limpiar</button></div>
-    <p class="fuente">Oficial: BCV. Paralelo: promedio de referencias de mercado (ve.dolarapi.com), no oficial. Montos en bolívares actuales; las fechas anteriores a las reconversiones usan la serie reexpresada.</p>`);
+    <p class="fuente">Oficial: BCV (se consulta a las 9:00, 17:00 y 21:00). Paralelo: Binance P2P, promedio de compra y venta de USDT (vía CriptoYa), se actualiza cada ~15 min y en vivo al tocar «Actualizar tasas»; para fechas anteriores a las últimas dos semanas se usa el promedio de mercado de ve.dolarapi.com. Montos en bolívares actuales.</p>`);
   cont.appendChild(caja);
   const q = (s) => caja.querySelector(s);
   const calcular = () => {
@@ -264,21 +339,29 @@ function dibujarCalculadora(cont) {
     caja.querySelectorAll('.seg button').forEach((b) => b.setAttribute('aria-checked', String(b.dataset.m === C.moneda)));
     const usd = C.moneda === 'usd';
     q('#c-lab').textContent = usd ? 'Monto en US$' : 'Monto en Bs';
-    const of = tasaEn('tc_d', C.fecha), pa = tasaEn('par_d', C.fecha);
+    const of = oficialEn(C.fecha), pa = paraleloEn(C.fecha);
     const m = leerMonto(C.monto);
     if (!of) { q('#c-tasas').textContent = 'No hay tasas para esa fecha.'; return; }
-    const fTxt = etiqueta(fecha(of.f), 'diaria');
-    const aviso = of.f !== C.fecha ? ` (último dato disponible antes del ${etiqueta(fecha(C.fecha), 'diaria')})` : '';
-    q('#c-tasas').innerHTML = `Tasas del ${fTxt}${aviso}: oficial BCV <b class="num">${nf(of.v, 2)}</b>` +
-      (pa ? ` · paralelo <b class="num">${nf(pa.v, 2)}</b>${pa.f !== of.f ? ` (del ${etiqueta(fecha(pa.f), 'diaria')})` : ''} · brecha ${nf((pa.v / of.v - 1) * 100, 1)}%` : '') + ' Bs/US$';
-    const base = pa || of, nomBase = pa ? 'paralelo' : 'oficial BCV';
-    q('#r-lab').textContent = usd ? `Resultado en Bs al ${nomBase}` : `Resultado en US$ al ${nomBase}`;
+    const nomPa = pa && pa.bin ? 'Binance P2P' : 'paralelo';
+    let tasas = `Oficial BCV <b class="num">${nf(of.v, 2)}</b> (valor ${etiqueta(fecha(of.f), 'diaria')})`;
+    if (pa) {
+      tasas += pa.bin
+        ? `<br>Binance P2P <b class="num">${nf(pa.v, 2)}</b> (${horaCorta(pa.hora)}${pa.compra ? `; compra ${nf(pa.compra, 2)} · venta ${nf(pa.venta, 2)}` : ''})` +
+          (pa.atipico ? '<br><small>Las puntas de Binance están invertidas (posible anuncio atípico); se usa la más cercana a la última tasa válida.</small>' : '')
+        : `<br>Paralelo <b class="num">${nf(pa.v, 2)}</b> (${etiqueta(fecha(pa.f), 'diaria')})`;
+      tasas += `<br>Brecha ${nf((pa.v / of.v - 1) * 100, 1)}% · Bs por US$`;
+    }
+    const prox = proximaBCV();
+    if (prox && C.fecha >= hoy) tasas += `<br>Nueva tasa BCV con valor ${etiqueta(fecha(prox.fecha), 'diaria')}: <b class="num">${nf(prox.valor, 2)}</b>`;
+    q('#c-tasas').innerHTML = tasas;
+    const base = pa || of, nomBase = pa ? nomPa : 'oficial BCV';
+    q('#r-lab').textContent = usd ? `Resultado en Bs a ${nomBase}` : `Resultado en US$ a ${nomBase}`;
     q('#r-u').textContent = usd ? 'Bs' : 'US$';
     if (m === null) { q('#r-v').textContent = '–'; q('#r-alt').textContent = C.monto ? 'Escribe un monto válido, por ejemplo 1.250,50' : ''; q('#r-usdt').textContent = ''; return; }
     if (usd) {
       q('#r-v').textContent = nf(m * base.v, 2);
       q('#r-alt').innerHTML = pa ? `Al oficial BCV serían <b class="num">${nf(m * of.v, 2)} Bs</b> · diferencia ${nf(m * (pa.v - of.v), 2)} Bs` : '';
-      q('#r-usdt').innerHTML = pa ? `Si te pagan esos US$ en bolívares al BCV, al paralelo equivalen a <b class="num">${nf(m * of.v / pa.v, 2)} US$</b>` : '';
+      q('#r-usdt').innerHTML = pa ? `Si te pagan esos US$ en bolívares al BCV, a ${nomPa} equivalen a <b class="num">${nf(m * of.v / pa.v, 2)} ${pa.bin ? 'USDT' : 'US$'}</b>` : '';
     } else {
       q('#r-v').textContent = nf(m / base.v, 2);
       q('#r-alt').innerHTML = pa ? `Al oficial BCV serían <b class="num">${nf(m / of.v, 2)} US$</b>` : '';
@@ -286,22 +369,21 @@ function dibujarCalculadora(cont) {
     }
   };
   q('#c-monto').addEventListener('input', calcular);
-  q('#c-fecha').addEventListener('change', (e) => { C.fecha = e.target.value || ultima; C.fechaFija = C.fecha !== ultima; calcular(); });
+  q('#c-fecha').addEventListener('change', (e) => { C.fecha = e.target.value || hoy; C.fechaFija = C.fecha !== hoy; calcular(); });
   caja.querySelectorAll('.seg button').forEach((b) => (b.onclick = () => { C.moneda = b.dataset.m; guardar('calc-moneda', C.moneda); calcular(); }));
-  q('#c-limpiar').onclick = () => { C.monto = ''; C.fecha = ultima; C.fechaFija = false; q('#c-monto').value = ''; q('#c-fecha').value = ultima; calcular(); q('#c-monto').focus(); };
-  q('#c-act').onclick = async () => {
-    const b = q('#c-act'); b.disabled = true; b.textContent = 'Actualizando…';
-    try {
-      const r = await fetch('data/datos.json', { cache: 'no-cache' });
-      if (!r.ok) throw new Error(r.status);
-      const nuevo = await r.json();
-      S.datos.series = nuevo.series; S.datos.generado = nuevo.generado;
-      const [d, h] = (nuevo.generado || '').split(' ');
-      if (d) $('#actualizado').textContent = `Actualizado ${etiqueta(fecha(d), 'diaria')} ${(h || '').slice(0, 5)}`;
-      dibujar();
-    } catch (e) { b.disabled = false; b.textContent = 'Sin conexión, reintentar'; }
+  q('#c-limpiar').onclick = () => { C.monto = ''; C.fecha = hoy; C.fechaFija = false; q('#c-monto').value = ''; q('#c-fecha').value = hoy; calcular(); q('#c-monto').focus(); };
+  const actualizar = async (manual) => {
+    const b = q('#c-act');
+    if (manual) { b.disabled = true; b.textContent = 'Actualizando…'; }
+    const ok = await cargarTasas(true);
+    if (!document.body.contains(caja)) return;
+    if (manual && !ok) { b.disabled = false; b.textContent = 'Sin conexión, reintentar'; return; }
+    b.disabled = false; b.textContent = 'Actualizar tasas';
+    calcular();
   };
+  q('#c-act').onclick = () => actualizar(true);
   calcular();
+  actualizar(false);  // al abrir, la tasa de Binance en vivo
 }
 
 // ------------------------------------------------------------------ contenido
