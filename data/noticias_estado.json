@@ -551,17 +551,21 @@
   "4e72323f4905": "2026-12-19T05:07+00:00",
   "f89fafb38291": "2026-12-19T05:07+00:00",
   "1cecc6a5fbd1": "2026-12-19T05:07+00:00",
-  "53ddcfeded55": "2026-12-19T05:07+00:00"
+  "53ddcfeded55": "2026-12-19T05:07+00:00",
+  "daaca71fdcf2": "2026-12-19T05:50+00:00",
+  "11e13400f1cc": "2026-12-19T05:50+00:00",
+  "4d76a2522ce6": "2026-12-19T05:50+00:00",
+  "606efd187e96": "2026-12-19T05:50+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-19",
-  "llamadas": 7,
-  "notas": 24
+  "llamadas": 8,
+  "notas": 26
  },
  "ultima": {
-  "hora": "2026-12-19T05:07+00:00",
-  "titulares": 313,
+  "hora": "2026-12-19T05:50+00:00",
+  "titulares": 307,
   "nuevos": 4,
   "redactadas": 2,
   "avisos": 1,
@@ -569,11 +573,11 @@
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "05:07:53 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "05:07:53 313 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
-   "05:07:53 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "05:07:59 Titular (8): Colombia y Venezuela: el embajador anticipó que el gasoducto de 220 kilómetros volverá a f",
-   "05:07:59 Titular (6): Daniela Cabello, hija del número dos del chavismo, sale de la lista negra de Estados Unido"
+   "05:50:28 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "05:50:28 307 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
+   "05:50:28 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "05:50:34 Titular (9): Banco Central de Venezuela Balance al 30/11/2026",
+   "05:50:34 Titular (7): Las inversiones españolas en Venezuela, en riesgo por el choque diplomático entre Delcy Ro"
   ]
  }
 }
