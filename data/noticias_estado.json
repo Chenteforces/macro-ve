@@ -532,69 +532,32 @@
   "ed4a5a4aced3": "2026-12-19T02:14+00:00",
   "dcf1c5eecc41": "2026-12-19T02:14+00:00",
   "9f91bcbcfa59": "2026-12-19T02:14+00:00",
-  "5fbd4bf76368": "2026-12-19T02:14+00:00"
+  "5fbd4bf76368": "2026-12-19T02:14+00:00",
+  "e5614fcbd07f": "2026-12-19T02:57+00:00"
  },
- "pendientes": [
-  {
-   "id": "139e719ad1c5",
-   "titulo": "Realizan jornada para entrega de tarjetas de crédito en esta red de supermercados: fechas y horarios",
-   "fuente": "2001 Online",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNmhBRGw3MFdEeVlqdmF2ZGdlSzA2Uk55YzRkYzFIQ1pad3lOSXdNZk9haVRNYVYxNW40c3FBYzJ0RzRENVZ3SFFySFF1YktaU2lMQS16NlhNNzVtbjN4Ny01YVo4U3p6U0RneXRXdXZzOHJpMTJYMjVpcWFWZjBSRW5adXh4QWRjVFpiNWFsT2pOUnVNRHJhRWFtSmpDZ2RxWG02UFJ0QjJVUVluQ3VBODJ4MjBlUEUzMVd0dFVTeUhDRXZOTVMyVUtYRFgxdThIcldWbDFBemtpV0NCT0dCMQ?oc=5",
-   "fecha": "2026-12-18T19:05+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Finanzas y banca",
-   "relacionados": []
-  },
-  {
-   "id": "705dad948ad3",
-   "titulo": "Gobierno de República Dominicana y Cavedom buscan portenciar el turismo y el comercio",
-   "fuente": "Descifrado",
-   "url": "https://www.descifrado.com/2026/12/18/gobierno-de-republica-dominicana-y-cavedom-buscan-portenciar-el-turismo-y-el-comercio/",
-   "fecha": "2026-12-18T23:06+00:00",
-   "resumen": "En un paso decisivo para el fortalecimiento de los lazos bilaterales, el Cónsul General de la República Dominicana en Venezuela, Héctor Pastor Vázquez Frías, sostuvo una reunión de trabajo con la junta directiva de la Cámara Venezolana Dominicana (CAVEDOM), encabezada por su presidente, el ingeniero Richar Encarnación Bolívar. El encuentro tuvo como objetivo principal reactivar […] La entrada Gobi",
-   "gn": false,
-   "puntaje": 6,
-   "categoria": "Comercio exterior",
-   "relacionados": []
-  },
-  {
-   "id": "f4c73685a685",
-   "titulo": "#EnVideo📹| Presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, anunció la solicitud de un plan especial de medicinas dirigido a los pensionados con enfermedades crónicas, el cual entrará en vigencia a partir del próximo año para gara",
-   "fuente": "Instagram",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZZlJXZVB2bDhqRmlQbkZNcXVnYjJGd2NDblBweWJiWW9uTlUzX1liSzZqblZUUzBCVkZRUWtkV3dxMU5PcGN5WEhjRzY2V2ZzVTJ1R0p3?oc=5",
-   "fecha": "2026-12-18T20:01+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Fiscal",
-   "relacionados": []
-  }
- ],
+ "pendientes": [],
  "cuota": {
   "fecha": "2026-12-19",
-  "llamadas": 3,
-  "notas": 15
+  "llamadas": 4,
+  "notas": 19
  },
  "ultima": {
-  "hora": "2026-12-19T02:14+00:00",
-  "titulares": 312,
-  "nuevos": 10,
-  "redactadas": 5,
+  "hora": "2026-12-19T02:57+00:00",
+  "titulares": 313,
+  "nuevos": 1,
+  "redactadas": 4,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "02:14:06 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "02:14:06 312 titulares recientes; 10 nuevos a evaluar; 5 pendientes",
-   "02:14:06 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "02:14:12 Titular (8): CrÃ©dito privado enfrenta dilema de tasas altas en 2027",
-   "02:14:12 Titular (7): #EnVideo📹l Diputado a la Asamblea Nacional, Omar Farías, resaltó el momento estratégico qu",
-   "02:14:12 Titular (7): Venezuela Mobility Ventures debuta en la Bolsa de Caracas con entradas desde 1 dólar",
-   "02:14:13 Titular (7): Stellantis celebra 76 años en Venezuela con nuevos lanzamientos y proyecciones para el 202",
-   "02:14:13 Titular (7): Marcos Hernández López: Las expectativas Venezuela 2027 - LaPatilla.com"
+   "02:57:43 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "02:57:43 313 titulares recientes; 1 nuevos a evaluar; 3 pendientes",
+   "02:57:43 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "02:57:49 Titular (7): Realizan jornada para entrega de tarjetas de crédito en esta red de supermercados: fechas ",
+   "02:57:49 Titular (6): Gobierno de República Dominicana y Cavedom buscan portenciar el turismo y el comercio",
+   "02:57:49 Titular (6): #EnVideo📹| Presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, anunció l",
+   "02:57:49 Titular (6): Contratistas de Pdvsa Gas - Anaco entregaron pliego en La Campiña para exigir pagos"
   ]
  }
 }
