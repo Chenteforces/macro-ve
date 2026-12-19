@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-19T00:16+00:00",
+ "generado": "2026-12-19T01:25+00:00",
  "notas": [
+  {
+   "id": "2722b15fe7c9",
+   "tipo": "titular",
+   "titular": "Asamblea Nacional avanza hasta el artículo 192 de la reforma de la Ley de ISLR y prevé sancionar el Código Orgánico Tributario el lunes",
+   "original": "Asamblea Nacional avanza hasta el artículo 192 de la reforma de la Ley de ISLR y prevé sancionar el Código Orgánico Tributario el lunes",
+   "resumen": "La AN avanzó hasta el artículo 192 de la reforma de la Ley de ISLR; el lunes prevé sancionar el Código Orgánico Tributario.",
+   "categoria": "Fiscal",
+   "puntaje": 9,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/reforma-ley-islr-codigo-organico-tributario-asamblea-nacional/",
+   "publicado": "2026-12-19T00:35+00:00",
+   "generado": "2026-12-19T01:25+00:00",
+   "otros": []
+  },
   {
    "id": "c0dfb080c83a",
    "tipo": "titular",
@@ -114,6 +128,34 @@
    "otros": []
   },
   {
+   "id": "bde3d5a8c298",
+   "tipo": "titular",
+   "titular": "Radiografía de la minería y la metalurgia en Venezuela durante 2026",
+   "original": "Radiografía de la minería y la metalurgia en Venezuela durante 2026",
+   "resumen": "La minería y metalurgia venezolana ha experimentado durante 2026 una de las etapas de mayor inquietud institucional y productiva del siglo XXI, consecuencia de la destrucción del sector extractivo y de las industrias pro",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "Descifrado",
+   "url": "https://www.descifrado.com/2026/12/18/radiografia-de-la-mineria-y-la-metalurgia-en-venezuela-durante-2026/",
+   "publicado": "2026-12-18T22:02+00:00",
+   "generado": "2026-12-19T01:25+00:00",
+   "otros": []
+  },
+  {
+   "id": "7b2c71a832f8",
+   "tipo": "titular",
+   "titular": "N58: el primer banco digital de Venezuela lanza su aplicación móvil",
+   "original": "N58: el primer banco digital de Venezuela lanza su aplicación móvil",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "El Estímulo",
+   "url": "https://elestimulo.com/elinteres/banca/2026-12-18/n58-banco-digital-venezuela-aplicacion-movil/",
+   "publicado": "2026-12-18T21:39+00:00",
+   "generado": "2026-12-19T01:25+00:00",
+   "otros": []
+  },
+  {
    "id": "063e71220b18",
    "tipo": "titular",
    "titular": "NABEP, la petrolera socia de EE.UU. en Venezuela, abrirá una sede en Texas",
@@ -125,6 +167,20 @@
    "url": "https://www.bancaynegocios.com/nabep-la-petrolera-socia-de-ee-uu-en-venezuela-abrira-una-sede-en-texas/",
    "publicado": "2026-12-18T21:33+00:00",
    "generado": "2026-12-18T21:49+00:00",
+   "otros": []
+  },
+  {
+   "id": "0c0d8c756a0d",
+   "tipo": "titular",
+   "titular": "Índice Bursátil Caracas cayó 3,90% en la semana y cerró en 8.918,26 puntos",
+   "original": "Índice Bursátil Caracas cayó 3,90% en la semana y cerró en 8.918,26 puntos",
+   "resumen": "El Índice Bursátil Caracas cayó 3,90% en la semana y cerró en 8.918,26 puntos. Protinal lideró las negociaciones en la bolsa venezolana.",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/bolsa-de-valores-de-caracas-18-diciembre-2026/",
+   "publicado": "2026-12-18T21:17+00:00",
+   "generado": "2026-12-19T01:25+00:00",
    "otros": []
   },
   {
@@ -153,6 +209,20 @@
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX2cwZ3FsRDFvdko4VEhPcms1TlpQYVQ1bzhKdmlPeXZ2ajVDajBSNUFxOF9peVc3d1QwR2dPdU1aeWExQlp2enZCaGI2V3RlY3JNUDIwLTY5dFE0YjFHcGxXb2M5UVF4NFU3T21RMkV5czR3bDVieGZQcS1hbzdHZ1gxWW9kV1B2SWVTRTJrN1FIRzA1bFRDQzFNUkcxTWNTNEp0b19IS18?oc=5",
    "publicado": "2026-12-18T20:31+00:00",
    "generado": "2026-12-18T23:44+00:00",
+   "otros": []
+  },
+  {
+   "id": "9705766370e2",
+   "tipo": "titular",
+   "titular": "Stellantis Venezuela acelera con un portafolio renovado de Jeep y RAM y apunta al Top 5 en 2027",
+   "original": "Stellantis Venezuela acelera con un portafolio renovado de Jeep y RAM y apunta al Top 5 en 2027",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "Unionradio.net",
+   "url": "https://unionradio.net/stellantis-venezuela-acelera-con-un-portafolio-renovado-de-jeep-y-ram-y-apunta-al-top-5-en-2027/",
+   "publicado": "2026-12-18T20:25+00:00",
+   "generado": "2026-12-19T01:25+00:00",
    "otros": []
   },
   {
