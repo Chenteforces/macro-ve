@@ -1,6 +1,48 @@
 {
- "generado": "2026-12-18T23:44+00:00",
+ "generado": "2026-12-19T00:16+00:00",
  "notas": [
+  {
+   "id": "c0dfb080c83a",
+   "tipo": "titular",
+   "titular": "Chile enviará su primera misión empresarial oficial a Venezuela en enero de 2027",
+   "original": "Chile enviará su primera misión empresarial oficial a Venezuela en enero de 2027",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "Últimas Noticias",
+   "url": "https://ultimasnoticias.com.ve/economia/chile-enviara-su-primera-mision-empresarial-oficial-a-venezuela-en-enero-de-2027/",
+   "publicado": "2026-12-18T23:54+00:00",
+   "generado": "2026-12-19T00:16+00:00",
+   "otros": []
+  },
+  {
+   "id": "4a3ec9b2cf66",
+   "tipo": "titular",
+   "titular": "BCV prepara nueva intervención cambiaria para inyectar divisas a la banca",
+   "original": "BCV prepara nueva intervención cambiaria para inyectar divisas a la banca",
+   "resumen": "",
+   "categoria": "Cambiario",
+   "puntaje": 9,
+   "fuente": "Noticiascol.com",
+   "url": "https://www.noticiascol.com/2026/12/18/bcv-prepara-nueva-intervencion-cambiaria-para-inyectar-divisas-a-la-banca/",
+   "publicado": "2026-12-18T23:35+00:00",
+   "generado": "2026-12-19T00:16+00:00",
+   "otros": []
+  },
+  {
+   "id": "9edddf145ec1",
+   "tipo": "titular",
+   "titular": "Distorsiones de precios en Venezuela: un café mediano puede costar 400 o 2.400 bolívares",
+   "original": "Distorsiones de precios en Venezuela: un café mediano puede costar 400 o 2.400 bolívares",
+   "resumen": "La marcada disparidad en el costo de un mismo producto dentro de un terminal en Venezuela refleja las distorsiones que atraviesa la economía del país. A través de la red social X, una usuaria relató su experiencia en el ",
+   "categoria": "Precios",
+   "puntaje": 7,
+   "fuente": "Descifrado",
+   "url": "https://www.descifrado.com/2026/12/18/distorsiones-de-precios-en-venezuela-un-cafe-mediano-puede-costar-400-o-2-400-bolivares/",
+   "publicado": "2026-12-18T23:31+00:00",
+   "generado": "2026-12-19T00:16+00:00",
+   "otros": []
+  },
   {
    "id": "0c5eaefe0234",
    "tipo": "titular",
@@ -154,6 +196,22 @@
    "publicado": "2026-12-18T19:31+00:00",
    "generado": "2026-12-18T21:49+00:00",
    "otros": []
+  },
+  {
+   "id": "91f98219fd17",
+   "tipo": "titular",
+   "titular": "La refinadora tailandesa Tipco Asphalt busca un acuerdo de suministro para importar crudo venezolano, pero los recursos siguen sin llegar al ciudadano de a pie",
+   "original": "La refinadora tailandesa Tipco Asphalt busca un acuerdo de suministro para importar crudo venezolano, pero los recursos siguen sin llegar al ciudadano de a pie",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "Howl.link",
+   "url": "https://t.co/qFbwJDobXy",
+   "publicado": "2026-12-18T19:30+00:00",
+   "generado": "2026-12-19T00:16+00:00",
+   "otros": [
+    "Tipco Asphalt de Tailandia busca un acuerdo para importar petróleo venezolano y asegurar suministro: Reuters (HispanoPost)"
+   ]
   },
   {
    "titular": "El BCV efectúa una nueva intervención cambiaria en diciembre",
@@ -419,6 +477,20 @@
    "publicado": "2026-12-18T03:35+00:00",
    "generado": "2026-12-18T15:36+00:00",
    "original": "EEUU levanta sanciones contra hija de poderoso ministro del Interior de Venezuela"
+  },
+  {
+   "id": "7b68e33da067",
+   "tipo": "titular",
+   "titular": "EU quiere que energéticas refinen en China • Internacional",
+   "original": "EU quiere que energéticas refinen en China • Internacional",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Forbes México",
+   "url": "https://forbes.com.mx/eu-quiere-que-energeticas-refinen-en-china/",
+   "publicado": "2026-12-18T03:00+00:00",
+   "generado": "2026-12-19T00:16+00:00",
+   "otros": []
   },
   {
    "titular": "BCV y Comité de Tesoreros instalan mesa técnica de coordinación financiera",

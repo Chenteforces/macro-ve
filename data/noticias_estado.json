@@ -496,42 +496,16 @@
   "7f536a620b90": "2026-12-18T23:44+00:00",
   "c007113a46b5": "2026-12-18T23:44+00:00",
   "6e4a18db6c1e": "2026-12-18T23:44+00:00",
-  "052a1f52ca63": "2026-12-18T23:44+00:00"
+  "052a1f52ca63": "2026-12-18T23:44+00:00",
+  "b852d450cd6e": "2026-12-19T00:16+00:00",
+  "0c4c0fceab38": "2026-12-19T00:16+00:00",
+  "c0dfb080c83a": "2026-12-19T00:16+00:00",
+  "41d127af9d80": "2026-12-19T00:16+00:00",
+  "4a3ec9b2cf66": "2026-12-19T00:16+00:00",
+  "e4d5b35a9677": "2026-12-19T00:16+00:00",
+  "7b68e33da067": "2026-12-19T00:16+00:00"
  },
  "pendientes": [
-  {
-   "id": "91f98219fd17",
-   "titulo": "La refinadora tailandesa Tipco Asphalt busca un acuerdo de suministro para importar crudo venezolano, pero los recursos siguen sin llegar al ciudadano de a pie",
-   "fuente": "Howl.link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1VSWl3c09kc181UGkwWHZnVHJ2c2E0RFQ4LWprRjNzaWwzV2NnX0VMWTlmOGt4bnN5Y0NV?oc=5",
-   "fecha": "2026-12-18T19:30+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 8,
-   "categoria": "Petróleo y energía",
-   "relacionados": [
-    "Tipco Asphalt de Tailandia busca un acuerdo para importar petróleo venezolano y asegurar suministro: Reuters (HispanoPost)"
-   ],
-   "alternas": [
-    {
-     "titulo": "Tipco Asphalt de Tailandia busca un acuerdo para importar petróleo venezolano y asegurar suministro: Reuters",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObW5qNEF3V1Y1LU1zcGdtaTM2ZThxZF8zSjhqSFdhU3NRMGFHRk5vaUlBYl92ZE5hVmt6ckl4YjUxV0hiVEdSdEhpcmd4eWZPX0FXM2J0d3hsTWYxZjk3V1NicWc3V3ZsVTBrZnZSVWt0TVloR3JGRk9HN3V5V3VuemdLVVhfM0c2bW4tWTdlYUpDR0lONUtjbEZmZnVVR25uVWdpUDFNYWpjMXc3Rl9zalc1WUxWMThWajJEU2luamVCUGNVTDdjU2ctbTk?oc=5",
-     "fuente": "HispanoPost"
-    }
-   ]
-  },
-  {
-   "id": "9edddf145ec1",
-   "titulo": "Distorsiones de precios en Venezuela: un café mediano puede costar 400 o 2.400 bolívares",
-   "fuente": "Descifrado",
-   "url": "https://www.descifrado.com/2026/12/18/distorsiones-de-precios-en-venezuela-un-cafe-mediano-puede-costar-400-o-2-400-bolivares/",
-   "fecha": "2026-12-18T23:31+00:00",
-   "resumen": "La marcada disparidad en el costo de un mismo producto dentro de un terminal en Venezuela refleja las distorsiones que atraviesa la economía del país. A través de la red social X, una usuaria relató su experiencia en el terminal de pasajeros de Valencia, estado Carabobo, donde le pidieron 2.400 bolívares por un café negro […] La entrada Distorsiones de precios en Venezuela: un café mediano puede c",
-   "gn": false,
-   "puntaje": 7,
-   "categoria": "Precios",
-   "relacionados": []
-  },
   {
    "id": "bde3d5a8c298",
    "titulo": "Radiografía de la minería y la metalurgia en Venezuela durante 2026",
@@ -638,18 +612,6 @@
    "relacionados": []
   },
   {
-   "id": "465ac8b22f20",
-   "titulo": "Chile enviará su primera misión comercial oficial a Venezuela en enero de 2027",
-   "fuente": "El Informador Venezuela",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMnFISjNEcmp1ZzdrTFl6ZUhFZGlEY3NmQkdwSTNQb1BQaU1BQWxzdTRwa3ZNY0NWUnE4Nkl5V1d3Z0pfN2NydVYzTDNJTl85bHZoZmhHM2VUVDlHLXZkeUJUWG8wdW9NWWhnQkJaSVZhOUhFUF91Q0lLMVc0T1paQzd3c0NzaTFnUkdKQ2RrZENrUHphdWZTcWRXcmIxT3FlQU1MaW5GcVBESU56elFlcE5xUDMtNnp0aVZrelQ1V3FEMHFNU1Fj?oc=5",
-   "fecha": "2026-12-18T19:01+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Comercio exterior",
-   "relacionados": []
-  },
-  {
    "id": "705dad948ad3",
    "titulo": "Gobierno de República Dominicana y Cavedom buscan portenciar el turismo y el comercio",
    "fuente": "Descifrado",
@@ -663,28 +625,28 @@
   }
  ],
  "cuota": {
-  "fecha": "2026-12-18",
-  "llamadas": 33,
-  "notas": 40
+  "fecha": "2026-12-19",
+  "llamadas": 1,
+  "notas": 5
  },
  "ultima": {
-  "hora": "2026-12-18T23:44+00:00",
-  "titulares": 327,
-  "nuevos": 13,
+  "hora": "2026-12-19T00:16+00:00",
+  "titulares": 315,
+  "nuevos": 7,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "23:44:52 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "23:44:52 327 titulares recientes; 13 nuevos a evaluar; 13 pendientes",
-   "23:44:52 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "23:44:59 Titular (9): Venezuela y EE. UU. evalúan fortalecer intercambio económico",
-   "23:44:59 Titular (8): Los cambios que tendría Venezuela si el bono de guerra pasa a ser salario en 2027",
-   "23:45:00 Titular (8): Nabep, socia de EE UU en el petróleo venezolano, abrirá sede en Houston",
-   "23:45:00 Titular (8): Fondos de EEUU miran filial venezolana de Telefónica, valuada hasta en US$375 millones",
-   "23:45:00 Titular (8): Canasta alimentaria de noviembre superó los 766 dólares: se requieren 5.367 salarios mínim"
+   "00:16:57 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "00:16:57 315 titulares recientes; 7 nuevos a evaluar; 12 pendientes",
+   "00:16:57 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "00:17:04 Titular (9): BCV prepara nueva intervención cambiaria para inyectar divisas a la banca",
+   "00:17:04 Titular (9): EU quiere que energéticas refinen en China • Internacional",
+   "00:17:04 Titular (8): La refinadora tailandesa Tipco Asphalt busca un acuerdo de suministro para importar crudo ",
+   "00:17:04 Titular (7): Chile enviará su primera misión empresarial oficial a Venezuela en enero de 2027",
+   "00:17:04 Titular (7): Distorsiones de precios en Venezuela: un café mediano puede costar 400 o 2.400 bolívares"
   ]
  }
 }
