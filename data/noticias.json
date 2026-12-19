@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-19T13:06+00:00",
+ "generado": "2026-12-19T13:50+00:00",
  "notas": [
+  {
+   "id": "de531f4d8c91",
+   "tipo": "titular",
+   "titular": "Reforma laboral para jóvenes en Venezuela",
+   "original": "Reforma laboral para jóvenes en Venezuela",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 6,
+   "fuente": "El Diario Venezuela",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5UDA2T25DMTU4SjJBVV9oNFo2QW1BNWgyN2stbGNuSUg1aWM1Nm9FQVRFaTMtZnAwUllKdXdkR3psRlp6d1ZPaXdXS2NPbXVzUTZjQ29RbmkwN0JibmMyMkFoR28tVW9OMXpyaklIaEtyWGZQ?oc=5",
+   "publicado": "2026-12-19T13:17+00:00",
+   "generado": "2026-12-19T13:50+00:00",
+   "otros": []
+  },
   {
    "id": "f1d20445e5af",
    "tipo": "titular",
@@ -198,6 +212,20 @@
    "otros": []
   },
   {
+   "id": "6710a4b30f9f",
+   "tipo": "titular",
+   "titular": "Asdrúbal Oliveros estima que inflación en Venezuela terminará el año por debajo de 200%",
+   "original": "Asdrúbal Oliveros estima que inflación en Venezuela terminará el año por debajo de 200%",
+   "resumen": "",
+   "categoria": "Precios",
+   "puntaje": 8,
+   "fuente": "El Nacional",
+   "url": "https://www.elnacional.com/economia/asdrubal-oliveros-estima-que-inflacion-en-venezuela-terminara-el-ano-por-debajo-de-200/?utm_source=Whatsapp&utm_medium=Social&utm_campaign=social",
+   "publicado": "2026-12-19T01:01+00:00",
+   "generado": "2026-12-19T13:50+00:00",
+   "otros": []
+  },
+  {
    "id": "2722b15fe7c9",
    "tipo": "titular",
    "titular": "Asamblea Nacional avanza hasta el artículo 192 de la reforma de la Ley de ISLR y prevé sancionar el Código Orgánico Tributario el lunes",
@@ -377,6 +405,20 @@
    "url": "https://www.bancaynegocios.com/nabep-la-petrolera-socia-de-ee-uu-en-venezuela-abrira-una-sede-en-texas/",
    "publicado": "2026-12-18T21:33+00:00",
    "generado": "2026-12-18T21:49+00:00",
+   "otros": []
+  },
+  {
+   "id": "8da5e6d70bab",
+   "tipo": "titular",
+   "titular": "Atención pensionados: El lunes 21 de diciembre pagarán el Bono Contra la Guerra Económica",
+   "original": "Atención pensionados: El lunes 21 de diciembre pagarán el Bono Contra la Guerra Económica",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 6,
+   "fuente": "Noticias Barquisimeto",
+   "url": "https://www.noticiasbarquisimeto.com/atencion-pensionados-el-lunes-21-de-diciembre-pagaran-el-bono-contra-la-guerra-economica/",
+   "publicado": "2026-12-18T21:23+00:00",
+   "generado": "2026-12-19T13:50+00:00",
    "otros": []
   },
   {

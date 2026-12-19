@@ -601,29 +601,43 @@
   "71969bfd6543": "2026-12-19T13:06+00:00",
   "ea5b29513f99": "2026-12-19T13:06+00:00",
   "28e40d3c9f39": "2026-12-19T13:06+00:00",
-  "05ca3858aad7": "2026-12-19T13:06+00:00"
+  "05ca3858aad7": "2026-12-19T13:06+00:00",
+  "d000b2c46893": "2026-12-19T13:50+00:00",
+  "d2a5f0e35ccd": "2026-12-19T13:50+00:00",
+  "de531f4d8c91": "2026-12-19T13:50+00:00",
+  "e4d6a218f32c": "2026-12-19T13:50+00:00",
+  "6710a4b30f9f": "2026-12-19T13:50+00:00",
+  "8da5e6d70bab": "2026-12-19T13:50+00:00",
+  "a0a841c89283": "2026-12-19T13:50+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-19",
-  "llamadas": 20,
-  "notas": 34
+  "llamadas": 21,
+  "notas": 37
  },
  "ultima": {
-  "hora": "2026-12-19T13:06+00:00",
-  "titulares": 274,
+  "hora": "2026-12-19T13:50+00:00",
+  "titulares": 218,
   "nuevos": 7,
-  "redactadas": 1,
+  "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'PDVSA OR petróleo Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "13:06:58 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "13:06:58 274 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
-   "13:06:59 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "13:06:59 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "13:07:07 Titular (7): La economía de las \"olas\": la recuperación será desigual en Venezuela"
+   "13:51:01 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "13:51:01 Fuente con problema: GN 'PDVSA OR petróleo Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "13:51:01 Fuente con problema: GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "13:51:01 Fuente con problema: GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "13:51:01 218 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
+   "13:51:01 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "13:51:07 Titular (8): Asdrúbal Oliveros estima que inflación en Venezuela terminará el año por debajo de 200%",
+   "13:51:07 Titular (6): Reforma laboral para jóvenes en Venezuela",
+   "13:51:08 Titular (6): Atención pensionados: El lunes 21 de diciembre pagarán el Bono Contra la Guerra Económica"
   ]
  }
 }
