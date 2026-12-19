@@ -555,29 +555,33 @@
   "daaca71fdcf2": "2026-12-19T05:50+00:00",
   "11e13400f1cc": "2026-12-19T05:50+00:00",
   "4d76a2522ce6": "2026-12-19T05:50+00:00",
-  "606efd187e96": "2026-12-19T05:50+00:00"
+  "606efd187e96": "2026-12-19T05:50+00:00",
+  "620bdc7c967d": "2026-12-19T06:44+00:00",
+  "f07595e853cb": "2026-12-19T06:44+00:00",
+  "7fdd7b9750c6": "2026-12-19T06:44+00:00",
+  "8cc06636aea2": "2026-12-19T06:44+00:00",
+  "6a44c7b9ec61": "2026-12-19T06:44+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-19",
-  "llamadas": 8,
-  "notas": 26
+  "llamadas": 9,
+  "notas": 27
  },
  "ultima": {
-  "hora": "2026-12-19T05:50+00:00",
-  "titulares": 307,
-  "nuevos": 4,
-  "redactadas": 2,
+  "hora": "2026-12-19T06:44+00:00",
+  "titulares": 308,
+  "nuevos": 5,
+  "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "05:50:28 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "05:50:28 307 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
-   "05:50:28 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "05:50:34 Titular (9): Banco Central de Venezuela Balance al 30/11/2026",
-   "05:50:34 Titular (7): Las inversiones españolas en Venezuela, en riesgo por el choque diplomático entre Delcy Ro"
+   "06:44:46 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "06:44:46 308 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
+   "06:44:46 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "06:44:52 Titular (9): Alejandro Betancourt, el hombre elegido por Trump para resucitar el petróleo venezolano"
   ]
  }
 }
