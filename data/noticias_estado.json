@@ -584,27 +584,38 @@
   "ca1e7168f1f9": "2026-12-19T11:34+00:00",
   "767ee7826db2": "2026-12-19T11:34+00:00",
   "defa7595cdb9": "2026-12-19T11:34+00:00",
-  "432699bf0377": "2026-12-19T11:34+00:00"
+  "432699bf0377": "2026-12-19T11:34+00:00",
+  "8728f4b9650e": "2026-12-19T12:14+00:00",
+  "fb9036e47b1e": "2026-12-19T12:14+00:00",
+  "7f2bda8e9d75": "2026-12-19T12:14+00:00",
+  "7ce25b67e926": "2026-12-19T12:14+00:00",
+  "5ccf78cebcb4": "2026-12-19T12:14+00:00",
+  "fa1ca38843b4": "2026-12-19T12:14+00:00",
+  "5be091910686": "2026-12-19T12:14+00:00",
+  "a9b74bc00454": "2026-12-19T12:14+00:00",
+  "7cbe225a5b23": "2026-12-19T12:14+00:00",
+  "91e43019ee82": "2026-12-19T12:14+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-19",
-  "llamadas": 17,
-  "notas": 32
+  "llamadas": 18,
+  "notas": 33
  },
  "ultima": {
-  "hora": "2026-12-19T11:34+00:00",
-  "titulares": 287,
-  "nuevos": 5,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2026-12-19T12:14+00:00",
+  "titulares": 288,
+  "nuevos": 10,
+  "redactadas": 1,
+  "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "11:34:36 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "11:34:36 287 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
-   "11:34:36 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "12:14:40 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "12:14:40 288 titulares recientes; 10 nuevos a evaluar; 0 pendientes",
+   "12:14:40 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "12:14:46 Titular (8): La escalada de los depósitos a plazo siguió en noviembre con aumento anualizado superior a"
   ]
  }
 }
