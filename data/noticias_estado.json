@@ -681,32 +681,43 @@
   "c2d297698fe3": "2026-12-19T17:56+00:00",
   "66e1c2f13e9f": "2026-12-19T17:56+00:00",
   "3097f17957b2": "2026-12-19T17:56+00:00",
-  "c8c7ef07b404": "2026-12-19T17:56+00:00"
+  "c8c7ef07b404": "2026-12-19T17:56+00:00",
+  "4a7fa84e0e9f": "2026-12-19T18:34+00:00",
+  "e9b44eb5d2e2": "2026-12-19T18:34+00:00",
+  "eb834ebdf00a": "2026-12-19T18:34+00:00",
+  "18ab417a6759": "2026-12-19T18:34+00:00",
+  "d92404c86544": "2026-12-19T18:34+00:00",
+  "51d7803ad0f6": "2026-12-19T18:34+00:00",
+  "07deb6246486": "2026-12-19T18:34+00:00",
+  "d7273e060864": "2026-12-19T18:34+00:00",
+  "7a6f2020de22": "2026-12-19T18:34+00:00",
+  "d5678cb70f6a": "2026-12-19T18:34+00:00",
+  "6e76dc90c590": "2026-12-19T18:34+00:00",
+  "6308fa08445a": "2026-12-19T18:34+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-19",
-  "llamadas": 28,
-  "notas": 59
+  "llamadas": 29,
+  "notas": 63
  },
  "ultima": {
-  "hora": "2026-12-19T17:56+00:00",
-  "titulares": 252,
-  "nuevos": 9,
-  "redactadas": 5,
+  "hora": "2026-12-19T18:34+00:00",
+  "titulares": 246,
+  "nuevos": 12,
+  "redactadas": 4,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "17:56:50 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "17:56:50 252 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
-   "17:56:50 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "17:56:56 Titular (9): Acuerdo por el oro venezolano abre nueva etapa en el litigio de Londres, pero no garantiza",
-   "17:56:57 Titular (9): Venezuela — Venezuela: el Seniat presenta medidas de alivio fiscal, amnistía y digitalizac",
-   "17:56:57 Titular (8): Transparencia Venezuela denuncia «opacidad, inconsistencias y evasión de controles» en el ",
-   "17:56:57 Titular (8): Primer fondo de capital de riesgo de Venezuela debuta en bolsa y capta a 2.200 inversionis",
-   "17:56:58 Titular (7): Chile realizará misión empresarial a Venezuela el 25 y 26 de enero, con el fin de explorar"
+   "18:34:05 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "18:34:05 246 titulares recientes; 12 nuevos a evaluar; 0 pendientes",
+   "18:34:05 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "18:34:11 Titular (9): Incertidumbre en China: se estancan los envíos de petróleo desde Venezuela",
+   "18:34:11 Titular (7): #EnVideo📹l Diputado José Gregorio Vielma Mora, integrante de la Comisión Permanente de Eco",
+   "18:34:12 Titular (7): Bajar la inflación mensual en venezuela no significa recuperación si el sueldo no alcanza ",
+   "18:34:12 Titular (6): En imágenes: destruyen más de 32 mil armas en la Sidor para convertirlas en cabillas"
   ]
  }
 }
