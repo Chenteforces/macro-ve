@@ -727,49 +727,42 @@
   "3ba9379e559a": "2026-12-19T20:31+00:00",
   "66463ee3abec": "2026-12-19T20:31+00:00",
   "9f01a5732dc4": "2026-12-19T20:31+00:00",
-  "2ffca4273632": "2026-12-19T20:31+00:00"
+  "2ffca4273632": "2026-12-19T20:31+00:00",
+  "68a16f8b1ea3": "2026-12-19T21:02+00:00",
+  "df146402ce16": "2026-12-19T21:02+00:00",
+  "3f3c005b400c": "2026-12-19T21:02+00:00",
+  "6afc59eec2c9": "2026-12-19T21:02+00:00",
+  "ac98802757c2": "2026-12-19T21:02+00:00",
+  "a54d766e850e": "2026-12-19T21:02+00:00",
+  "a73752894bc2": "2026-12-19T21:02+00:00",
+  "a7621df78b46": "2026-12-19T21:02+00:00",
+  "a05407825d6f": "2026-12-19T21:02+00:00",
+  "0ec9eaba549a": "2026-12-19T21:02+00:00",
+  "0b4d575ffa90": "2026-12-19T21:02+00:00"
  },
- "pendientes": [
-  {
-   "id": "b615531a9aa3",
-   "titulo": "Nuevas aerolíneas extranjeras regresan a Venezuela: destinos y fechas de inicio",
-   "fuente": "2001 Online",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNnhlejFkWUxNb0dDbE1RV1pzalZRamlmSkpneVVWV01UTlFLcUJDZ0lRUjdDMnI3ZGZWSlpFZjBVVDFSMkE0SGo5eXFlTWp0RE1laHJXdFE3VVRMOUNMUlZmRGk5MTBMVDQ2Nlp0VE5zUERlTUY3SkV4Q1J4YkZETE5TVF9GdExTR1JiX2lLSk5WdGw5UlFXZ2Z4UUlIUVd5dHNHbkJpbDV6SUJqb3V3Smx4SDhzcFlLaWJRX2ZNZHFFQjJmUXc?oc=5",
-   "fecha": "2026-12-19T19:05+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Comercio exterior",
-   "relacionados": []
-  }
- ],
+ "pendientes": [],
  "cuota": {
   "fecha": "2026-12-19",
-  "llamadas": 32,
-  "notas": 77
+  "llamadas": 33,
+  "notas": 81
  },
  "ultima": {
-  "hora": "2026-12-19T20:31+00:00",
-  "titulares": 222,
-  "nuevos": 8,
-  "redactadas": 5,
+  "hora": "2026-12-19T21:02+00:00",
+  "titulares": 232,
+  "nuevos": 11,
+  "redactadas": 4,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "20:31:38 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "20:31:38 Fuente con problema: GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "20:31:38 Fuente con problema: GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "20:31:38 222 titulares recientes; 8 nuevos a evaluar; 2 pendientes",
-   "20:31:38 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "20:31:44 Titular (8): Informe de Oikos Research sobre la economía venezolana en 2026 revela cambios derivados de",
-   "20:31:44 Titular (8): Reforma del ISLR: el sector que dejaría de pagar este impuesto según nueva propuesta",
-   "20:31:45 Titular (7): Cavecom-e prevé la formalización de 3 millones de emprendedores tras las reformas tributar",
-   "20:31:45 Titular (7): Bono navideño de $6.000: el reclamo de los trabajadores petroleros frente a los $175 que r",
-   "20:31:45 Titular (6): Marca venezolana Erika's Cosmetic se expande a plataformas internacionales"
+   "21:02:19 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "21:02:19 232 titulares recientes; 11 nuevos a evaluar; 1 pendientes",
+   "21:02:19 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "21:02:26 Titular (7): Plantean construir una termoeléctrica en Monagas para generar 100 MW y aprovechar el gas a",
+   "21:02:26 Titular (7): Producción agrícola nacional alcanza 879.000 hectáreas en 2026",
+   "21:02:26 Titular (6): Nuevas aerolíneas extranjeras regresan a Venezuela: destinos y fechas de inicio",
+   "21:02:27 Titular (6): Plan Venezuela Renace otorga 30 créditos hipotecarios a familias afectadas por sismos"
   ]
  }
 }
