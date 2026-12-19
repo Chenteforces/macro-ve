@@ -579,36 +579,32 @@
   "e587500f3b04": "2026-12-19T11:00+00:00",
   "ad280822986a": "2026-12-19T11:00+00:00",
   "c00a9d6a287c": "2026-12-19T11:00+00:00",
-  "59d4df8d6ae3": "2026-12-19T11:00+00:00"
+  "59d4df8d6ae3": "2026-12-19T11:00+00:00",
+  "9c7ed3ae7d52": "2026-12-19T11:34+00:00",
+  "ca1e7168f1f9": "2026-12-19T11:34+00:00",
+  "767ee7826db2": "2026-12-19T11:34+00:00",
+  "defa7595cdb9": "2026-12-19T11:34+00:00",
+  "432699bf0377": "2026-12-19T11:34+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-19",
-  "llamadas": 16,
+  "llamadas": 17,
   "notas": 32
  },
  "ultima": {
-  "hora": "2026-12-19T11:00+00:00",
-  "titulares": 225,
-  "nuevos": 4,
-  "redactadas": 3,
-  "avisos": 1,
+  "hora": "2026-12-19T11:34+00:00",
+  "titulares": 287,
+  "nuevos": 5,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "GN 'PDVSA OR petróleo Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "11:01:01 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "11:01:01 Fuente con problema: GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "11:01:01 Fuente con problema: GN 'PDVSA OR petróleo Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "11:01:01 Fuente con problema: GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "11:01:01 225 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
-   "11:01:01 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "11:01:07 Titular (8): Aumento de salario en enero de 2027",
-   "11:01:07 Titular (7): ¡DÓLAR DA UN BRINCO DE SIETE PUNTOS! Aumento vertiginoso de la divisa americana a tasa ofi",
-   "11:01:08 Titular (6): Dólar Binance en Venezuela: 1025 bolívares y brecha de 8.95%"
+   "11:34:36 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "11:34:36 287 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
+   "11:34:36 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
