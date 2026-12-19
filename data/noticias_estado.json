@@ -608,36 +608,46 @@
   "e4d6a218f32c": "2026-12-19T13:50+00:00",
   "6710a4b30f9f": "2026-12-19T13:50+00:00",
   "8da5e6d70bab": "2026-12-19T13:50+00:00",
-  "a0a841c89283": "2026-12-19T13:50+00:00"
+  "a0a841c89283": "2026-12-19T13:50+00:00",
+  "6bfcefd3fbda": "2026-12-19T14:28+00:00",
+  "a7005ea290bc": "2026-12-19T14:28+00:00",
+  "01fad8f2ab61": "2026-12-19T14:28+00:00",
+  "21545c3a371e": "2026-12-19T14:28+00:00",
+  "bd217bd39370": "2026-12-19T14:28+00:00",
+  "0ff9e799671b": "2026-12-19T14:28+00:00",
+  "e020e34aa4cb": "2026-12-19T14:28+00:00",
+  "b64636f0372d": "2026-12-19T14:28+00:00",
+  "b3daff2ebe91": "2026-12-19T14:28+00:00",
+  "996aa02d679b": "2026-12-19T14:28+00:00",
+  "4207532cb851": "2026-12-19T14:28+00:00",
+  "02d9937042bb": "2026-12-19T14:28+00:00",
+  "3084bc2a55ab": "2026-12-19T14:28+00:00",
+  "fc236e074d67": "2026-12-19T14:28+00:00",
+  "bb6dc73da8db": "2026-12-19T14:28+00:00",
+  "560d1acf1289": "2026-12-19T14:28+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-19",
-  "llamadas": 21,
-  "notas": 37
+  "llamadas": 22,
+  "notas": 40
  },
  "ultima": {
-  "hora": "2026-12-19T13:50+00:00",
-  "titulares": 218,
-  "nuevos": 7,
+  "hora": "2026-12-19T14:28+00:00",
+  "titulares": 267,
+  "nuevos": 16,
   "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'PDVSA OR petróleo Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "13:51:01 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "13:51:01 Fuente con problema: GN 'PDVSA OR petróleo Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "13:51:01 Fuente con problema: GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "13:51:01 Fuente con problema: GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "13:51:01 218 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
-   "13:51:01 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "13:51:07 Titular (8): Asdrúbal Oliveros estima que inflación en Venezuela terminará el año por debajo de 200%",
-   "13:51:07 Titular (6): Reforma laboral para jóvenes en Venezuela",
-   "13:51:08 Titular (6): Atención pensionados: El lunes 21 de diciembre pagarán el Bono Contra la Guerra Económica"
+   "14:28:53 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "14:28:53 267 titulares recientes; 16 nuevos a evaluar; 0 pendientes",
+   "14:28:53 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "14:29:00 Titular (7): Pagan Bs. 124.887 de Ingreso Integral y bono de fin de año a jubilados en Patria",
+   "14:29:00 Titular (7): Ministro cree que el «entendimiento político» en Venezuela permite nuevas inversiones",
+   "14:29:00 Titular (6): Juez español archiva investigación por blanqueo de capitales contra Alejandro Betancourt"
   ]
  }
 }

@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-19T13:50+00:00",
+ "generado": "2026-12-19T14:28+00:00",
  "notas": [
+  {
+   "id": "b64636f0372d",
+   "tipo": "titular",
+   "titular": "Juez español archiva investigación por blanqueo de capitales contra Alejandro Betancourt",
+   "original": "Juez español archiva investigación por blanqueo de capitales contra Alejandro Betancourt",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 6,
+   "fuente": "Diario Versión Final",
+   "url": "https://diarioversionfinal.com/mundo/juez-espanol-archiva-investigacion-por-blanqueo-de-capitales-contra-alejandro-betancourt/",
+   "publicado": "2026-12-19T13:44+00:00",
+   "generado": "2026-12-19T14:28+00:00",
+   "otros": []
+  },
   {
    "id": "de531f4d8c91",
    "tipo": "titular",
@@ -622,6 +636,20 @@
    "otros": []
   },
   {
+   "id": "3084bc2a55ab",
+   "tipo": "titular",
+   "titular": "Pagan Bs. 124.887 de Ingreso Integral y bono de fin de año a jubilados en Patria",
+   "original": "Pagan Bs. 124.887 de Ingreso Integral y bono de fin de año a jubilados en Patria",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 7,
+   "fuente": "Cactus24",
+   "url": "https://cactus24.com.ve/pagan-bs-124-887-de-ingreso-integral-y-bono-de-fin-de-ano-a-jubilados-en-patria/",
+   "publicado": "2026-12-18T18:21+00:00",
+   "generado": "2026-12-19T14:28+00:00",
+   "otros": []
+  },
+  {
    "titular": "El BCV efectúa una nueva intervención cambiaria en diciembre",
    "bajada": "El Banco Central de Venezuela ejecutó una operación de inyección de divisas en la banca este mes de diciembre.",
    "cuerpo": [
@@ -754,6 +782,20 @@
    "publicado": "2026-12-18T15:18+00:00",
    "generado": "2026-12-18T15:33+00:00",
    "original": "Washington promueve acuerdos privados para vender crudo venezolano a Pekín"
+  },
+  {
+   "id": "560d1acf1289",
+   "tipo": "titular",
+   "titular": "Ministro cree que el «entendimiento político» en Venezuela permite nuevas inversiones",
+   "original": "Ministro cree que el «entendimiento político» en Venezuela permite nuevas inversiones",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "HolaNews",
+   "url": "https://holanews.com/ministro-cree-que-el-entendimiento-politico-en-venezuela-permite-nuevas-inversiones-2/",
+   "publicado": "2026-12-18T14:55+00:00",
+   "generado": "2026-12-19T14:28+00:00",
+   "otros": []
   },
   {
    "titular": "Asamblea Nacional realiza consulta sobre reforma tributaria",
