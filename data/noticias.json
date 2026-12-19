@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-19T01:25+00:00",
+ "generado": "2026-12-19T02:14+00:00",
  "notas": [
+  {
+   "id": "e652391a32d2",
+   "tipo": "titular",
+   "titular": "#EnVideo📹l Diputado a la Asamblea Nacional, Omar Farías, resaltó el momento estratégico que atraviesa la industria de los hidrocarburos en #Venezuela y las proyecciones de crecimiento para el sector energético nacional. En sus declaraciones, el parlam",
+   "original": "#EnVideo📹l Diputado a la Asamblea Nacional, Omar Farías, resaltó el momento estratégico que atraviesa la industria de los hidrocarburos en #Venezuela y las proyecciones de crecimiento para el sector energético nacional. En sus declaraciones, el parlam",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 7,
+   "fuente": "Instagram",
+   "url": "https://www.instagram.com/reel/DhHNGlCN11N/",
+   "publicado": "2026-12-19T02:01+00:00",
+   "generado": "2026-12-19T02:14+00:00",
+   "otros": []
+  },
   {
    "id": "2722b15fe7c9",
    "tipo": "titular",
@@ -226,6 +240,20 @@
    "otros": []
   },
   {
+   "id": "65daaafb523b",
+   "tipo": "titular",
+   "titular": "Venezuela Mobility Ventures debuta en la Bolsa de Caracas con entradas desde 1 dólar",
+   "original": "Venezuela Mobility Ventures debuta en la Bolsa de Caracas con entradas desde 1 dólar",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "Arepa Tecnológica",
+   "url": "https://arepatecnologica.com/venezuela-mobility-ventures-bolsa-caracas-fondo-capital-riesgo/",
+   "publicado": "2026-12-18T20:14+00:00",
+   "generado": "2026-12-19T02:14+00:00",
+   "otros": []
+  },
+  {
    "id": "b5e88c20d236",
    "tipo": "titular",
    "titular": "Fondos de EEUU miran filial venezolana de Telefónica, valuada hasta en US$375 millones",
@@ -237,6 +265,36 @@
    "url": "https://www.bnamericas.com/es/noticias/fondos-de-eeuu-miran-filial-venezolana-de-telefonica-valuada-hasta-en-us375-millones",
    "publicado": "2026-12-18T20:13+00:00",
    "generado": "2026-12-18T23:44+00:00",
+   "otros": []
+  },
+  {
+   "id": "fd17e33ae407",
+   "tipo": "titular",
+   "titular": "Stellantis celebra 76 años en Venezuela con nuevos lanzamientos y proyecciones para el 2027",
+   "original": "Stellantis celebra 76 años en Venezuela con nuevos lanzamientos y proyecciones para el 2027",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "2001 Online",
+   "url": "https://2001online.com/videos/stellantis-celebra-76-anos-en-venezuela-con-nuevos-lanzamientos-y-proyecciones-para-el-2027-7GDz4_hP7OU",
+   "publicado": "2026-12-18T20:00+00:00",
+   "generado": "2026-12-19T02:14+00:00",
+   "otros": [
+    "Departamento del Tesoro levanta sanciones contra la ministra Daniella Cabello (La Otra Versión)"
+   ]
+  },
+  {
+   "id": "11f736512b0d",
+   "tipo": "titular",
+   "titular": "Marcos Hernández López: Las expectativas Venezuela 2027 - LaPatilla.com",
+   "original": "Marcos Hernández López: Las expectativas Venezuela 2027 - LaPatilla.com",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 7,
+   "fuente": "Howl.link",
+   "url": "https://t.co/rjv1HDbMjn",
+   "publicado": "2026-12-18T19:51+00:00",
+   "generado": "2026-12-19T02:14+00:00",
    "otros": []
   },
   {
@@ -326,6 +384,20 @@
    "publicado": "2026-12-18T15:47+00:00",
    "generado": "2026-12-18T16:39+00:00",
    "original": "¡En claves! Conozca los aspectos más importantes de la reforma tributaria 2027"
+  },
+  {
+   "id": "dcf1c5eecc41",
+   "tipo": "titular",
+   "titular": "CrÃ©dito privado enfrenta dilema de tasas altas en 2027",
+   "original": "CrÃ©dito privado enfrenta dilema de tasas altas en 2027",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 8,
+   "fuente": "Aporrea",
+   "url": "https://www.aporrea.org/actualidad/n427595.html",
+   "publicado": "2026-12-18T15:37+00:00",
+   "generado": "2026-12-19T02:14+00:00",
+   "otros": []
   },
   {
    "titular": "AN avanza en la reforma del Código Orgánico Tributario",

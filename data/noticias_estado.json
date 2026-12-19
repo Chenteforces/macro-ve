@@ -522,54 +522,19 @@
   "0fa99420f081": "2026-12-19T01:25+00:00",
   "35279b138e8c": "2026-12-19T01:25+00:00",
   "cd83d87e4d34": "2026-12-19T01:25+00:00",
-  "f16040a3f7d0": "2026-12-19T01:25+00:00"
+  "f16040a3f7d0": "2026-12-19T01:25+00:00",
+  "1d1c6e0a55b5": "2026-12-19T02:14+00:00",
+  "e652391a32d2": "2026-12-19T02:14+00:00",
+  "235587f61f5c": "2026-12-19T02:14+00:00",
+  "1a6f4de8933f": "2026-12-19T02:14+00:00",
+  "f4c73685a685": "2026-12-19T02:14+00:00",
+  "648f269eaa64": "2026-12-19T02:14+00:00",
+  "ed4a5a4aced3": "2026-12-19T02:14+00:00",
+  "dcf1c5eecc41": "2026-12-19T02:14+00:00",
+  "9f91bcbcfa59": "2026-12-19T02:14+00:00",
+  "5fbd4bf76368": "2026-12-19T02:14+00:00"
  },
  "pendientes": [
-  {
-   "id": "65daaafb523b",
-   "titulo": "Venezuela Mobility Ventures debuta en la Bolsa de Caracas con entradas desde 1 dólar",
-   "fuente": "Arepa Tecnológica",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR09HUGhybkFNZDVJQkJLZTZIZ3p1Wk9ZaDNDYVMzUFJLX1dDMDJmZkdJQ1ZkZ1N1ZUdHSmNCVzJxXzdqcXdvQzFMSVNYM1BIbnQwaS1Sekotc1hGbmRSbVVBMnduV2Jsa3pHal9XdW5LVlhKeDl6YTdtNGZNRnRTX0hvX1ZkdHJQQ0gxSE9sSk5BSHlKTE93?oc=5",
-   "fecha": "2026-12-18T20:14+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Finanzas y banca",
-   "relacionados": []
-  },
-  {
-   "id": "fd17e33ae407",
-   "titulo": "Stellantis celebra 76 años en Venezuela con nuevos lanzamientos y proyecciones para el 2027",
-   "fuente": "2001 Online",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZHQ0YmNtMEY0R2JjTlpVMmYyaV90V0k5SVgxUmxvZHgteUs0aUFpZ0laQmVDei1tVDBQVWdXYUtxNURIdlpnaHRyV0I0S19abWhUQ3lXNEFnNXlNT3VxTmN5WFk2MnY1dWJiN25iVkpBd2xpRTN4aVJ1aEtYeGJ1cU1HcFJfX081U0VEMU9JVHBMWEp5akNrcl9HQWlkVF9RcklQTHd2UUpOVDJOdjZuWDhTSmhyUVdVOGk5d1RLVmxHQzdTS2RQNm9VeWJrUQ?oc=5",
-   "fecha": "2026-12-18T20:00+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Empresas e inversión",
-   "relacionados": [
-    "Departamento del Tesoro levanta sanciones contra la ministra Daniella Cabello (La Otra Versión)"
-   ],
-   "alternas": [
-    {
-     "titulo": "Departamento del Tesoro levanta sanciones contra la ministra Daniella Cabello",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb0t1WW5XU21uTWJaWk1HSkFYUHZLSkV4bmw5bHQtTTZpTHJnR0xJZlVxaV9MWEM4dGtpNkxFdFhmNDJ1SVc4UmJoZmtpanZqeFpTUEJYcG9uQWNDRHFXeUZLNUs0UGlNdEw4NVRZWTktRDZxNnNvZGoxYzdNWnRPYVVYMmg3MEoxb181cnkwNXA0Z3phajh5NlFTa1BpempZUjRSU000MA?oc=5",
-     "fuente": "La Otra Versión"
-    }
-   ]
-  },
-  {
-   "id": "11f736512b0d",
-   "titulo": "Marcos Hernández López: Las expectativas Venezuela 2027 - LaPatilla.com",
-   "fuente": "Howl.link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1pcUVfQzlPenVyekF5aGFQNVQ0QzJOZDNzMTZCUUZKX1lvSTVFWktVSFlJeFNXMUZ3Ulln?oc=5",
-   "fecha": "2026-12-18T19:51+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Política económica",
-   "relacionados": []
-  },
   {
    "id": "139e719ad1c5",
    "titulo": "Realizan jornada para entrega de tarjetas de crédito en esta red de supermercados: fechas y horarios",
@@ -593,31 +558,43 @@
    "puntaje": 6,
    "categoria": "Comercio exterior",
    "relacionados": []
+  },
+  {
+   "id": "f4c73685a685",
+   "titulo": "#EnVideo📹| Presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, anunció la solicitud de un plan especial de medicinas dirigido a los pensionados con enfermedades crónicas, el cual entrará en vigencia a partir del próximo año para gara",
+   "fuente": "Instagram",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZZlJXZVB2bDhqRmlQbkZNcXVnYjJGd2NDblBweWJiWW9uTlUzX1liSzZqblZUUzBCVkZRUWtkV3dxMU5PcGN5WEhjRzY2V2ZzVTJ1R0p3?oc=5",
+   "fecha": "2026-12-18T20:01+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Fiscal",
+   "relacionados": []
   }
  ],
  "cuota": {
   "fecha": "2026-12-19",
-  "llamadas": 2,
-  "notas": 10
+  "llamadas": 3,
+  "notas": 15
  },
  "ultima": {
-  "hora": "2026-12-19T01:25+00:00",
-  "titulares": 318,
-  "nuevos": 19,
+  "hora": "2026-12-19T02:14+00:00",
+  "titulares": 312,
+  "nuevos": 10,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "01:25:37 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "01:25:37 318 titulares recientes; 19 nuevos a evaluar; 9 pendientes",
-   "01:25:38 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "01:25:45 Titular (9): Asamblea Nacional avanza hasta el artículo 192 de la reforma de la Ley de ISLR y prevé san",
-   "01:25:45 Titular (7): Radiografía de la minería y la metalurgia en Venezuela durante 2026",
-   "01:25:45 Titular (7): N58: el primer banco digital de Venezuela lanza su aplicación móvil",
-   "01:25:45 Titular (7): Índice Bursátil Caracas cayó 3,90% en la semana y cerró en 8.918,26 puntos",
-   "01:25:45 Titular (7): Stellantis Venezuela acelera con un portafolio renovado de Jeep y RAM y apunta al Top 5 en"
+   "02:14:06 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "02:14:06 312 titulares recientes; 10 nuevos a evaluar; 5 pendientes",
+   "02:14:06 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "02:14:12 Titular (8): CrÃ©dito privado enfrenta dilema de tasas altas en 2027",
+   "02:14:12 Titular (7): #EnVideo📹l Diputado a la Asamblea Nacional, Omar Farías, resaltó el momento estratégico qu",
+   "02:14:12 Titular (7): Venezuela Mobility Ventures debuta en la Bolsa de Caracas con entradas desde 1 dólar",
+   "02:14:13 Titular (7): Stellantis celebra 76 años en Venezuela con nuevos lanzamientos y proyecciones para el 202",
+   "02:14:13 Titular (7): Marcos Hernández López: Las expectativas Venezuela 2027 - LaPatilla.com"
   ]
  }
 }
