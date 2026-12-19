@@ -1,5 +1,5 @@
 /* Service worker: la app abre sin conexión; los datos se piden a la red primero y, si falla, se usa la copia. */
-const VERSION = 'macrove-v5';
+const VERSION = 'macrove-v6';
 const SHELL = ['./', 'index.html', 'app.css', 'variante.css', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png',
   'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 
@@ -15,7 +15,7 @@ self.addEventListener('activate', (e) => {
 self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== location.origin) return;
-  const dato = ['datos.json', 'noticias.json'].find((f) => url.pathname.endsWith('/data/' + f));
+  const dato = ['datos.json', 'noticias.json', 'tasas.json'].find((f) => url.pathname.endsWith('/data/' + f));
   if (dato) {
     // red primero (datos frescos), copia guardada si no hay conexión
     e.respondWith(fetch(e.request).then((r) => {
