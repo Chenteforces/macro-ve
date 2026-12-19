@@ -539,29 +539,36 @@
   "bcd1c47aa7c8": "2026-12-19T03:38+00:00",
   "6b19a26b6af6": "2026-12-19T03:38+00:00",
   "1227f0845ec3": "2026-12-19T03:38+00:00",
-  "58ec8f337607": "2026-12-19T03:38+00:00"
+  "58ec8f337607": "2026-12-19T03:38+00:00",
+  "29c89a8da9c1": "2026-12-19T04:23+00:00",
+  "c96990af18c5": "2026-12-19T04:23+00:00",
+  "4d49a72b8068": "2026-12-19T04:23+00:00",
+  "93a8d7312dc7": "2026-12-19T04:23+00:00",
+  "2c087c429b89": "2026-12-19T04:23+00:00",
+  "5f921d16aba9": "2026-12-19T04:23+00:00",
+  "6491f5f2f3f4": "2026-12-19T04:23+00:00",
+  "8d1c4ea2c937": "2026-12-19T04:23+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-19",
-  "llamadas": 5,
-  "notas": 21
+  "llamadas": 6,
+  "notas": 22
  },
  "ultima": {
-  "hora": "2026-12-19T03:38+00:00",
-  "titulares": 310,
-  "nuevos": 6,
-  "redactadas": 2,
+  "hora": "2026-12-19T04:23+00:00",
+  "titulares": 311,
+  "nuevos": 8,
+  "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "03:38:40 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "03:38:40 310 titulares recientes; 6 nuevos a evaluar; 0 pendientes",
-   "03:38:40 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "03:38:46 Titular (9): Buques con destino a China que transportan 1,3 millones de barriles de petrÃ³leo venezolan",
-   "03:38:47 Titular (6): Datos clave: Reliance paga sus obligaciones por el gas, compromete $110 mil millones para "
+   "04:23:31 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "04:23:31 311 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
+   "04:23:31 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "04:23:38 Titular (7): Petróleo repunta en la semana por ataques en Ormuz"
   ]
  }
 }
