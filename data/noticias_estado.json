@@ -594,28 +594,36 @@
   "5be091910686": "2026-12-19T12:14+00:00",
   "a9b74bc00454": "2026-12-19T12:14+00:00",
   "7cbe225a5b23": "2026-12-19T12:14+00:00",
-  "91e43019ee82": "2026-12-19T12:14+00:00"
+  "91e43019ee82": "2026-12-19T12:14+00:00",
+  "f1d20445e5af": "2026-12-19T13:06+00:00",
+  "7d7360dc8de3": "2026-12-19T13:06+00:00",
+  "a29bde3ef5cb": "2026-12-19T13:06+00:00",
+  "71969bfd6543": "2026-12-19T13:06+00:00",
+  "ea5b29513f99": "2026-12-19T13:06+00:00",
+  "28e40d3c9f39": "2026-12-19T13:06+00:00",
+  "05ca3858aad7": "2026-12-19T13:06+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-19",
-  "llamadas": 18,
-  "notas": 33
+  "llamadas": 20,
+  "notas": 34
  },
  "ultima": {
-  "hora": "2026-12-19T12:14+00:00",
-  "titulares": 288,
-  "nuevos": 10,
+  "hora": "2026-12-19T13:06+00:00",
+  "titulares": 274,
+  "nuevos": 7,
   "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "12:14:40 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "12:14:40 288 titulares recientes; 10 nuevos a evaluar; 0 pendientes",
-   "12:14:40 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "12:14:46 Titular (8): La escalada de los depósitos a plazo siguió en noviembre con aumento anualizado superior a"
+   "13:06:58 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "13:06:58 274 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
+   "13:06:59 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "13:06:59 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "13:07:07 Titular (7): La economía de las \"olas\": la recuperación será desigual en Venezuela"
   ]
  }
 }
