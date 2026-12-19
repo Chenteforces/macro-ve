@@ -567,28 +567,29 @@
   "3fbb0af67454": "2026-12-19T09:07+00:00",
   "4d22db363e5e": "2026-12-19T09:07+00:00",
   "c40e5502164f": "2026-12-19T09:07+00:00",
-  "8410affa27fe": "2026-12-19T09:07+00:00"
+  "8410affa27fe": "2026-12-19T09:07+00:00",
+  "bca612b715f5": "2026-12-19T09:50+00:00",
+  "64975072692f": "2026-12-19T09:50+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-19",
-  "llamadas": 12,
+  "llamadas": 13,
   "notas": 29
  },
  "ultima": {
-  "hora": "2026-12-19T09:07+00:00",
-  "titulares": 304,
-  "nuevos": 5,
-  "redactadas": 1,
-  "avisos": 1,
+  "hora": "2026-12-19T09:50+00:00",
+  "titulares": 301,
+  "nuevos": 2,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "09:07:46 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "09:07:46 304 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
-   "09:07:46 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "09:07:53 Titular (10): Venezuela central bank boosts dollar sales to $19.3bn"
+   "09:50:16 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "09:50:16 301 titulares recientes; 2 nuevos a evaluar; 0 pendientes",
+   "09:50:16 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
