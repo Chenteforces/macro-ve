@@ -738,31 +738,37 @@
   "a7621df78b46": "2026-12-19T21:02+00:00",
   "a05407825d6f": "2026-12-19T21:02+00:00",
   "0ec9eaba549a": "2026-12-19T21:02+00:00",
-  "0b4d575ffa90": "2026-12-19T21:02+00:00"
+  "0b4d575ffa90": "2026-12-19T21:02+00:00",
+  "2b0f10f5f0ff": "2026-12-19T21:32+00:00",
+  "c53019e05ecb": "2026-12-19T21:32+00:00",
+  "fb5645975663": "2026-12-19T21:32+00:00",
+  "31aeb98aa687": "2026-12-19T21:32+00:00",
+  "04b55ef60c66": "2026-12-19T21:32+00:00",
+  "445cb5aaa5b6": "2026-12-19T21:32+00:00",
+  "d0aefd47d7f2": "2026-12-19T21:32+00:00",
+  "234ea5799b90": "2026-12-19T21:32+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-19",
-  "llamadas": 33,
-  "notas": 81
+  "llamadas": 34,
+  "notas": 83
  },
  "ultima": {
-  "hora": "2026-12-19T21:02+00:00",
-  "titulares": 232,
-  "nuevos": 11,
-  "redactadas": 4,
+  "hora": "2026-12-19T21:32+00:00",
+  "titulares": 229,
+  "nuevos": 8,
+  "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "21:02:19 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "21:02:19 232 titulares recientes; 11 nuevos a evaluar; 1 pendientes",
-   "21:02:19 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "21:02:26 Titular (7): Plantean construir una termoeléctrica en Monagas para generar 100 MW y aprovechar el gas a",
-   "21:02:26 Titular (7): Producción agrícola nacional alcanza 879.000 hectáreas en 2026",
-   "21:02:26 Titular (6): Nuevas aerolíneas extranjeras regresan a Venezuela: destinos y fechas de inicio",
-   "21:02:27 Titular (6): Plan Venezuela Renace otorga 30 créditos hipotecarios a familias afectadas por sismos"
+   "21:32:56 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "21:32:56 229 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
+   "21:32:56 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "21:33:03 Titular (10): Chris Wright: «Estamos abriendo un nuevo capítulo en la cooperación energética entre Estad",
+   "21:33:03 Titular (8): Canasta alimentaria alcanzó los 766 dólares en noviembre según el Cendas"
   ]
  }
 }

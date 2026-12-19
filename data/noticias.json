@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T21:02+00:00",
+ "generado": "2026-12-19T21:32+00:00",
  "notas": [
   {
    "id": "26289f68bdd2",
@@ -113,6 +113,20 @@
    "url": "https://www.bancaynegocios.com/wsj-alejandro-betancourt-propone-que-venezuela-evalue-su-salida-de-la-opep/",
    "publicado": "2026-12-19T19:18+00:00",
    "generado": "2026-12-19T19:22+00:00",
+   "otros": []
+  },
+  {
+   "id": "fb5645975663",
+   "tipo": "titular",
+   "titular": "Canasta alimentaria alcanzó los 766 dólares en noviembre según el Cendas",
+   "original": "Canasta alimentaria alcanzó los 766 dólares en noviembre según el Cendas",
+   "resumen": "",
+   "categoria": "Precios",
+   "puntaje": 8,
+   "fuente": "Noticiascol.com",
+   "url": "https://www.noticiascol.com/2026/12/19/canasta-alimentaria-alcanzo-los-766-dolares-en-noviembre-segun-el-cendas/",
+   "publicado": "2026-12-19T19:13+00:00",
+   "generado": "2026-12-19T21:32+00:00",
    "otros": []
   },
   {
@@ -353,6 +367,20 @@
    "url": "https://www.elnacional.com/2026/12/economista-asdrubal-oliveros-senalo-que-el-bcv-preve-reducir-gradualmente-el-encaje-legal-en-2027-para-otorgar-prestamos/",
    "publicado": "2026-12-19T15:14+00:00",
    "generado": "2026-12-19T15:34+00:00",
+   "otros": []
+  },
+  {
+   "id": "445cb5aaa5b6",
+   "tipo": "titular",
+   "titular": "Chris Wright: «Estamos abriendo un nuevo capítulo en la cooperación energética entre Estados Unidos y Venezuela»",
+   "original": "Chris Wright: «Estamos abriendo un nuevo capítulo en la cooperación energética entre Estados Unidos y Venezuela»",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 10,
+   "fuente": "Noticia al Dia",
+   "url": "https://www.noticialdia.com/principal/chris-wright-estamos-abriendo-un-nuevo-capitulo-en-la-cooperacion-energetica-entre-estados-unidos-y-venezuela/",
+   "publicado": "2026-12-19T15:01+00:00",
+   "generado": "2026-12-19T21:32+00:00",
    "otros": []
   },
   {
