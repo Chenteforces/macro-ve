@@ -547,28 +547,33 @@
   "2c087c429b89": "2026-12-19T04:23+00:00",
   "5f921d16aba9": "2026-12-19T04:23+00:00",
   "6491f5f2f3f4": "2026-12-19T04:23+00:00",
-  "8d1c4ea2c937": "2026-12-19T04:23+00:00"
+  "8d1c4ea2c937": "2026-12-19T04:23+00:00",
+  "4e72323f4905": "2026-12-19T05:07+00:00",
+  "f89fafb38291": "2026-12-19T05:07+00:00",
+  "1cecc6a5fbd1": "2026-12-19T05:07+00:00",
+  "53ddcfeded55": "2026-12-19T05:07+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-19",
-  "llamadas": 6,
-  "notas": 22
+  "llamadas": 7,
+  "notas": 24
  },
  "ultima": {
-  "hora": "2026-12-19T04:23+00:00",
-  "titulares": 311,
-  "nuevos": 8,
-  "redactadas": 1,
+  "hora": "2026-12-19T05:07+00:00",
+  "titulares": 313,
+  "nuevos": 4,
+  "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "04:23:31 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "04:23:31 311 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
-   "04:23:31 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "04:23:38 Titular (7): Petróleo repunta en la semana por ataques en Ormuz"
+   "05:07:53 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "05:07:53 313 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
+   "05:07:53 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "05:07:59 Titular (8): Colombia y Venezuela: el embajador anticipó que el gasoducto de 220 kilómetros volverá a f",
+   "05:07:59 Titular (6): Daniela Cabello, hija del número dos del chavismo, sale de la lista negra de Estados Unido"
   ]
  }
 }
