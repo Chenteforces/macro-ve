@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-19T16:54+00:00",
+ "generado": "2026-12-19T17:27+00:00",
  "notas": [
+  {
+   "id": "37b1f8c29d11",
+   "tipo": "titular",
+   "titular": "Presentan detalles de la Reforma Tributaria 2027 ante el sector económico",
+   "original": "Presentan detalles de la Reforma Tributaria 2027 ante el sector económico",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 9,
+   "fuente": "Diario La Calle",
+   "url": "https://lacalle.com.ve/presentan-detalles-de-la-reforma-tributaria-2027-ante-el-sector-economico/",
+   "publicado": "2026-12-19T17:10+00:00",
+   "generado": "2026-12-19T17:27+00:00",
+   "otros": []
+  },
   {
    "id": "e32eb34d61a1",
    "tipo": "titular",
@@ -237,6 +251,20 @@
    "url": "https://www.estrategiasdeinversion.com/analisis/bolsa-y-mercados/el-experto-opina/alejandro-betancourt-el-hombre-elegido-por-trump-n-980359",
    "publicado": "2026-12-19T06:00+00:00",
    "generado": "2026-12-19T06:44+00:00",
+   "otros": []
+  },
+  {
+   "id": "e56c531bd673",
+   "tipo": "titular",
+   "titular": "Venezuela estrecha lazos con la banca multilateral y avanza en la normalización de sus relaciones financieras",
+   "original": "Venezuela estrecha lazos con la banca multilateral y avanza en la normalización de sus relaciones financieras",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 9,
+   "fuente": "LaRepublica.co",
+   "url": "https://www.larepublica.co/globoeconomia/venezuela-estrecha-lazos-con-banca-multilateral-4550395",
+   "publicado": "2026-12-19T05:01+00:00",
+   "generado": "2026-12-19T17:27+00:00",
    "otros": []
   },
   {
@@ -587,6 +615,20 @@
    "url": "https://www.minuto60.com/economia/que-cambia-si-bono-guerra-se-convierte-salario-venezuela/21219",
    "publicado": "2026-12-18T21:01+00:00",
    "generado": "2026-12-18T23:44+00:00",
+   "otros": []
+  },
+  {
+   "id": "358f6b2ee477",
+   "tipo": "titular",
+   "titular": "EE.UU. impone nuevas sanciones a empresas y funcionarios vinculados a Cuba",
+   "original": "EE.UU. impone nuevas sanciones a empresas y funcionarios vinculados a Cuba",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 8,
+   "fuente": "Cactus24",
+   "url": "https://cactus24.com.ve/ee-uu-impone-nuevas-sanciones-a-empresas-y-funcionarios-vinculados-a-cuba/",
+   "publicado": "2026-12-18T20:36+00:00",
+   "generado": "2026-12-19T17:27+00:00",
    "otros": []
   },
   {

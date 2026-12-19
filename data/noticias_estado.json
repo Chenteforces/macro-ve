@@ -664,29 +664,38 @@
   "85cb23803d79": "2026-12-19T16:54+00:00",
   "09b7740da4e3": "2026-12-19T16:54+00:00",
   "3bdcfa122011": "2026-12-19T16:54+00:00",
-  "c54e5e533ffa": "2026-12-19T16:54+00:00"
+  "c54e5e533ffa": "2026-12-19T16:54+00:00",
+  "5e1f04d28ffa": "2026-12-19T17:27+00:00",
+  "37b1f8c29d11": "2026-12-19T17:27+00:00",
+  "c8ae49185b60": "2026-12-19T17:27+00:00",
+  "f4f6267a4244": "2026-12-19T17:27+00:00",
+  "7e32d793c9c7": "2026-12-19T17:27+00:00",
+  "e56c531bd673": "2026-12-19T17:27+00:00",
+  "24f4cee00052": "2026-12-19T17:27+00:00",
+  "358f6b2ee477": "2026-12-19T17:27+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-19",
-  "llamadas": 26,
-  "notas": 51
+  "llamadas": 27,
+  "notas": 54
  },
  "ultima": {
-  "hora": "2026-12-19T16:54+00:00",
-  "titulares": 255,
-  "nuevos": 9,
-  "redactadas": 2,
+  "hora": "2026-12-19T17:27+00:00",
+  "titulares": 256,
+  "nuevos": 8,
+  "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "16:55:02 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "16:55:02 255 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
-   "16:55:02 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "16:55:08 Titular (6): Aerocentro Parque Industrial proyecta más de 1.500 nuevos empleos y 40 empresas con su qui",
-   "16:55:09 Titular (6): Latinoamérica cierra 2026 con bajo crecimiento, Argentina en recesión y Chile en contracci"
+   "17:27:44 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "17:27:44 256 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
+   "17:27:44 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "17:27:51 Titular (9): Presentan detalles de la Reforma Tributaria 2027 ante el sector económico",
+   "17:27:51 Titular (9): Venezuela estrecha lazos con la banca multilateral y avanza en la normalización de sus rel",
+   "17:27:51 Titular (8): EE.UU. impone nuevas sanciones a empresas y funcionarios vinculados a Cuba"
   ]
  }
 }
