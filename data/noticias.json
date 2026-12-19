@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-19T02:57+00:00",
+ "generado": "2026-12-19T03:38+00:00",
  "notas": [
+  {
+   "id": "72248fd2ba60",
+   "tipo": "titular",
+   "titular": "Buques con destino a China que transportan 1,3 millones de barriles de petrÃ³leo venezolano dan vuelta en U",
+   "original": "Buques con destino a China que transportan 1,3 millones de barriles de petrÃ³leo venezolano dan vuelta en U",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Aporrea",
+   "url": "https://www.aporrea.org/actualidad/n427608.html",
+   "publicado": "2026-12-19T02:03+00:00",
+   "generado": "2026-12-19T03:38+00:00",
+   "otros": []
+  },
   {
    "id": "e652391a32d2",
    "tipo": "titular",
@@ -13,6 +27,20 @@
    "url": "https://www.instagram.com/reel/DhHNGlCN11N/",
    "publicado": "2026-12-19T02:01+00:00",
    "generado": "2026-12-19T02:14+00:00",
+   "otros": []
+  },
+  {
+   "id": "bcd1c47aa7c8",
+   "tipo": "titular",
+   "titular": "Datos clave: Reliance paga sus obligaciones por el gas, compromete $110 mil millones para IA y recibe más crudo ruso en Jamnagar",
+   "original": "Datos clave: Reliance paga sus obligaciones por el gas, compromete $110 mil millones para IA y recibe más crudo ruso en Jamnagar",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 6,
+   "fuente": "TradingView",
+   "url": "https://es.tradingview.com/news/tradingview:f1a6b63f8a44d:0/",
+   "publicado": "2026-12-19T02:00+00:00",
+   "generado": "2026-12-19T03:38+00:00",
    "otros": []
   },
   {
