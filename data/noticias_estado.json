@@ -575,28 +575,40 @@
   "60c1bfd747ad": "2026-12-19T10:29+00:00",
   "08a2f334f82a": "2026-12-19T10:29+00:00",
   "2cd61256837e": "2026-12-19T10:29+00:00",
-  "9af45214cb82": "2026-12-19T10:29+00:00"
+  "9af45214cb82": "2026-12-19T10:29+00:00",
+  "e587500f3b04": "2026-12-19T11:00+00:00",
+  "ad280822986a": "2026-12-19T11:00+00:00",
+  "c00a9d6a287c": "2026-12-19T11:00+00:00",
+  "59d4df8d6ae3": "2026-12-19T11:00+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-19",
-  "llamadas": 15,
-  "notas": 29
+  "llamadas": 16,
+  "notas": 32
  },
  "ultima": {
-  "hora": "2026-12-19T10:29+00:00",
-  "titulares": 290,
-  "nuevos": 6,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2026-12-19T11:00+00:00",
+  "titulares": 225,
+  "nuevos": 4,
+  "redactadas": 3,
+  "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "GN 'PDVSA OR petróleo Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "10:29:42 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "10:29:42 290 titulares recientes; 6 nuevos a evaluar; 0 pendientes",
-   "10:29:42 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "10:29:43 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try "
+   "11:01:01 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "11:01:01 Fuente con problema: GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "11:01:01 Fuente con problema: GN 'PDVSA OR petróleo Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "11:01:01 Fuente con problema: GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "11:01:01 225 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
+   "11:01:01 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "11:01:07 Titular (8): Aumento de salario en enero de 2027",
+   "11:01:07 Titular (7): ¡DÓLAR DA UN BRINCO DE SIETE PUNTOS! Aumento vertiginoso de la divisa americana a tasa ofi",
+   "11:01:08 Titular (6): Dólar Binance en Venezuela: 1025 bolívares y brecha de 8.95%"
   ]
  }
 }
