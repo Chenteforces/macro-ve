@@ -782,27 +782,31 @@
   "83abfcbd4f2f": "2026-12-19T23:12+00:00",
   "8d1499a04247": "2026-12-19T23:12+00:00",
   "fcdbcc49e762": "2026-12-19T23:12+00:00",
-  "b21dc34c61d5": "2026-12-19T23:12+00:00"
+  "b21dc34c61d5": "2026-12-19T23:12+00:00",
+  "fbde20b38ec3": "2026-12-19T23:42+00:00",
+  "af41d1b1589d": "2026-12-19T23:42+00:00",
+  "c381124a9743": "2026-12-19T23:42+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-19",
-  "llamadas": 37,
-  "notas": 89
+  "llamadas": 38,
+  "notas": 90
  },
  "ultima": {
-  "hora": "2026-12-19T23:12+00:00",
-  "titulares": 236,
-  "nuevos": 6,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2026-12-19T23:42+00:00",
+  "titulares": 234,
+  "nuevos": 3,
+  "redactadas": 1,
+  "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "23:12:39 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "23:12:39 236 titulares recientes; 6 nuevos a evaluar; 0 pendientes",
-   "23:12:40 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "23:42:16 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "23:42:16 234 titulares recientes; 3 nuevos a evaluar; 0 pendientes",
+   "23:42:16 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "23:42:22 Titular (7): Consecomercio llama a respetar la tasa oficial del BCV y advierte riesgos legales – Notici"
   ]
  }
 }
