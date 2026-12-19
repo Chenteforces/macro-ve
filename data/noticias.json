@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T21:32+00:00",
+ "generado": "2026-12-19T22:12+00:00",
  "notas": [
   {
    "id": "26289f68bdd2",
@@ -256,6 +256,22 @@
    "publicado": "2026-12-19T17:30+00:00",
    "generado": "2026-12-19T17:56+00:00",
    "otros": []
+  },
+  {
+   "id": "a264c269d69b",
+   "tipo": "titular",
+   "titular": "EE.UU. reconoce inmunidad judicial a Delcy Rodríguez \"mientras permanezca en el cargo\"",
+   "original": "EE.UU. reconoce inmunidad judicial a Delcy Rodríguez \"mientras permanezca en el cargo\"",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 6,
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/america/agencias/2026/12/19/eeuu-reconoce-inmunidad-judicial-a-delcy-rodriguez-mientras-permanezca-en-el-cargo/",
+   "publicado": "2026-12-19T17:15+00:00",
+   "generado": "2026-12-19T22:12+00:00",
+   "otros": [
+    "Juez de Miami reconoce inmunidad de Delcy Rodríguez (BeritaJejaring.co.id)"
+   ]
   },
   {
    "id": "37b1f8c29d11",
@@ -731,6 +747,20 @@
    "url": "https://finanzasdigital.com/reforma-ley-islr-codigo-organico-tributario-asamblea-nacional/",
    "publicado": "2026-12-19T00:35+00:00",
    "generado": "2026-12-19T01:25+00:00",
+   "otros": []
+  },
+  {
+   "id": "92a8563090fd",
+   "tipo": "titular",
+   "titular": "Banco del Tesoro restablece corresponsalía con Amerant Bank tras más de 10 años",
+   "original": "Banco del Tesoro restablece corresponsalía con Amerant Bank tras más de 10 años",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 8,
+   "fuente": "El Cooperante",
+   "url": "https://elcooperante.com/banco-del-tesoro-restablece-corresponsalia-con-amerant-bank-tras-mas-de-10-anos/",
+   "publicado": "2026-12-19T00:34+00:00",
+   "generado": "2026-12-19T22:12+00:00",
    "otros": []
   },
   {

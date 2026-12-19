@@ -746,29 +746,47 @@
   "04b55ef60c66": "2026-12-19T21:32+00:00",
   "445cb5aaa5b6": "2026-12-19T21:32+00:00",
   "d0aefd47d7f2": "2026-12-19T21:32+00:00",
-  "234ea5799b90": "2026-12-19T21:32+00:00"
+  "234ea5799b90": "2026-12-19T21:32+00:00",
+  "9d7d2f2b9d15": "2026-12-19T22:12+00:00",
+  "3e5872d88bd6": "2026-12-19T22:12+00:00",
+  "42ef33da55ad": "2026-12-19T22:12+00:00",
+  "64116a270bb4": "2026-12-19T22:12+00:00",
+  "75aa32be6ea8": "2026-12-19T22:12+00:00",
+  "d2d7c0564e63": "2026-12-19T22:12+00:00",
+  "f3e51dcff0aa": "2026-12-19T22:12+00:00",
+  "917af42433c3": "2026-12-19T22:12+00:00",
+  "a264c269d69b": "2026-12-19T22:12+00:00",
+  "cec40e847e47": "2026-12-19T22:12+00:00",
+  "9e93fb72253e": "2026-12-19T22:12+00:00",
+  "00e3a36936d6": "2026-12-19T22:12+00:00",
+  "19cdfee98cc8": "2026-12-19T22:12+00:00",
+  "53ae774b7fb7": "2026-12-19T22:12+00:00",
+  "cc89cf3a53d4": "2026-12-19T22:12+00:00",
+  "92a8563090fd": "2026-12-19T22:12+00:00",
+  "21d3db476c08": "2026-12-19T22:12+00:00",
+  "c696de2423b4": "2026-12-19T22:12+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-19",
-  "llamadas": 34,
-  "notas": 83
+  "llamadas": 35,
+  "notas": 85
  },
  "ultima": {
-  "hora": "2026-12-19T21:32+00:00",
-  "titulares": 229,
-  "nuevos": 8,
+  "hora": "2026-12-19T22:12+00:00",
+  "titulares": 233,
+  "nuevos": 18,
   "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "21:32:56 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "21:32:56 229 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
-   "21:32:56 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "21:33:03 Titular (10): Chris Wright: «Estamos abriendo un nuevo capítulo en la cooperación energética entre Estad",
-   "21:33:03 Titular (8): Canasta alimentaria alcanzó los 766 dólares en noviembre según el Cendas"
+   "22:12:33 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "22:12:33 233 titulares recientes; 18 nuevos a evaluar; 0 pendientes",
+   "22:12:33 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "22:12:40 Titular (8): Banco del Tesoro restablece corresponsalía con Amerant Bank tras más de 10 años",
+   "22:12:40 Titular (6): EE.UU. reconoce inmunidad judicial a Delcy Rodríguez \"mientras permanezca en el cargo\""
   ]
  }
 }
