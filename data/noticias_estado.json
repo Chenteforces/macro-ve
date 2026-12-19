@@ -719,27 +719,23 @@
   "113d12aed829": "2026-12-19T19:58+00:00",
   "428d5cd9fb91": "2026-12-19T19:58+00:00",
   "cd590d67885a": "2026-12-19T19:58+00:00",
-  "c44a9e82cc35": "2026-12-19T19:58+00:00"
+  "c44a9e82cc35": "2026-12-19T19:58+00:00",
+  "26289f68bdd2": "2026-12-19T20:31+00:00",
+  "1bb7796c698f": "2026-12-19T20:31+00:00",
+  "927eb6ca1a0a": "2026-12-19T20:31+00:00",
+  "b615531a9aa3": "2026-12-19T20:31+00:00",
+  "3ba9379e559a": "2026-12-19T20:31+00:00",
+  "66463ee3abec": "2026-12-19T20:31+00:00",
+  "9f01a5732dc4": "2026-12-19T20:31+00:00",
+  "2ffca4273632": "2026-12-19T20:31+00:00"
  },
  "pendientes": [
   {
-   "id": "fed979755643",
-   "titulo": "Bono navideño de $6.000: el reclamo de los trabajadores petroleros frente a los $175 que recibieron",
-   "fuente": "El Pitazo",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSHFMZnZVdmZWRjlUZ2NlbHdnTGtwQVp1V013YUFGVWxaeVEzRWhYcE1DNEZYdXQ0RTdxbEcyNDl0V0d4bjM2YXRNaVd4aFd6TjBDSlFaRk9fbng0alJBeS1mZWpUSVU0cG1WXzRvY1VsbzhFZ1F5cVpnYldVZm5IbU4weWE5MXpEbTM1SFpaZGlJdGV4Vjc3S0ZiNTB6ZjVpZ1lwODhHdlVQRU1ma3VwMDVINDNXczROMUFwT1BSQVhEMUZBQ2c?oc=5",
-   "fecha": "2026-12-19T19:31+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Política económica",
-   "relacionados": []
-  },
-  {
-   "id": "0a768d2890bd",
-   "titulo": "Marca venezolana Erika's Cosmetic se expande a plataformas internacionales",
-   "fuente": "El Estímulo",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40TzVsZUFvaHVoMFFVaDFzcTIySjVYZmNNLTNIUENHOFZDeUJVOXNXa0lXOHhpVG40V20tTjJSSWc5V1p3WVcycXp2R1duSTRHTUU3WEt4Sks5Mi1YX2xhTnZMRF9lMGhJWnNJ?oc=5",
-   "fecha": "2026-12-19T19:32+00:00",
+   "id": "b615531a9aa3",
+   "titulo": "Nuevas aerolíneas extranjeras regresan a Venezuela: destinos y fechas de inicio",
+   "fuente": "2001 Online",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNnhlejFkWUxNb0dDbE1RV1pzalZRamlmSkpneVVWV01UTlFLcUJDZ0lRUjdDMnI3ZGZWSlpFZjBVVDFSMkE0SGo5eXFlTWp0RE1laHJXdFE3VVRMOUNMUlZmRGk5MTBMVDQ2Nlp0VE5zUERlTUY3SkV4Q1J4YkZETE5TVF9GdExTR1JiX2lLSk5WdGw5UlFXZ2Z4UUlIUVd5dHNHbkJpbDV6SUJqb3V3Smx4SDhzcFlLaWJRX2ZNZHFFQjJmUXc?oc=5",
+   "fecha": "2026-12-19T19:05+00:00",
    "resumen": "",
    "gn": true,
    "puntaje": 6,
@@ -749,27 +745,31 @@
  ],
  "cuota": {
   "fecha": "2026-12-19",
-  "llamadas": 31,
-  "notas": 72
+  "llamadas": 32,
+  "notas": 77
  },
  "ultima": {
-  "hora": "2026-12-19T19:58+00:00",
-  "titulares": 237,
-  "nuevos": 13,
+  "hora": "2026-12-19T20:31+00:00",
+  "titulares": 222,
+  "nuevos": 8,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "19:58:30 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "19:58:30 237 titulares recientes; 13 nuevos a evaluar; 0 pendientes",
-   "19:58:30 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "19:58:37 Titular (9): El ajuste que propone el Seniat: toca la Unidad Tributaria",
-   "19:58:38 Titular (8): Venezuela recupera conexión bancaria con EE. UU. y desafía el uso de USDT",
-   "19:58:38 Titular (8): Panorama para los créditos según la Banca Venezolana: qué deben hacer las empresas en 2027",
-   "19:58:38 Titular (7): PulsoEmpresarial Cerámica Carabobo evoluciona a Porcelánico Carabobo tras siete décadas de",
-   "19:58:38 Titular (7): BBVA Provincial «Banco del Año 2026» reconocido por Revista The Banker"
+   "20:31:38 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "20:31:38 Fuente con problema: GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "20:31:38 Fuente con problema: GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "20:31:38 222 titulares recientes; 8 nuevos a evaluar; 2 pendientes",
+   "20:31:38 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "20:31:44 Titular (8): Informe de Oikos Research sobre la economía venezolana en 2026 revela cambios derivados de",
+   "20:31:44 Titular (8): Reforma del ISLR: el sector que dejaría de pagar este impuesto según nueva propuesta",
+   "20:31:45 Titular (7): Cavecom-e prevé la formalización de 3 millones de emprendedores tras las reformas tributar",
+   "20:31:45 Titular (7): Bono navideño de $6.000: el reclamo de los trabajadores petroleros frente a los $175 que r",
+   "20:31:45 Titular (6): Marca venezolana Erika's Cosmetic se expande a plataformas internacionales"
   ]
  }
 }
