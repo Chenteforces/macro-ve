@@ -1,6 +1,34 @@
 {
- "generado": "2026-12-19T14:28+00:00",
+ "generado": "2026-12-19T15:00+00:00",
  "notas": [
+  {
+   "id": "c89e63ab5fa0",
+   "tipo": "titular",
+   "titular": "Industria del café en Venezuela proyecta cerrar 2026 con 3,8 millones de plantas sembradas",
+   "original": "Industria del café en Venezuela proyecta cerrar 2026 con 3,8 millones de plantas sembradas",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 6,
+   "fuente": "Banca y Negocios",
+   "url": "https://www.bancaynegocios.com/industria-del-cafe-en-venezuela-proyecta-cerrar-2026-con-3punto8-millones-de-plantas-sembradas/",
+   "publicado": "2026-12-19T14:48+00:00",
+   "generado": "2026-12-19T15:00+00:00",
+   "otros": []
+  },
+  {
+   "id": "d4e7c0ee7703",
+   "tipo": "titular",
+   "titular": "Una familia venezolana necesita 766 dólares solo para la alimentación del mes",
+   "original": "Una familia venezolana necesita 766 dólares solo para la alimentación del mes",
+   "resumen": "",
+   "categoria": "Precios",
+   "puntaje": 8,
+   "fuente": "Efecto Cocuyo",
+   "url": "https://efectococuyo.com/economia/una-familia-venezolana-necesita-766-dolares-solo-para-la-alimentacion-del-mes/",
+   "publicado": "2026-12-19T14:33+00:00",
+   "generado": "2026-12-19T15:00+00:00",
+   "otros": []
+  },
   {
    "id": "b64636f0372d",
    "tipo": "titular",
@@ -13,6 +41,20 @@
    "url": "https://diarioversionfinal.com/mundo/juez-espanol-archiva-investigacion-por-blanqueo-de-capitales-contra-alejandro-betancourt/",
    "publicado": "2026-12-19T13:44+00:00",
    "generado": "2026-12-19T14:28+00:00",
+   "otros": []
+  },
+  {
+   "id": "403eaa39b4a6",
+   "tipo": "titular",
+   "titular": "El rendimiento de arroz de Venezuela en 2026 se ubica 4.790 kilos, 210 kilos menor al ciclo pasado",
+   "original": "El rendimiento de arroz de Venezuela en 2026 se ubica 4.790 kilos, 210 kilos menor al ciclo pasado",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 6,
+   "fuente": "Emisora Costa del Sol 93.1 FM",
+   "url": "https://www.costadelsolfm.org/2026/12/el-rendimiento-de-arroz-de-venezuela-en-2026-se-ubica-4-790-kilos-210-kilos-menor-al-ciclo-pasado/",
+   "publicado": "2026-12-19T13:17+00:00",
+   "generado": "2026-12-19T15:00+00:00",
    "otros": []
   },
   {

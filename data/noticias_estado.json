@@ -624,30 +624,39 @@
   "3084bc2a55ab": "2026-12-19T14:28+00:00",
   "fc236e074d67": "2026-12-19T14:28+00:00",
   "bb6dc73da8db": "2026-12-19T14:28+00:00",
-  "560d1acf1289": "2026-12-19T14:28+00:00"
+  "560d1acf1289": "2026-12-19T14:28+00:00",
+  "1bda324d76ee": "2026-12-19T15:00+00:00",
+  "c89e63ab5fa0": "2026-12-19T15:00+00:00",
+  "d4e7c0ee7703": "2026-12-19T15:00+00:00",
+  "29dd73be492b": "2026-12-19T15:00+00:00",
+  "6c164f6287c4": "2026-12-19T15:00+00:00",
+  "421863fde119": "2026-12-19T15:00+00:00",
+  "403eaa39b4a6": "2026-12-19T15:00+00:00",
+  "f6118f43ae1a": "2026-12-19T15:00+00:00",
+  "25cb77782109": "2026-12-19T15:00+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-19",
-  "llamadas": 22,
-  "notas": 40
+  "llamadas": 23,
+  "notas": 43
  },
  "ultima": {
-  "hora": "2026-12-19T14:28+00:00",
+  "hora": "2026-12-19T15:00+00:00",
   "titulares": 267,
-  "nuevos": 16,
+  "nuevos": 9,
   "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "14:28:53 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "14:28:53 267 titulares recientes; 16 nuevos a evaluar; 0 pendientes",
-   "14:28:53 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "14:29:00 Titular (7): Pagan Bs. 124.887 de Ingreso Integral y bono de fin de año a jubilados en Patria",
-   "14:29:00 Titular (7): Ministro cree que el «entendimiento político» en Venezuela permite nuevas inversiones",
-   "14:29:00 Titular (6): Juez español archiva investigación por blanqueo de capitales contra Alejandro Betancourt"
+   "15:00:28 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "15:00:28 267 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
+   "15:00:28 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "15:00:35 Titular (8): Una familia venezolana necesita 766 dólares solo para la alimentación del mes",
+   "15:00:35 Titular (6): Industria del café en Venezuela proyecta cerrar 2026 con 3,8 millones de plantas sembradas",
+   "15:00:35 Titular (6): El rendimiento de arroz de Venezuela en 2026 se ubica 4.790 kilos, 210 kilos menor al cicl"
   ]
  }
 }
