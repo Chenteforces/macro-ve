@@ -827,29 +827,38 @@
   "1b66a68c22d5": "2026-12-20T04:56+00:00",
   "d9eed4d79668": "2026-12-20T04:56+00:00",
   "33704ff6be2e": "2026-12-20T04:56+00:00",
-  "be4a4abbe5c1": "2026-12-20T04:56+00:00"
+  "be4a4abbe5c1": "2026-12-20T04:56+00:00",
+  "4c2599470a8d": "2026-12-20T05:32+00:00",
+  "e18e85c689a6": "2026-12-20T05:32+00:00",
+  "e1b183c93a4c": "2026-12-20T05:32+00:00",
+  "309593c1671f": "2026-12-20T05:32+00:00",
+  "503b8ccbff32": "2026-12-20T05:32+00:00",
+  "1085a6a05d8d": "2026-12-20T05:32+00:00",
+  "c2f840ab032a": "2026-12-20T05:32+00:00",
+  "2414b518d8cf": "2026-12-20T05:32+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-20",
-  "llamadas": 7,
-  "notas": 7
+  "llamadas": 8,
+  "notas": 10
  },
  "ultima": {
-  "hora": "2026-12-20T04:56+00:00",
-  "titulares": 225,
-  "nuevos": 5,
-  "redactadas": 2,
+  "hora": "2026-12-20T05:32+00:00",
+  "titulares": 226,
+  "nuevos": 8,
+  "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "04:56:38 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "04:56:38 225 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
-   "04:56:38 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "04:56:44 Titular (8): Privatizar Pdvsa y generar empleo",
-   "04:56:44 Titular (7): Propiedash anuncia un programa estratégico de inversión de US$10 millones en Venezuela"
+   "05:32:12 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "05:32:12 226 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
+   "05:32:12 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "05:32:18 Titular (8): Venezuela vuelve al radar del capital: El petróleo no será suficiente",
+   "05:32:18 Titular (8): Financiando la reconstrucción",
+   "05:32:18 Titular (6): Buenas noticias de los productores de caña de azúcar para Venezuela"
   ]
  }
 }
