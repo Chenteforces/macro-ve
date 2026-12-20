@@ -822,27 +822,34 @@
   "6ea51c47366a": "2026-12-20T04:14+00:00",
   "a0048f5feab6": "2026-12-20T04:14+00:00",
   "2defe6853927": "2026-12-20T04:14+00:00",
-  "281759688464": "2026-12-20T04:14+00:00"
+  "281759688464": "2026-12-20T04:14+00:00",
+  "3c212b20739c": "2026-12-20T04:56+00:00",
+  "1b66a68c22d5": "2026-12-20T04:56+00:00",
+  "d9eed4d79668": "2026-12-20T04:56+00:00",
+  "33704ff6be2e": "2026-12-20T04:56+00:00",
+  "be4a4abbe5c1": "2026-12-20T04:56+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-20",
-  "llamadas": 6,
-  "notas": 5
+  "llamadas": 7,
+  "notas": 7
  },
  "ultima": {
-  "hora": "2026-12-20T04:14+00:00",
+  "hora": "2026-12-20T04:56+00:00",
   "titulares": 225,
-  "nuevos": 6,
-  "redactadas": 0,
-  "avisos": 0,
+  "nuevos": 5,
+  "redactadas": 2,
+  "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "04:14:15 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "04:14:15 225 titulares recientes; 6 nuevos a evaluar; 0 pendientes",
-   "04:14:16 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "04:56:38 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "04:56:38 225 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
+   "04:56:38 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "04:56:44 Titular (8): Privatizar Pdvsa y generar empleo",
+   "04:56:44 Titular (7): Propiedash anuncia un programa estratégico de inversión de US$10 millones en Venezuela"
   ]
  }
 }
