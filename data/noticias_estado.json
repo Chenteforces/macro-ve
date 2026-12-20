@@ -794,29 +794,30 @@
   "cd6dff3a2dff": "2026-12-20T00:05+00:00",
   "bb720541d9a5": "2026-12-20T00:05+00:00",
   "a4aa2f5e8ce4": "2026-12-20T00:05+00:00",
-  "6e49f76fe30a": "2026-12-20T00:05+00:00"
+  "6e49f76fe30a": "2026-12-20T00:05+00:00",
+  "b2f8ab44770f": "2026-12-20T01:13+00:00",
+  "28229e103ed0": "2026-12-20T01:13+00:00",
+  "9961bb9d906b": "2026-12-20T01:13+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-20",
-  "llamadas": 1,
+  "llamadas": 2,
   "notas": 2
  },
  "ultima": {
-  "hora": "2026-12-20T00:05+00:00",
-  "titulares": 230,
-  "nuevos": 9,
-  "redactadas": 2,
-  "avisos": 1,
+  "hora": "2026-12-20T01:13+00:00",
+  "titulares": 225,
+  "nuevos": 3,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "00:05:43 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "00:05:43 230 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
-   "00:05:43 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "00:05:49 Titular (7): Leonardo Palacios considera insuficiente la reforma tributaria en Venezuela y advierte sob",
-   "00:05:49 Titular (7): El 2027 será el año del despegue industrial en Venezuela: Exclusiva con Tito López, presid"
+   "01:13:54 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "01:13:54 225 titulares recientes; 3 nuevos a evaluar; 0 pendientes",
+   "01:13:55 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
