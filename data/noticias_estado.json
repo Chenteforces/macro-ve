@@ -1007,17 +1007,33 @@
   "9c585fdff62a": "2026-12-20T19:18+00:00",
   "8bda9799a5a1": "2026-12-20T19:18+00:00",
   "e7a4e7c8ef59": "2026-12-20T19:18+00:00",
-  "30f3424d1b58": "2026-12-20T19:18+00:00"
+  "30f3424d1b58": "2026-12-20T19:18+00:00",
+  "802ba7489acd": "2026-12-20T20:00+00:00",
+  "0706a362dae1": "2026-12-20T20:00+00:00",
+  "07b13592aa53": "2026-12-20T20:00+00:00",
+  "cf5d92d27f62": "2026-12-20T20:00+00:00",
+  "6379d0523609": "2026-12-20T20:00+00:00",
+  "0c81861d00f2": "2026-12-20T20:00+00:00",
+  "391682653640": "2026-12-20T20:00+00:00",
+  "b4c5cd0251d5": "2026-12-20T20:00+00:00",
+  "d9eff5c05195": "2026-12-20T20:00+00:00",
+  "1083077bd651": "2026-12-20T20:00+00:00",
+  "9fe36be03f4b": "2026-12-20T20:00+00:00",
+  "d4f4a3cdfc00": "2026-12-20T20:00+00:00",
+  "675473365b57": "2026-12-20T20:00+00:00",
+  "67143449b57e": "2026-12-20T20:00+00:00",
+  "81226e1c8ee5": "2026-12-20T20:00+00:00",
+  "3a560c2ac1fc": "2026-12-20T20:00+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-20",
-  "llamadas": 27,
-  "notas": 56
+  "llamadas": 28,
+  "notas": 61
  },
  "ultima": {
-  "hora": "2026-12-20T19:18+00:00",
-  "titulares": 235,
+  "hora": "2026-12-20T20:00+00:00",
+  "titulares": 240,
   "nuevos": 16,
   "redactadas": 5,
   "avisos": 1,
@@ -1025,14 +1041,14 @@
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "19:18:53 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "19:18:53 235 titulares recientes; 16 nuevos a evaluar; 0 pendientes",
-   "19:18:54 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "19:19:02 Titular (7): Venezuela y la firma italiana GKSD sellan alianza estratégica para proyectos de salud y vi",
-   "19:19:02 Titular (7): El 60% de los venezolanos declara comprar y usar Cashea, según estudio",
-   "19:19:03 Titular (6): \"Frontera entre Colombia y Venezuela debe ser la esquina dorada de América Latina\", dice e",
-   "19:19:03 Titular (6): La apuesta de Cantv: el servicio tecnológico que ofrece a las empresas privadas",
-   "19:19:03 Titular (6): Venezuela proyecta cerrar 2026 con 3,8 millones de plantas de café sembradas"
+   "20:00:54 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "20:00:54 240 titulares recientes; 16 nuevos a evaluar; 0 pendientes",
+   "20:00:54 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "20:01:06 Titular (10): Asdrúbal Oliveros señala que el BCV prevé reducir encaje legal en 2027",
+   "20:01:06 Titular (8): Balance económico de Latinoamérica 2026: Venezuela lidera la expansión regional",
+   "20:01:07 Titular (8): ¡MUESTRA SUS TABLAS! José Guerra: Con el doble de ingresos petroleros, la economía de 2026",
+   "20:01:07 Titular (7): Niño Becerra, economista, sobre la inflación: «Con la tendencia actual, en 2027 seremos má",
+   "20:01:07 Titular (6): “Bre-B 2.0” es la apuesta de SUMIA para que las empresas automaticen sus cobros y pagos"
   ]
  }
 }
