@@ -936,30 +936,68 @@
   "d0a09bbdd2b8": "2026-12-20T14:58+00:00",
   "f73851c1f66d": "2026-12-20T15:35+00:00",
   "704440e46d02": "2026-12-20T15:35+00:00",
-  "2c84879e8085": "2026-12-20T15:35+00:00"
+  "2c84879e8085": "2026-12-20T15:35+00:00",
+  "18ebb0a96644": "2026-12-20T16:37+00:00",
+  "91742ce7d6a9": "2026-12-20T16:37+00:00",
+  "7351bf56cc4d": "2026-12-20T16:37+00:00",
+  "53d0c71e6844": "2026-12-20T16:37+00:00",
+  "d8f13f601dc3": "2026-12-20T16:37+00:00",
+  "694b63caa73c": "2026-12-20T16:37+00:00",
+  "3c12daed5cc4": "2026-12-20T16:37+00:00",
+  "00b2d5433e55": "2026-12-20T16:37+00:00",
+  "3a7568d4f581": "2026-12-20T16:37+00:00",
+  "d7f47c36cd79": "2026-12-20T16:37+00:00",
+  "ca0d46b7627f": "2026-12-20T16:37+00:00",
+  "30382c3fd36d": "2026-12-20T16:37+00:00",
+  "21940cc76e8c": "2026-12-20T16:37+00:00",
+  "56adf6f17772": "2026-12-20T16:37+00:00",
+  "64a6aca9965f": "2026-12-20T16:37+00:00",
+  "3374fbd69794": "2026-12-20T16:37+00:00",
+  "0b1f610f8cbe": "2026-12-20T16:37+00:00",
+  "d5b09b9f721d": "2026-12-20T16:37+00:00",
+  "fa7ac157f1c6": "2026-12-20T16:37+00:00",
+  "672b8af996b3": "2026-12-20T16:37+00:00",
+  "f27a1df74cb5": "2026-12-20T16:37+00:00",
+  "6cf578a37338": "2026-12-20T16:37+00:00",
+  "114819234392": "2026-12-20T16:37+00:00"
  },
- "pendientes": [],
+ "pendientes": [
+  {
+   "id": "ca0d46b7627f",
+   "titulo": "DHL: \"Nuestro flujo de negocios hacia Venezuela ha aumentado significativamente, especialmente en transporte carretero\"",
+   "fuente": "Banca y Negocios",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPV1VQNlRKSlhubEZ2X1I1ODJnaXB6VGlBZVQ5MlJSYkk2NThjSUJ5NmJoSlA3aUlpdE9oZzJReWhKWFBNcTZCeC1FZGNBNVpJTUdEb3g0c1BhQ0FVYkxCMVZ6ZVZldi1yNjdmaXA3OFVta0tuc21IV0tIY3dYd0NpTEp0TTNUUF9IcVBvV3dBQTlfUVl1UXYzY2IxLVJEdXVJbmpieUdfYVp4OU9XQXZuc2xUVVdxU191Tzk1VVBDb2pxbEFIMXZHaWl3ZUNpNDlXZUxYZHFUUkFQV2UzbEFDMA?oc=5",
+   "fecha": "2026-12-20T15:46+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 7,
+   "categoria": "Comercio exterior",
+   "relacionados": []
+  }
+ ],
  "cuota": {
   "fecha": "2026-12-20",
-  "llamadas": 23,
-  "notas": 40
+  "llamadas": 24,
+  "notas": 45
  },
  "ultima": {
-  "hora": "2026-12-20T15:35+00:00",
-  "titulares": 228,
-  "nuevos": 3,
-  "redactadas": 3,
+  "hora": "2026-12-20T16:37+00:00",
+  "titulares": 229,
+  "nuevos": 23,
+  "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "15:36:00 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "15:36:00 228 titulares recientes; 3 nuevos a evaluar; 1 pendientes",
-   "15:36:00 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "15:36:06 Titular (7): Asobanca bautiza su primera revista dedicada a la ciberseguridad",
-   "15:36:07 Titular (7): Cavecom-E proyecta madurez digital en 2027 impulsada por finanzas electrónicas",
-   "15:36:07 Titular (6): Pedraz rechaza ampliar el plazo para recabar cinco testimonios en la causa contra Betancou"
+   "16:37:15 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "16:37:15 229 titulares recientes; 23 nuevos a evaluar; 0 pendientes",
+   "16:37:15 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "16:37:23 Titular (8): Venezuela y Egipto acuerdan Consejo Empresarial Binacional: hoja de ruta en hidrocarburos,",
+   "16:37:23 Titular (8): Venezuela Mobility Ventures busca inversiones en startups de movilidad",
+   "16:37:23 Titular (8): Canasta alimentaria para cinco personas costó $766,80 en noviembre",
+   "16:37:23 Titular (8): Goldman Sachs confía en los bonos en 2027",
+   "16:37:23 Titular (7): Contadores de Aragua entregaron a la AN propuestas para modificar reforma tributaria"
   ]
  }
 }
