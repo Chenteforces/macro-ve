@@ -991,30 +991,48 @@
   "b6233bcdfeb1": "2026-12-20T18:29+00:00",
   "6d79cec9b4f0": "2026-12-20T18:29+00:00",
   "f18c493d9ffd": "2026-12-20T18:29+00:00",
-  "ec67cf45eafb": "2026-12-20T18:29+00:00"
+  "ec67cf45eafb": "2026-12-20T18:29+00:00",
+  "0794816fa4a6": "2026-12-20T19:18+00:00",
+  "52366818a368": "2026-12-20T19:18+00:00",
+  "d491aa2dce33": "2026-12-20T19:18+00:00",
+  "c2f89d498725": "2026-12-20T19:18+00:00",
+  "7732fde4bd92": "2026-12-20T19:18+00:00",
+  "038e0dac189f": "2026-12-20T19:18+00:00",
+  "f2dc4241dfbe": "2026-12-20T19:18+00:00",
+  "356890e3320d": "2026-12-20T19:18+00:00",
+  "c292c4020ccb": "2026-12-20T19:18+00:00",
+  "79e7b127945f": "2026-12-20T19:18+00:00",
+  "ed961494c823": "2026-12-20T19:18+00:00",
+  "7e3554452cce": "2026-12-20T19:18+00:00",
+  "9c585fdff62a": "2026-12-20T19:18+00:00",
+  "8bda9799a5a1": "2026-12-20T19:18+00:00",
+  "e7a4e7c8ef59": "2026-12-20T19:18+00:00",
+  "30f3424d1b58": "2026-12-20T19:18+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-20",
-  "llamadas": 26,
-  "notas": 51
+  "llamadas": 27,
+  "notas": 56
  },
  "ultima": {
-  "hora": "2026-12-20T18:29+00:00",
-  "titulares": 237,
-  "nuevos": 19,
-  "redactadas": 3,
+  "hora": "2026-12-20T19:18+00:00",
+  "titulares": 235,
+  "nuevos": 16,
+  "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "18:29:16 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "18:29:16 237 titulares recientes; 19 nuevos a evaluar; 0 pendientes",
-   "18:29:16 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "18:29:23 Titular (9): Más de tres millones de emprendedores podrían formalizarse en Venezuela tras reformas fisc",
-   "18:29:23 Titular (8): Convenio financiero reconecta al Banco del Tesoro con la banca internacional",
-   "18:29:24 Titular (7): Pensionados cobrarán mañana el Bono de Ingreso Integral"
+   "19:18:53 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "19:18:53 235 titulares recientes; 16 nuevos a evaluar; 0 pendientes",
+   "19:18:54 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "19:19:02 Titular (7): Venezuela y la firma italiana GKSD sellan alianza estratégica para proyectos de salud y vi",
+   "19:19:02 Titular (7): El 60% de los venezolanos declara comprar y usar Cashea, según estudio",
+   "19:19:03 Titular (6): \"Frontera entre Colombia y Venezuela debe ser la esquina dorada de América Latina\", dice e",
+   "19:19:03 Titular (6): La apuesta de Cantv: el servicio tecnológico que ofrece a las empresas privadas",
+   "19:19:03 Titular (6): Venezuela proyecta cerrar 2026 con 3,8 millones de plantas de café sembradas"
   ]
  }
 }

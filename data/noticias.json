@@ -1,6 +1,48 @@
 {
- "generado": "2026-12-20T18:29+00:00",
+ "generado": "2026-12-20T19:18+00:00",
  "notas": [
+  {
+   "id": "0794816fa4a6",
+   "tipo": "titular",
+   "titular": "Venezuela y la firma italiana GKSD sellan alianza estratégica para proyectos de salud y vivienda",
+   "original": "Venezuela y la firma italiana GKSD sellan alianza estratégica para proyectos de salud y vivienda",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 7,
+   "fuente": "teleSUR",
+   "url": "https://www.telesurtv.net/venezuela-italiana-alianza-proyectos-salud-vivienda/",
+   "publicado": "2026-12-20T19:07+00:00",
+   "generado": "2026-12-20T19:18+00:00",
+   "otros": []
+  },
+  {
+   "id": "d491aa2dce33",
+   "tipo": "titular",
+   "titular": "\"Frontera entre Colombia y Venezuela debe ser la esquina dorada de América Latina\", dice embajador",
+   "original": "\"Frontera entre Colombia y Venezuela debe ser la esquina dorada de América Latina\", dice embajador",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 6,
+   "fuente": "Diario Las Américas",
+   "url": "https://www.diariolasamericas.com/america-latina/frontera-colombia-y-venezuela-debe-ser-la-esquina-dorada-america-latina-dice-embajador-n5407068",
+   "publicado": "2026-12-20T18:40+00:00",
+   "generado": "2026-12-20T19:18+00:00",
+   "otros": []
+  },
+  {
+   "id": "7732fde4bd92",
+   "tipo": "titular",
+   "titular": "El 60% de los venezolanos declara comprar y usar Cashea, según estudio",
+   "original": "El 60% de los venezolanos declara comprar y usar Cashea, según estudio",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "AlbertoNews",
+   "url": "https://albertonews.com/economia/el-60-de-los-venezolanos-declara-comprar-y-usar-cashea-segun-estudio/",
+   "publicado": "2026-12-20T18:34+00:00",
+   "generado": "2026-12-20T19:18+00:00",
+   "otros": []
+  },
   {
    "id": "d0c6c09548e1",
    "tipo": "titular",
@@ -169,6 +211,40 @@
    "generado": "2026-12-20T14:58+00:00",
    "otros": [
     "Últimos pagos de 2026 para pensionados: los depósitos que llegan en las próximas horas en Venezuela (2001 Online)"
+   ]
+  },
+  {
+   "id": "c292c4020ccb",
+   "tipo": "titular",
+   "titular": "La apuesta de Cantv: el servicio tecnológico que ofrece a las empresas privadas",
+   "original": "La apuesta de Cantv: el servicio tecnológico que ofrece a las empresas privadas",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 6,
+   "fuente": "2001 Online",
+   "url": "https://2001online.com/servicios/la-apuesta-de-cantv-el-servicio-tecnologico-que-ofrece-a-las-empresas-privadas-20261220101200",
+   "publicado": "2026-12-20T14:16+00:00",
+   "generado": "2026-12-20T19:18+00:00",
+   "otros": [
+    "Una familia venezolana necesita 766 dólares solo para la alimentación del mes – Efecto Cocuyo (Tenemos Noticias)"
+   ]
+  },
+  {
+   "id": "79e7b127945f",
+   "tipo": "titular",
+   "titular": "Venezuela proyecta cerrar 2026 con 3,8 millones de plantas de café sembradas",
+   "original": "Venezuela proyecta cerrar 2026 con 3,8 millones de plantas de café sembradas",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 6,
+   "fuente": "EL UNIVERSAL",
+   "url": "https://www.eluniversal.com/economia/247780/venezuela-proyecta-cerrar-2026-con-38-millones-de-plantas-de-cafe-sembradas",
+   "publicado": "2026-12-20T14:02+00:00",
+   "generado": "2026-12-20T19:18+00:00",
+   "otros": [
+    "Federación Nacional de Caficultores proyecta cerrar 2026 con 3 millones 800.000 plantas de café sembradas en Venezuela (Noticias24hrs.com.ve)",
+    "Federación de Caficultores proyecta cerrar 2026 con 3,8 millones de plantas sembradas (Globovisión)",
+    "El 2026 cerrará con 3,8 millones de plantas de café en Venezuela (Diario Primicia)"
    ]
   },
   {
