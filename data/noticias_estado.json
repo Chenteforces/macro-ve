@@ -959,45 +959,43 @@
   "672b8af996b3": "2026-12-20T16:37+00:00",
   "f27a1df74cb5": "2026-12-20T16:37+00:00",
   "6cf578a37338": "2026-12-20T16:37+00:00",
-  "114819234392": "2026-12-20T16:37+00:00"
+  "114819234392": "2026-12-20T16:37+00:00",
+  "ddcf628430b0": "2026-12-20T17:35+00:00",
+  "7814120dc7ba": "2026-12-20T17:35+00:00",
+  "67b6451cf27f": "2026-12-20T17:35+00:00",
+  "c47fd0c8d718": "2026-12-20T17:35+00:00",
+  "ffc55b908c7d": "2026-12-20T17:35+00:00",
+  "ee7307ca15ab": "2026-12-20T17:35+00:00",
+  "7e2137fb357f": "2026-12-20T17:35+00:00",
+  "47de6398ad7b": "2026-12-20T17:35+00:00",
+  "1285df0e6b8b": "2026-12-20T17:35+00:00",
+  "8472bcd32f93": "2026-12-20T17:35+00:00",
+  "df36ee343900": "2026-12-20T17:35+00:00",
+  "6b822f2039c4": "2026-12-20T17:35+00:00",
+  "8994c627b53b": "2026-12-20T17:35+00:00"
  },
- "pendientes": [
-  {
-   "id": "ca0d46b7627f",
-   "titulo": "DHL: \"Nuestro flujo de negocios hacia Venezuela ha aumentado significativamente, especialmente en transporte carretero\"",
-   "fuente": "Banca y Negocios",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPV1VQNlRKSlhubEZ2X1I1ODJnaXB6VGlBZVQ5MlJSYkk2NThjSUJ5NmJoSlA3aUlpdE9oZzJReWhKWFBNcTZCeC1FZGNBNVpJTUdEb3g0c1BhQ0FVYkxCMVZ6ZVZldi1yNjdmaXA3OFVta0tuc21IV0tIY3dYd0NpTEp0TTNUUF9IcVBvV3dBQTlfUVl1UXYzY2IxLVJEdXVJbmpieUdfYVp4OU9XQXZuc2xUVVdxU191Tzk1VVBDb2pxbEFIMXZHaWl3ZUNpNDlXZUxYZHFUUkFQV2UzbEFDMA?oc=5",
-   "fecha": "2026-12-20T15:46+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Comercio exterior",
-   "relacionados": []
-  }
- ],
+ "pendientes": [],
  "cuota": {
   "fecha": "2026-12-20",
-  "llamadas": 24,
-  "notas": 45
+  "llamadas": 25,
+  "notas": 48
  },
  "ultima": {
-  "hora": "2026-12-20T16:37+00:00",
-  "titulares": 229,
-  "nuevos": 23,
-  "redactadas": 5,
+  "hora": "2026-12-20T17:35+00:00",
+  "titulares": 227,
+  "nuevos": 13,
+  "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "16:37:15 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "16:37:15 229 titulares recientes; 23 nuevos a evaluar; 0 pendientes",
-   "16:37:15 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "16:37:23 Titular (8): Venezuela y Egipto acuerdan Consejo Empresarial Binacional: hoja de ruta en hidrocarburos,",
-   "16:37:23 Titular (8): Venezuela Mobility Ventures busca inversiones en startups de movilidad",
-   "16:37:23 Titular (8): Canasta alimentaria para cinco personas costó $766,80 en noviembre",
-   "16:37:23 Titular (8): Goldman Sachs confía en los bonos en 2027",
-   "16:37:23 Titular (7): Contadores de Aragua entregaron a la AN propuestas para modificar reforma tributaria"
+   "17:36:02 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "17:36:02 227 titulares recientes; 13 nuevos a evaluar; 1 pendientes",
+   "17:36:02 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "17:36:09 Titular (8): Venezuela se acerca a la normalización de sus relaciones con los bancos multilaterales",
+   "17:36:09 Titular (7): DHL: \"Nuestro flujo de negocios hacia Venezuela ha aumentado significativamente, especialm",
+   "17:36:09 Titular (7): El petróleo y el dividendo proyectan potencial para la acción de Repsol en 2027"
   ]
  }
 }

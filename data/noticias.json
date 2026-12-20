@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-20T16:37+00:00",
+ "generado": "2026-12-20T17:35+00:00",
  "notas": [
+  {
+   "id": "ffc55b908c7d",
+   "tipo": "titular",
+   "titular": "Venezuela se acerca a la normalización de sus relaciones con los bancos multilaterales",
+   "original": "Venezuela se acerca a la normalización de sus relaciones con los bancos multilaterales",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 8,
+   "fuente": "SandyAveledo.Net",
+   "url": "https://sandyaveledo.net/venezuela-se-acerca-a-la-normalizacion-de-sus-relaciones-con-los-bancos-multilaterales/",
+   "publicado": "2026-12-20T17:10+00:00",
+   "generado": "2026-12-20T17:35+00:00",
+   "otros": []
+  },
   {
    "id": "694b63caa73c",
    "tipo": "titular",
@@ -41,6 +55,20 @@
    "url": "https://www.descifrado.com/2026/12/20/venezuela-mobility-ventures-busca-inversiones-en-startups-de-movilidad/",
    "publicado": "2026-12-20T15:58+00:00",
    "generado": "2026-12-20T16:37+00:00",
+   "otros": []
+  },
+  {
+   "id": "ca0d46b7627f",
+   "tipo": "titular",
+   "titular": "DHL: \"Nuestro flujo de negocios hacia Venezuela ha aumentado significativamente, especialmente en transporte carretero\"",
+   "original": "DHL: \"Nuestro flujo de negocios hacia Venezuela ha aumentado significativamente, especialmente en transporte carretero\"",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "Banca y Negocios",
+   "url": "https://www.bancaynegocios.com/dhl-nuestro-flujo-de-negocios-hacia-venezuela-ha-aumentado-significativamente-especialmente-en-transporte-carretero/",
+   "publicado": "2026-12-20T15:46+00:00",
+   "generado": "2026-12-20T17:35+00:00",
    "otros": []
   },
   {
@@ -465,6 +493,20 @@
    "url": "https://www.el-carabobeno.com/propiedash-anuncia-un-programa-estrategico-de-inversion-de-us10-millones-en-venezuela/",
    "publicado": "2026-12-20T04:30+00:00",
    "generado": "2026-12-20T04:56+00:00",
+   "otros": []
+  },
+  {
+   "id": "df36ee343900",
+   "tipo": "titular",
+   "titular": "El petróleo y el dividendo proyectan potencial para la acción de Repsol en 2027",
+   "original": "El petróleo y el dividendo proyectan potencial para la acción de Repsol en 2027",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 7,
+   "fuente": "Cinco Días",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-20/el-petroleo-y-el-dividendo-proyectan-potencial-para-la-accion-de-repsol-en-2027.html",
+   "publicado": "2026-12-20T04:25+00:00",
+   "generado": "2026-12-20T17:35+00:00",
    "otros": []
   },
   {
