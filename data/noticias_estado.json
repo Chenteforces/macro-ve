@@ -874,31 +874,34 @@
   "1f4d339afc93": "2026-12-20T11:34+00:00",
   "aa63ef925c6a": "2026-12-20T11:34+00:00",
   "74d4d90858d2": "2026-12-20T11:34+00:00",
-  "98b2792ddc37": "2026-12-20T11:34+00:00"
+  "98b2792ddc37": "2026-12-20T11:34+00:00",
+  "431df72e562d": "2026-12-20T12:14+00:00",
+  "bd06e8ccbce1": "2026-12-20T12:14+00:00",
+  "66807743a2b0": "2026-12-20T12:14+00:00",
+  "cae598fa21b8": "2026-12-20T12:14+00:00",
+  "8dd6995772ff": "2026-12-20T12:14+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-20",
-  "llamadas": 18,
-  "notas": 20
+  "llamadas": 19,
+  "notas": 22
  },
  "ultima": {
-  "hora": "2026-12-20T11:34+00:00",
-  "titulares": 222,
-  "nuevos": 8,
-  "redactadas": 4,
+  "hora": "2026-12-20T12:14+00:00",
+  "titulares": 216,
+  "nuevos": 5,
+  "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "11:34:37 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "11:34:37 222 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
-   "11:34:37 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "11:34:44 Titular (8): La deuda comercial de PDVSA debería quedar detrás de los bonistas en una reestructuración:",
-   "11:34:44 Titular (7): Análisis de entorno: Venezuela 2027 y los tres relojes desincronizados",
-   "11:34:44 Titular (7): Oro venezolano es, su sangre no ves",
-   "11:34:44 Titular (6): ¿Es verdad que de ahora en adelante todo ingreso será salario?"
+   "12:14:17 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "12:14:17 216 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
+   "12:14:17 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "12:14:24 Titular (7): Presupuesto 2027 destina solo $312 millones a zonas sísmicas",
+   "12:14:24 Titular (7): Miniso abre sus puertas a nuevos socios: la marca busca subfranquiciados en Venezuela"
   ]
  }
 }
