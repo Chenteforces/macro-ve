@@ -1063,32 +1063,34 @@
   "09b9fd1207b4": "2026-12-20T23:13+00:00",
   "1d03a825a9ea": "2026-12-20T23:13+00:00",
   "ee3e564117d7": "2026-12-20T23:13+00:00",
-  "d94a9bc826b8": "2026-12-20T23:13+00:00"
+  "d94a9bc826b8": "2026-12-20T23:13+00:00",
+  "bfb96e1c75c5": "2026-12-20T23:53+00:00",
+  "8629af3ba3bf": "2026-12-20T23:53+00:00",
+  "7eb92d43f18b": "2026-12-20T23:53+00:00",
+  "03bb4f4ab64a": "2026-12-20T23:53+00:00",
+  "83103e06da2c": "2026-12-20T23:53+00:00",
+  "a4eeeb9e990c": "2026-12-20T23:53+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-20",
-  "llamadas": 31,
-  "notas": 74
+  "llamadas": 32,
+  "notas": 75
  },
  "ultima": {
-  "hora": "2026-12-20T23:13+00:00",
-  "titulares": 231,
-  "nuevos": 9,
-  "redactadas": 5,
+  "hora": "2026-12-20T23:53+00:00",
+  "titulares": 227,
+  "nuevos": 6,
+  "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "23:13:09 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "23:13:09 231 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
-   "23:13:10 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "23:13:15 Titular (9): Deuda de Venezuela: claves para reestructurar US$237.000 millones",
-   "23:13:16 Titular (8): Fedeagro: Importaciones y exoneración de aranceles comprometen siembra nacional",
-   "23:13:16 Titular (8): Incertidumbre en China: se estancan los envíos de petróleo desde Venezuela - AlbertoNews",
-   "23:13:16 Titular (7): La burla de la bonificación y la asfixia salarial de los docentes venezolanos",
-   "23:13:16 Titular (7): Nabep abrirá sede en Houston para potenciar sus operaciones en Venezuela"
+   "23:53:27 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "23:53:27 227 titulares recientes; 6 nuevos a evaluar; 0 pendientes",
+   "23:53:27 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "23:53:35 Titular (8): Conindustria: Sector manufacturero venezolano transita hacia un escenario de expansión"
   ]
  }
 }
