@@ -852,27 +852,31 @@
   "b8ee6980a729": "2026-12-20T07:58+00:00",
   "d942226f5841": "2026-12-20T08:41+00:00",
   "7d2bb4c50b8d": "2026-12-20T08:41+00:00",
-  "14c11e499f2a": "2026-12-20T08:41+00:00"
+  "14c11e499f2a": "2026-12-20T08:41+00:00",
+  "25aeabe5e7c9": "2026-12-20T09:16+00:00",
+  "e8799c0d7b55": "2026-12-20T09:16+00:00",
+  "58ae156191fe": "2026-12-20T09:16+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-20",
-  "llamadas": 12,
-  "notas": 12
+  "llamadas": 13,
+  "notas": 13
  },
  "ultima": {
-  "hora": "2026-12-20T08:41+00:00",
-  "titulares": 226,
+  "hora": "2026-12-20T09:16+00:00",
+  "titulares": 225,
   "nuevos": 3,
-  "redactadas": 0,
-  "avisos": 0,
+  "redactadas": 1,
+  "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "08:42:02 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "08:42:02 226 titulares recientes; 3 nuevos a evaluar; 0 pendientes",
-   "08:42:02 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "09:17:03 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "09:17:03 225 titulares recientes; 3 nuevos a evaluar; 0 pendientes",
+   "09:17:04 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "09:17:09 Titular (9): Irán extiende sus ataques más allá del estrecho de Ormuz, amenazando con estrangular el su"
   ]
  }
 }
