@@ -844,16 +844,21 @@
   "58bd678e10d7": "2026-12-20T07:10+00:00",
   "39d27c88a4d7": "2026-12-20T07:10+00:00",
   "571ca8d51c85": "2026-12-20T07:10+00:00",
-  "1276139b6ffb": "2026-12-20T07:10+00:00"
+  "1276139b6ffb": "2026-12-20T07:10+00:00",
+  "977a6d103275": "2026-12-20T07:58+00:00",
+  "3baaee49fd3e": "2026-12-20T07:58+00:00",
+  "5ced6919a738": "2026-12-20T07:58+00:00",
+  "89edd890c3ee": "2026-12-20T07:58+00:00",
+  "b8ee6980a729": "2026-12-20T07:58+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-20",
-  "llamadas": 10,
-  "notas": 11
+  "llamadas": 11,
+  "notas": 12
  },
  "ultima": {
-  "hora": "2026-12-20T07:10+00:00",
+  "hora": "2026-12-20T07:58+00:00",
   "titulares": 224,
   "nuevos": 5,
   "redactadas": 1,
@@ -862,10 +867,10 @@
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "07:10:44 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "07:10:44 224 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
-   "07:10:44 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "07:10:50 Titular (8): ¡BANCO DEL TESORO AMPLÍA HORIZONTES! Retoma corresponsalía con Amerant Bank y se conecta c"
+   "07:58:44 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "07:58:44 224 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
+   "07:58:45 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "07:58:51 Titular (8): Luigi Pisella proyecta continuidad en la recuperación económica para 2027, pero advierte r"
   ]
  }
 }
