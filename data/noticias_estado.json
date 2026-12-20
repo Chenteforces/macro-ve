@@ -839,29 +839,33 @@
   "9ae2aa36f76a": "2026-12-20T06:08+00:00",
   "84f8e1250719": "2026-12-20T06:08+00:00",
   "968cbb77071a": "2026-12-20T06:08+00:00",
-  "af16397252b2": "2026-12-20T06:08+00:00"
+  "af16397252b2": "2026-12-20T06:08+00:00",
+  "f200b20de93c": "2026-12-20T07:10+00:00",
+  "58bd678e10d7": "2026-12-20T07:10+00:00",
+  "39d27c88a4d7": "2026-12-20T07:10+00:00",
+  "571ca8d51c85": "2026-12-20T07:10+00:00",
+  "1276139b6ffb": "2026-12-20T07:10+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-20",
-  "llamadas": 9,
-  "notas": 10
+  "llamadas": 10,
+  "notas": 11
  },
  "ultima": {
-  "hora": "2026-12-20T06:08+00:00",
-  "titulares": 211,
-  "nuevos": 4,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2026-12-20T07:10+00:00",
+  "titulares": 224,
+  "nuevos": 5,
+  "redactadas": 1,
+  "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "06:08:07 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "06:08:07 Fuente con problema: GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "06:08:07 211 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
-   "06:08:07 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "07:10:44 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "07:10:44 224 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
+   "07:10:44 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "07:10:50 Titular (8): ¡BANCO DEL TESORO AMPLÍA HORIZONTES! Retoma corresponsalía con Amerant Bank y se conecta c"
   ]
  }
 }
