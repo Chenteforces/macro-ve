@@ -835,30 +835,33 @@
   "503b8ccbff32": "2026-12-20T05:32+00:00",
   "1085a6a05d8d": "2026-12-20T05:32+00:00",
   "c2f840ab032a": "2026-12-20T05:32+00:00",
-  "2414b518d8cf": "2026-12-20T05:32+00:00"
+  "2414b518d8cf": "2026-12-20T05:32+00:00",
+  "9ae2aa36f76a": "2026-12-20T06:08+00:00",
+  "84f8e1250719": "2026-12-20T06:08+00:00",
+  "968cbb77071a": "2026-12-20T06:08+00:00",
+  "af16397252b2": "2026-12-20T06:08+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-20",
-  "llamadas": 8,
+  "llamadas": 9,
   "notas": 10
  },
  "ultima": {
-  "hora": "2026-12-20T05:32+00:00",
-  "titulares": 226,
-  "nuevos": 8,
-  "redactadas": 3,
-  "avisos": 1,
+  "hora": "2026-12-20T06:08+00:00",
+  "titulares": 211,
+  "nuevos": 4,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "05:32:12 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "05:32:12 226 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
-   "05:32:12 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "05:32:18 Titular (8): Venezuela vuelve al radar del capital: El petróleo no será suficiente",
-   "05:32:18 Titular (8): Financiando la reconstrucción",
-   "05:32:18 Titular (6): Buenas noticias de los productores de caña de azúcar para Venezuela"
+   "06:08:07 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "06:08:07 Fuente con problema: GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "06:08:07 211 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
+   "06:08:07 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
