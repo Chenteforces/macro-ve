@@ -810,28 +810,34 @@
   "2ba492fdf41e": "2026-12-20T02:37+00:00",
   "af7dceeaa845": "2026-12-20T02:37+00:00",
   "a6a855e7d649": "2026-12-20T02:37+00:00",
-  "2769f8c08ddc": "2026-12-20T02:37+00:00"
+  "2769f8c08ddc": "2026-12-20T02:37+00:00",
+  "43ef2720ce26": "2026-12-20T03:20+00:00",
+  "7c587a888b1c": "2026-12-20T03:20+00:00",
+  "d1e4f6983ef1": "2026-12-20T03:20+00:00",
+  "834812eb6bb2": "2026-12-20T03:20+00:00",
+  "9706276795bf": "2026-12-20T03:20+00:00",
+  "e6ff98c3db4c": "2026-12-20T03:20+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-20",
-  "llamadas": 4,
-  "notas": 4
+  "llamadas": 5,
+  "notas": 5
  },
  "ultima": {
-  "hora": "2026-12-20T02:37+00:00",
+  "hora": "2026-12-20T03:20+00:00",
   "titulares": 228,
-  "nuevos": 8,
+  "nuevos": 6,
   "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "02:37:47 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "02:37:47 228 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
-   "02:37:47 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "02:37:54 Titular (7): deuda china"
+   "03:20:13 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "03:20:13 228 titulares recientes; 6 nuevos a evaluar; 0 pendientes",
+   "03:20:14 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "03:20:20 Titular (6): Inauguran planta de alimentos balanceados para animales en Maracay"
   ]
  }
 }
