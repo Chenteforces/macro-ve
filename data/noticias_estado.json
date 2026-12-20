@@ -1054,32 +1054,41 @@
   "c30dab7dc772": "2026-12-20T22:24+00:00",
   "ac6463e581b0": "2026-12-20T22:24+00:00",
   "66c2bee81591": "2026-12-20T22:24+00:00",
-  "36f7a32e4b15": "2026-12-20T22:24+00:00"
+  "36f7a32e4b15": "2026-12-20T22:24+00:00",
+  "8b94c73f271c": "2026-12-20T23:13+00:00",
+  "ce862e9999fa": "2026-12-20T23:13+00:00",
+  "727991c04953": "2026-12-20T23:13+00:00",
+  "0d4b9f6936f5": "2026-12-20T23:13+00:00",
+  "78c3e836e41c": "2026-12-20T23:13+00:00",
+  "09b9fd1207b4": "2026-12-20T23:13+00:00",
+  "1d03a825a9ea": "2026-12-20T23:13+00:00",
+  "ee3e564117d7": "2026-12-20T23:13+00:00",
+  "d94a9bc826b8": "2026-12-20T23:13+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-20",
-  "llamadas": 30,
-  "notas": 69
+  "llamadas": 31,
+  "notas": 74
  },
  "ultima": {
-  "hora": "2026-12-20T22:24+00:00",
-  "titulares": 238,
-  "nuevos": 12,
+  "hora": "2026-12-20T23:13+00:00",
+  "titulares": 231,
+  "nuevos": 9,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "22:24:22 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "22:24:23 238 titulares recientes; 12 nuevos a evaluar; 0 pendientes",
-   "22:24:23 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "22:24:30 Titular (9): El negocio petrolero de Trump en Venezuela que podría no sobrevivirlo",
-   "22:24:31 Titular (9): Asamblea Nacional avanza en reforma tributaria",
-   "22:24:31 Titular (8): El plan petrolero de Trump en Venezuela suma trabas legales",
-   "22:24:31 Titular (8): Venezuela presenta en Egipto Plan Venezuela Renace y propone nueva agenda económica",
-   "22:24:31 Titular (6): EE.UU. reconoce inmunidad judicial de Delcy Rodríguez mientras ejerza como presidenta enca"
+   "23:13:09 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "23:13:09 231 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
+   "23:13:10 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "23:13:15 Titular (9): Deuda de Venezuela: claves para reestructurar US$237.000 millones",
+   "23:13:16 Titular (8): Fedeagro: Importaciones y exoneración de aranceles comprometen siembra nacional",
+   "23:13:16 Titular (8): Incertidumbre en China: se estancan los envíos de petróleo desde Venezuela - AlbertoNews",
+   "23:13:16 Titular (7): La burla de la bonificación y la asfixia salarial de los docentes venezolanos",
+   "23:13:16 Titular (7): Nabep abrirá sede en Houston para potenciar sus operaciones en Venezuela"
   ]
  }
 }
