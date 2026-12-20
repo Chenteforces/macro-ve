@@ -1,6 +1,34 @@
 {
- "generado": "2026-12-20T09:16+00:00",
+ "generado": "2026-12-20T10:29+00:00",
  "notas": [
+  {
+   "id": "627abe08ea63",
+   "tipo": "titular",
+   "titular": "La apuesta de Donald Trump por el petróleo en Venezuela enfrenta dudas legales y políticas",
+   "original": "La apuesta de Donald Trump por el petróleo en Venezuela enfrenta dudas legales y políticas",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "The New York Times",
+   "url": "https://www.nytimes.com/es/2026/12/20/espanol/negocios/trump-petroleo-venezuela-acuerdo.html",
+   "publicado": "2026-12-20T10:10+00:00",
+   "generado": "2026-12-20T10:29+00:00",
+   "otros": []
+  },
+  {
+   "id": "6c5af83f6ca8",
+   "tipo": "titular",
+   "titular": "Venezuela y consorcio italiano proyectan construir 2.000 viviendas y modernizar tres hospitales",
+   "original": "Venezuela y consorcio italiano proyectan construir 2.000 viviendas y modernizar tres hospitales",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "Primera Edición Col",
+   "url": "https://primeraedicioncol.com/venezuela-y-consorcio-italiano-proyectan-construir-2-000-viviendas-y-modernizar-tres-hospitales/",
+   "publicado": "2026-12-20T10:02+00:00",
+   "generado": "2026-12-20T10:29+00:00",
+   "otros": []
+  },
   {
    "id": "4c2599470a8d",
    "tipo": "titular",

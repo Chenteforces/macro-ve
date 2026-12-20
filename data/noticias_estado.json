@@ -858,27 +858,34 @@
   "58ae156191fe": "2026-12-20T09:16+00:00",
   "d47c9e33c6a0": "2026-12-20T09:54+00:00",
   "56dc1a80728a": "2026-12-20T09:54+00:00",
-  "bfeed2d879f1": "2026-12-20T09:54+00:00"
+  "bfeed2d879f1": "2026-12-20T09:54+00:00",
+  "45d85a74e401": "2026-12-20T10:29+00:00",
+  "627abe08ea63": "2026-12-20T10:29+00:00",
+  "6c5af83f6ca8": "2026-12-20T10:29+00:00",
+  "6231d7b76992": "2026-12-20T10:29+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-20",
-  "llamadas": 14,
-  "notas": 13
+  "llamadas": 16,
+  "notas": 15
  },
  "ultima": {
-  "hora": "2026-12-20T09:54+00:00",
+  "hora": "2026-12-20T10:29+00:00",
   "titulares": 224,
-  "nuevos": 3,
-  "redactadas": 0,
-  "avisos": 0,
+  "nuevos": 4,
+  "redactadas": 2,
+  "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "09:54:22 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "09:54:22 224 titulares recientes; 3 nuevos a evaluar; 0 pendientes",
-   "09:54:22 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "10:29:38 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "10:29:38 224 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
+   "10:29:38 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "10:29:39 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "10:29:45 Titular (9): La apuesta de Donald Trump por el petróleo en Venezuela enfrenta dudas legales y políticas",
+   "10:29:46 Titular (7): Venezuela y consorcio italiano proyectan construir 2.000 viviendas y modernizar tres hospi"
   ]
  }
 }
