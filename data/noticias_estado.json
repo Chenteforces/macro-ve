@@ -866,28 +866,39 @@
   "0ed6fd619f7f": "2026-12-20T11:00+00:00",
   "81695433224d": "2026-12-20T11:00+00:00",
   "056cde84a5bf": "2026-12-20T11:00+00:00",
-  "687de61378df": "2026-12-20T11:00+00:00"
+  "687de61378df": "2026-12-20T11:00+00:00",
+  "eed22c046906": "2026-12-20T11:34+00:00",
+  "1a9e659f5844": "2026-12-20T11:34+00:00",
+  "8e0f9b79daa3": "2026-12-20T11:34+00:00",
+  "a419e9e08b9a": "2026-12-20T11:34+00:00",
+  "1f4d339afc93": "2026-12-20T11:34+00:00",
+  "aa63ef925c6a": "2026-12-20T11:34+00:00",
+  "74d4d90858d2": "2026-12-20T11:34+00:00",
+  "98b2792ddc37": "2026-12-20T11:34+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-20",
-  "llamadas": 17,
-  "notas": 16
+  "llamadas": 18,
+  "notas": 20
  },
  "ultima": {
-  "hora": "2026-12-20T11:00+00:00",
-  "titulares": 220,
-  "nuevos": 4,
-  "redactadas": 1,
+  "hora": "2026-12-20T11:34+00:00",
+  "titulares": 222,
+  "nuevos": 8,
+  "redactadas": 4,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "11:00:52 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "11:00:52 220 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
-   "11:00:52 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "11:00:58 Titular (6): Irán busca rutas alternativas para exportar petróleo ante el bloqueo naval de EEUU"
+   "11:34:37 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "11:34:37 222 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
+   "11:34:37 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "11:34:44 Titular (8): La deuda comercial de PDVSA debería quedar detrás de los bonistas en una reestructuración:",
+   "11:34:44 Titular (7): Análisis de entorno: Venezuela 2027 y los tres relojes desincronizados",
+   "11:34:44 Titular (7): Oro venezolano es, su sangre no ves",
+   "11:34:44 Titular (6): ¿Es verdad que de ahora en adelante todo ingreso será salario?"
   ]
  }
 }

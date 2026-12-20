@@ -1,6 +1,62 @@
 {
- "generado": "2026-12-20T11:00+00:00",
+ "generado": "2026-12-20T11:34+00:00",
  "notas": [
+  {
+   "id": "eed22c046906",
+   "tipo": "titular",
+   "titular": "Análisis de entorno: Venezuela 2027 y los tres relojes desincronizados",
+   "original": "Análisis de entorno: Venezuela 2027 y los tres relojes desincronizados",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 7,
+   "fuente": "El Nacional",
+   "url": "https://www.elnacional.com/2026/12/analisis-de-entorno-venezuela-2027-y-los-tres-relojes-desincronizados/",
+   "publicado": "2026-12-20T11:28+00:00",
+   "generado": "2026-12-20T11:34+00:00",
+   "otros": []
+  },
+  {
+   "id": "a419e9e08b9a",
+   "tipo": "titular",
+   "titular": "La deuda comercial de PDVSA debería quedar detrás de los bonistas en una reestructuración: economista",
+   "original": "La deuda comercial de PDVSA debería quedar detrás de los bonistas en una reestructuración: economista",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "Bloomberg Línea",
+   "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/la-deuda-comercial-de-pdvsa-deberia-quedar-detras-de-los-bonistas-en-una-reestructuracion-economista/",
+   "publicado": "2026-12-20T11:00+00:00",
+   "generado": "2026-12-20T11:34+00:00",
+   "otros": []
+  },
+  {
+   "id": "8e0f9b79daa3",
+   "tipo": "titular",
+   "titular": "¿Es verdad que de ahora en adelante todo ingreso será salario?",
+   "original": "¿Es verdad que de ahora en adelante todo ingreso será salario?",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 6,
+   "fuente": "Diario La Nación – Lo dice siempre",
+   "url": "https://lanacionweb.com/opinion/es-verdad-que-de-ahora-en-adelante-todo-ingreso-sera-salario/",
+   "publicado": "2026-12-20T11:00+00:00",
+   "generado": "2026-12-20T11:34+00:00",
+   "otros": []
+  },
+  {
+   "id": "1f4d339afc93",
+   "tipo": "titular",
+   "titular": "Oro venezolano es, su sangre no ves",
+   "original": "Oro venezolano es, su sangre no ves",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "Armando.info",
+   "url": "https://armando.info/oro-venezolano-es-su-sangre-no-ves/",
+   "publicado": "2026-12-20T10:56+00:00",
+   "generado": "2026-12-20T11:34+00:00",
+   "otros": []
+  },
   {
    "id": "627abe08ea63",
    "tipo": "titular",
