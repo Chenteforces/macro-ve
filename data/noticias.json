@@ -1,6 +1,48 @@
 {
- "generado": "2026-12-20T12:14+00:00",
+ "generado": "2026-12-20T13:11+00:00",
  "notas": [
+  {
+   "id": "879d29796274",
+   "tipo": "titular",
+   "titular": "EEUU quiere una fiebre del oro en Venezuela, pero los grupos armados controlan las regiones mineras",
+   "original": "EEUU quiere una fiebre del oro en Venezuela, pero los grupos armados controlan las regiones mineras",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 7,
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/wapo/2026/12/20/eeuu-quiere-una-fiebre-del-oro-en-venezuela-pero-los-grupos-armados-controlan-las-regiones-mineras/",
+   "publicado": "2026-12-20T12:54+00:00",
+   "generado": "2026-12-20T13:11+00:00",
+   "otros": []
+  },
+  {
+   "id": "fb52c25968b2",
+   "tipo": "titular",
+   "titular": "Afirman que la economía venezolana necesita la estabilidad del bolívar",
+   "original": "Afirman que la economía venezolana necesita la estabilidad del bolívar",
+   "resumen": "",
+   "categoria": "Cambiario",
+   "puntaje": 6,
+   "fuente": "EL UNIVERSAL",
+   "url": "https://www.eluniversal.com/economia/247505/afirman-que-la-economia-venezolana-necesita-la-estabilidad-del-bolivar",
+   "publicado": "2026-12-20T12:53+00:00",
+   "generado": "2026-12-20T13:11+00:00",
+   "otros": []
+  },
+  {
+   "id": "0be5ff8ef933",
+   "tipo": "titular",
+   "titular": "EEUU retira a Daniella Cabello de su lista de sancionados",
+   "original": "EEUU retira a Daniella Cabello de su lista de sancionados",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 7,
+   "fuente": "EL UNIVERSAL",
+   "url": "https://www.eluniversal.com/politica/247684/eeuu-retira-a-daniella-cabello-de-su-lista-de-sancionados",
+   "publicado": "2026-12-20T12:48+00:00",
+   "generado": "2026-12-20T13:11+00:00",
+   "otros": []
+  },
   {
    "id": "431df72e562d",
    "tipo": "titular",
@@ -69,6 +111,20 @@
    "url": "https://armando.info/oro-venezolano-es-su-sangre-no-ves/",
    "publicado": "2026-12-20T10:56+00:00",
    "generado": "2026-12-20T11:34+00:00",
+   "otros": []
+  },
+  {
+   "id": "f76016d0659d",
+   "tipo": "titular",
+   "titular": "El Parlamento iraní ratifica al ministro de Petróleo en pleno bloqueo naval de EEUU",
+   "original": "El Parlamento iraní ratifica al ministro de Petróleo en pleno bloqueo naval de EEUU",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 7,
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/america/agencias/2026/12/20/el-parlamento-irani-ratifica-al-ministro-de-petroleo-en-pleno-bloqueo-naval-de-eeuu/",
+   "publicado": "2026-12-20T10:15+00:00",
+   "generado": "2026-12-20T13:11+00:00",
    "otros": []
   },
   {
@@ -735,6 +791,20 @@
    "url": "https://www.noticialdia.com/principal/chris-wright-estamos-abriendo-un-nuevo-capitulo-en-la-cooperacion-energetica-entre-estados-unidos-y-venezuela/",
    "publicado": "2026-12-19T15:01+00:00",
    "generado": "2026-12-19T21:32+00:00",
+   "otros": []
+  },
+  {
+   "id": "2271f4d9325f",
+   "tipo": "titular",
+   "titular": "Chile anuncia su primera misión empresarial oficial a Venezuela para enero de 2027",
+   "original": "Chile anuncia su primera misión empresarial oficial a Venezuela para enero de 2027",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 8,
+   "fuente": "La Prensa de Monagas",
+   "url": "https://laprensademonagas.com/chile-anuncia-su-primera-mision-empresarial-oficial-a-venezuela-para-enero-de-2027/",
+   "publicado": "2026-12-19T14:52+00:00",
+   "generado": "2026-12-20T13:11+00:00",
    "otros": []
   },
   {

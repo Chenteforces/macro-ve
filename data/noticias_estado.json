@@ -879,29 +879,79 @@
   "bd06e8ccbce1": "2026-12-20T12:14+00:00",
   "66807743a2b0": "2026-12-20T12:14+00:00",
   "cae598fa21b8": "2026-12-20T12:14+00:00",
-  "8dd6995772ff": "2026-12-20T12:14+00:00"
+  "8dd6995772ff": "2026-12-20T12:14+00:00",
+  "76ca426fac1b": "2026-12-20T13:11+00:00",
+  "9cee7c8d512b": "2026-12-20T13:11+00:00",
+  "c5762e2aced0": "2026-12-20T13:11+00:00",
+  "d3474fb53285": "2026-12-20T13:11+00:00",
+  "0475e27cd289": "2026-12-20T13:11+00:00",
+  "879d29796274": "2026-12-20T13:11+00:00",
+  "fb52c25968b2": "2026-12-20T13:11+00:00",
+  "e80269c77298": "2026-12-20T13:11+00:00",
+  "a991851fe1d4": "2026-12-20T13:11+00:00",
+  "0be5ff8ef933": "2026-12-20T13:11+00:00",
+  "58af7dae5281": "2026-12-20T13:11+00:00",
+  "5642d44cf862": "2026-12-20T13:11+00:00",
+  "29775d16613c": "2026-12-20T13:11+00:00",
+  "e673b1357214": "2026-12-20T13:11+00:00",
+  "25211032ac68": "2026-12-20T13:11+00:00",
+  "456897c249ab": "2026-12-20T13:11+00:00",
+  "f76016d0659d": "2026-12-20T13:11+00:00",
+  "b47620f85247": "2026-12-20T13:11+00:00",
+  "5d606fde049c": "2026-12-20T13:11+00:00",
+  "e2cbc0573224": "2026-12-20T13:11+00:00",
+  "af818514a70a": "2026-12-20T13:11+00:00",
+  "2271f4d9325f": "2026-12-20T13:11+00:00"
  },
- "pendientes": [],
+ "pendientes": [
+  {
+   "id": "b47620f85247",
+   "titulo": "Cancillería destina $10,4 millones a donaciones sin destinatarios y $2,7 millones al Esequibo",
+   "fuente": "TalCual Digital",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcWlBSnNXd3hqVjVpZ05NemNwTnJoUzlFcFlCc1Q0VW40aVNHWll2ZHhpb09DTEExd1BDZXRNSlJJXzYtdjB0NV90OC1yd0gzck1ZYWdYcXpYMjNmM2dBZmtiYzZYY0Jib2xfSHZ1RkExdHMzR2dLaWtNWVhqVk1uS1lYUVh1dVJNMEp2U0hGa3lJZFgySk1FRlM2Yy1NUDhCVWRvWHhaZFdocHJsaEU1YmZnbUswVnBxamw4ZkR6UWUyUzg?oc=5",
+   "fecha": "2026-12-20T10:00+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Fiscal",
+   "relacionados": []
+  },
+  {
+   "id": "af818514a70a",
+   "titulo": "Pedraz rechaza ampliar el plazo para recabar cinco testimonios en la causa contra Betancourt",
+   "fuente": "Diario Economia",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNk8zakNlcjBYS3FfM25KOWoybGZlVWh1am5vQ003YXhMS0s1ejhzbXMtZnZ5LTIyc1pHTFFRNkxUMlI3Y20yeTZkX21lUFNVeEs2WEdicFpGcWt2QU5tLVBUcnNRbkFCY3d5SGFwY3hycV9Xc1M4M3l0b0FoMUtfOXF2LXd2VnhnQnRzV2VSR2dva1hYZTRTQnR2UVJpbFdXWEFxWkJjOHVqakFxam9fR25LUjAtazkzSmVuNmtUZjN6Vm1vazAxT2ZvYTlBbDMy?oc=5",
+   "fecha": "2026-12-19T19:13+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Internacional",
+   "relacionados": []
+  }
+ ],
  "cuota": {
   "fecha": "2026-12-20",
-  "llamadas": 19,
-  "notas": 22
+  "llamadas": 20,
+  "notas": 27
  },
  "ultima": {
-  "hora": "2026-12-20T12:14+00:00",
-  "titulares": 216,
-  "nuevos": 5,
-  "redactadas": 2,
+  "hora": "2026-12-20T13:11+00:00",
+  "titulares": 227,
+  "nuevos": 22,
+  "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "12:14:17 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "12:14:17 216 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
-   "12:14:17 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "12:14:24 Titular (7): Presupuesto 2027 destina solo $312 millones a zonas sísmicas",
-   "12:14:24 Titular (7): Miniso abre sus puertas a nuevos socios: la marca busca subfranquiciados en Venezuela"
+   "13:11:39 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "13:11:39 227 titulares recientes; 22 nuevos a evaluar; 0 pendientes",
+   "13:11:39 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "13:11:46 Titular (8): Chile anuncia su primera misión empresarial oficial a Venezuela para enero de 2027",
+   "13:11:46 Titular (7): EEUU quiere una fiebre del oro en Venezuela, pero los grupos armados controlan las regione",
+   "13:11:46 Titular (7): EEUU retira a Daniella Cabello de su lista de sancionados",
+   "13:11:46 Titular (7): El Parlamento iraní ratifica al ministro de Petróleo en pleno bloqueo naval de EEUU",
+   "13:11:47 Titular (6): Afirman que la economía venezolana necesita la estabilidad del bolívar"
   ]
  }
 }
