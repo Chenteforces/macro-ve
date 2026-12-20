@@ -901,9 +901,38 @@
   "5d606fde049c": "2026-12-20T13:11+00:00",
   "e2cbc0573224": "2026-12-20T13:11+00:00",
   "af818514a70a": "2026-12-20T13:11+00:00",
-  "2271f4d9325f": "2026-12-20T13:11+00:00"
+  "2271f4d9325f": "2026-12-20T13:11+00:00",
+  "7e4fb48c1407": "2026-12-20T14:02+00:00",
+  "3fcee62c5a0c": "2026-12-20T14:02+00:00",
+  "14ae16b99a40": "2026-12-20T14:02+00:00",
+  "e617439c244f": "2026-12-20T14:02+00:00",
+  "60258d85b16e": "2026-12-20T14:02+00:00",
+  "3939bba46cba": "2026-12-20T14:02+00:00",
+  "b17d8f58fd37": "2026-12-20T14:02+00:00",
+  "b1a282866933": "2026-12-20T14:02+00:00",
+  "bc6e665f3550": "2026-12-20T14:02+00:00",
+  "545e2ce38497": "2026-12-20T14:02+00:00",
+  "76f9a1f8c789": "2026-12-20T14:02+00:00",
+  "b1814a6284dc": "2026-12-20T14:02+00:00",
+  "ed21da50b4cd": "2026-12-20T14:02+00:00",
+  "4411f6208dfc": "2026-12-20T14:02+00:00",
+  "145454d15b2f": "2026-12-20T14:02+00:00",
+  "96456ac688cb": "2026-12-20T14:02+00:00",
+  "758bb07f00b9": "2026-12-20T14:02+00:00"
  },
  "pendientes": [
+  {
+   "id": "ed21da50b4cd",
+   "titulo": "El cÃ¡lculo de Delcy: transiciÃ³n, barriles y asimetrÃ­a",
+   "fuente": "Aporrea",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4UGkyS25NS0ZScjVhMm5RUWRkdkJmc1pzWlZYT2VlcThydHU5VFQ1blVrdUstUlpWcm5fMVhEYTZXVnVMdzBDVzVHOWJCX1NqRzA3aDBOWdIBXEFVX3lxTFBNSV94UGVhVnRjd012WXBhaWs5cENwOTJSN2YxdmkyOVctTl9XWlBtTlN3TlExc01fRFdlUHVhSUZaa3ZPWmxscC12czdfUEo3U0lFQ1p3eGJpRnE3?oc=5",
+   "fecha": "2026-12-20T11:13+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Política económica",
+   "relacionados": []
+  },
   {
    "id": "b47620f85247",
    "titulo": "Cancillería destina $10,4 millones a donaciones sin destinatarios y $2,7 millones al Esequibo",
@@ -931,27 +960,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-20",
-  "llamadas": 20,
-  "notas": 27
+  "llamadas": 21,
+  "notas": 32
  },
  "ultima": {
-  "hora": "2026-12-20T13:11+00:00",
-  "titulares": 227,
-  "nuevos": 22,
+  "hora": "2026-12-20T14:02+00:00",
+  "titulares": 228,
+  "nuevos": 17,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "13:11:39 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "13:11:39 227 titulares recientes; 22 nuevos a evaluar; 0 pendientes",
-   "13:11:39 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "13:11:46 Titular (8): Chile anuncia su primera misión empresarial oficial a Venezuela para enero de 2027",
-   "13:11:46 Titular (7): EEUU quiere una fiebre del oro en Venezuela, pero los grupos armados controlan las regione",
-   "13:11:46 Titular (7): EEUU retira a Daniella Cabello de su lista de sancionados",
-   "13:11:46 Titular (7): El Parlamento iraní ratifica al ministro de Petróleo en pleno bloqueo naval de EEUU",
-   "13:11:47 Titular (6): Afirman que la economía venezolana necesita la estabilidad del bolívar"
+   "14:02:48 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "14:02:48 228 titulares recientes; 17 nuevos a evaluar; 2 pendientes",
+   "14:02:48 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "14:02:56 Titular (8): Kamel Ghribi destaca gestión de Delcy Rodríguez y ratifica respaldo de empresas europeas a",
+   "14:02:57 Titular (7): N58 Banco Digital lanza su aplicación móvil en Venezuela: conoce los servicios que ofrece",
+   "14:02:57 Titular (7): El salario mínimo para 2027: un incremento sensato, equilibrado y coherente con la realida",
+   "14:02:57 Titular (6): Dropshipping en Venezuela: de vender sin inventarios a construir ecosistemas digitales",
+   "14:02:57 Titular (6): Un café en el IIES: «Efectos sociales, política monetaria y dolarización en Venezuela»"
   ]
  }
 }
