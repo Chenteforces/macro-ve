@@ -816,28 +816,33 @@
   "d1e4f6983ef1": "2026-12-20T03:20+00:00",
   "834812eb6bb2": "2026-12-20T03:20+00:00",
   "9706276795bf": "2026-12-20T03:20+00:00",
-  "e6ff98c3db4c": "2026-12-20T03:20+00:00"
+  "e6ff98c3db4c": "2026-12-20T03:20+00:00",
+  "7067a4040eb2": "2026-12-20T04:14+00:00",
+  "78ad88c3acad": "2026-12-20T04:14+00:00",
+  "6ea51c47366a": "2026-12-20T04:14+00:00",
+  "a0048f5feab6": "2026-12-20T04:14+00:00",
+  "2defe6853927": "2026-12-20T04:14+00:00",
+  "281759688464": "2026-12-20T04:14+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-20",
-  "llamadas": 5,
+  "llamadas": 6,
   "notas": 5
  },
  "ultima": {
-  "hora": "2026-12-20T03:20+00:00",
-  "titulares": 228,
+  "hora": "2026-12-20T04:14+00:00",
+  "titulares": 225,
   "nuevos": 6,
-  "redactadas": 1,
-  "avisos": 1,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "03:20:13 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "03:20:13 228 titulares recientes; 6 nuevos a evaluar; 0 pendientes",
-   "03:20:14 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "03:20:20 Titular (6): Inauguran planta de alimentos balanceados para animales en Maracay"
+   "04:14:15 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "04:14:15 225 titulares recientes; 6 nuevos a evaluar; 0 pendientes",
+   "04:14:16 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
