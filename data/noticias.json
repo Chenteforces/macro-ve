@@ -1,6 +1,34 @@
 {
- "generado": "2026-12-20T17:35+00:00",
+ "generado": "2026-12-20T18:29+00:00",
  "notas": [
+  {
+   "id": "d0c6c09548e1",
+   "tipo": "titular",
+   "titular": "Más de tres millones de emprendedores podrían formalizarse en Venezuela tras reformas fiscales",
+   "original": "Más de tres millones de emprendedores podrían formalizarse en Venezuela tras reformas fiscales",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 9,
+   "fuente": "Prensa Oriente",
+   "url": "https://prensaoriente.com.ve/2026/12/20/mas-de-tres-millones-de-emprendedores-podrian-formalizarse-en-venezuela-tras-reformas-fiscales",
+   "publicado": "2026-12-20T18:18+00:00",
+   "generado": "2026-12-20T18:29+00:00",
+   "otros": []
+  },
+  {
+   "id": "064e491c330d",
+   "tipo": "titular",
+   "titular": "Pensionados cobrarán mañana el Bono de Ingreso Integral",
+   "original": "Pensionados cobrarán mañana el Bono de Ingreso Integral",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 7,
+   "fuente": "El Periódico de Monagas",
+   "url": "https://elperiodicodemonagas.com.ve/economia/pensionados-cobraran-manana-el-bono-de-ingreso-integral/",
+   "publicado": "2026-12-20T18:03+00:00",
+   "generado": "2026-12-20T18:29+00:00",
+   "otros": []
+  },
   {
    "id": "ffc55b908c7d",
    "tipo": "titular",
@@ -27,6 +55,20 @@
    "url": "https://www.elnacional.com/2026/12/contadores-de-aragua-entregaron-a-la-an-propuestas-para-modificar-la-reforma-tributaria/",
    "publicado": "2026-12-20T16:09+00:00",
    "generado": "2026-12-20T16:37+00:00",
+   "otros": []
+  },
+  {
+   "id": "32fabd0c75c2",
+   "tipo": "titular",
+   "titular": "Convenio financiero reconecta al Banco del Tesoro con la banca internacional",
+   "original": "Convenio financiero reconecta al Banco del Tesoro con la banca internacional",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 8,
+   "fuente": "Notitarde",
+   "url": "https://www.notitarde.com.ve/economia/112431/convenio-financiero-reconecta-al-banco-del-tesoro-con-la-banca-internacional",
+   "publicado": "2026-12-20T16:08+00:00",
+   "generado": "2026-12-20T18:29+00:00",
    "otros": []
   },
   {

@@ -972,30 +972,49 @@
   "8472bcd32f93": "2026-12-20T17:35+00:00",
   "df36ee343900": "2026-12-20T17:35+00:00",
   "6b822f2039c4": "2026-12-20T17:35+00:00",
-  "8994c627b53b": "2026-12-20T17:35+00:00"
+  "8994c627b53b": "2026-12-20T17:35+00:00",
+  "9ecbada14833": "2026-12-20T18:29+00:00",
+  "d0c6c09548e1": "2026-12-20T18:29+00:00",
+  "585d887972c7": "2026-12-20T18:29+00:00",
+  "97285d2a0646": "2026-12-20T18:29+00:00",
+  "064e491c330d": "2026-12-20T18:29+00:00",
+  "4267e40dd6c3": "2026-12-20T18:29+00:00",
+  "e2eeaa48c420": "2026-12-20T18:29+00:00",
+  "541ccbe38c56": "2026-12-20T18:29+00:00",
+  "8c2aeb2689b3": "2026-12-20T18:29+00:00",
+  "231a0c612b65": "2026-12-20T18:29+00:00",
+  "118dd0e422db": "2026-12-20T18:29+00:00",
+  "32fabd0c75c2": "2026-12-20T18:29+00:00",
+  "062a6adb38c4": "2026-12-20T18:29+00:00",
+  "b69388295191": "2026-12-20T18:29+00:00",
+  "0f22668a88f6": "2026-12-20T18:29+00:00",
+  "b6233bcdfeb1": "2026-12-20T18:29+00:00",
+  "6d79cec9b4f0": "2026-12-20T18:29+00:00",
+  "f18c493d9ffd": "2026-12-20T18:29+00:00",
+  "ec67cf45eafb": "2026-12-20T18:29+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-20",
-  "llamadas": 25,
-  "notas": 48
+  "llamadas": 26,
+  "notas": 51
  },
  "ultima": {
-  "hora": "2026-12-20T17:35+00:00",
-  "titulares": 227,
-  "nuevos": 13,
+  "hora": "2026-12-20T18:29+00:00",
+  "titulares": 237,
+  "nuevos": 19,
   "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "17:36:02 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "17:36:02 227 titulares recientes; 13 nuevos a evaluar; 1 pendientes",
-   "17:36:02 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "17:36:09 Titular (8): Venezuela se acerca a la normalización de sus relaciones con los bancos multilaterales",
-   "17:36:09 Titular (7): DHL: \"Nuestro flujo de negocios hacia Venezuela ha aumentado significativamente, especialm",
-   "17:36:09 Titular (7): El petróleo y el dividendo proyectan potencial para la acción de Repsol en 2027"
+   "18:29:16 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "18:29:16 237 titulares recientes; 19 nuevos a evaluar; 0 pendientes",
+   "18:29:16 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "18:29:23 Titular (9): Más de tres millones de emprendedores podrían formalizarse en Venezuela tras reformas fisc",
+   "18:29:23 Titular (8): Convenio financiero reconecta al Banco del Tesoro con la banca internacional",
+   "18:29:24 Titular (7): Pensionados cobrarán mañana el Bono de Ingreso Integral"
   ]
  }
 }
