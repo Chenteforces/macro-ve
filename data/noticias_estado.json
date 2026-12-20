@@ -918,33 +918,24 @@
   "4411f6208dfc": "2026-12-20T14:02+00:00",
   "145454d15b2f": "2026-12-20T14:02+00:00",
   "96456ac688cb": "2026-12-20T14:02+00:00",
-  "758bb07f00b9": "2026-12-20T14:02+00:00"
+  "758bb07f00b9": "2026-12-20T14:02+00:00",
+  "80115d175886": "2026-12-20T14:58+00:00",
+  "0d0bd92deb88": "2026-12-20T14:58+00:00",
+  "1fd7cb8f3af0": "2026-12-20T14:58+00:00",
+  "5765475ca77d": "2026-12-20T14:58+00:00",
+  "30d630075067": "2026-12-20T14:58+00:00",
+  "caf0b0e0d580": "2026-12-20T14:58+00:00",
+  "62abf501614e": "2026-12-20T14:58+00:00",
+  "4542b870325a": "2026-12-20T14:58+00:00",
+  "c4d3c6a460eb": "2026-12-20T14:58+00:00",
+  "66772100e23d": "2026-12-20T14:58+00:00",
+  "e3b3c87b7108": "2026-12-20T14:58+00:00",
+  "33f311aefe36": "2026-12-20T14:58+00:00",
+  "964c3042abaf": "2026-12-20T14:58+00:00",
+  "e63bd92a1da9": "2026-12-20T14:58+00:00",
+  "d0a09bbdd2b8": "2026-12-20T14:58+00:00"
  },
  "pendientes": [
-  {
-   "id": "ed21da50b4cd",
-   "titulo": "El cÃ¡lculo de Delcy: transiciÃ³n, barriles y asimetrÃ­a",
-   "fuente": "Aporrea",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4UGkyS25NS0ZScjVhMm5RUWRkdkJmc1pzWlZYT2VlcThydHU5VFQ1blVrdUstUlpWcm5fMVhEYTZXVnVMdzBDVzVHOWJCX1NqRzA3aDBOWdIBXEFVX3lxTFBNSV94UGVhVnRjd012WXBhaWs5cENwOTJSN2YxdmkyOVctTl9XWlBtTlN3TlExc01fRFdlUHVhSUZaa3ZPWmxscC12czdfUEo3U0lFQ1p3eGJpRnE3?oc=5",
-   "fecha": "2026-12-20T11:13+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Política económica",
-   "relacionados": []
-  },
-  {
-   "id": "b47620f85247",
-   "titulo": "Cancillería destina $10,4 millones a donaciones sin destinatarios y $2,7 millones al Esequibo",
-   "fuente": "TalCual Digital",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcWlBSnNXd3hqVjVpZ05NemNwTnJoUzlFcFlCc1Q0VW40aVNHWll2ZHhpb09DTEExd1BDZXRNSlJJXzYtdjB0NV90OC1yd0gzck1ZYWdYcXpYMjNmM2dBZmtiYzZYY0Jib2xfSHZ1RkExdHMzR2dLaWtNWVhqVk1uS1lYUVh1dVJNMEp2U0hGa3lJZFgySk1FRlM2Yy1NUDhCVWRvWHhaZFdocHJsaEU1YmZnbUswVnBxamw4ZkR6UWUyUzg?oc=5",
-   "fecha": "2026-12-20T10:00+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Fiscal",
-   "relacionados": []
-  },
   {
    "id": "af818514a70a",
    "titulo": "Pedraz rechaza ampliar el plazo para recabar cinco testimonios en la causa contra Betancourt",
@@ -960,27 +951,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-20",
-  "llamadas": 21,
-  "notas": 32
+  "llamadas": 22,
+  "notas": 37
  },
  "ultima": {
-  "hora": "2026-12-20T14:02+00:00",
-  "titulares": 228,
-  "nuevos": 17,
+  "hora": "2026-12-20T14:58+00:00",
+  "titulares": 234,
+  "nuevos": 15,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "14:02:48 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "14:02:48 228 titulares recientes; 17 nuevos a evaluar; 2 pendientes",
-   "14:02:48 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "14:02:56 Titular (8): Kamel Ghribi destaca gestión de Delcy Rodríguez y ratifica respaldo de empresas europeas a",
-   "14:02:57 Titular (7): N58 Banco Digital lanza su aplicación móvil en Venezuela: conoce los servicios que ofrece",
-   "14:02:57 Titular (7): El salario mínimo para 2027: un incremento sensato, equilibrado y coherente con la realida",
-   "14:02:57 Titular (6): Dropshipping en Venezuela: de vender sin inventarios a construir ecosistemas digitales",
-   "14:02:57 Titular (6): Un café en el IIES: «Efectos sociales, política monetaria y dolarización en Venezuela»"
+   "14:58:17 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "14:58:17 234 titulares recientes; 15 nuevos a evaluar; 3 pendientes",
+   "14:58:17 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "14:58:25 Titular (9): Â¡Trump se convence de que Machado no es de fiar y advierte que EE. UU. no tolerarÃ¡ cambi",
+   "14:58:25 Titular (7): Atentos: IVSS pagará este #21Dic pensión correspondiente a enero de 2027 y el segundo mes ",
+   "14:58:26 Titular (7): Cancillería asigna $10,4 millones a donaciones sin destinatarios y $2,7 millones a Esequib",
+   "14:58:26 Titular (6): Combos navideños impulsan ventas en mercados capitalinos",
+   "14:58:26 Titular (6): El cÃ¡lculo de Delcy: transiciÃ³n, barriles y asimetrÃ­a"
   ]
  }
 }
