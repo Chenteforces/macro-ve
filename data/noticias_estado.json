@@ -1042,30 +1042,44 @@
   "f7d5011fa9a6": "2026-12-20T21:44+00:00",
   "ed64a8c98b23": "2026-12-20T21:44+00:00",
   "d3bece1e6b5a": "2026-12-20T21:44+00:00",
-  "3526f9f594cb": "2026-12-20T21:44+00:00"
+  "3526f9f594cb": "2026-12-20T21:44+00:00",
+  "6bb3d5992271": "2026-12-20T22:24+00:00",
+  "176594be4d44": "2026-12-20T22:24+00:00",
+  "8da35d3b637c": "2026-12-20T22:24+00:00",
+  "a1b9f94c8912": "2026-12-20T22:24+00:00",
+  "bce5c040506a": "2026-12-20T22:24+00:00",
+  "d2ebe6644743": "2026-12-20T22:24+00:00",
+  "2fa85e43b18b": "2026-12-20T22:24+00:00",
+  "9235021425ed": "2026-12-20T22:24+00:00",
+  "c30dab7dc772": "2026-12-20T22:24+00:00",
+  "ac6463e581b0": "2026-12-20T22:24+00:00",
+  "66c2bee81591": "2026-12-20T22:24+00:00",
+  "36f7a32e4b15": "2026-12-20T22:24+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-20",
-  "llamadas": 29,
-  "notas": 64
+  "llamadas": 30,
+  "notas": 69
  },
  "ultima": {
-  "hora": "2026-12-20T21:44+00:00",
-  "titulares": 243,
-  "nuevos": 19,
-  "redactadas": 3,
+  "hora": "2026-12-20T22:24+00:00",
+  "titulares": 238,
+  "nuevos": 12,
+  "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "21:44:28 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "21:44:28 243 titulares recientes; 19 nuevos a evaluar; 0 pendientes",
-   "21:44:28 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "21:44:35 Titular (8): Los números de Cashea en 2026: la app de crédito al desnudo",
-   "21:44:35 Titular (8): Por quÃ© Venezuela tiene respaldo para salarizar y reactivar el crÃ©dito sin disparar la i",
-   "21:44:35 Titular (7): Pensionados recibirán 65.730 bolívares por el Ingreso Integral de diciembre: ¿para qué alc"
+   "22:24:22 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "22:24:23 238 titulares recientes; 12 nuevos a evaluar; 0 pendientes",
+   "22:24:23 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "22:24:30 Titular (9): El negocio petrolero de Trump en Venezuela que podría no sobrevivirlo",
+   "22:24:31 Titular (9): Asamblea Nacional avanza en reforma tributaria",
+   "22:24:31 Titular (8): El plan petrolero de Trump en Venezuela suma trabas legales",
+   "22:24:31 Titular (8): Venezuela presenta en Egipto Plan Venezuela Renace y propone nueva agenda económica",
+   "22:24:31 Titular (6): EE.UU. reconoce inmunidad judicial de Delcy Rodríguez mientras ejerza como presidenta enca"
   ]
  }
 }

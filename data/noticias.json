@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-20T21:44+00:00",
+ "generado": "2026-12-20T22:24+00:00",
  "notas": [
+  {
+   "id": "6bb3d5992271",
+   "tipo": "titular",
+   "titular": "El negocio petrolero de Trump en Venezuela que podría no sobrevivirlo",
+   "original": "El negocio petrolero de Trump en Venezuela que podría no sobrevivirlo",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Diario El Día de La Plata",
+   "url": "https://www.eldia.com/politica-y-economia/el-negocio-petrolero-de-trump-en-venezuela-que-podria-no-sobrevivirlo-politica-y-economia_1797804954",
+   "publicado": "2026-12-20T22:15+00:00",
+   "generado": "2026-12-20T22:24+00:00",
+   "otros": []
+  },
   {
    "id": "a4b7bf231750",
    "tipo": "titular",
@@ -28,6 +42,22 @@
    "publicado": "2026-12-20T20:48+00:00",
    "generado": "2026-12-20T21:44+00:00",
    "otros": []
+  },
+  {
+   "id": "d2ebe6644743",
+   "tipo": "titular",
+   "titular": "Asamblea Nacional avanza en reforma tributaria",
+   "original": "Asamblea Nacional avanza en reforma tributaria",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 9,
+   "fuente": "MIPPCI",
+   "url": "https://mippci.gob.ve/asamblea-nacional-avanza-en-reforma-tributaria/",
+   "publicado": "2026-12-20T20:07+00:00",
+   "generado": "2026-12-20T22:24+00:00",
+   "otros": [
+    "Seniat presenta detalles de la Reforma Tributaria 2027 ante el sector económico nacional (Yvke Mundial)"
+   ]
   },
   {
    "id": "07b13592aa53",
@@ -254,6 +284,20 @@
    "otros": []
   },
   {
+   "id": "2fa85e43b18b",
+   "tipo": "titular",
+   "titular": "El plan petrolero de Trump en Venezuela suma trabas legales",
+   "original": "El plan petrolero de Trump en Venezuela suma trabas legales",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "Dosya Haber",
+   "url": "https://dosyahaber.com/post/el-plan-petrolero-de-trump-en-venezuela-suma-trabas-legales-17537384615976",
+   "publicado": "2026-12-20T15:15+00:00",
+   "generado": "2026-12-20T22:24+00:00",
+   "otros": []
+  },
+  {
    "id": "f73851c1f66d",
    "tipo": "titular",
    "titular": "Asobanca bautiza su primera revista dedicada a la ciberseguridad",
@@ -318,6 +362,20 @@
    ]
   },
   {
+   "id": "c30dab7dc772",
+   "tipo": "titular",
+   "titular": "EE.UU. reconoce inmunidad judicial de Delcy Rodríguez mientras ejerza como presidenta encargada de Venezuela",
+   "original": "EE.UU. reconoce inmunidad judicial de Delcy Rodríguez mientras ejerza como presidenta encargada de Venezuela",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 6,
+   "fuente": "UCV radio",
+   "url": "https://ucvradio.cl/news/ee-uu-reconoce-inmunidad-judicial-de-delcy-rodriguez-mientras-ejerza-como-presidenta-encargada-de-venezuela/",
+   "publicado": "2026-12-20T14:01+00:00",
+   "generado": "2026-12-20T22:24+00:00",
+   "otros": []
+  },
+  {
    "id": "30d630075067",
    "tipo": "titular",
    "titular": "Â¡Trump se convence de que Machado no es de fiar y advierte que EE. UU. no tolerarÃ¡ cambios en los acuerdos petroleros!",
@@ -357,6 +415,20 @@
    "url": "https://www.globovision.com/politica/66309/kamel-ghribi-destaca-gestion-de-delcy-rodriguez-y-ratifica-respaldo-de-empresas-europeas-a",
    "publicado": "2026-12-20T13:54+00:00",
    "generado": "2026-12-20T14:02+00:00",
+   "otros": []
+  },
+  {
+   "id": "ac6463e581b0",
+   "tipo": "titular",
+   "titular": "Venezuela presenta en Egipto Plan Venezuela Renace y propone nueva agenda económica",
+   "original": "Venezuela presenta en Egipto Plan Venezuela Renace y propone nueva agenda económica",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 8,
+   "fuente": "Ciudad Valencia",
+   "url": "https://www.ciudadvalencia.com.ve/plan-venezuela-renace-egipto/",
+   "publicado": "2026-12-20T13:47+00:00",
+   "generado": "2026-12-20T22:24+00:00",
    "otros": []
   },
   {
