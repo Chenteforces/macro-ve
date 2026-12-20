@@ -933,45 +933,33 @@
   "33f311aefe36": "2026-12-20T14:58+00:00",
   "964c3042abaf": "2026-12-20T14:58+00:00",
   "e63bd92a1da9": "2026-12-20T14:58+00:00",
-  "d0a09bbdd2b8": "2026-12-20T14:58+00:00"
+  "d0a09bbdd2b8": "2026-12-20T14:58+00:00",
+  "f73851c1f66d": "2026-12-20T15:35+00:00",
+  "704440e46d02": "2026-12-20T15:35+00:00",
+  "2c84879e8085": "2026-12-20T15:35+00:00"
  },
- "pendientes": [
-  {
-   "id": "af818514a70a",
-   "titulo": "Pedraz rechaza ampliar el plazo para recabar cinco testimonios en la causa contra Betancourt",
-   "fuente": "Diario Economia",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNk8zakNlcjBYS3FfM25KOWoybGZlVWh1am5vQ003YXhMS0s1ejhzbXMtZnZ5LTIyc1pHTFFRNkxUMlI3Y20yeTZkX21lUFNVeEs2WEdicFpGcWt2QU5tLVBUcnNRbkFCY3d5SGFwY3hycV9Xc1M4M3l0b0FoMUtfOXF2LXd2VnhnQnRzV2VSR2dva1hYZTRTQnR2UVJpbFdXWEFxWkJjOHVqakFxam9fR25LUjAtazkzSmVuNmtUZjN6Vm1vazAxT2ZvYTlBbDMy?oc=5",
-   "fecha": "2026-12-19T19:13+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Internacional",
-   "relacionados": []
-  }
- ],
+ "pendientes": [],
  "cuota": {
   "fecha": "2026-12-20",
-  "llamadas": 22,
-  "notas": 37
+  "llamadas": 23,
+  "notas": 40
  },
  "ultima": {
-  "hora": "2026-12-20T14:58+00:00",
-  "titulares": 234,
-  "nuevos": 15,
-  "redactadas": 5,
+  "hora": "2026-12-20T15:35+00:00",
+  "titulares": 228,
+  "nuevos": 3,
+  "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "14:58:17 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "14:58:17 234 titulares recientes; 15 nuevos a evaluar; 3 pendientes",
-   "14:58:17 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "14:58:25 Titular (9): Â¡Trump se convence de que Machado no es de fiar y advierte que EE. UU. no tolerarÃ¡ cambi",
-   "14:58:25 Titular (7): Atentos: IVSS pagará este #21Dic pensión correspondiente a enero de 2027 y el segundo mes ",
-   "14:58:26 Titular (7): Cancillería asigna $10,4 millones a donaciones sin destinatarios y $2,7 millones a Esequib",
-   "14:58:26 Titular (6): Combos navideños impulsan ventas en mercados capitalinos",
-   "14:58:26 Titular (6): El cÃ¡lculo de Delcy: transiciÃ³n, barriles y asimetrÃ­a"
+   "15:36:00 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "15:36:00 228 titulares recientes; 3 nuevos a evaluar; 1 pendientes",
+   "15:36:00 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "15:36:06 Titular (7): Asobanca bautiza su primera revista dedicada a la ciberseguridad",
+   "15:36:07 Titular (7): Cavecom-E proyecta madurez digital en 2027 impulsada por finanzas electrónicas",
+   "15:36:07 Titular (6): Pedraz rechaza ampliar el plazo para recabar cinco testimonios en la causa contra Betancou"
   ]
  }
 }
