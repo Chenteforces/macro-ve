@@ -1032,23 +1032,35 @@
   "notas": 61
  },
  "ultima": {
-  "hora": "2026-12-20T20:00+00:00",
-  "titulares": 240,
-  "nuevos": 16,
-  "redactadas": 5,
-  "avisos": 1,
+  "hora": "2026-12-20T20:55+00:00",
+  "titulares": 19,
+  "nuevos": 0,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'economía Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "GN 'BCV Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "GN 'PDVSA OR petróleo Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "GN 'inflación Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "GN 'Venezuela bancos OR crédito OR encaje': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "GN 'Venezuela exportaciones OR importaciones OR aranceles': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "GN 'Venezuela inversión OR empresas OR SENIAT': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc"
   ],
   "log": [
-   "20:00:54 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "20:00:54 240 titulares recientes; 16 nuevos a evaluar; 0 pendientes",
-   "20:00:54 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "20:01:06 Titular (10): Asdrúbal Oliveros señala que el BCV prevé reducir encaje legal en 2027",
-   "20:01:06 Titular (8): Balance económico de Latinoamérica 2026: Venezuela lidera la expansión regional",
-   "20:01:07 Titular (8): ¡MUESTRA SUS TABLAS! José Guerra: Con el doble de ingresos petroleros, la economía de 2026",
-   "20:01:07 Titular (7): Niño Becerra, economista, sobre la inflación: «Con la tendencia actual, en 2027 seremos má",
-   "20:01:07 Titular (6): “Bre-B 2.0” es la apuesta de SUMIA para que las empresas automaticen sus cobros y pagos"
+   "20:56:46 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "20:56:46 Fuente con problema: GN 'economía Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "20:56:46 Fuente con problema: GN 'BCV Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "20:56:46 Fuente con problema: GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "20:56:46 Fuente con problema: GN 'PDVSA OR petróleo Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "20:56:46 Fuente con problema: GN 'inflación Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "20:56:46 Fuente con problema: GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "20:56:46 Fuente con problema: GN 'Venezuela bancos OR crédito OR encaje': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "20:56:46 Fuente con problema: GN 'Venezuela exportaciones OR importaciones OR aranceles': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "20:56:46 Fuente con problema: GN 'Venezuela inversión OR empresas OR SENIAT': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "20:56:46 19 titulares recientes; 0 nuevos a evaluar; 0 pendientes"
   ]
  }
 }
