@@ -802,28 +802,36 @@
   "2924f008af3f": "2026-12-20T01:56+00:00",
   "5c8cf0832bac": "2026-12-20T01:56+00:00",
   "0b467d5ec76e": "2026-12-20T01:56+00:00",
-  "e39b828688c6": "2026-12-20T01:56+00:00"
+  "e39b828688c6": "2026-12-20T01:56+00:00",
+  "0a1b26f2794d": "2026-12-20T02:37+00:00",
+  "e7b45d6056da": "2026-12-20T02:37+00:00",
+  "08590b9c5a1b": "2026-12-20T02:37+00:00",
+  "00a6479b4a26": "2026-12-20T02:37+00:00",
+  "2ba492fdf41e": "2026-12-20T02:37+00:00",
+  "af7dceeaa845": "2026-12-20T02:37+00:00",
+  "a6a855e7d649": "2026-12-20T02:37+00:00",
+  "2769f8c08ddc": "2026-12-20T02:37+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-20",
-  "llamadas": 3,
-  "notas": 3
+  "llamadas": 4,
+  "notas": 4
  },
  "ultima": {
-  "hora": "2026-12-20T01:56+00:00",
-  "titulares": 226,
-  "nuevos": 5,
+  "hora": "2026-12-20T02:37+00:00",
+  "titulares": 228,
+  "nuevos": 8,
   "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "01:56:12 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "01:56:12 226 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
-   "01:56:13 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "01:56:19 Titular (9): #EnVideo | Presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, sella ali"
+   "02:37:47 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "02:37:47 228 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
+   "02:37:47 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "02:37:54 Titular (7): deuda china"
   ]
  }
 }
