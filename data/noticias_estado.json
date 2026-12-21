@@ -1341,57 +1341,40 @@
   "be8e8e05f940": "2026-12-21T18:45+00:00",
   "bd6bbab69d87": "2026-12-21T18:45+00:00",
   "82619b44b5d0": "2026-12-21T18:45+00:00",
-  "0ed651a21081": "2026-12-21T18:45+00:00"
+  "0ed651a21081": "2026-12-21T18:45+00:00",
+  "8e3754d8f307": "2026-12-21T19:30+00:00",
+  "7eb404c91436": "2026-12-21T19:30+00:00",
+  "aa31b209eeff": "2026-12-21T19:30+00:00",
+  "de6d648c07db": "2026-12-21T19:30+00:00",
+  "fc1648ee4b62": "2026-12-21T19:30+00:00",
+  "30065db5eeb0": "2026-12-21T19:30+00:00",
+  "aec84248d628": "2026-12-21T19:30+00:00",
+  "d5557406de77": "2026-12-21T19:30+00:00",
+  "025ed9a3d856": "2026-12-21T19:30+00:00",
+  "455385b99b62": "2026-12-21T19:30+00:00",
+  "4de60e057f4f": "2026-12-21T19:30+00:00",
+  "48ee91f4e319": "2026-12-21T19:30+00:00",
+  "380f63594d32": "2026-12-21T19:30+00:00",
+  "cd8715061da0": "2026-12-21T19:30+00:00",
+  "187e4375b62d": "2026-12-21T19:30+00:00",
+  "d8ea6bee662a": "2026-12-21T19:30+00:00",
+  "81649f2caa02": "2026-12-21T19:30+00:00",
+  "adfa3a3850ae": "2026-12-21T19:30+00:00",
+  "6300b41c8f41": "2026-12-21T19:30+00:00",
+  "7dcab2a14010": "2026-12-21T19:30+00:00",
+  "c57b80412c9d": "2026-12-21T19:30+00:00",
+  "2a2abd0882a5": "2026-12-21T19:30+00:00",
+  "35f996456004": "2026-12-21T19:30+00:00",
+  "7809883cfd02": "2026-12-21T19:30+00:00",
+  "858a2dfcc010": "2026-12-21T19:30+00:00",
+  "4baef69e072b": "2026-12-21T19:30+00:00",
+  "a81f3093aa5f": "2026-12-21T19:30+00:00",
+  "c2c768edc41d": "2026-12-21T19:30+00:00",
+  "e5bc6160f364": "2026-12-21T19:30+00:00",
+  "bea443a56520": "2026-12-21T19:30+00:00",
+  "50fd1f609462": "2026-12-21T19:30+00:00"
  },
  "pendientes": [
-  {
-   "id": "ef2c13f11708",
-   "titulo": "Embajador de Colombia propone crear una zona franca binacional en la frontera con Venezuela para atraer inversión extranjera",
-   "fuente": "El Nacional",
-   "url": "https://www.elnacional.com/2026/12/embajador-de-colombia-suena-con-mejorar-la-frontera-a-venezuela/",
-   "fecha": "2026-12-21T17:59+00:00",
-   "resumen": "Jorge Jaller propuso convertir los 2.200 kilómetros fronterizos en una zona de integración económica y comercial en la que se priorice la seguridad para facilitar el intercambio de productos y propiciar el capital extranjero. The post Embajador de Colombia propone crear una zona franca binacional en la frontera con Venezuela para atraer inversión extranjera appeared first on EL NACIONAL .",
-   "gn": false,
-   "puntaje": 7,
-   "categoria": "Comercio exterior",
-   "relacionados": []
-  },
-  {
-   "id": "d00dba3c810e",
-   "titulo": "Portuguesa: Sector comercio reporta incremento en ventas en materiales de construcción",
-   "fuente": "Radio America",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMWphOWs4R3FQbVBKT3FibkxjTExjUVpwcTI4MHN5c3NpZW1RdXBXbFBBb21rdERYdkcxeC1IYjVfTTVRMkI3Z25DUkJnRGtFX3l5U3l3UGhGc2g0VnNhT1hMV3BtbXFKR1RPS2FDTWpybUtqc2pFV01fTVZ1YUkxeTRRc0ZBZHVaMTJiUTlheUU5cFNlRzY3d2NSWjY3Z2JMRzVRcjFaUkFmQWVWMTgxUWVpakU?oc=5",
-   "fecha": "2026-12-21T16:54+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Empresas e inversión",
-   "relacionados": []
-  },
-  {
-   "id": "79e9f40cf6db",
-   "titulo": "Reconocido banco en Venezuela activa tarjetas de crédito indexadas por teléfono: sepa los pasos",
-   "fuente": "2001 Online",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMFZRM25kbHEzTFgwc2ZqZzg5Z3hGa3hsaGEwT0t2MkZ3Sk54MGhlak81cDJaZmUtaTBCb0hhUzRZOE5XZEpMcmxWWS04a01Zc1V5QU84cTlaMlI1TkMtcnpwUTNXZmhRd2JlTldXZHRHLVJ5WUphdEVzOS13a20xNDQ5T1kxOWczUng1M2oyU3pvVEs4b01saER2Q09aZGtmMVI2eXN3dnNZOFRXY2M0OGZCeVVWODlrRGxqbU9YS3lzeVRfZ1ExdERobTVWZHZST3U0Yi1jNUhmZw?oc=5",
-   "fecha": "2026-12-21T16:35+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Finanzas y banca",
-   "relacionados": []
-  },
-  {
-   "id": "ece8f931069a",
-   "titulo": "Cámara Nacional de Restaurantes: “2025 y 2026 fueron años de supervivencia en Venezuela”",
-   "fuente": "El Diario Venezuela",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Ba210NXQxcy04eHdxZlA0RVJ2cVk3T0VkeDRCYVJSTW9ZVkhNdms3R2FFNVA3cEJfWW9qU0FDYkY1a1ZzbmVILWpFaVZ3NXhhaG1zLW90RWd5b2NhdFBKZ2lxWjAxM1pRbGROcjFWV2hBd2ZTNkRF?oc=5",
-   "fecha": "2026-12-21T16:18+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Empresas e inversión",
-   "relacionados": []
-  },
   {
    "id": "5a909f4aed67",
    "titulo": "Luis Oliveros anticipó crecimiento de la banca venezolana en 2027",
@@ -1426,6 +1409,30 @@
    "gn": true,
    "puntaje": 7,
    "categoria": "Finanzas y banca",
+   "relacionados": []
+  },
+  {
+   "id": "4baef69e072b",
+   "titulo": "Airtm activa pagos en bolívares para Venezuela: conozca los límites y cómo realizarlos",
+   "fuente": "2001 Online",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOXpsWUFNZUxwV1c3NDRBRGJwRndDSUlNc0thRXVsd0Zkd05nR2FHT0RoRWYydGlzTGw3TmUzbnhLMDRmWXFFaUlBMmZBOEhTVm41OW1wTUM4V0N5ekwtN0NpNUx6X0hSY1pYMzBkZEdvd0pIMHo4eDUtblQwSTB2RVdnc3BOTzYzVWNyVUc0Z19LRW5kT2FkZWxkSi1hd0xHNjRRcUQwYUtaam1lM1doeGQzQl84b05DLWtIbUgxalFGVU9Vb3hWX2xsMUVvQQ?oc=5",
+   "fecha": "2026-12-21T17:21+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Finanzas y banca",
+   "relacionados": []
+  },
+  {
+   "id": "a81f3093aa5f",
+   "titulo": "Gobierno presenta en Egipto el Plan Venezuela Renace en el ECFA",
+   "fuente": "CiudadCCS",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdVM5cDh5M1llQ3JIWkt1cEkzVlZJZTZWakthc0ZtWmpPOE1fSVQ5X0g5bkV6dkpFMU4xWXc2b25Pek1rQjFITjZmWGNsTTBCUUdOVExVRDd0YWJRUnN4MDIyaVdKZnBUaFpkVjQwSWhMWGlHN1FiclhFQnZobV9MZ1hHUjdxN1ZqTzV6MUdzcnJLMFVPSnBmWE82aFhnRFhPSGpLUXVkd1RIVHNN?oc=5",
+   "fecha": "2026-12-21T16:06+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Comercio exterior",
    "relacionados": []
   },
   {
@@ -1467,27 +1474,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-21",
-  "llamadas": 24,
-  "notas": 51
+  "llamadas": 25,
+  "notas": 56
  },
  "ultima": {
-  "hora": "2026-12-21T18:45+00:00",
-  "titulares": 260,
-  "nuevos": 33,
+  "hora": "2026-12-21T19:30+00:00",
+  "titulares": 273,
+  "nuevos": 31,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "18:45:27 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "18:45:27 260 titulares recientes; 33 nuevos a evaluar; 5 pendientes",
-   "18:45:27 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "18:45:45 Titular (9): Repsol y dos petroleras indias operarán bloque de crudo en Venezuela",
-   "18:45:45 Titular (9): Cuentas pendientes y crudo extrapesado: las razones detrás del giro de ExxonMobil hacia Ve",
-   "18:45:46 Titular (8): SEMANA PRESIDENCIAL | Indulto, convenio petrolero por USD",
-   "18:45:46 Titular (8): TWP: Trump quiere una fiebre del oro en Venezuela, pero los grupos armados controlan las m",
-   "18:45:46 Titular (7): Embajador de Colombia sueña con mejorar la frontera a Venezuela"
+   "19:30:23 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "19:30:23 273 titulares recientes; 31 nuevos a evaluar; 10 pendientes",
+   "19:30:23 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "19:30:36 Titular (7): BDT sostiene séptimo lugar crediticio bancario con 3 % de cuota",
+   "19:30:36 Titular (7): Embajador de Colombia propone crear una zona franca binacional en la frontera con Venezuel",
+   "19:30:36 Titular (7): Portuguesa: Sector comercio reporta incremento en ventas en materiales de construcción",
+   "19:30:36 Titular (7): Reconocido banco en Venezuela activa tarjetas de crédito indexadas por teléfono: sepa los ",
+   "19:30:36 Titular (7): Cámara Nacional de Restaurantes: “2025 y 2026 fueron años de supervivencia en Venezuela”"
   ]
  }
 }
