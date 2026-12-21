@@ -1,6 +1,80 @@
 {
- "generado": "2026-12-21T16:18+00:00",
+ "generado": "2026-12-21T17:15+00:00",
  "notas": [
+  {
+   "id": "f7210985e1bd",
+   "tipo": "titular",
+   "titular": "TSJ ordena embargo por más de 3,4 millones de dólares contra Inversiones Dahmo tras demanda de empresa mixta de PDVSA y Chevron",
+   "original": "TSJ ordena embargo por más de 3,4 millones de dólares contra Inversiones Dahmo tras demanda de empresa mixta de PDVSA y Chevron",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 8,
+   "fuente": "AlbertoNews",
+   "url": "https://albertonews.com/nacionales/tsj-ordena-embargo-por-mas-de-34-millones-de-dolares-contra-inversiones-dahmo-tras-demanda-de-empresa-mixta-de-pdvsa-y-chevron/",
+   "publicado": "2026-12-21T17:05+00:00",
+   "generado": "2026-12-21T17:15+00:00",
+   "otros": []
+  },
+  {
+   "id": "5010aa2bc994",
+   "tipo": "titular",
+   "titular": "Venezuela anuncia reducción de aranceles europeos para el cacao y otros rubros nacionales",
+   "original": "Venezuela anuncia reducción de aranceles europeos para el cacao y otros rubros nacionales",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 9,
+   "fuente": "Notitarde",
+   "url": "https://www.notitarde.com.ve/pais/112492/venezuela-anuncia-reduccion-de-aranceles-europeos-para-el-cacao-y-otros-rubros-nacionales",
+   "publicado": "2026-12-21T16:56+00:00",
+   "generado": "2026-12-21T17:15+00:00",
+   "otros": [
+    "La Unión Europea reducirá los aranceles a productos venezolanos como el cacao o el café (20 Minutos)",
+    "Venezuela anuncia la reducción de aranceles europeos a productos venezolanos como el cacao (AlbertoNews)",
+    "Gobierno encargado anunció una reducción de aranceles europeos a productos venezolanos como el cacao (El Diario Venezuela)"
+   ]
+  },
+  {
+   "id": "2290cfd6fad4",
+   "tipo": "titular",
+   "titular": "Venezuela: se necesitan más de 5.300 salarios mínimos para cubrir la canasta alimentaria familiar",
+   "original": "Venezuela: se necesitan más de 5.300 salarios mínimos para cubrir la canasta alimentaria familiar",
+   "resumen": "",
+   "categoria": "Precios",
+   "puntaje": 8,
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/venezuela/2026/12/21/venezuela-se-necesitan-mas-de-5300-salarios-minimos-para-cubrir-la-canasta-alimentaria-familiar/",
+   "publicado": "2026-12-21T16:31+00:00",
+   "generado": "2026-12-21T17:15+00:00",
+   "otros": []
+  },
+  {
+   "id": "6d7eba724392",
+   "tipo": "titular",
+   "titular": "Valero y Citgo concentraron el 57% de las exportaciones petroleras de Venezuela a EE.UU. en el tercer trimestre de 2026",
+   "original": "Valero y Citgo concentraron el 57% de las exportaciones petroleras de Venezuela a EE.UU. en el tercer trimestre de 2026",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "AlbertoNews",
+   "url": "https://albertonews.com/economia/valero-y-citgo-concentraron-el-57-de-las-exportaciones-petroleras-de-venezuela-a-ee-uu-en-el-tercer-trimestre-de-2026/",
+   "publicado": "2026-12-21T16:20+00:00",
+   "generado": "2026-12-21T17:15+00:00",
+   "otros": []
+  },
+  {
+   "id": "41a697dcefee",
+   "tipo": "titular",
+   "titular": "ExxonMobil negocia su vuelta a Venezuela con el laudo de 2007 como telón de fondo",
+   "original": "ExxonMobil negocia su vuelta a Venezuela con el laudo de 2007 como telón de fondo",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Bloomberg Línea",
+   "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/exxonmobil-negocia-su-vuelta-a-venezuela-con-el-laudo-de-2007-como-telon-de-fondo/",
+   "publicado": "2026-12-21T16:19+00:00",
+   "generado": "2026-12-21T17:15+00:00",
+   "otros": []
+  },
   {
    "id": "63a18a9bde3a",
    "tipo": "titular",
