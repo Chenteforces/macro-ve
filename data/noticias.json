@@ -1,6 +1,62 @@
 {
- "generado": "2026-12-21T12:16+00:00",
+ "generado": "2026-12-21T13:28+00:00",
  "notas": [
+  {
+   "id": "b78a85b0ca4c",
+   "tipo": "titular",
+   "titular": "Barclays duda de que las cuentas de Venezuela justifiquen el precio de sus bonos",
+   "original": "Barclays duda de que las cuentas de Venezuela justifiquen el precio de sus bonos",
+   "resumen": "Barclays duda de que las cuentas de venezuela justifiquen el precio de sus bonos, recomienda infraponderarlos prevé alivio deuda profundo.",
+   "categoria": "Internacional",
+   "puntaje": 8,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/barclays-duda-de-que-las-cuentas-de-venezuela-justifiquen-el-precio-de-sus-bonos/",
+   "publicado": "2026-12-21T13:21+00:00",
+   "generado": "2026-12-21T13:28+00:00",
+   "otros": []
+  },
+  {
+   "id": "a8e53397517d",
+   "tipo": "titular",
+   "titular": "Si no se rapará la infraestructura en Venezuela no podrá aumentarse la producción petrolera",
+   "original": "Si no se rapará la infraestructura en Venezuela no podrá aumentarse la producción petrolera",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 7,
+   "fuente": "Emisora Costa del Sol 93.1 FM",
+   "url": "https://www.costadelsolfm.org/2026/12/si-no-se-rapara-la-infraestructura-en-venezuela-no-podra-aumentarse-la-produccion-petrolera/",
+   "publicado": "2026-12-21T13:08+00:00",
+   "generado": "2026-12-21T13:28+00:00",
+   "otros": []
+  },
+  {
+   "id": "b03534535e89",
+   "tipo": "titular",
+   "titular": "BCV y ABV abordan agenda 2027 en ciberseguridad, crédito, estabilidad macroeconómica y salida de la lista gris del GAFI",
+   "original": "BCV y ABV abordan agenda 2027 en ciberseguridad, crédito, estabilidad macroeconómica y salida de la lista gris del GAFI",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 9,
+   "fuente": "Banca y Negocios",
+   "url": "https://www.bancaynegocios.com/bcv-y-abv-abordan-agenda-2027-en-ciberseguridad-credito-estabilidad-macroeconomica-y-salida-de-la-lista-gris-del-gafi/",
+   "publicado": "2026-12-21T12:48+00:00",
+   "generado": "2026-12-21T13:28+00:00",
+   "otros": []
+  },
+  {
+   "id": "d623829e7875",
+   "tipo": "titular",
+   "titular": "Transparencia Venezuela denunció opacidad en el presupuesto 2027",
+   "original": "Transparencia Venezuela denunció opacidad en el presupuesto 2027",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 8,
+   "fuente": "Informe21",
+   "url": "https://www.informe21.com/post/transparencia-venezuela-denunci%C3%B3-opacidad-en-el-presupuesto-2027",
+   "publicado": "2026-12-21T12:33+00:00",
+   "generado": "2026-12-21T13:28+00:00",
+   "otros": []
+  },
   {
    "id": "7bbbff174348",
    "tipo": "titular",
@@ -172,6 +228,20 @@
    "otros": [
     "BBVA, en el punto de mira de Venezuela (El Economista)"
    ]
+  },
+  {
+   "id": "424e14e6ea7a",
+   "tipo": "titular",
+   "titular": "Economista Leonardo Soto plantea la unificación cambiaria para estabilizar el bolívar en 2027",
+   "original": "Economista Leonardo Soto plantea la unificación cambiaria para estabilizar el bolívar en 2027",
+   "resumen": "",
+   "categoria": "Cambiario",
+   "puntaje": 8,
+   "fuente": "La Prensa de Monagas",
+   "url": "https://laprensademonagas.com/economista-leonardo-soto-plantea-la-unificacion-cambiaria-para-estabilizar-el-bolivar-en-2027/",
+   "publicado": "2026-12-21T01:09+00:00",
+   "generado": "2026-12-21T13:28+00:00",
+   "otros": []
   },
   {
    "id": "22ffc31ea6cf",

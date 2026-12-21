@@ -1161,29 +1161,76 @@
   "88273ce0180a": "2026-12-21T12:16+00:00",
   "7c8f77c5297d": "2026-12-21T12:16+00:00",
   "6de8a4a6e179": "2026-12-21T12:16+00:00",
-  "5d8b729b2100": "2026-12-21T12:16+00:00"
+  "5d8b729b2100": "2026-12-21T12:16+00:00",
+  "b78a85b0ca4c": "2026-12-21T13:28+00:00",
+  "a8e53397517d": "2026-12-21T13:28+00:00",
+  "7ba349a897a0": "2026-12-21T13:28+00:00",
+  "41201aba17ad": "2026-12-21T13:28+00:00",
+  "cea2a4498e84": "2026-12-21T13:28+00:00",
+  "b03534535e89": "2026-12-21T13:28+00:00",
+  "6c526dfe0d00": "2026-12-21T13:28+00:00",
+  "0776627bdbee": "2026-12-21T13:28+00:00",
+  "d623829e7875": "2026-12-21T13:28+00:00",
+  "6397f0f5ff72": "2026-12-21T13:28+00:00",
+  "e69d9d1c6edd": "2026-12-21T13:28+00:00",
+  "bc881f0d54df": "2026-12-21T13:28+00:00",
+  "136c362026d1": "2026-12-21T13:28+00:00",
+  "f0ff6d56c144": "2026-12-21T13:28+00:00",
+  "7fa34a2b6f3b": "2026-12-21T13:28+00:00",
+  "3a3ba64e2e98": "2026-12-21T13:28+00:00",
+  "424e14e6ea7a": "2026-12-21T13:28+00:00",
+  "3eb35f7dca2d": "2026-12-21T13:28+00:00",
+  "cb24ce7a4a84": "2026-12-21T13:28+00:00"
  },
- "pendientes": [],
+ "pendientes": [
+  {
+   "id": "cea2a4498e84",
+   "titulo": "Bloomberg | De US$20 a US$208 por noche: el renacer de los hoteles de lujo en Venezuela",
+   "fuente": "AlbertoNews",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT0ptOVBXRFZQRnMwZVR3RmdnbnBib2k0ODY2UkZoMU56dTFfVlRxOWlNcFpTV0ljQm1uYzhkQ1FCZ0NfTWJWR0owUmZfWjZpbS1VNGxYd0F1XzktRkhLd00tRmstVF9UMzgza0RvcTZIMHBGZ2JRR2tCS29ncHJOLUFEUlZNRGFiY1REMzZBQWRuQU5feURkZF9lLXpSWkd5dzRiUkM3cUt1M0VtM25GcDdfZm9abS1ONnVJ?oc=5",
+   "fecha": "2026-12-21T12:50+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 7,
+   "categoria": "Empresas e inversión",
+   "relacionados": []
+  },
+  {
+   "id": "0776627bdbee",
+   "titulo": "¿Cuántos emprendedores podrían pasar a la formalidad tras las reformas fiscales según Cavecom-E?",
+   "fuente": "Descifrado",
+   "url": "https://www.descifrado.com/2026/12/21/cuantos-emprendedores-podrian-pasar-a-la-formalidad-tras-las-reformas-fiscales-segun-cavecom-e/",
+   "fecha": "2026-12-21T12:38+00:00",
+   "resumen": "El presidente de la Cámara Venezolana de Comercio Electrónico (Cavecom-E), Richard Ujueta, afirmó que la simplificación de trámites administrativos y las recientes reformas fiscales abrirán el camino para integrar a la economía formal a más de tres millones de emprendedores que actualmente operan en la informalidad en el país. Durante una entrevista concedida a Venezolana […] La entrada ¿Cuántos e",
+   "gn": false,
+   "puntaje": 7,
+   "categoria": "Fiscal",
+   "relacionados": []
+  }
+ ],
  "cuota": {
   "fecha": "2026-12-21",
-  "llamadas": 11,
-  "notas": 17
+  "llamadas": 12,
+  "notas": 22
  },
  "ultima": {
-  "hora": "2026-12-21T12:16+00:00",
-  "titulares": 219,
-  "nuevos": 15,
-  "redactadas": 2,
+  "hora": "2026-12-21T13:28+00:00",
+  "titulares": 222,
+  "nuevos": 19,
+  "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "12:16:37 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "12:16:37 219 titulares recientes; 15 nuevos a evaluar; 0 pendientes",
-   "12:16:37 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "12:16:44 Titular (7): Diferencial cambiario es la mayor preocupación de los empresarios de Maracaibo",
-   "12:16:44 Titular (6): Pensionados recibirán 260 bolívares por el pago de enero y el segundo mes de aguinaldo"
+   "13:28:23 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "13:28:23 222 titulares recientes; 19 nuevos a evaluar; 0 pendientes",
+   "13:28:23 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "13:28:30 Titular (9): BCV y ABV abordan agenda 2027 en ciberseguridad, crédito, estabilidad macroeconómica y sal",
+   "13:28:30 Titular (8): Barclays duda de que las cuentas de Venezuela justifiquen el precio de sus bonos",
+   "13:28:30 Titular (8): Transparencia Venezuela denunció opacidad en el presupuesto 2027",
+   "13:28:30 Titular (8): Economista Leonardo Soto plantea la unificación cambiaria para estabilizar el bolívar en 2",
+   "13:28:30 Titular (7): Si no se rapará la infraestructura en Venezuela no podrá aumentarse la producción petroler"
   ]
  }
 }
