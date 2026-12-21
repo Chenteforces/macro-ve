@@ -1215,32 +1215,90 @@
   "eade7908381b": "2026-12-21T15:18+00:00",
   "d329bfdc2810": "2026-12-21T15:18+00:00",
   "54593a418518": "2026-12-21T15:18+00:00",
-  "5423f068bc58": "2026-12-21T15:18+00:00"
+  "5423f068bc58": "2026-12-21T15:18+00:00",
+  "63a18a9bde3a": "2026-12-21T16:18+00:00",
+  "bdb1462303c8": "2026-12-21T16:18+00:00",
+  "65a13dba1a64": "2026-12-21T16:18+00:00",
+  "9d97ade0aa31": "2026-12-21T16:18+00:00",
+  "dee2b5439e20": "2026-12-21T16:18+00:00",
+  "bbd8b0561574": "2026-12-21T16:18+00:00",
+  "82913ff6eb84": "2026-12-21T16:18+00:00",
+  "1415eee26ace": "2026-12-21T16:18+00:00",
+  "a1bb45751218": "2026-12-21T16:18+00:00",
+  "8030f4889f1f": "2026-12-21T16:18+00:00",
+  "d564c8728fa5": "2026-12-21T16:18+00:00",
+  "5a1c6bb60da1": "2026-12-21T16:18+00:00",
+  "cee2c194ea45": "2026-12-21T16:18+00:00",
+  "d85a23892944": "2026-12-21T16:18+00:00",
+  "0a85fa2587e3": "2026-12-21T16:18+00:00",
+  "5ccd129b2488": "2026-12-21T16:18+00:00",
+  "682216a3d520": "2026-12-21T16:18+00:00",
+  "c86174341782": "2026-12-21T16:18+00:00",
+  "4d16e9ac7aca": "2026-12-21T16:18+00:00",
+  "180700643564": "2026-12-21T16:18+00:00",
+  "2c178ffcaba9": "2026-12-21T16:18+00:00",
+  "34e51837354a": "2026-12-21T16:18+00:00",
+  "07084de98237": "2026-12-21T16:18+00:00",
+  "8ff5a77158b3": "2026-12-21T16:18+00:00",
+  "8db46534f9e6": "2026-12-21T16:18+00:00",
+  "cae9f39bd3e5": "2026-12-21T16:18+00:00",
+  "f0880f471c4f": "2026-12-21T16:18+00:00",
+  "0aaf3b87b8d3": "2026-12-21T16:18+00:00",
+  "ae957b7134e1": "2026-12-21T16:18+00:00",
+  "9d001e3739f8": "2026-12-21T16:18+00:00"
  },
- "pendientes": [],
+ "pendientes": [
+  {
+   "id": "4d16e9ac7aca",
+   "titulo": "Sistema Patria entregará tres bonos entre el 21 y el 26 de diciembre",
+   "fuente": "El Pitazo",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRW9jUzNIdHM1OF9xNTU0TVI0ZTRIa056UU14d25sYklMejNGS3RiaWJRckRKVTQ2RXlFb283X21hN21LbXNCbHFta0Fmc2I4THJBMnladjdLYl9QTWdFM2V3RU5rTWExblN5TnFIZ05naFRnWDRZcWNYNDAwNEd5VC1lNnh4c3JQMlJCQWsxbTFzTXZCZTFBb18wdUhGRWZy?oc=5",
+   "fecha": "2026-12-21T15:20+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Fiscal",
+   "relacionados": []
+  },
+  {
+   "id": "0aaf3b87b8d3",
+   "titulo": "Irán busca rutas alternativas para exportar petróleo tras el bloqueo naval de EE.UU.",
+   "fuente": "Noticias Venevisión",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ01PVmpGaVFJR3IzM05WbVFaeWNvY1VEX3FMankxNDNoSDc4YW9MOXlLX3dnV05JSEJ2MlZJTTU2QmVSQzc3WjM4UklKazVpU09fSG9yaTNCdG1Ta3F2RXNXSlUxenFMTGhLOHpfVmU2eEJGYUpiUnNwNUlNUGtEdUF6NjRhb3VSNk81WWhGdnlTUU55eFhjcldMOGxHMzFoRUVYSFJzTjI5VzdzSXNBZjhZeHRKMzBpQ2EzMWdiZTVIbm5La28yUnZfcw?oc=5",
+   "fecha": "2026-12-21T01:46+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Petróleo y energía",
+   "relacionados": []
+  }
+ ],
  "cuota": {
   "fecha": "2026-12-21",
-  "llamadas": 15,
-  "notas": 31
+  "llamadas": 19,
+  "notas": 36
  },
  "ultima": {
-  "hora": "2026-12-21T15:18+00:00",
-  "titulares": 229,
-  "nuevos": 14,
-  "redactadas": 4,
+  "hora": "2026-12-21T16:18+00:00",
+  "titulares": 236,
+  "nuevos": 30,
+  "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "15:18:29 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "15:18:29 229 titulares recientes; 14 nuevos a evaluar; 1 pendientes",
-   "15:18:29 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "15:18:29 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "15:18:39 Titular (8): Anatomía del desorden: ¿Por qué la reestructuración acelerada de la deuda venezolana corre",
-   "15:18:39 Titular (8): #Análisis: ¿Por qué el \"REF\" y la brecha cambiaria rompen la confianza en los precios?",
-   "15:18:39 Titular (7): Falla en el Sistema de Control Fiscal y opacidad en KPMG: por quÃ© Venezuela necesita una ",
-   "15:18:39 Titular (6): Cena navideña 2026: entre cuotas y porciones reducidas"
+   "16:18:45 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "16:18:45 236 titulares recientes; 30 nuevos a evaluar; 0 pendientes",
+   "16:18:45 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "16:18:48 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "16:18:51 IA gemini-3.1-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "16:18:52 IA gemini-2.5-flash-lite: 404 [{\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code ",
+   "16:18:59 Titular (10): Asdrúbal Oliveros asegura que el BCV evaluaría reducir gradualmente el encaje legal en 202",
+   "16:19:00 Titular (9): Oikos Research: economía de Venezuela se desaceleró pese aumento de ingresos petroleros",
+   "16:19:00 Titular (7): 72% de los venezolanos apoya una dolarización oficial",
+   "16:19:00 Titular (6): Arranca pago del Ingreso Integral a los pensionados",
+   "16:19:01 Titular (6): VIDEO | Derrame de petróleo obliga a desalojar bañistas en playas de Puerto Cabello #21Dic"
   ]
  }
 }

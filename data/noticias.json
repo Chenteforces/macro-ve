@@ -1,6 +1,66 @@
 {
- "generado": "2026-12-21T15:18+00:00",
+ "generado": "2026-12-21T16:18+00:00",
  "notas": [
+  {
+   "id": "63a18a9bde3a",
+   "tipo": "titular",
+   "titular": "72% de los venezolanos apoya una dolarización oficial",
+   "original": "72% de los venezolanos apoya una dolarización oficial",
+   "resumen": "",
+   "categoria": "Cambiario",
+   "puntaje": 7,
+   "fuente": "El Nacional",
+   "url": "https://www.elnacional.com/2026/12/72-de-los-venezolanos-apoya-una-dolarizacion-oficial/",
+   "publicado": "2026-12-21T16:17+00:00",
+   "generado": "2026-12-21T16:18+00:00",
+   "otros": [
+    "Oikos Research alerta que la reestructuración de la deuda venezolana puede ser \"la más desastrosa de la historia\" (LaPatilla.com)"
+   ]
+  },
+  {
+   "id": "bdb1462303c8",
+   "tipo": "titular",
+   "titular": "Arranca pago del Ingreso Integral a los pensionados",
+   "original": "Arranca pago del Ingreso Integral a los pensionados",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 6,
+   "fuente": "El Periódico de Monagas",
+   "url": "https://elperiodicodemonagas.com.ve/economia/arranca-pago-del-ingreso-integral-a-los-pensionados/",
+   "publicado": "2026-12-21T16:08+00:00",
+   "generado": "2026-12-21T16:18+00:00",
+   "otros": []
+  },
+  {
+   "id": "9d97ade0aa31",
+   "tipo": "titular",
+   "titular": "VIDEO | Derrame de petróleo obliga a desalojar bañistas en playas de Puerto Cabello #21Dic",
+   "original": "VIDEO | Derrame de petróleo obliga a desalojar bañistas en playas de Puerto Cabello #21Dic",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 6,
+   "fuente": "El Impulso",
+   "url": "https://www.elimpulso.com/2026/12/21/video-derrame-de-petroleo-obliga-a-desalojar-banistas-en-playas-de-puerto-cabello-21dic/",
+   "publicado": "2026-12-21T16:02+00:00",
+   "generado": "2026-12-21T16:18+00:00",
+   "otros": [
+    "¡DE NUEVO LA CRISIS ELÉCTRICA! Cámara de Comercio de Maracaibo alerta de su impacto en la economía y la carga tributaria (Howl.link)"
+   ]
+  },
+  {
+   "id": "a1bb45751218",
+   "tipo": "titular",
+   "titular": "Oikos Research: economía de Venezuela se desaceleró pese aumento de ingresos petroleros",
+   "original": "Oikos Research: economía de Venezuela se desaceleró pese aumento de ingresos petroleros",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 9,
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/venezuela/2026/12/21/oikos-research-economia-de-venezuela-se-desacelero-pese-aumento-de-ingresos-petroleros/",
+   "publicado": "2026-12-21T15:50+00:00",
+   "generado": "2026-12-21T16:18+00:00",
+   "otros": []
+  },
   {
    "id": "0f3ab2d44a83",
    "tipo": "titular",
@@ -97,6 +157,20 @@
    "url": "https://www.costadelsolfm.org/2026/12/si-no-se-rapara-la-infraestructura-en-venezuela-no-podra-aumentarse-la-produccion-petrolera/",
    "publicado": "2026-12-21T13:08+00:00",
    "generado": "2026-12-21T13:28+00:00",
+   "otros": []
+  },
+  {
+   "id": "8db46534f9e6",
+   "tipo": "titular",
+   "titular": "Asdrúbal Oliveros asegura que el BCV evaluaría reducir gradualmente el encaje legal en 2027",
+   "original": "Asdrúbal Oliveros asegura que el BCV evaluaría reducir gradualmente el encaje legal en 2027",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 10,
+   "fuente": "El Aragueño",
+   "url": "https://elaragueno.com.ve/asdrubal-oliveros-asegura-que-el-bcv-evaluaria-reducir-gradualmente-el-encaje-legal-en-2027/",
+   "publicado": "2026-12-21T13:00+00:00",
+   "generado": "2026-12-21T16:18+00:00",
    "otros": []
   },
   {
