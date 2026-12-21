@@ -1136,31 +1136,39 @@
   "cc3ea8888882": "2026-12-21T10:25+00:00",
   "be197e69296e": "2026-12-21T10:25+00:00",
   "cfe7f82378bd": "2026-12-21T10:25+00:00",
-  "3f10754916cd": "2026-12-21T10:25+00:00"
+  "3f10754916cd": "2026-12-21T10:25+00:00",
+  "4baf235ba99d": "2026-12-21T11:20+00:00",
+  "138062df061d": "2026-12-21T11:20+00:00",
+  "722b11e987d5": "2026-12-21T11:20+00:00",
+  "7675c181cab1": "2026-12-21T11:20+00:00",
+  "bc4d339fed57": "2026-12-21T11:20+00:00",
+  "87813379af13": "2026-12-21T11:20+00:00",
+  "a55f518dfa8d": "2026-12-21T11:20+00:00",
+  "5311c45a71b3": "2026-12-21T11:20+00:00",
+  "f828294f1d98": "2026-12-21T11:20+00:00",
+  "8ce1349cc72d": "2026-12-21T11:20+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-21",
-  "llamadas": 9,
-  "notas": 13
+  "llamadas": 10,
+  "notas": 15
  },
  "ultima": {
-  "hora": "2026-12-21T10:25+00:00",
-  "titulares": 217,
-  "nuevos": 9,
-  "redactadas": 4,
+  "hora": "2026-12-21T11:20+00:00",
+  "titulares": 215,
+  "nuevos": 10,
+  "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "10:25:22 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "10:25:22 217 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
-   "10:25:22 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "10:25:28 Titular (7): El 60% de los venezolanos utiliza Cashea para realizar compras, principalmente de alimento",
-   "10:25:29 Titular (7): El ingreso de 85.000 toneladas de azúcar importada golpea la zafra venezolana",
-   "10:25:29 Titular (7): Oikos Research un informe sobre la economía venezolana y reveló que los cambios fueron der",
-   "10:25:29 Titular (6): AP | El Callao: entre la búsqueda de oro y las expectativas de inversión extranjera en Ven"
+   "11:20:23 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "11:20:23 215 titulares recientes; 10 nuevos a evaluar; 0 pendientes",
+   "11:20:23 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "11:20:36 Titular (8): Productores petroleros en Venezuela enfrentan gran tarea de reparar deteriorada infraestru",
+   "11:20:36 Titular (7): Dólar Binance hoy: 1100 Bs y brecha de 16.11% con el BCV"
   ]
  }
 }
