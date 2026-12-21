@@ -1107,28 +1107,37 @@
   "4b470a9e90c7": "2026-12-21T05:33+00:00",
   "f60c799f28dc": "2026-12-21T05:33+00:00",
   "65ba9ef3807d": "2026-12-21T05:33+00:00",
-  "c9bcddd56be8": "2026-12-21T05:33+00:00"
+  "c9bcddd56be8": "2026-12-21T05:33+00:00",
+  "8d1467cb51dd": "2026-12-21T06:42+00:00",
+  "5e5a05c44f3f": "2026-12-21T06:42+00:00",
+  "0b770660ba7a": "2026-12-21T06:42+00:00",
+  "8eec01600d9d": "2026-12-21T06:42+00:00",
+  "dda8c8c6f9b6": "2026-12-21T06:42+00:00",
+  "d55fa128dc60": "2026-12-21T06:42+00:00",
+  "9f2ff115286c": "2026-12-21T06:42+00:00",
+  "03c18dbf23b2": "2026-12-21T06:42+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-21",
-  "llamadas": 5,
-  "notas": 5
+  "llamadas": 6,
+  "notas": 7
  },
  "ultima": {
-  "hora": "2026-12-21T05:33+00:00",
-  "titulares": 211,
-  "nuevos": 7,
-  "redactadas": 1,
+  "hora": "2026-12-21T06:42+00:00",
+  "titulares": 213,
+  "nuevos": 8,
+  "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "05:33:37 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "05:33:37 211 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
-   "05:33:37 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "05:33:46 Titular (8): Venezuela investiga si se usó crédito de BBVA para comprar divisas en plena amenaza contra"
+   "06:42:30 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "06:42:30 213 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
+   "06:42:30 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "06:42:38 Titular (7): Los intereses de las empresas españolas empujan a Feijóo al pragmatismo con Venezuela",
+   "06:42:38 Titular (7): Fondo de movilidad VMV debuta en la Bolsa de Caracas"
   ]
  }
 }
