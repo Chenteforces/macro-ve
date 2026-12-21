@@ -1091,31 +1091,39 @@
   "d05ac43d9f54": "2026-12-21T03:21+00:00",
   "f1a035fbb9d9": "2026-12-21T03:21+00:00",
   "5099330abb13": "2026-12-21T03:21+00:00",
-  "67c7b5daef60": "2026-12-21T03:21+00:00"
+  "67c7b5daef60": "2026-12-21T03:21+00:00",
+  "199fa4a401f9": "2026-12-21T04:29+00:00",
+  "01166f8e5480": "2026-12-21T04:29+00:00",
+  "894b7bdda322": "2026-12-21T04:29+00:00",
+  "b3203818c064": "2026-12-21T04:29+00:00",
+  "3564e795a29c": "2026-12-21T04:29+00:00",
+  "22ffc31ea6cf": "2026-12-21T04:29+00:00",
+  "c25edb5cf0ce": "2026-12-21T04:29+00:00",
+  "54ebcc4e5b80": "2026-12-21T04:29+00:00",
+  "be736994b6e1": "2026-12-21T04:29+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-21",
-  "llamadas": 3,
-  "notas": 3
+  "llamadas": 4,
+  "notas": 4
  },
  "ultima": {
-  "hora": "2026-12-21T03:21+00:00",
-  "titulares": 207,
-  "nuevos": 7,
-  "redactadas": 2,
+  "hora": "2026-12-21T04:29+00:00",
+  "titulares": 190,
+  "nuevos": 9,
+  "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "GN 'PDVSA OR petróleo Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "03:21:05 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "03:21:05 Fuente con problema: GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "03:21:05 207 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
-   "03:21:05 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "03:21:12 Titular (9): Barragán: Exxon Mobil oficializa anuncio que corresponde a Pdvsa y régimen no reacciona",
-   "03:21:12 Titular (9): Alejandro Betancourt propone que Venezuela evalúe su salida de la OPEP"
+   "04:29:56 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "04:29:56 Fuente con problema: GN 'PDVSA OR petróleo Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "04:29:56 190 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
+   "04:29:56 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "04:30:03 Titular (7): Venezuela: protestas contra salarios de miseria y bajas pensiones"
   ]
  }
 }
