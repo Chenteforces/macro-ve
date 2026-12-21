@@ -1,6 +1,62 @@
 {
- "generado": "2026-12-21T17:58+00:00",
+ "generado": "2026-12-21T18:45+00:00",
  "notas": [
+  {
+   "id": "d872ae0d99ec",
+   "tipo": "titular",
+   "titular": "SEMANA PRESIDENCIAL | Indulto, convenio petrolero por USD",
+   "original": "SEMANA PRESIDENCIAL | Indulto, convenio petrolero por USD",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "La iguana TV",
+   "url": "https://www.laiguana.tv/articulos/1672048-semana-presidencial-indulto/",
+   "publicado": "2026-12-21T18:10+00:00",
+   "generado": "2026-12-21T18:45+00:00",
+   "otros": []
+  },
+  {
+   "id": "51315941174f",
+   "tipo": "titular",
+   "titular": "Embajador de Colombia sueña con mejorar la frontera a Venezuela",
+   "original": "Embajador de Colombia sueña con mejorar la frontera a Venezuela",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "El Nacional",
+   "url": "https://www.elnacional.com/2026/12/embajador-de-colombia-suena-con-mejorar-la-frontera-a-venezuela/",
+   "publicado": "2026-12-21T18:06+00:00",
+   "generado": "2026-12-21T18:45+00:00",
+   "otros": []
+  },
+  {
+   "id": "d6899a253167",
+   "tipo": "titular",
+   "titular": "Repsol y dos petroleras indias operarán bloque de crudo en Venezuela",
+   "original": "Repsol y dos petroleras indias operarán bloque de crudo en Venezuela",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "ElOriente.com",
+   "url": "https://www.eloriente.com/articulo/repsol-y-dos-petroleras-indias-operaran-bloque-de-crudo-en-venezuela/60819",
+   "publicado": "2026-12-21T18:01+00:00",
+   "generado": "2026-12-21T18:45+00:00",
+   "otros": []
+  },
+  {
+   "id": "b59a31dd64e3",
+   "tipo": "titular",
+   "titular": "Cuentas pendientes y crudo extrapesado: las razones detrás del giro de ExxonMobil hacia Venezuela",
+   "original": "Cuentas pendientes y crudo extrapesado: las razones detrás del giro de ExxonMobil hacia Venezuela",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Banca y Negocios",
+   "url": "https://www.bancaynegocios.com/cuentas-pendientes-y-crudo-extrapesado-las-razones-detras-del-giro-de-exxonmobil-hacia-venezuela/",
+   "publicado": "2026-12-21T18:00+00:00",
+   "generado": "2026-12-21T18:45+00:00",
+   "otros": []
+  },
   {
    "id": "3c5388952511",
    "tipo": "titular",
@@ -789,6 +845,20 @@
    "url": "https://www.telesurtv.net/venezuela-italiana-alianza-proyectos-salud-vivienda/",
    "publicado": "2026-12-20T19:07+00:00",
    "generado": "2026-12-20T19:18+00:00",
+   "otros": []
+  },
+  {
+   "id": "0ed651a21081",
+   "tipo": "titular",
+   "titular": "TWP: Trump quiere una fiebre del oro en Venezuela, pero los grupos armados controlan las minas",
+   "original": "TWP: Trump quiere una fiebre del oro en Venezuela, pero los grupos armados controlan las minas",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "LaPatilla.com",
+   "url": "https://lapatilla.com/2026/12/20/twp-trump-quiere-una-fiebre-del-oro-en-venezuela-pero-los-grupos-armados-controlan-las-minas/",
+   "publicado": "2026-12-20T18:51+00:00",
+   "generado": "2026-12-21T18:45+00:00",
    "otros": []
   },
   {
