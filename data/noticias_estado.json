@@ -1069,28 +1069,34 @@
   "7eb92d43f18b": "2026-12-20T23:53+00:00",
   "03bb4f4ab64a": "2026-12-20T23:53+00:00",
   "83103e06da2c": "2026-12-20T23:53+00:00",
-  "a4eeeb9e990c": "2026-12-20T23:53+00:00"
+  "a4eeeb9e990c": "2026-12-20T23:53+00:00",
+  "418e0b2ef861": "2026-12-21T01:16+00:00",
+  "5bef3e78685d": "2026-12-21T01:16+00:00",
+  "cdc12ea00b88": "2026-12-21T01:16+00:00",
+  "16bb5bb23b9c": "2026-12-21T01:16+00:00",
+  "a9441f319896": "2026-12-21T01:16+00:00",
+  "cb0f75ed0829": "2026-12-21T01:16+00:00",
+  "012ec09f718d": "2026-12-21T01:16+00:00"
  },
  "pendientes": [],
  "cuota": {
-  "fecha": "2026-12-20",
-  "llamadas": 32,
-  "notas": 75
+  "fecha": "2026-12-21",
+  "llamadas": 1,
+  "notas": 0
  },
  "ultima": {
-  "hora": "2026-12-20T23:53+00:00",
-  "titulares": 227,
-  "nuevos": 6,
-  "redactadas": 1,
-  "avisos": 1,
+  "hora": "2026-12-21T01:16+00:00",
+  "titulares": 223,
+  "nuevos": 7,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "23:53:27 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "23:53:27 227 titulares recientes; 6 nuevos a evaluar; 0 pendientes",
-   "23:53:27 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "23:53:35 Titular (8): Conindustria: Sector manufacturero venezolano transita hacia un escenario de expansión"
+   "01:16:15 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "01:16:15 223 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
+   "01:16:16 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
