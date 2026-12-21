@@ -1,6 +1,36 @@
 {
- "generado": "2026-12-21T20:57+00:00",
+ "generado": "2026-12-21T21:37+00:00",
  "notas": [
+  {
+   "id": "ecfc16a32c3a",
+   "tipo": "titular",
+   "titular": "BCV sitúa el valor del dólar oficial en 948,46 y el euro en 1.015,20 bolívares respectivamente",
+   "original": "BCV sitúa el valor del dólar oficial en 948,46 y el euro en 1.015,20 bolívares respectivamente",
+   "resumen": "",
+   "categoria": "Cambiario",
+   "puntaje": 9,
+   "fuente": "AlbertoNews",
+   "url": "https://albertonews.com/economia/ultima-hora-bcv-situa-el-valor-del-dolar-oficial-en-94846-y-el-euro-en-1-01520-bolivares-respectivamente/",
+   "publicado": "2026-12-21T21:25+00:00",
+   "generado": "2026-12-21T21:37+00:00",
+   "otros": [
+    "Dólar BCV arrancó la semana de Navidad en alza: Así cerró este 21Dic (Alnavío)"
+   ]
+  },
+  {
+   "id": "60a36d2a8b41",
+   "tipo": "titular",
+   "titular": "Cabello destaca reactivación petrolera, garantías para la inversión y el retorno de más de 36.000 venezolanos",
+   "original": "Cabello destaca reactivación petrolera, garantías para la inversión y el retorno de más de 36.000 venezolanos",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 6,
+   "fuente": "Yvke Mundial",
+   "url": "https://radiomundial.com.ve/cabello-destaca-reactivacion-petrolera-garantias-para-la-inversion-y-el-retorno-de-mas-de-36-000-venezolanos/",
+   "publicado": "2026-12-21T20:51+00:00",
+   "generado": "2026-12-21T21:37+00:00",
+   "otros": []
+  },
   {
    "id": "dc4a255c0b2a",
    "tipo": "titular",
@@ -13,6 +43,20 @@
    "url": "https://elcooperante.com/an-sanciona-en-segunda-discusion-reforma-del-codigo-organico-tributario/",
    "publicado": "2026-12-21T20:34+00:00",
    "generado": "2026-12-21T20:57+00:00",
+   "otros": []
+  },
+  {
+   "id": "f6c4a7fb6bbb",
+   "tipo": "titular",
+   "titular": "Financian 152 motores fuera de borda para fortalecer la pesca y el turismo en Los Roques",
+   "original": "Financian 152 motores fuera de borda para fortalecer la pesca y el turismo en Los Roques",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 6,
+   "fuente": "Correo del Orinoco",
+   "url": "https://www.correodelorinoco.gob.ve/financian-152-motores-fuera-de-borda-fortalecer-la-pesca-turismo-en-los-roques/",
+   "publicado": "2026-12-21T20:21+00:00",
+   "generado": "2026-12-21T21:37+00:00",
    "otros": []
   },
   {
@@ -69,6 +113,20 @@
    "url": "https://www.descifrado.com/2026/12/21/seis-de-cada-diez-venezolanos-utilizan-cashea-para-cubrir-sus-compras-de-alimentos-y-medicinas/",
    "publicado": "2026-12-21T19:37+00:00",
    "generado": "2026-12-21T20:13+00:00",
+   "otros": []
+  },
+  {
+   "id": "d2030608fe4a",
+   "tipo": "titular",
+   "titular": "Embajador de Colombia propone convertir la frontera con Venezuela en zona de integración económica",
+   "original": "Embajador de Colombia propone convertir la frontera con Venezuela en zona de integración económica",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 6,
+   "fuente": "Noticiascol.com",
+   "url": "https://www.noticiascol.com/2026/12/21/embajador-de-colombia-propone-convertir-la-frontera-con-venezuela-en-zona-de-integracion-economica/",
+   "publicado": "2026-12-21T19:33+00:00",
+   "generado": "2026-12-21T21:37+00:00",
    "otros": []
   },
   {
@@ -643,6 +701,20 @@
    "url": "https://www.descifrado.com/2026/12/21/cuantos-emprendedores-podrian-pasar-a-la-formalidad-tras-las-reformas-fiscales-segun-cavecom-e/",
    "publicado": "2026-12-21T12:38+00:00",
    "generado": "2026-12-21T14:24+00:00",
+   "otros": []
+  },
+  {
+   "id": "14057e8531c7",
+   "tipo": "titular",
+   "titular": "¡DHL SATISFECHO CON REPUNTE EN VENEZUELA! «Nuestro flujo de negocios ha aumentado significativamente, especialmente en transporte carretero»",
+   "original": "¡DHL SATISFECHO CON REPUNTE EN VENEZUELA! «Nuestro flujo de negocios ha aumentado significativamente, especialmente en transporte carretero»",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "Howl.link",
+   "url": "https://t.co/S6SpiVfu9u",
+   "publicado": "2026-12-21T12:33+00:00",
+   "generado": "2026-12-21T21:37+00:00",
    "otros": []
   },
   {
