@@ -1372,21 +1372,32 @@
   "c2c768edc41d": "2026-12-21T19:30+00:00",
   "e5bc6160f364": "2026-12-21T19:30+00:00",
   "bea443a56520": "2026-12-21T19:30+00:00",
-  "50fd1f609462": "2026-12-21T19:30+00:00"
+  "50fd1f609462": "2026-12-21T19:30+00:00",
+  "49b34117c159": "2026-12-21T20:13+00:00",
+  "c9c1c462284d": "2026-12-21T20:13+00:00",
+  "e127d3a85768": "2026-12-21T20:13+00:00",
+  "6fd760a4858f": "2026-12-21T20:13+00:00",
+  "b4bfa0231a71": "2026-12-21T20:13+00:00",
+  "73555c987388": "2026-12-21T20:13+00:00",
+  "659dd036f8cd": "2026-12-21T20:13+00:00",
+  "7991b12d6621": "2026-12-21T20:13+00:00",
+  "697a84a70acd": "2026-12-21T20:13+00:00",
+  "0e630ac2305f": "2026-12-21T20:13+00:00",
+  "1969157ca1d2": "2026-12-21T20:13+00:00",
+  "d2030608fe4a": "2026-12-21T20:13+00:00",
+  "e9be81b5f10e": "2026-12-21T20:13+00:00",
+  "4e011cb36932": "2026-12-21T20:13+00:00",
+  "9d65099496fb": "2026-12-21T20:13+00:00",
+  "14c3c70ab3cb": "2026-12-21T20:13+00:00",
+  "30c610fc1f64": "2026-12-21T20:13+00:00",
+  "f383b7393810": "2026-12-21T20:13+00:00",
+  "6fd55b54af9a": "2026-12-21T20:13+00:00",
+  "9d1e2741ead7": "2026-12-21T20:13+00:00",
+  "a11d2f39233e": "2026-12-21T20:13+00:00",
+  "525664148185": "2026-12-21T20:13+00:00",
+  "3dea3c44f84d": "2026-12-21T20:13+00:00"
  },
  "pendientes": [
-  {
-   "id": "5a909f4aed67",
-   "titulo": "Luis Oliveros anticipó crecimiento de la banca venezolana en 2027",
-   "fuente": "LaPatilla.com",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN1pyU0k2Mm5nNHdjRnA2bjBKblk5SlJQMDRaRDlVUDZZaVNCMVBRU3ZndDZ0Q2hzMG8yVmM5QkNwMjE1b3hjNkNYbjNvSVFrMmVMQVA3cGdFMEdyNlRSajNHMHVwWkFycnZhRFZBS09TNjhTbEYyZzJxRlF5Y2REUXhZSXhKdHpfbXNkOHhKcWQ0UkJ0ZUdoclVQLUZDc2JC?oc=5",
-   "fecha": "2026-12-21T16:16+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Finanzas y banca",
-   "relacionados": []
-  },
   {
    "id": "be8e8e05f940",
    "titulo": "Cena navideña en Venezuela: ciudadanos la resuelven pagando por cuotas, reduciendo porciones y dividiendo gastos",
@@ -1400,15 +1411,15 @@
    "relacionados": []
   },
   {
-   "id": "bd6bbab69d87",
-   "titulo": "Seis de cada diez venezolanos utilizan Cashea para sus compras, según estudio",
-   "fuente": "Noticias Barquisimeto",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbjlMY2JLR0ROZXdabFpLcy00M21oV2VTaEhadWhOZFF2bzFWTmRiZGVnRUkzSEdwODFnQU5BVDBONy1RbHVtQXRoV3dBRUxzVmNvMzFqR0ZpdFdkZGF5dkJIWTE2OGlUUEV6Tm00ZWcwOFY4akN6ZHJnWHFEd3Ftd2ZsNTNGeFItVkpEbUZDT05lYlJZY1liMTdvSnZBVUpPMVBudGpGVlpQTWpMX1M4RWpOaEc?oc=5",
-   "fecha": "2026-12-21T13:49+00:00",
+   "id": "d2030608fe4a",
+   "titulo": "Embajador de Colombia propone convertir la frontera con Venezuela en zona de integración económica",
+   "fuente": "Noticiascol.com",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYzZzeHo5aXR5N09YcVdPdDgxeVVBQ1NtXzh2dl9zMlBRQzF3UFVPTk03VUNkZmJLQW4wT05wZnA5djNKTmJ4RVpqZTdJMWVWZnV6VVhQVHptS2VfWjFMOUhJVzFWQ3hJdW9XSDBIc2lHSENobUZzTzBTdWtuSllJcGhxaGxjTnoxLUtsemZCZW9IcVRvdVpuaWMyelpqRTRndjIzcFdFejA5LWFRdmtwU0Q4ZjFMSERqdEZqMzRMQmRyYVB2YXlZMUkzaU43VGNhNjNfZA?oc=5",
+   "fecha": "2026-12-21T19:33+00:00",
    "resumen": "",
    "gn": true,
-   "puntaje": 7,
-   "categoria": "Finanzas y banca",
+   "puntaje": 6,
+   "categoria": "Comercio exterior",
    "relacionados": []
   },
   {
@@ -1474,27 +1485,29 @@
  ],
  "cuota": {
   "fecha": "2026-12-21",
-  "llamadas": 25,
-  "notas": 56
+  "llamadas": 26,
+  "notas": 61
  },
  "ultima": {
-  "hora": "2026-12-21T19:30+00:00",
-  "titulares": 273,
-  "nuevos": 31,
+  "hora": "2026-12-21T20:13+00:00",
+  "titulares": 258,
+  "nuevos": 23,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "19:30:23 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "19:30:23 273 titulares recientes; 31 nuevos a evaluar; 10 pendientes",
-   "19:30:23 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "19:30:36 Titular (7): BDT sostiene séptimo lugar crediticio bancario con 3 % de cuota",
-   "19:30:36 Titular (7): Embajador de Colombia propone crear una zona franca binacional en la frontera con Venezuel",
-   "19:30:36 Titular (7): Portuguesa: Sector comercio reporta incremento en ventas en materiales de construcción",
-   "19:30:36 Titular (7): Reconocido banco en Venezuela activa tarjetas de crédito indexadas por teléfono: sepa los ",
-   "19:30:36 Titular (7): Cámara Nacional de Restaurantes: “2025 y 2026 fueron años de supervivencia en Venezuela”"
+   "20:13:17 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "20:13:17 Fuente con problema: GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "20:13:17 258 titulares recientes; 23 nuevos a evaluar; 8 pendientes",
+   "20:13:17 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "20:13:24 Titular (7): Canciller considera que reducción de aranceles de la UE incentivará exportaciones petroler",
+   "20:13:24 Titular (7): Seis de cada diez venezolanos utilizan Cashea para cubrir sus compras de alimentos y medic",
+   "20:13:25 Titular (7): Uzcátegui rechaza Presupuesto Nacional 2027 por falta de aumentos",
+   "20:13:25 Titular (7): Venezuela investiga la actividad crediticia de la filial de BBVA",
+   "20:13:26 Titular (7): Luis Oliveros anticipó crecimiento de la banca venezolana en 2027"
   ]
  }
 }

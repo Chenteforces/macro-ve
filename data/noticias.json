@@ -1,6 +1,34 @@
 {
- "generado": "2026-12-21T19:30+00:00",
+ "generado": "2026-12-21T20:13+00:00",
  "notas": [
+  {
+   "id": "6fd760a4858f",
+   "tipo": "titular",
+   "titular": "Canciller considera que reducción de aranceles de la UE incentivará exportaciones petroleras",
+   "original": "Canciller considera que reducción de aranceles de la UE incentivará exportaciones petroleras",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "Unionradio.net",
+   "url": "https://unionradio.net/canciller-considera-que-reduccion-de-aranceles-de-la-ue-incentivara-exportaciones-petroleras/",
+   "publicado": "2026-12-21T19:53+00:00",
+   "generado": "2026-12-21T20:13+00:00",
+   "otros": []
+  },
+  {
+   "id": "0e630ac2305f",
+   "tipo": "titular",
+   "titular": "Seis de cada diez venezolanos utilizan Cashea para cubrir sus compras de alimentos y medicinas",
+   "original": "Seis de cada diez venezolanos utilizan Cashea para cubrir sus compras de alimentos y medicinas",
+   "resumen": "El 60 % de los venezolanos afirma utilizar la aplicación Cashea para realizar sus compras, destinando ese mecanismo principalmente a la adquisición de alimentos y medicamentos. Así lo informó Elizabeth Martín, directora ",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "Descifrado",
+   "url": "https://www.descifrado.com/2026/12/21/seis-de-cada-diez-venezolanos-utilizan-cashea-para-cubrir-sus-compras-de-alimentos-y-medicinas/",
+   "publicado": "2026-12-21T19:37+00:00",
+   "generado": "2026-12-21T20:13+00:00",
+   "otros": []
+  },
   {
    "id": "de6d648c07db",
    "tipo": "titular",
@@ -13,6 +41,20 @@
    "url": "https://radiomiraflores.net.ve/bdt-sostiene-septimo-lugar-crediticio-bancario-con-3-de-cuota/",
    "publicado": "2026-12-21T19:11+00:00",
    "generado": "2026-12-21T19:30+00:00",
+   "otros": []
+  },
+  {
+   "id": "30c610fc1f64",
+   "tipo": "titular",
+   "titular": "Uzcátegui rechaza Presupuesto Nacional 2027 por falta de aumentos",
+   "original": "Uzcátegui rechaza Presupuesto Nacional 2027 por falta de aumentos",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 7,
+   "fuente": "2001 Online",
+   "url": "https://2001online.com/videos/uzcategui-rechaza-presupuesto-nacional-2027-por-falta-de-aumentos-osbNglqTvVM",
+   "publicado": "2026-12-21T18:55+00:00",
+   "generado": "2026-12-21T20:13+00:00",
    "otros": []
   },
   {
@@ -180,6 +222,20 @@
    "otros": []
   },
   {
+   "id": "6fd55b54af9a",
+   "tipo": "titular",
+   "titular": "Venezuela investiga la actividad crediticia de la filial de BBVA",
+   "original": "Venezuela investiga la actividad crediticia de la filial de BBVA",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "Traders Union",
+   "url": "https://tradersunion.com/es/news/companies/show/4809539-venezuela-bbva-credit-investigation/",
+   "publicado": "2026-12-21T16:38+00:00",
+   "generado": "2026-12-21T20:13+00:00",
+   "otros": []
+  },
+  {
    "id": "79e9f40cf6db",
    "tipo": "titular",
    "titular": "Reconocido banco en Venezuela activa tarjetas de crédito indexadas por teléfono: sepa los pasos",
@@ -292,6 +348,20 @@
    "otros": [
     "Oikos Research alerta que la reestructuración de la deuda venezolana puede ser \"la más desastrosa de la historia\" (LaPatilla.com)"
    ]
+  },
+  {
+   "id": "5a909f4aed67",
+   "tipo": "titular",
+   "titular": "Luis Oliveros anticipó crecimiento de la banca venezolana en 2027",
+   "original": "Luis Oliveros anticipó crecimiento de la banca venezolana en 2027",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "LaPatilla.com",
+   "url": "https://lapatilla.com/2026/12/21/luis-oliveros-anticipo-crecimiento-de-la-banca-venezolana-en-2027/",
+   "publicado": "2026-12-21T16:16+00:00",
+   "generado": "2026-12-21T20:13+00:00",
+   "otros": []
   },
   {
    "id": "bdb1462303c8",
