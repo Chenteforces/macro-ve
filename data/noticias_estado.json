@@ -1127,29 +1127,40 @@
   "0952c8f76605": "2026-12-21T09:17+00:00",
   "1cf129d95384": "2026-12-21T09:17+00:00",
   "74cf3ecb7e2b": "2026-12-21T09:17+00:00",
-  "394a09e2afcb": "2026-12-21T09:17+00:00"
+  "394a09e2afcb": "2026-12-21T09:17+00:00",
+  "4ce11b950497": "2026-12-21T10:25+00:00",
+  "45f5a9e28f6d": "2026-12-21T10:25+00:00",
+  "ec22e662c390": "2026-12-21T10:25+00:00",
+  "a5b6e88102fd": "2026-12-21T10:25+00:00",
+  "5a66874438e8": "2026-12-21T10:25+00:00",
+  "cc3ea8888882": "2026-12-21T10:25+00:00",
+  "be197e69296e": "2026-12-21T10:25+00:00",
+  "cfe7f82378bd": "2026-12-21T10:25+00:00",
+  "3f10754916cd": "2026-12-21T10:25+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-21",
-  "llamadas": 8,
-  "notas": 9
+  "llamadas": 9,
+  "notas": 13
  },
  "ultima": {
-  "hora": "2026-12-21T09:17+00:00",
-  "titulares": 211,
-  "nuevos": 8,
-  "redactadas": 2,
+  "hora": "2026-12-21T10:25+00:00",
+  "titulares": 217,
+  "nuevos": 9,
+  "redactadas": 4,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "09:17:45 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "09:17:45 211 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
-   "09:17:45 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "09:17:51 Titular (9): Repsol se alía con la compañía estatal venezolana PDVSA para explotar el crudo de Carabobo",
-   "09:17:51 Titular (8): Trump recurrió a Alejandro Betancourt cuando las grandes petroleras se negaron a invertir "
+   "10:25:22 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "10:25:22 217 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
+   "10:25:22 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "10:25:28 Titular (7): El 60% de los venezolanos utiliza Cashea para realizar compras, principalmente de alimento",
+   "10:25:29 Titular (7): El ingreso de 85.000 toneladas de azúcar importada golpea la zafra venezolana",
+   "10:25:29 Titular (7): Oikos Research un informe sobre la economía venezolana y reveló que los cambios fueron der",
+   "10:25:29 Titular (6): AP | El Callao: entre la búsqueda de oro y las expectativas de inversión extranjera en Ven"
   ]
  }
 }
