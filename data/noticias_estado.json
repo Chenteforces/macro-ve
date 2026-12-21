@@ -1201,45 +1201,46 @@
   "503d2cba1fd0": "2026-12-21T14:24+00:00",
   "c5a5e184684a": "2026-12-21T14:24+00:00",
   "d5d09a6d74fe": "2026-12-21T14:24+00:00",
-  "eb3ab950368a": "2026-12-21T14:24+00:00"
+  "eb3ab950368a": "2026-12-21T14:24+00:00",
+  "f6faf45dc48a": "2026-12-21T15:18+00:00",
+  "7cdde44805a1": "2026-12-21T15:18+00:00",
+  "2e6c31aa0c0c": "2026-12-21T15:18+00:00",
+  "0f3ab2d44a83": "2026-12-21T15:18+00:00",
+  "a9922b518469": "2026-12-21T15:18+00:00",
+  "608e5ba40150": "2026-12-21T15:18+00:00",
+  "d96f271fd069": "2026-12-21T15:18+00:00",
+  "56dd3613e451": "2026-12-21T15:18+00:00",
+  "95a81017f03e": "2026-12-21T15:18+00:00",
+  "910aeae8ec0e": "2026-12-21T15:18+00:00",
+  "eade7908381b": "2026-12-21T15:18+00:00",
+  "d329bfdc2810": "2026-12-21T15:18+00:00",
+  "54593a418518": "2026-12-21T15:18+00:00",
+  "5423f068bc58": "2026-12-21T15:18+00:00"
  },
- "pendientes": [
-  {
-   "id": "c5a5e184684a",
-   "titulo": "Falla en el Sistema de Control Fiscal y opacidad en KPMG: por quÃ© Venezuela necesita una auditorÃ­a independiente de su renta petrolera",
-   "fuente": "Aporrea",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GOHNiRUxmYmRkN1B1Nm5QVlAzaVdwTnhxSHFpX0YxTnR3N0VCNnNnNG1udV9ac0VnUDlHQW9CVTk4SUtCRV9kZnR2MFluVml2YjhQLVQ5b9IBXEFVX3lxTFBoQld3UE5MUGVnLTVLT19aV19HckRhb2w0aE13dy1OSDNwcWJ3LXpaNXM0Nmg2S1oxX0hJN05WQ1NDdW5aNUgzV1o1anpqUlJlXzlxcllQczhaVVF5?oc=5",
-   "fecha": "2026-12-21T11:32+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Petróleo y energía",
-   "relacionados": []
-  }
- ],
+ "pendientes": [],
  "cuota": {
   "fecha": "2026-12-21",
-  "llamadas": 13,
-  "notas": 27
+  "llamadas": 15,
+  "notas": 31
  },
  "ultima": {
-  "hora": "2026-12-21T14:24+00:00",
-  "titulares": 224,
-  "nuevos": 21,
-  "redactadas": 5,
+  "hora": "2026-12-21T15:18+00:00",
+  "titulares": 229,
+  "nuevos": 14,
+  "redactadas": 4,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "14:24:15 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "14:24:15 224 titulares recientes; 21 nuevos a evaluar; 2 pendientes",
-   "14:24:15 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "14:24:29 Titular (9): Tasa de Cambio BCV 21 de diciembre de 2026: 947,4028 Bs/USD",
-   "14:24:29 Titular (8): Mesa técnica entre BCV y tesoreros bancarios busca optimizar la gestión financiera",
-   "14:24:29 Titular (7): Cámara de Comercio de Maracaibo advierte sobre impacto de fallas eléctricas y carga tribut",
-   "14:24:30 Titular (7): Bloomberg | De US$20 a US$208 por noche: el renacer de los hoteles de lujo en Venezuela",
-   "14:24:30 Titular (7): ¿Cuántos emprendedores podrían pasar a la formalidad tras las reformas fiscales según Cave"
+   "15:18:29 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "15:18:29 229 titulares recientes; 14 nuevos a evaluar; 1 pendientes",
+   "15:18:29 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "15:18:29 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "15:18:39 Titular (8): Anatomía del desorden: ¿Por qué la reestructuración acelerada de la deuda venezolana corre",
+   "15:18:39 Titular (8): #Análisis: ¿Por qué el \"REF\" y la brecha cambiaria rompen la confianza en los precios?",
+   "15:18:39 Titular (7): Falla en el Sistema de Control Fiscal y opacidad en KPMG: por quÃ© Venezuela necesita una ",
+   "15:18:39 Titular (6): Cena navideña 2026: entre cuotas y porciones reducidas"
   ]
  }
 }
