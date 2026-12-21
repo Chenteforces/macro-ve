@@ -1076,27 +1076,36 @@
   "16bb5bb23b9c": "2026-12-21T01:16+00:00",
   "a9441f319896": "2026-12-21T01:16+00:00",
   "cb0f75ed0829": "2026-12-21T01:16+00:00",
-  "012ec09f718d": "2026-12-21T01:16+00:00"
+  "012ec09f718d": "2026-12-21T01:16+00:00",
+  "5810df4c535f": "2026-12-21T02:21+00:00",
+  "784bfd25fe77": "2026-12-21T02:21+00:00",
+  "ccd7a154b9a1": "2026-12-21T02:21+00:00",
+  "23e8d622a1b6": "2026-12-21T02:21+00:00",
+  "3428d6913d58": "2026-12-21T02:21+00:00",
+  "2934a211f8da": "2026-12-21T02:21+00:00",
+  "d653d243c8a8": "2026-12-21T02:21+00:00",
+  "01a5e662efed": "2026-12-21T02:21+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-21",
-  "llamadas": 1,
-  "notas": 0
+  "llamadas": 2,
+  "notas": 1
  },
  "ultima": {
-  "hora": "2026-12-21T01:16+00:00",
-  "titulares": 223,
-  "nuevos": 7,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2026-12-21T02:21+00:00",
+  "titulares": 225,
+  "nuevos": 8,
+  "redactadas": 1,
+  "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "01:16:15 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "01:16:15 223 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
-   "01:16:16 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "02:21:47 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "02:21:47 225 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
+   "02:21:47 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "02:21:54 Titular (8): Salario universitario en Venezuela cae a 0,56 dólares mensuales"
   ]
  }
 }
