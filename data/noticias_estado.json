@@ -1395,19 +1395,67 @@
   "9d1e2741ead7": "2026-12-21T20:13+00:00",
   "a11d2f39233e": "2026-12-21T20:13+00:00",
   "525664148185": "2026-12-21T20:13+00:00",
-  "3dea3c44f84d": "2026-12-21T20:13+00:00"
+  "3dea3c44f84d": "2026-12-21T20:13+00:00",
+  "a576e6b7e1ed": "2026-12-21T20:57+00:00",
+  "60a36d2a8b41": "2026-12-21T20:57+00:00",
+  "e38690aee087": "2026-12-21T20:57+00:00",
+  "34611da40c1c": "2026-12-21T20:57+00:00",
+  "69fa239279e8": "2026-12-21T20:57+00:00",
+  "40445f9bea4f": "2026-12-21T20:57+00:00",
+  "dc4a255c0b2a": "2026-12-21T20:57+00:00",
+  "b41c90b418bd": "2026-12-21T20:57+00:00",
+  "24366e0de051": "2026-12-21T20:57+00:00",
+  "3a1d6da16124": "2026-12-21T20:57+00:00",
+  "78ef74bbfdaa": "2026-12-21T20:57+00:00",
+  "81c269796af6": "2026-12-21T20:57+00:00",
+  "9e8618b1b55d": "2026-12-21T20:57+00:00",
+  "d5827ebcd280": "2026-12-21T20:57+00:00",
+  "2eb81f864f3d": "2026-12-21T20:57+00:00",
+  "9fcd59ba49d2": "2026-12-21T20:57+00:00",
+  "d6396db6ddfe": "2026-12-21T20:57+00:00",
+  "def990dc7ddf": "2026-12-21T20:57+00:00",
+  "29c9283fb111": "2026-12-21T20:57+00:00",
+  "275335492b72": "2026-12-21T20:57+00:00",
+  "b0ff4ad9d6f9": "2026-12-21T20:57+00:00",
+  "14057e8531c7": "2026-12-21T20:57+00:00",
+  "c2e122422f95": "2026-12-21T20:57+00:00",
+  "5540426552be": "2026-12-21T20:57+00:00"
  },
  "pendientes": [
   {
-   "id": "be8e8e05f940",
-   "titulo": "Cena navideña en Venezuela: ciudadanos la resuelven pagando por cuotas, reduciendo porciones y dividiendo gastos",
-   "fuente": "El Pitazo",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaWhfYS12Y1czcmlzRkJraHVKTGEwSjBEdDU3di12TUM4Rmk0cHBNczhuOTFoUnRhRDZOYkMySGoydktSek96VXExandRUHg2ejl5REtFMU9TQ2xqNWp6Yl9tS3gzX0RDb2tDTW50MHJoQ1RmemFDSkhjcV85RS1BY2t6MENIOURMeUxPZ3ZDQnBDSW9ETjlCNlNYQTB6cFA0eXZuOHFjV1NmZ1BJRm1UTG5NbmxBTy12dlJCVGVjM28zQlE1N3BLRXpGczBtY0FkYl8xNHJ3M1E?oc=5",
-   "fecha": "2026-12-21T14:40+00:00",
+   "id": "14057e8531c7",
+   "titulo": "¡DHL SATISFECHO CON REPUNTE EN VENEZUELA! «Nuestro flujo de negocios ha aumentado significativamente, especialmente en transporte carretero»",
+   "fuente": "Howl.link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE53X3hiZkVCYWMya1pNOUFYQ191bk8tMlBPVWVwVEt5LWpiaEhSQ1hGM2lWSlE0bksxQU1F?oc=5",
+   "fecha": "2026-12-21T12:33+00:00",
    "resumen": "",
    "gn": true,
    "puntaje": 7,
-   "categoria": "Precios",
+   "categoria": "Comercio exterior",
+   "relacionados": []
+  },
+  {
+   "id": "5540426552be",
+   "titulo": "DHL: Nuestro flujo de negocios hacia Venezuela aumentó significativamente",
+   "fuente": "Descifrado",
+   "url": "https://www.descifrado.com/2026/12/20/dhl-nuestro-flujo-de-negocios-hacia-venezuela-aumento-significativamente/",
+   "fecha": "2026-12-20T18:11+00:00",
+   "resumen": "El comercio exterior es uno de los motores de las economías: conecta a las empresas con nuevos mercados, permite importar maquinaria y tecnología, y facilita que productos nacionales lleguen a compradores de todo el mundo. Detrás de ese movimiento hay una operación logística que debe responder a cambios en las rutas comerciales, nuevas necesidades industriales […] La entrada DHL: Nuestro flujo de ",
+   "gn": false,
+   "puntaje": 7,
+   "categoria": "Comercio exterior",
+   "relacionados": []
+  },
+  {
+   "id": "60a36d2a8b41",
+   "titulo": "Cabello destaca reactivación petrolera, garantías para la inversión y el retorno de más de 36.000 venezolanos",
+   "fuente": "Yvke Mundial",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbWpQdjI1OV9UVW5nLVZzd3JDX2J5eWJTVzliVGdlb3ZQX1lmNWxBUG1WcVpuN0FSSDdUWGpsdGhoVGJtYW03bjlwMzBCN1RzLWxKcHNKa3FEZlRqelNhWHZUVHIwSVIwWXNZTHNMT0c4b2J4V0ZneXFmeHUwWk5kS0hCWGVkczV1cU9KdkY5bUFTSFM0Ymphd052Nm9oM0tvZk9NLURNR2wzaVk3QWQwczk2a2FzTzB0YzBmczRGRTJ1clF3RVRlZUIybjEybjY0N2RN?oc=5",
+   "fecha": "2026-12-21T20:51+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Política económica",
    "relacionados": []
   },
   {
@@ -1485,29 +1533,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-21",
-  "llamadas": 26,
-  "notas": 61
+  "llamadas": 27,
+  "notas": 66
  },
  "ultima": {
-  "hora": "2026-12-21T20:13+00:00",
-  "titulares": 258,
-  "nuevos": 23,
+  "hora": "2026-12-21T20:57+00:00",
+  "titulares": 293,
+  "nuevos": 24,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "20:13:17 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "20:13:17 Fuente con problema: GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "20:13:17 258 titulares recientes; 23 nuevos a evaluar; 8 pendientes",
-   "20:13:17 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "20:13:24 Titular (7): Canciller considera que reducción de aranceles de la UE incentivará exportaciones petroler",
-   "20:13:24 Titular (7): Seis de cada diez venezolanos utilizan Cashea para cubrir sus compras de alimentos y medic",
-   "20:13:25 Titular (7): Uzcátegui rechaza Presupuesto Nacional 2027 por falta de aumentos",
-   "20:13:25 Titular (7): Venezuela investiga la actividad crediticia de la filial de BBVA",
-   "20:13:26 Titular (7): Luis Oliveros anticipó crecimiento de la banca venezolana en 2027"
+   "20:57:17 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "20:57:17 293 titulares recientes; 24 nuevos a evaluar; 7 pendientes",
+   "20:57:17 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "20:57:25 Titular (9): AN sanciona en segunda discusión reforma del Código Orgánico Tributario",
+   "20:57:25 Titular (9): Reservas Internacionales cerraron la semana del 18/12/2026 en US$ 12.152 millones (+0,88%)",
+   "20:57:25 Titular (7): Oikos Research: reestructuración de la deuda venezolana sin FMI",
+   "20:57:25 Titular (7): Pagos y bonificaciones para el sector educativo en Venezuela: abonos en las próximas horas",
+   "20:57:25 Titular (7): Cena navideña en Venezuela: ciudadanos la resuelven pagando por cuotas, reduciendo porcion"
   ]
  }
 }
