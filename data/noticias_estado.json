@@ -1100,30 +1100,35 @@
   "22ffc31ea6cf": "2026-12-21T04:29+00:00",
   "c25edb5cf0ce": "2026-12-21T04:29+00:00",
   "54ebcc4e5b80": "2026-12-21T04:29+00:00",
-  "be736994b6e1": "2026-12-21T04:29+00:00"
+  "be736994b6e1": "2026-12-21T04:29+00:00",
+  "bd29a838c791": "2026-12-21T05:33+00:00",
+  "b8a7ab4f7aa4": "2026-12-21T05:33+00:00",
+  "75fd3d191fc3": "2026-12-21T05:33+00:00",
+  "4b470a9e90c7": "2026-12-21T05:33+00:00",
+  "f60c799f28dc": "2026-12-21T05:33+00:00",
+  "65ba9ef3807d": "2026-12-21T05:33+00:00",
+  "c9bcddd56be8": "2026-12-21T05:33+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-21",
-  "llamadas": 4,
-  "notas": 4
+  "llamadas": 5,
+  "notas": 5
  },
  "ultima": {
-  "hora": "2026-12-21T04:29+00:00",
-  "titulares": 190,
-  "nuevos": 9,
+  "hora": "2026-12-21T05:33+00:00",
+  "titulares": 211,
+  "nuevos": 7,
   "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'PDVSA OR petróleo Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "04:29:56 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "04:29:56 Fuente con problema: GN 'PDVSA OR petróleo Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "04:29:56 190 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
-   "04:29:56 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "04:30:03 Titular (7): Venezuela: protestas contra salarios de miseria y bajas pensiones"
+   "05:33:37 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "05:33:37 211 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
+   "05:33:37 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "05:33:46 Titular (8): Venezuela investiga si se usó crédito de BBVA para comprar divisas en plena amenaza contra"
   ]
  }
 }
