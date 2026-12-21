@@ -1,6 +1,48 @@
 {
- "generado": "2026-12-21T21:37+00:00",
+ "generado": "2026-12-21T22:23+00:00",
  "notas": [
+  {
+   "id": "0624ab7e7a2f",
+   "tipo": "titular",
+   "titular": "Economía venezolana crecería de 7% a 9% en 2027, estima Luigi Pisella",
+   "original": "Economía venezolana crecería de 7% a 9% en 2027, estima Luigi Pisella",
+   "resumen": "Economía venezolana crecería de 7 a 9 en 2027 estima Luigi Pisella, impulsada por producción petrolera, reforma tributaria.",
+   "categoria": "Política económica",
+   "puntaje": 8,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/economia-venezolana-creceria-2027-estima-luigi-pisella/",
+   "publicado": "2026-12-21T22:11+00:00",
+   "generado": "2026-12-21T22:23+00:00",
+   "otros": []
+  },
+  {
+   "id": "12cc7ec64a29",
+   "tipo": "titular",
+   "titular": "Rubio frenó acuerdo minero en Venezuela que beneficiaría a empresa emiratí vinculada a la familia Trump, según Reuters",
+   "original": "Rubio frenó acuerdo minero en Venezuela que beneficiaría a empresa emiratí vinculada a la familia Trump, según Reuters",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 9,
+   "fuente": "Howl.link",
+   "url": "https://t.co/KZTTPNcgUn",
+   "publicado": "2026-12-21T22:05+00:00",
+   "generado": "2026-12-21T22:23+00:00",
+   "otros": []
+  },
+  {
+   "id": "e1ca156e6935",
+   "tipo": "titular",
+   "titular": "Dólar BCV registró nuevo movimiento alcista que lo acerca a otro techo inflacionario",
+   "original": "Dólar BCV registró nuevo movimiento alcista que lo acerca a otro techo inflacionario",
+   "resumen": "",
+   "categoria": "Cambiario",
+   "puntaje": 9,
+   "fuente": "LaPatilla.com",
+   "url": "https://lapatilla.com/2026/12/21/dolar-bcv-registro-nuevo-movimiento-alcista-que-lo-acerca-a-otro-techo-inflacionario/",
+   "publicado": "2026-12-21T21:38+00:00",
+   "generado": "2026-12-21T22:23+00:00",
+   "otros": []
+  },
   {
    "id": "ecfc16a32c3a",
    "tipo": "titular",
@@ -16,6 +58,20 @@
    "otros": [
     "Dólar BCV arrancó la semana de Navidad en alza: Así cerró este 21Dic (Alnavío)"
    ]
+  },
+  {
+   "id": "88aae7135f75",
+   "tipo": "titular",
+   "titular": "Venezuela proyecta elevar sus exportaciones no petroleras a $12.800 millones para 2031",
+   "original": "Venezuela proyecta elevar sus exportaciones no petroleras a $12.800 millones para 2031",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 8,
+   "fuente": "Extra News Mundo",
+   "url": "https://extranewsmundo.com/venezuela-proyecta-elevar-sus-exportacione/",
+   "publicado": "2026-12-21T21:04+00:00",
+   "generado": "2026-12-21T22:23+00:00",
+   "otros": []
   },
   {
    "id": "60a36d2a8b41",
@@ -43,6 +99,20 @@
    "url": "https://elcooperante.com/an-sanciona-en-segunda-discusion-reforma-del-codigo-organico-tributario/",
    "publicado": "2026-12-21T20:34+00:00",
    "generado": "2026-12-21T20:57+00:00",
+   "otros": []
+  },
+  {
+   "id": "a022ee9ce8c2",
+   "tipo": "titular",
+   "titular": "Venezuela y la UE aparcan las tensiones para impulsar el comercio bilateral",
+   "original": "Venezuela y la UE aparcan las tensiones para impulsar el comercio bilateral",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 8,
+   "fuente": "La Voz de Galicia",
+   "url": "https://www.lavozdegalicia.es/noticia/internacional/2026/12/22/venezuela-ue-aparcan-tensiones-impulsar-comercio-bilateral/0003_202612G22P21995.htm",
+   "publicado": "2026-12-21T20:25+00:00",
+   "generado": "2026-12-21T22:23+00:00",
    "otros": []
   },
   {
