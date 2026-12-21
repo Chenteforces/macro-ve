@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-21T22:23+00:00",
+ "generado": "2026-12-21T23:09+00:00",
  "notas": [
+  {
+   "id": "a9da84fb90d6",
+   "tipo": "titular",
+   "titular": "Cámara de Caracas pide profundizar la reforma tributaria",
+   "original": "Cámara de Caracas pide profundizar la reforma tributaria",
+   "resumen": "Cámara de Caracas pide profundizar la reforma tributaria, revisar sanciones, parafiscales y tributos municipales.",
+   "categoria": "Fiscal",
+   "puntaje": 8,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/camara-de-caracas-pide-profundizar-la-reforma-tributaria/",
+   "publicado": "2026-12-21T22:34+00:00",
+   "generado": "2026-12-21T23:09+00:00",
+   "otros": []
+  },
   {
    "id": "0624ab7e7a2f",
    "tipo": "titular",
@@ -144,6 +158,34 @@
    "otros": []
   },
   {
+   "id": "df3b790e2d7b",
+   "tipo": "titular",
+   "titular": "Unión Europea reducirá aranceles a productos de Venezuela desde 2027: estos serán los beneficiados",
+   "original": "Unión Europea reducirá aranceles a productos de Venezuela desde 2027: estos serán los beneficiados",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 8,
+   "fuente": "Portafolio.co",
+   "url": "https://www.portafolio.co/internacional/union-europea-reducira-aranceles-a-productos-de-venezuela-desde-2027-estos-seran-los-beneficiados-508763",
+   "publicado": "2026-12-21T20:11+00:00",
+   "generado": "2026-12-21T23:09+00:00",
+   "otros": []
+  },
+  {
+   "id": "95f9a66e8f6b",
+   "tipo": "titular",
+   "titular": "La Unión Europea reducirá los aranceles a productos venezolanos como café, cacao, químicos y cemento",
+   "original": "La Unión Europea reducirá los aranceles a productos venezolanos como café, cacao, químicos y cemento",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 8,
+   "fuente": "Uruguay Al Día",
+   "url": "https://uruguayaldia.com.uy/la-union-europea-reducira-los-aranceles-a-productos-venezolanos-como-cafe-cacao-quimicos-y-cemento/",
+   "publicado": "2026-12-21T20:03+00:00",
+   "generado": "2026-12-21T23:09+00:00",
+   "otros": []
+  },
+  {
    "id": "6fd760a4858f",
    "tipo": "titular",
    "titular": "Canciller considera que reducción de aranceles de la UE incentivará exportaciones petroleras",
@@ -155,6 +197,20 @@
    "url": "https://unionradio.net/canciller-considera-que-reduccion-de-aranceles-de-la-ue-incentivara-exportaciones-petroleras/",
    "publicado": "2026-12-21T19:53+00:00",
    "generado": "2026-12-21T20:13+00:00",
+   "otros": []
+  },
+  {
+   "id": "c8fb41cef92c",
+   "tipo": "titular",
+   "titular": "La Unión Europea baja aranceles a cacao, café y camarón venezolanos desde 2027",
+   "original": "La Unión Europea baja aranceles a cacao, café y camarón venezolanos desde 2027",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 8,
+   "fuente": "Columna Digital",
+   "url": "https://columnadigital.com/union-europea-baja-aranceles-cacao-cafe-camaron-venezolanos-2027/",
+   "publicado": "2026-12-21T19:47+00:00",
+   "generado": "2026-12-21T23:09+00:00",
    "otros": []
   },
   {
@@ -309,6 +365,20 @@
    "url": "https://www.elnacional.com/2026/12/embajador-de-colombia-suena-con-mejorar-la-frontera-a-venezuela/",
    "publicado": "2026-12-21T17:59+00:00",
    "generado": "2026-12-21T19:30+00:00",
+   "otros": []
+  },
+  {
+   "id": "0e7f709b9c66",
+   "tipo": "titular",
+   "titular": "Trabajadores de Corpoelec exigen que el bono de fin de año se ajuste a $1.600",
+   "original": "Trabajadores de Corpoelec exigen que el bono de fin de año se ajuste a $1.600",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 7,
+   "fuente": "El Pitazo",
+   "url": "https://elpitazo.net/economia/trabajadores-de-corpoelec-exigen-que-el-bono-de-fin-de-ano-se-ajuste-a-1-600/",
+   "publicado": "2026-12-21T17:56+00:00",
+   "generado": "2026-12-21T23:09+00:00",
    "otros": []
   },
   {
