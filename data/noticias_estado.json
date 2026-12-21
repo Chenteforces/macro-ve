@@ -1146,29 +1146,44 @@
   "a55f518dfa8d": "2026-12-21T11:20+00:00",
   "5311c45a71b3": "2026-12-21T11:20+00:00",
   "f828294f1d98": "2026-12-21T11:20+00:00",
-  "8ce1349cc72d": "2026-12-21T11:20+00:00"
+  "8ce1349cc72d": "2026-12-21T11:20+00:00",
+  "b88c2d44dc2c": "2026-12-21T12:16+00:00",
+  "7bbbff174348": "2026-12-21T12:16+00:00",
+  "e52f82e5c2d6": "2026-12-21T12:16+00:00",
+  "3eddbf7694f9": "2026-12-21T12:16+00:00",
+  "adbb4c2056ca": "2026-12-21T12:16+00:00",
+  "bc93eb39d8e3": "2026-12-21T12:16+00:00",
+  "ad6c6ab0a313": "2026-12-21T12:16+00:00",
+  "853b32ec63e9": "2026-12-21T12:16+00:00",
+  "b106afe27068": "2026-12-21T12:16+00:00",
+  "ad0e78c6b4a2": "2026-12-21T12:16+00:00",
+  "38d6934bec4c": "2026-12-21T12:16+00:00",
+  "88273ce0180a": "2026-12-21T12:16+00:00",
+  "7c8f77c5297d": "2026-12-21T12:16+00:00",
+  "6de8a4a6e179": "2026-12-21T12:16+00:00",
+  "5d8b729b2100": "2026-12-21T12:16+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-21",
-  "llamadas": 10,
-  "notas": 15
+  "llamadas": 11,
+  "notas": 17
  },
  "ultima": {
-  "hora": "2026-12-21T11:20+00:00",
-  "titulares": 215,
-  "nuevos": 10,
+  "hora": "2026-12-21T12:16+00:00",
+  "titulares": 219,
+  "nuevos": 15,
   "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "11:20:23 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "11:20:23 215 titulares recientes; 10 nuevos a evaluar; 0 pendientes",
-   "11:20:23 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "11:20:36 Titular (8): Productores petroleros en Venezuela enfrentan gran tarea de reparar deteriorada infraestru",
-   "11:20:36 Titular (7): Dólar Binance hoy: 1100 Bs y brecha de 16.11% con el BCV"
+   "12:16:37 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "12:16:37 219 titulares recientes; 15 nuevos a evaluar; 0 pendientes",
+   "12:16:37 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "12:16:44 Titular (7): Diferencial cambiario es la mayor preocupación de los empresarios de Maracaibo",
+   "12:16:44 Titular (6): Pensionados recibirán 260 bolívares por el pago de enero y el segundo mes de aguinaldo"
   ]
  }
 }
