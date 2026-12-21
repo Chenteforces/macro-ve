@@ -1,6 +1,54 @@
 {
- "generado": "2026-12-21T17:15+00:00",
+ "generado": "2026-12-21T17:58+00:00",
  "notas": [
+  {
+   "id": "3c5388952511",
+   "tipo": "titular",
+   "titular": "Oliver Blanco destaca el reingreso de Venezuela al SGP de la Unión Europea: «Permitirá exportar productos venezolanos al mercado europeo con aranceles reducidos o nulos»",
+   "original": "Oliver Blanco destaca el reingreso de Venezuela al SGP de la Unión Europea: «Permitirá exportar productos venezolanos al mercado europeo con aranceles reducidos o nulos»",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 9,
+   "fuente": "AlbertoNews",
+   "url": "https://albertonews.com/nacionales/oliver-blanco-destaca-el-reingreso-de-venezuela-al-sgp-de-la-union-europea-permitira-exportar-productos-venezolanos-al-mercado-europeo-con-aranceles-reducidos-o-nulos/",
+   "publicado": "2026-12-21T17:50+00:00",
+   "generado": "2026-12-21T17:58+00:00",
+   "otros": [
+    "Venezuela logra una rebaja de los aranceles de la UE para el cacao, el café y otros productos (América Económica)",
+    "Se prevén reducciones de aranceles para una mayoría de exportaciones venezolanas hacia la Unión Europea en 2027 (EEAS)",
+    "Venezuela retorna al SPG de la Unión Europea con rebaja arancelaria desde el 1 de enero (Finanzas Digital)"
+   ]
+  },
+  {
+   "id": "87c249072dd6",
+   "tipo": "titular",
+   "titular": "Bolsa de Valores de Caracas prevé cerrar 2026 con US$1.700 millones negociados y proyecta mayor crecimiento en 2027",
+   "original": "Bolsa de Valores de Caracas prevé cerrar 2026 con US$1.700 millones negociados y proyecta mayor crecimiento en 2027",
+   "resumen": "Bolsa de Valores de Caracas prevé negociar US$1.700 millones en 2026 y anticipa mayor inversión extranjera y crecimiento bursátil en 2027.",
+   "categoria": "Finanzas y banca",
+   "puntaje": 8,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/bolsa-valores-caracas-crecimiento-2027/",
+   "publicado": "2026-12-21T17:42+00:00",
+   "generado": "2026-12-21T17:58+00:00",
+   "otros": [
+    "Volumen de negociación de la Bolsa de Valores de Caracas se duplicó en 2026 hasta alcanzar cerca de US$1.700 millones (Banca y Negocios)"
+   ]
+  },
+  {
+   "id": "3a8084e4c6da",
+   "tipo": "titular",
+   "titular": "Luigi Pisella afirma que la reforma tributaria fortalecerá la confianza de inversionistas internacionales",
+   "original": "Luigi Pisella afirma que la reforma tributaria fortalecerá la confianza de inversionistas internacionales",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 7,
+   "fuente": "Yvke Mundial",
+   "url": "https://radiomundial.com.ve/luigi-pisella-afirma-que-la-reforma-tributaria-fortalecera-la-confianza-de-inversionistas-internacionales/",
+   "publicado": "2026-12-21T17:11+00:00",
+   "generado": "2026-12-21T17:58+00:00",
+   "otros": []
+  },
   {
    "id": "f7210985e1bd",
    "tipo": "titular",
@@ -48,6 +96,20 @@
    "otros": []
   },
   {
+   "id": "feac5d277275",
+   "tipo": "titular",
+   "titular": "Luis Pernía explica los derechos y deberes de los inversionistas en el mercado de valores venezolano",
+   "original": "Luis Pernía explica los derechos y deberes de los inversionistas en el mercado de valores venezolano",
+   "resumen": "Luis Pernía explica los derechos y deberes de los inversionistas en Venezuela, sus obligaciones legales y las claves para invertir en el mercado de valores.",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/derechos-deberes-inversionistas-venezuela/",
+   "publicado": "2026-12-21T16:27+00:00",
+   "generado": "2026-12-21T17:58+00:00",
+   "otros": []
+  },
+  {
    "id": "6d7eba724392",
    "tipo": "titular",
    "titular": "Valero y Citgo concentraron el 57% de las exportaciones petroleras de Venezuela a EE.UU. en el tercer trimestre de 2026",
@@ -73,6 +135,20 @@
    "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/exxonmobil-negocia-su-vuelta-a-venezuela-con-el-laudo-de-2007-como-telon-de-fondo/",
    "publicado": "2026-12-21T16:19+00:00",
    "generado": "2026-12-21T17:15+00:00",
+   "otros": []
+  },
+  {
+   "id": "ef32389062ae",
+   "tipo": "titular",
+   "titular": "Informe Privado: Claves estratégicas, reforma fiscal y el pulso político que definirán el 2027",
+   "original": "Informe Privado: Claves estratégicas, reforma fiscal y el pulso político que definirán el 2027",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 8,
+   "fuente": "Banca y Negocios",
+   "url": "https://www.bancaynegocios.com/informe-privado-claves-estrategicas-reforma-fiscal-y-el-pulso-politico-que-definiran-el-2027/",
+   "publicado": "2026-12-21T16:18+00:00",
+   "generado": "2026-12-21T17:58+00:00",
    "otros": []
   },
   {

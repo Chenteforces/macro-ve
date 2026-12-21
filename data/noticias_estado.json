@@ -1279,33 +1279,38 @@
   "9fd806c70525": "2026-12-21T17:15+00:00",
   "d89c8f0c8488": "2026-12-21T17:15+00:00",
   "4449fd99553a": "2026-12-21T17:15+00:00",
-  "d584a995de05": "2026-12-21T17:15+00:00"
+  "d584a995de05": "2026-12-21T17:15+00:00",
+  "b8670e692f10": "2026-12-21T17:58+00:00",
+  "3c5388952511": "2026-12-21T17:58+00:00",
+  "fd836c0d32e1": "2026-12-21T17:58+00:00",
+  "8916cfbd1004": "2026-12-21T17:58+00:00",
+  "24a8b1b75114": "2026-12-21T17:58+00:00",
+  "87c249072dd6": "2026-12-21T17:58+00:00",
+  "1995e7f9b9e5": "2026-12-21T17:58+00:00",
+  "efbc5b82d5e5": "2026-12-21T17:58+00:00",
+  "1b222cc18e0a": "2026-12-21T17:58+00:00",
+  "977f7d53171a": "2026-12-21T17:58+00:00",
+  "83e44493f978": "2026-12-21T17:58+00:00",
+  "d5651ec7fb5c": "2026-12-21T17:58+00:00",
+  "5ebc336815da": "2026-12-21T17:58+00:00",
+  "0d54be439fa0": "2026-12-21T17:58+00:00",
+  "6522080e6c22": "2026-12-21T17:58+00:00",
+  "85259849a93f": "2026-12-21T17:58+00:00",
+  "3b4d0a78935c": "2026-12-21T17:58+00:00",
+  "153d7e6f800d": "2026-12-21T17:58+00:00",
+  "8dc5030f8e21": "2026-12-21T17:58+00:00",
+  "3a8084e4c6da": "2026-12-21T17:58+00:00",
+  "cc9889dbb21f": "2026-12-21T17:58+00:00",
+  "d17e542dc722": "2026-12-21T17:58+00:00",
+  "13fe2e6f9594": "2026-12-21T17:58+00:00",
+  "29ba53cb6730": "2026-12-21T17:58+00:00",
+  "5875b8408129": "2026-12-21T17:58+00:00",
+  "452b43044667": "2026-12-21T17:58+00:00",
+  "93ac010d3fda": "2026-12-21T17:58+00:00",
+  "ef9d3c43b246": "2026-12-21T17:58+00:00",
+  "f8eabc2e0607": "2026-12-21T17:58+00:00"
  },
  "pendientes": [
-  {
-   "id": "ef32389062ae",
-   "titulo": "Informe Privado: Claves estratégicas, reforma fiscal y el pulso político que definirán el 2027",
-   "fuente": "Banca y Negocios",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQXdfYWg1bkF1eW1FMHk5Y19Oc0JUTWJYSExCS0Z1R080Q1lqZHlGa2JKOFRYVWFqTnJGMUNXcDI0eTRxUGlVY2tnMzNUVjZTNXVkeGY4ZVhwYmxEY2NYal9QaWVPU2pHakhQY2dNMFF6R3VhRy1Tc2YxbVBHNkpLVE53dTd1VWpWYU9fZDBYUTlIaWhRMFNNVVFzODMteHNzcXZFR2pQaUxBRDVXS3c0dkxXa1hiODMzYjg2NjcwRUt2Zw?oc=5",
-   "fecha": "2026-12-21T16:18+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 8,
-   "categoria": "Política económica",
-   "relacionados": []
-  },
-  {
-   "id": "feac5d277275",
-   "titulo": "Luis Pernía explica los derechos y deberes de los inversionistas en el mercado de valores venezolano",
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/derechos-deberes-inversionistas-venezuela/",
-   "fecha": "2026-12-21T16:27+00:00",
-   "resumen": "Luis Pernía explica los derechos y deberes de los inversionistas en Venezuela, sus obligaciones legales y las claves para invertir en el mercado de valores.",
-   "gn": false,
-   "puntaje": 7,
-   "categoria": "Finanzas y banca",
-   "relacionados": []
-  },
   {
    "id": "ece8f931069a",
    "titulo": "Cámara Nacional de Restaurantes: “2025 y 2026 fueron años de supervivencia en Venezuela”",
@@ -1369,28 +1374,28 @@
  ],
  "cuota": {
   "fecha": "2026-12-21",
-  "llamadas": 21,
-  "notas": 41
+  "llamadas": 23,
+  "notas": 46
  },
  "ultima": {
-  "hora": "2026-12-21T17:15+00:00",
-  "titulares": 255,
-  "nuevos": 34,
+  "hora": "2026-12-21T17:58+00:00",
+  "titulares": 259,
+  "nuevos": 29,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "17:15:49 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "17:15:49 255 titulares recientes; 34 nuevos a evaluar; 2 pendientes",
-   "17:15:49 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "17:15:50 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "17:16:01 Titular (9): Venezuela anuncia reducción de aranceles europeos para el cacao y otros rubros nacionales",
-   "17:16:01 Titular (9): ExxonMobil negocia su vuelta a Venezuela con el laudo de 2007 como telón de fondo",
-   "17:16:01 Titular (8): TSJ ordena embargo por más de 3,4 millones de dólares contra Inversiones Dahmo tras demand",
-   "17:16:01 Titular (8): Venezuela: se necesitan más de 5.300 salarios mínimos para cubrir la canasta alimentaria f",
-   "17:16:02 Titular (8): Valero y Citgo concentraron el 57% de las exportaciones petroleras de Venezuela a EE.UU. e"
+   "17:58:15 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "17:58:15 259 titulares recientes; 29 nuevos a evaluar; 7 pendientes",
+   "17:58:15 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "17:58:15 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "17:58:25 Titular (9): Oliver Blanco destaca el reingreso de Venezuela al SGP de la Unión Europea: «Permitirá exp",
+   "17:58:25 Titular (8): Bolsa de Valores de Caracas prevé cerrar 2026 con US$1.700 millones negociados y proyecta ",
+   "17:58:25 Titular (8): Informe Privado: Claves estratégicas, reforma fiscal y el pulso político que definirán el ",
+   "17:58:26 Titular (7): Luigi Pisella afirma que la reforma tributaria fortalecerá la confianza de inversionistas ",
+   "17:58:26 Titular (7): Luis Pernía explica los derechos y deberes de los inversionistas en el mercado de valores "
   ]
  }
 }
