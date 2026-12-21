@@ -1119,27 +1119,37 @@
   "1ea11f41abe6": "2026-12-21T08:05+00:00",
   "0d19c11938a7": "2026-12-21T08:05+00:00",
   "e5c664816ea9": "2026-12-21T08:05+00:00",
-  "0bbaa953f5a7": "2026-12-21T08:05+00:00"
+  "0bbaa953f5a7": "2026-12-21T08:05+00:00",
+  "1171ad4b444e": "2026-12-21T09:17+00:00",
+  "0feb87238b6a": "2026-12-21T09:17+00:00",
+  "3759fb94a0fb": "2026-12-21T09:17+00:00",
+  "4adb7a02ccb6": "2026-12-21T09:17+00:00",
+  "0952c8f76605": "2026-12-21T09:17+00:00",
+  "1cf129d95384": "2026-12-21T09:17+00:00",
+  "74cf3ecb7e2b": "2026-12-21T09:17+00:00",
+  "394a09e2afcb": "2026-12-21T09:17+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-21",
-  "llamadas": 7,
-  "notas": 7
+  "llamadas": 8,
+  "notas": 9
  },
  "ultima": {
-  "hora": "2026-12-21T08:05+00:00",
-  "titulares": 212,
-  "nuevos": 4,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2026-12-21T09:17+00:00",
+  "titulares": 211,
+  "nuevos": 8,
+  "redactadas": 2,
+  "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "08:05:28 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "08:05:28 212 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
-   "08:05:29 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "09:17:45 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "09:17:45 211 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
+   "09:17:45 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "09:17:51 Titular (9): Repsol se alía con la compañía estatal venezolana PDVSA para explotar el crudo de Carabobo",
+   "09:17:51 Titular (8): Trump recurrió a Alejandro Betancourt cuando las grandes petroleras se negaron a invertir "
   ]
  }
 }
