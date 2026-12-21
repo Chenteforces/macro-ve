@@ -62,18 +62,38 @@ function ticksBonitos(min, max, n = 5) {
 const decEje = (paso) => (paso >= 1 ? 0 : paso >= 0.1 ? 1 : 2);
 
 // ------------------------------------------------------------------ carga
+// Datos: red (2 intentos) → copia del service worker → última copia guardada en el teléfono. Así la app abre
+// aunque la conexión falle o GitHub responda mal un momento.
+async function bajarDatos() {
+  let ultimoError = '';
+  for (const url of ['data/datos.json', `data/datos.json?r=${Date.now()}`]) {
+    try {
+      const r = await fetch(url, { cache: 'no-cache' });
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      const d = await r.json();
+      if (!d || !Array.isArray(d.secciones)) throw new Error('archivo incompleto');
+      return { d };
+    } catch (e) { ultimoError = e.message || String(e); }
+  }
+  return { error: ultimoError };
+}
 async function cargar() {
-  try {
-    const r = await fetch('data/datos.json', { cache: 'no-cache' });
-    if (!r.ok) throw new Error(r.status);
-    S.datos = await r.json();
-  } catch (e) {
-    $('#contenido').innerHTML = '<div class="card"><h4>No se pudieron cargar los datos</h4><p class="fuente">Revisa tu conexión y vuelve a abrir la app.</p></div>';
-    return;
+  const { d: deRed, error } = await bajarDatos();
+  if (deRed) {
+    S.datos = deRed;
+    guardar('datos-copia', JSON.stringify(deRed));
+  } else {
+    try { S.datos = JSON.parse(leer('datos-copia') || 'null'); } catch (e) { S.datos = null; }
+    if (!S.datos) {
+      $('#contenido').innerHTML = `<div class="card"><h4>No se pudieron cargar los datos</h4><p class="fuente">Revisa la conexión a internet y toca Reintentar.<br>Detalle: ${esc(error)}</p><button type="button" class="btn-pri" id="reintentar" style="margin-top:12px;padding:0 20px">Reintentar</button></div>`;
+      $('#reintentar').onclick = () => { $('#contenido').innerHTML = ''; cargar(); };
+      return;
+    }
+    S.sinConexion = true;
   }
   const g = S.datos.generado || '';
   const [d, h] = g.split(' ');
-  $('#actualizado').textContent = d ? `Actualizado ${etiqueta(fecha(d), 'diaria')} ${(h || '').slice(0, 5)}` : '';
+  $('#actualizado').textContent = (d ? `Actualizado ${etiqueta(fecha(d), 'diaria')} ${(h || '').slice(0, 5)}` : '') + (S.sinConexion ? ' · sin conexión' : '');
   // sección de noticias (sus datos vienen aparte, de data/noticias.json, que actualiza la nube cada ~30 min)
   S.datos.secciones.splice(1, 0, { id: 'noticias', nombre: 'Noticias', icono: 'noticias', especial: true, subs: [{ id: 'todas', titulo: 'Todas' }] });
   S.vistoPrevio = leer('noticias-visto') || '';
