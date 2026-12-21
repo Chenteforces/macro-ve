@@ -1180,57 +1180,66 @@
   "3a3ba64e2e98": "2026-12-21T13:28+00:00",
   "424e14e6ea7a": "2026-12-21T13:28+00:00",
   "3eb35f7dca2d": "2026-12-21T13:28+00:00",
-  "cb24ce7a4a84": "2026-12-21T13:28+00:00"
+  "cb24ce7a4a84": "2026-12-21T13:28+00:00",
+  "71c84e3e1789": "2026-12-21T14:24+00:00",
+  "0d4e84f270c9": "2026-12-21T14:24+00:00",
+  "d7917ed02590": "2026-12-21T14:24+00:00",
+  "8c5c1d692c2c": "2026-12-21T14:24+00:00",
+  "6e595b7ca576": "2026-12-21T14:24+00:00",
+  "c196cb0bda81": "2026-12-21T14:24+00:00",
+  "0f850cde17eb": "2026-12-21T14:24+00:00",
+  "3dd7eb7328ce": "2026-12-21T14:24+00:00",
+  "c174a11f7140": "2026-12-21T14:24+00:00",
+  "6cc15df9de36": "2026-12-21T14:24+00:00",
+  "040335bc9d86": "2026-12-21T14:24+00:00",
+  "d30a3289d538": "2026-12-21T14:24+00:00",
+  "1bbb3c6a139a": "2026-12-21T14:24+00:00",
+  "8fa121a7b846": "2026-12-21T14:24+00:00",
+  "722f58bba66b": "2026-12-21T14:24+00:00",
+  "5c0e5d8fe7f4": "2026-12-21T14:24+00:00",
+  "6b27a21d62b0": "2026-12-21T14:24+00:00",
+  "503d2cba1fd0": "2026-12-21T14:24+00:00",
+  "c5a5e184684a": "2026-12-21T14:24+00:00",
+  "d5d09a6d74fe": "2026-12-21T14:24+00:00",
+  "eb3ab950368a": "2026-12-21T14:24+00:00"
  },
  "pendientes": [
   {
-   "id": "cea2a4498e84",
-   "titulo": "Bloomberg | De US$20 a US$208 por noche: el renacer de los hoteles de lujo en Venezuela",
-   "fuente": "AlbertoNews",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT0ptOVBXRFZQRnMwZVR3RmdnbnBib2k0ODY2UkZoMU56dTFfVlRxOWlNcFpTV0ljQm1uYzhkQ1FCZ0NfTWJWR0owUmZfWjZpbS1VNGxYd0F1XzktRkhLd00tRmstVF9UMzgza0RvcTZIMHBGZ2JRR2tCS29ncHJOLUFEUlZNRGFiY1REMzZBQWRuQU5feURkZF9lLXpSWkd5dzRiUkM3cUt1M0VtM25GcDdfZm9abS1ONnVJ?oc=5",
-   "fecha": "2026-12-21T12:50+00:00",
+   "id": "c5a5e184684a",
+   "titulo": "Falla en el Sistema de Control Fiscal y opacidad en KPMG: por quÃ© Venezuela necesita una auditorÃ­a independiente de su renta petrolera",
+   "fuente": "Aporrea",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GOHNiRUxmYmRkN1B1Nm5QVlAzaVdwTnhxSHFpX0YxTnR3N0VCNnNnNG1udV9ac0VnUDlHQW9CVTk4SUtCRV9kZnR2MFluVml2YjhQLVQ5b9IBXEFVX3lxTFBoQld3UE5MUGVnLTVLT19aV19HckRhb2w0aE13dy1OSDNwcWJ3LXpaNXM0Nmg2S1oxX0hJN05WQ1NDdW5aNUgzV1o1anpqUlJlXzlxcllQczhaVVF5?oc=5",
+   "fecha": "2026-12-21T11:32+00:00",
    "resumen": "",
    "gn": true,
    "puntaje": 7,
-   "categoria": "Empresas e inversión",
-   "relacionados": []
-  },
-  {
-   "id": "0776627bdbee",
-   "titulo": "¿Cuántos emprendedores podrían pasar a la formalidad tras las reformas fiscales según Cavecom-E?",
-   "fuente": "Descifrado",
-   "url": "https://www.descifrado.com/2026/12/21/cuantos-emprendedores-podrian-pasar-a-la-formalidad-tras-las-reformas-fiscales-segun-cavecom-e/",
-   "fecha": "2026-12-21T12:38+00:00",
-   "resumen": "El presidente de la Cámara Venezolana de Comercio Electrónico (Cavecom-E), Richard Ujueta, afirmó que la simplificación de trámites administrativos y las recientes reformas fiscales abrirán el camino para integrar a la economía formal a más de tres millones de emprendedores que actualmente operan en la informalidad en el país. Durante una entrevista concedida a Venezolana […] La entrada ¿Cuántos e",
-   "gn": false,
-   "puntaje": 7,
-   "categoria": "Fiscal",
+   "categoria": "Petróleo y energía",
    "relacionados": []
   }
  ],
  "cuota": {
   "fecha": "2026-12-21",
-  "llamadas": 12,
-  "notas": 22
+  "llamadas": 13,
+  "notas": 27
  },
  "ultima": {
-  "hora": "2026-12-21T13:28+00:00",
-  "titulares": 222,
-  "nuevos": 19,
+  "hora": "2026-12-21T14:24+00:00",
+  "titulares": 224,
+  "nuevos": 21,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "13:28:23 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "13:28:23 222 titulares recientes; 19 nuevos a evaluar; 0 pendientes",
-   "13:28:23 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "13:28:30 Titular (9): BCV y ABV abordan agenda 2027 en ciberseguridad, crédito, estabilidad macroeconómica y sal",
-   "13:28:30 Titular (8): Barclays duda de que las cuentas de Venezuela justifiquen el precio de sus bonos",
-   "13:28:30 Titular (8): Transparencia Venezuela denunció opacidad en el presupuesto 2027",
-   "13:28:30 Titular (8): Economista Leonardo Soto plantea la unificación cambiaria para estabilizar el bolívar en 2",
-   "13:28:30 Titular (7): Si no se rapará la infraestructura en Venezuela no podrá aumentarse la producción petroler"
+   "14:24:15 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "14:24:15 224 titulares recientes; 21 nuevos a evaluar; 2 pendientes",
+   "14:24:15 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "14:24:29 Titular (9): Tasa de Cambio BCV 21 de diciembre de 2026: 947,4028 Bs/USD",
+   "14:24:29 Titular (8): Mesa técnica entre BCV y tesoreros bancarios busca optimizar la gestión financiera",
+   "14:24:29 Titular (7): Cámara de Comercio de Maracaibo advierte sobre impacto de fallas eléctricas y carga tribut",
+   "14:24:30 Titular (7): Bloomberg | De US$20 a US$208 por noche: el renacer de los hoteles de lujo en Venezuela",
+   "14:24:30 Titular (7): ¿Cuántos emprendedores podrían pasar a la formalidad tras las reformas fiscales según Cave"
   ]
  }
 }
