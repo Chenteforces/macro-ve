@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T23:09+00:00",
+ "generado": "2026-12-21T23:48+00:00",
  "notas": [
   {
    "id": "a9da84fb90d6",
@@ -326,6 +326,20 @@
    "otros": []
   },
   {
+   "id": "9a09b21f4e16",
+   "tipo": "titular",
+   "titular": "La Sundde cayó de sorpresa al Terminal de La Bandera: supervisan tarifas",
+   "original": "La Sundde cayó de sorpresa al Terminal de La Bandera: supervisan tarifas",
+   "resumen": "",
+   "categoria": "Precios",
+   "puntaje": 6,
+   "fuente": "Venezuela Informa Hoy",
+   "url": "https://venezuelainformahoy.com/sundde-sorpresa-terminal-la-bandera/",
+   "publicado": "2026-12-21T18:02+00:00",
+   "generado": "2026-12-21T23:48+00:00",
+   "otros": []
+  },
+  {
    "id": "d6899a253167",
    "tipo": "titular",
    "titular": "Repsol y dos petroleras indias operarán bloque de crudo en Venezuela",
@@ -413,6 +427,36 @@
    "generado": "2026-12-21T17:58+00:00",
    "otros": [
     "Volumen de negociación de la Bolsa de Valores de Caracas se duplicó en 2026 hasta alcanzar cerca de US$1.700 millones (Banca y Negocios)"
+   ]
+  },
+  {
+   "id": "a839a86fbc9d",
+   "tipo": "titular",
+   "titular": "Objuve propone reformar la normativa laboral para dar oportunidades de empleo a los jóvenes en Venezuela",
+   "original": "Objuve propone reformar la normativa laboral para dar oportunidades de empleo a los jóvenes en Venezuela",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 6,
+   "fuente": "La Prensa de Lara",
+   "url": "https://laprensadelara.com/nacionales/objuve-normativa-laboral-jovenes/",
+   "publicado": "2026-12-21T17:29+00:00",
+   "generado": "2026-12-21T23:48+00:00",
+   "otros": []
+  },
+  {
+   "id": "5b0358985e03",
+   "tipo": "titular",
+   "titular": "Este es el monto que recibirán los pensionados por el Ingreso Integral de diciembre",
+   "original": "Este es el monto que recibirán los pensionados por el Ingreso Integral de diciembre",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 7,
+   "fuente": "El Cooperante",
+   "url": "https://elcooperante.com/este-es-el-monto-que-recibiran-los-pensionados-por-el-ingreso-integral-de-diciembre/",
+   "publicado": "2026-12-21T17:13+00:00",
+   "generado": "2026-12-21T23:48+00:00",
+   "otros": [
+    "Pagan el \"Ingreso Integral\" de diciembre a pensionados: aumentó 4,33% en bolívares (Banca y Negocios)"
    ]
   },
   {
@@ -844,6 +888,20 @@
    "otros": []
   },
   {
+   "id": "29a3c5a97736",
+   "tipo": "titular",
+   "titular": "Federación de Caficultores proyecta cerrar 2026 con 3,8 millones de plantas sembradas en Venezuela",
+   "original": "Federación de Caficultores proyecta cerrar 2026 con 3,8 millones de plantas sembradas en Venezuela",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "El Aragueño",
+   "url": "https://elaragueno.com.ve/federacion-de-caficultores-proyecta-cerrar-2026-con-38-millones-de-plantas-sembradas-en-venezuela/",
+   "publicado": "2026-12-21T12:36+00:00",
+   "generado": "2026-12-21T23:48+00:00",
+   "otros": []
+  },
+  {
    "id": "14057e8531c7",
    "tipo": "titular",
    "titular": "¡DHL SATISFECHO CON REPUNTE EN VENEZUELA! «Nuestro flujo de negocios ha aumentado significativamente, especialmente en transporte carretero»",
@@ -997,6 +1055,20 @@
    "url": "https://www.energias-renovables.com/panorama/repsol-se-al-a-con-la-compa-20261221",
    "publicado": "2026-12-21T08:42+00:00",
    "generado": "2026-12-21T09:17+00:00",
+   "otros": []
+  },
+  {
+   "id": "467eed2ee836",
+   "tipo": "titular",
+   "titular": "Feijoo Colomine Durán: Por qué Venezuela tiene respaldo para salarizar y reactivar el crédito sin disparar la inflación",
+   "original": "Feijoo Colomine Durán: Por qué Venezuela tiene respaldo para salarizar y reactivar el crédito sin disparar la inflación",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "Emisora Costa del Sol 93.1 FM",
+   "url": "https://www.costadelsolfm.org/2026/12/feijoo-colomine-duran-por-que-venezuela-tiene-respaldo-para-salarizar-y-reactivar-el-credito-sin-disparar-la-inflacion/",
+   "publicado": "2026-12-21T08:37+00:00",
+   "generado": "2026-12-21T23:48+00:00",
    "otros": []
   },
   {

@@ -1477,57 +1477,17 @@
   "2c90873b6b61": "2026-12-21T23:09+00:00",
   "9a09b21f4e16": "2026-12-21T23:09+00:00",
   "26d5dbb2043f": "2026-12-21T23:09+00:00",
-  "1a229d81e527": "2026-12-21T23:09+00:00"
+  "1a229d81e527": "2026-12-21T23:09+00:00",
+  "1f51147e6a92": "2026-12-21T23:48+00:00",
+  "d99325e75ecd": "2026-12-21T23:48+00:00",
+  "10397bb1365b": "2026-12-21T23:48+00:00",
+  "9dff1c650be0": "2026-12-21T23:48+00:00",
+  "33eded78bace": "2026-12-21T23:48+00:00",
+  "012ecffaee3c": "2026-12-21T23:48+00:00",
+  "5b0358985e03": "2026-12-21T23:48+00:00",
+  "a74a9e5b973f": "2026-12-21T23:48+00:00"
  },
  "pendientes": [
-  {
-   "id": "29a3c5a97736",
-   "titulo": "Federación de Caficultores proyecta cerrar 2026 con 3,8 millones de plantas sembradas en Venezuela",
-   "fuente": "El Aragueño",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcVlDSE45aDF0aTZzVER3a013OXB0c2N3Sy13WTJmTm1iN2NXaGM0aEhQVGduOS15Slk2c0NSRkNyd25fWmpoN1gydy1vZG9mV1FQdzlHeEJTdWxkWDdlNnFpZDlrUlFUaGROZl96OHBHNEpsSWxOcXpyZmZJTnQxMmllMm5QdmZIWWxhdnVEUzQ3QXFQcWlzdFVaRUdMQi1YTU1IMTNBRkRKaTlDX2pLQmR4RWhhSEM3NjN6dEJzLWpwUQ?oc=5",
-   "fecha": "2026-12-21T12:36+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Empresas e inversión",
-   "relacionados": []
-  },
-  {
-   "id": "467eed2ee836",
-   "titulo": "Feijoo Colomine Durán: Por qué Venezuela tiene respaldo para salarizar y reactivar el crédito sin disparar la inflación",
-   "fuente": "Emisora Costa del Sol 93.1 FM",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUWxpYkx0dG01dVBZclFqWVk1R3pJTFRDcGR0b255cXdCQk92MzhLMnJmY2pDdnc2U1lwbzktdE95Q2p0ZFp0X1Z0VkxmNzhGWWVQZHpWdldDM1dSWGRUNGlzcHBKT3BrbmNEN2pfaGQ5MFlvZWFkekxsc2c0dVNnV2pDMWtjVVhDN1hnSDF3bWJOamE3a3N3SDVFVUlGZWZHckRPeC1mU250UHhRWUg0OHpBNklHdklsMUdRR2lvenFRQzZmeGRGTl9Yem9vLUljUURoMzc4RTI0dTBhUU1URjdCQW5lRm9xTURkUTR3?oc=5",
-   "fecha": "2026-12-21T08:37+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Finanzas y banca",
-   "relacionados": []
-  },
-  {
-   "id": "9a09b21f4e16",
-   "titulo": "La Sundde cayó de sorpresa al Terminal de La Bandera: supervisan tarifas",
-   "fuente": "Venezuela Informa Hoy",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CU0tGZG0waGhkcVkybG9DSkVNdm9jd1h5QUkwWHBwWWFlSGliZzZ6cl9jN1FUenNCTWN5VU10Y3JObGhXNkl1X01ueDBuelBBNHdYeXFMMXdkYzNodHhkOHg4dUN4TTFDbDNrSzRrY2hBbk83NnQ40gF8QVVfeXFMTkxpLTVuZHNEUUc5RFFud0hyQnAwc0x0OEszbkdVd0Q1TEMwN3JreEZaTDM5WjR1WmhtQWtXM084c3NOLUstamhJOUJnLUtDY3pVUzk0OUxPOF82dHhQZWt0cmJ0ekRiUUQ0QnI3Q0oyeVM4LVVQQXpNVndKbQ?oc=5",
-   "fecha": "2026-12-21T18:02+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Precios",
-   "relacionados": []
-  },
-  {
-   "id": "a839a86fbc9d",
-   "titulo": "Objuve propone reformar la normativa laboral para dar oportunidades de empleo a los jóvenes en Venezuela",
-   "fuente": "La Prensa de Lara",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ITTFTeVhKNVB0NWVBNk16MGRIdml0bzh2aVZFQnYwRWJDSDFxSzBzQmhBX1hZYTBWYktjZmRieTdqT24zOWxsbnIyWmUtWTZteGF2a002cmwzZDBoM0VQdmpGTzFOaW53dWxNTXNqczREWFZZS0tERVlvYw?oc=5",
-   "fecha": "2026-12-21T17:29+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Política económica",
-   "relacionados": []
-  },
   {
    "id": "4baef69e072b",
    "titulo": "Airtm activa pagos en bolívares para Venezuela: conozca los límites y cómo realizarlos",
@@ -1591,27 +1551,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-21",
-  "llamadas": 30,
-  "notas": 81
+  "llamadas": 31,
+  "notas": 86
  },
  "ultima": {
-  "hora": "2026-12-21T23:09+00:00",
-  "titulares": 299,
-  "nuevos": 14,
+  "hora": "2026-12-21T23:48+00:00",
+  "titulares": 300,
+  "nuevos": 8,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "23:09:45 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "23:09:45 299 titulares recientes; 14 nuevos a evaluar; 13 pendientes",
-   "23:09:45 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "23:09:53 Titular (8): Cámara de Caracas pide profundizar la reforma tributaria",
-   "23:09:53 Titular (8): Unión Europea reducirá aranceles a productos de Venezuela desde 2027: estos serán los bene",
-   "23:09:53 Titular (8): La Unión Europea reducirá los aranceles a productos venezolanos como café, cacao, químicos",
-   "23:09:53 Titular (8): La Unión Europea baja aranceles a cacao, café y camarón venezolanos desde 2027",
-   "23:09:53 Titular (7): Trabajadores de Corpoelec exigen que el bono de fin de año se ajuste a $1.600"
+   "23:48:26 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "23:48:26 300 titulares recientes; 8 nuevos a evaluar; 9 pendientes",
+   "23:48:26 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "23:48:33 Titular (7): Este es el monto que recibirán los pensionados por el Ingreso Integral de diciembre",
+   "23:48:33 Titular (7): Federación de Caficultores proyecta cerrar 2026 con 3,8 millones de plantas sembradas en V",
+   "23:48:33 Titular (7): Feijoo Colomine Durán: Por qué Venezuela tiene respaldo para salarizar y reactivar el créd",
+   "23:48:34 Titular (6): La Sundde cayó de sorpresa al Terminal de La Bandera: supervisan tarifas",
+   "23:48:34 Titular (6): Objuve propone reformar la normativa laboral para dar oportunidades de empleo a los jóvene"
   ]
  }
 }
