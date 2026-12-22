@@ -1,32 +1,5 @@
 {
  "vistos": {
-  "28a84268d0a8": "2026-12-18T20:38+00:00",
-  "715fba7c2ef8": "2026-12-18T20:38+00:00",
-  "9fbfbedaaf16": "2026-12-18T20:38+00:00",
-  "ab900227a92d": "2026-12-18T20:38+00:00",
-  "8d30c46c9c41": "2026-12-18T20:38+00:00",
-  "c7d4da26a90c": "2026-12-18T20:38+00:00",
-  "3ffa70afdb60": "2026-12-18T20:38+00:00",
-  "bcb973225301": "2026-12-18T20:38+00:00",
-  "c05e05f03d57": "2026-12-18T20:38+00:00",
-  "13b04ee3b24b": "2026-12-18T20:38+00:00",
-  "4581b5c1249a": "2026-12-18T20:38+00:00",
-  "3351b1c5e20c": "2026-12-18T20:38+00:00",
-  "f6f3769906f1": "2026-12-18T20:38+00:00",
-  "1af7b11fbc0f": "2026-12-18T20:38+00:00",
-  "41e53861508c": "2026-12-18T20:38+00:00",
-  "f2229f96d140": "2026-12-18T20:38+00:00",
-  "512aba827998": "2026-12-18T20:38+00:00",
-  "9bee2ba749eb": "2026-12-18T20:38+00:00",
-  "b58f9be2a79e": "2026-12-18T20:38+00:00",
-  "19e2edc63e37": "2026-12-18T20:38+00:00",
-  "80210774770c": "2026-12-18T20:38+00:00",
-  "42583bf2b8cf": "2026-12-18T20:38+00:00",
-  "e5707789939c": "2026-12-18T20:38+00:00",
-  "578d4e804c78": "2026-12-18T20:38+00:00",
-  "1586e6f218dc": "2026-12-18T20:38+00:00",
-  "ccec91242764": "2026-12-18T20:38+00:00",
-  "a28da6c611c0": "2026-12-18T20:38+00:00",
   "2d32e93ca803": "2026-12-18T21:06+00:00",
   "146b9af9eee1": "2026-12-18T21:06+00:00",
   "fbaa12c137bc": "2026-12-18T21:06+00:00",
@@ -1411,7 +1384,32 @@
   "87ba238909d9": "2026-12-22T19:59+00:00",
   "cd7b7eb66f9a": "2026-12-22T19:59+00:00",
   "2e3a43bb3384": "2026-12-22T19:59+00:00",
-  "8851192aca5d": "2026-12-22T19:59+00:00"
+  "8851192aca5d": "2026-12-22T19:59+00:00",
+  "2a6f193fb482": "2026-12-22T20:43+00:00",
+  "b8b33ecff7a3": "2026-12-22T20:43+00:00",
+  "0790914cccbd": "2026-12-22T20:43+00:00",
+  "3b0eb69819b5": "2026-12-22T20:43+00:00",
+  "4248e2b0ed50": "2026-12-22T20:43+00:00",
+  "078785d4d52b": "2026-12-22T20:43+00:00",
+  "a8f22a0ec75d": "2026-12-22T20:43+00:00",
+  "70b7c1ebe1c9": "2026-12-22T20:43+00:00",
+  "5f29bff4ac88": "2026-12-22T20:43+00:00",
+  "872995805b24": "2026-12-22T20:43+00:00",
+  "540d14647f2b": "2026-12-22T20:43+00:00",
+  "d71ae3cfbceb": "2026-12-22T20:43+00:00",
+  "17878e342408": "2026-12-22T20:43+00:00",
+  "62c22de430f2": "2026-12-22T20:43+00:00",
+  "c98b5cc59c8c": "2026-12-22T20:43+00:00",
+  "e3d226196313": "2026-12-22T20:43+00:00",
+  "0d3d1ba734f5": "2026-12-22T20:43+00:00",
+  "559fa30016fc": "2026-12-22T20:43+00:00",
+  "fccbbf04058b": "2026-12-22T20:43+00:00",
+  "1d38fe867d4a": "2026-12-22T20:43+00:00",
+  "e0b62a000a04": "2026-12-22T20:43+00:00",
+  "d8c659df4a8f": "2026-12-22T20:43+00:00",
+  "38da28f28956": "2026-12-22T20:43+00:00",
+  "a2e0068a7504": "2026-12-22T20:43+00:00",
+  "aa8875f93c70": "2026-12-22T20:43+00:00"
  },
  "pendientes": [
   {
@@ -1537,27 +1535,28 @@
  ],
  "cuota": {
   "fecha": "2026-12-22",
-  "llamadas": 33,
-  "notas": 75
+  "llamadas": 35,
+  "notas": 80
  },
  "ultima": {
-  "hora": "2026-12-22T19:59+00:00",
-  "titulares": 338,
-  "nuevos": 17,
+  "hora": "2026-12-22T20:43+00:00",
+  "titulares": 333,
+  "nuevos": 25,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "19:59:26 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "19:59:26 338 titulares recientes; 17 nuevos a evaluar; 9 pendientes",
-   "19:59:26 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "19:59:33 Titular (9): Exportaciones de crudo venezolano a Estados Unidos superaron los 740.000 barriles diarios",
-   "19:59:33 Titular (8): Producción petrolera en Venezuela alcanza 1,2 millones de barriles diarios según experto",
-   "19:59:33 Titular (7): Baños y revistas millonarias, junto a comida para animales: rarezas del Presupuesto 2027",
-   "19:59:34 Titular (7): Batalla por el oro en Venezuela: dos compañías mineras chocan por un yacimiento, con Trump",
-   "19:59:34 Titular (7): Banesco se consolida como líder de la banca privada en los principales indicadores financi"
+   "20:43:35 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "20:43:35 333 titulares recientes; 25 nuevos a evaluar; 10 pendientes",
+   "20:43:35 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "20:43:36 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "20:43:43 Titular (10): BCV prevé reducir gradualmente el encaje legal para impulsar el crédito bancario",
+   "20:43:43 Titular (9): Venezuela ha suscrito 92 CPP durante 2026 con empresas...",
+   "20:43:43 Titular (9): Delcy Rodríguez destaca alcance de 92 contratos energéticos tras acuerdos con Shell y Enev",
+   "20:43:43 Titular (9): #EnVideo📹 | Vicepresidente comercial de Shell, Elías Nucette, agradeció la firma del acuer",
+   "20:43:43 Titular (7): ANSA: Se abrieron más 131 supermercados en toda Venezuela durante el 2026"
   ]
  }
 }
