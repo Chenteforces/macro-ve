@@ -1510,45 +1510,35 @@
   "3ba83a00e22c": "2026-12-22T01:57+00:00",
   "55db3acb3991": "2026-12-22T01:57+00:00",
   "ba2dd5855e5f": "2026-12-22T01:57+00:00",
-  "5c8bc8df817f": "2026-12-22T01:57+00:00"
+  "5c8bc8df817f": "2026-12-22T01:57+00:00",
+  "fba3e9fb5f78": "2026-12-22T02:50+00:00",
+  "ad150f3c5c38": "2026-12-22T02:50+00:00",
+  "8008e938188e": "2026-12-22T02:50+00:00",
+  "e752dc03ff3c": "2026-12-22T02:50+00:00"
  },
- "pendientes": [
-  {
-   "id": "0aaf3b87b8d3",
-   "titulo": "Irán busca rutas alternativas para exportar petróleo tras el bloqueo naval de EE.UU.",
-   "fuente": "Noticias Venevisión",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ01PVmpGaVFJR3IzM05WbVFaeWNvY1VEX3FMankxNDNoSDc4YW9MOXlLX3dnV05JSEJ2MlZJTTU2QmVSQzc3WjM4UklKazVpU09fSG9yaTNCdG1Ta3F2RXNXSlUxenFMTGhLOHpfVmU2eEJGYUpiUnNwNUlNUGtEdUF6NjRhb3VSNk81WWhGdnlTUU55eFhjcldMOGxHMzFoRUVYSFJzTjI5VzdzSXNBZjhZeHRKMzBpQ2EzMWdiZTVIbm5La28yUnZfcw?oc=5",
-   "fecha": "2026-12-21T01:46+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Petróleo y energía",
-   "relacionados": []
-  }
- ],
+ "pendientes": [],
  "cuota": {
   "fecha": "2026-12-22",
-  "llamadas": 2,
-  "notas": 10
+  "llamadas": 3,
+  "notas": 14
  },
  "ultima": {
-  "hora": "2026-12-22T01:57+00:00",
-  "titulares": 315,
-  "nuevos": 10,
-  "redactadas": 5,
+  "hora": "2026-12-22T02:50+00:00",
+  "titulares": 310,
+  "nuevos": 4,
+  "redactadas": 4,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "01:57:51 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "01:57:51 315 titulares recientes; 10 nuevos a evaluar; 4 pendientes",
-   "01:57:51 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "01:58:01 Titular (7): Ministro Carlos Alvarado se reúne con representantes de la empresa GKSD Investment Holding",
-   "01:58:01 Titular (6): Después de 16 años apagado, el histórico letrero de Polar volvió a iluminar Plaza Venezuel",
-   "01:58:01 Titular (6): Gobierno presenta en Egipto el Plan Venezuela Renace en el ECFA",
-   "01:58:01 Titular (6): Sistema Patria entregará tres bonos entre el 21 y el 26 de diciembre",
-   "01:58:02 Titular (6): Delcy Rodríguez acuerda con firma italiana GKSD modernizar tres hospitales en Venezuela"
+   "02:50:16 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "02:50:16 310 titulares recientes; 4 nuevos a evaluar; 1 pendientes",
+   "02:50:16 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "02:50:22 Titular (9): Asamblea Nacional venezolana aprueba por unanimidad la reforma tributaria y remite el text",
+   "02:50:23 Titular (8): Venezuela retorna al SGP de la Unión Europea y proyecta diversificar exportaciones",
+   "02:50:24 Titular (7): ENTÉRESE | Bolsa de Valores de Caracas cierra 2026 con más de 1.400 millones de dólares tr",
+   "02:50:24 Titular (6): Irán busca rutas alternativas para exportar petróleo tras el bloqueo naval de EE.UU."
   ]
  }
 }

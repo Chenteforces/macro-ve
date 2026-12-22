@@ -1,6 +1,50 @@
 {
- "generado": "2026-12-22T01:57+00:00",
+ "generado": "2026-12-22T02:50+00:00",
  "notas": [
+  {
+   "id": "fba3e9fb5f78",
+   "tipo": "titular",
+   "titular": "ENTÉRESE | Bolsa de Valores de Caracas cierra 2026 con más de 1.400 millones de dólares transados",
+   "original": "ENTÉRESE | Bolsa de Valores de Caracas cierra 2026 con más de 1.400 millones de dólares transados",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "La iguana TV",
+   "url": "https://www.laiguana.tv/articulos/1672634-bolsa-caracas-cierre-2026/",
+   "publicado": "2026-12-22T02:21+00:00",
+   "generado": "2026-12-22T02:50+00:00",
+   "otros": []
+  },
+  {
+   "id": "ad150f3c5c38",
+   "tipo": "titular",
+   "titular": "Venezuela retorna al SGP de la Unión Europea y proyecta diversificar exportaciones",
+   "original": "Venezuela retorna al SGP de la Unión Europea y proyecta diversificar exportaciones",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 8,
+   "fuente": "Radio Miraflores",
+   "url": "https://radiomiraflores.net.ve/venezuela-retorna-al-sgp-de-la-union-europea-y-proyecta-diversificar-exportaciones/",
+   "publicado": "2026-12-22T02:20+00:00",
+   "generado": "2026-12-22T02:50+00:00",
+   "otros": [
+    "Venezuela regresará al Sistema de Preferencias de la UE en 2027 (CiudadCCS)"
+   ]
+  },
+  {
+   "id": "8008e938188e",
+   "tipo": "titular",
+   "titular": "Asamblea Nacional venezolana aprueba por unanimidad la reforma tributaria y remite el texto al Ejecutivo",
+   "original": "Asamblea Nacional venezolana aprueba por unanimidad la reforma tributaria y remite el texto al Ejecutivo",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 9,
+   "fuente": "Valora Analitik",
+   "url": "https://www.valoraanalitik.com/aprobada-reforma-tributaria-en-venezuela-para-bajar-impuestos-atraer-inversion-y-repatriar-recursos/",
+   "publicado": "2026-12-22T02:00+00:00",
+   "generado": "2026-12-22T02:50+00:00",
+   "otros": []
+  },
   {
    "id": "e1b8dc3b4df8",
    "tipo": "titular",
@@ -1268,6 +1312,20 @@
    "otros": [
     "BBVA, en el punto de mira de Venezuela (El Economista)"
    ]
+  },
+  {
+   "id": "0aaf3b87b8d3",
+   "tipo": "titular",
+   "titular": "Irán busca rutas alternativas para exportar petróleo tras el bloqueo naval de EE.UU.",
+   "original": "Irán busca rutas alternativas para exportar petróleo tras el bloqueo naval de EE.UU.",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 6,
+   "fuente": "Noticias Venevisión",
+   "url": "https://noticiasvenevision.com/noticias/economia/iran-busca-rutas-alternativas-para-exportar-petroleo-tras-el-bloqueo-naval-de-eeuu",
+   "publicado": "2026-12-21T01:46+00:00",
+   "generado": "2026-12-22T02:50+00:00",
+   "otros": []
   },
   {
    "id": "424e14e6ea7a",
@@ -4336,65 +4394,6 @@
     "Estados Unidos mantiene conversaciones preliminares para enviar petróleo a China para su refinación: secretario de Energía (El Nuevo Herald)",
     "¡ESTRATEGIA ENERGÉTICA! Chris Wright afirma que EE. UU. busca mayor envío de petróleo venezolano a China (Howl.Link)"
    ]
-  },
-  {
-   "id": "95be53dea38d",
-   "tipo": "titular",
-   "titular": "Dólar BCV se ubica en Bs. 940,77 para este viernes 18 de diciembre",
-   "original": "Dólar BCV se ubica en Bs. 940,77 para este viernes 18 de diciembre",
-   "resumen": "",
-   "categoria": "Cambiario",
-   "puntaje": 9,
-   "fuente": "El Regional del Zulia",
-   "url": "https://diarioelregionaldelzulia.com/dolar-bcv-se-ubica-en-bs-94077-para-este-viernes-18-de-diciembre/",
-   "publicado": "2026-12-17T22:08+00:00",
-   "generado": "2026-12-18T22:30+00:00",
-   "otros": [
-    "Tasa de Cambio BCV 18 de diciembre de 2026: 940,7704 Bs/USD (+0,091%) (Finanzas Digital)",
-    "BCV sitúa el valor del dólar oficial en 940,77 y el euro en 1.006,78 bolívares respectivamente (AlbertoNews)"
-   ]
-  },
-  {
-   "id": "4b0e620cf6e1",
-   "tipo": "titular",
-   "titular": "Tribunal federal de Delaware deja sin efecto sentencias por casi $243 millones contra PDVSA y Bariven",
-   "original": "Tribunal federal de Delaware deja sin efecto sentencias por casi $243 millones contra PDVSA y Bariven",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 9,
-   "fuente": "Diario La Calle",
-   "url": "https://lacalle.com.ve/tribunal-federal-de-delaware-deja-sin-efecto-sentencias-por-casi-243-millones-contra-pdvsa-y-bariven/",
-   "publicado": "2026-12-17T19:42+00:00",
-   "generado": "2026-12-18T22:30+00:00",
-   "otros": []
-  },
-  {
-   "id": "a7a2a723b2e9",
-   "tipo": "titular",
-   "titular": "Repsol firma con Venezuela y dos socios indios un contrato que triplicará su producción de crudo",
-   "original": "Repsol firma con Venezuela y dos socios indios un contrato que triplicará su producción de crudo",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "Diario Socialista",
-   "url": "https://diariosocialista.net/2026/12/17/repsol-firma-con-venezuela-y-dos-socios-indios-un-contrato-que-triplicara-su-produccion-de-crudo/",
-   "publicado": "2026-12-17T18:25+00:00",
-   "generado": "2026-12-18T22:30+00:00",
-   "otros": []
-  },
-  {
-   "id": "11931c93b099",
-   "tipo": "titular",
-   "titular": "Ley de Presupuesto 2027 refuerza garantías económicas, modernización tributaria y protección social",
-   "original": "Ley de Presupuesto 2027 refuerza garantías económicas, modernización tributaria y protección social",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 9,
-   "fuente": "Yvke Mundial",
-   "url": "https://radiomundial.com.ve/ley-de-presupuesto-2027-refuerza-garantias-economicas-modernizacion-tributaria-y-proteccion-social/",
-   "publicado": "2026-12-17T17:38+00:00",
-   "generado": "2026-12-18T23:05+00:00",
-   "otros": []
   }
  ]
 }
