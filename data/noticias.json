@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T20:43+00:00",
+ "generado": "2026-12-22T21:20+00:00",
  "notas": [
   {
    "id": "2a6f193fb482",
@@ -328,6 +328,20 @@
    "otros": []
   },
   {
+   "id": "6c120c1e5912",
+   "tipo": "titular",
+   "titular": "Embajador de Colombia propone integrar frontera con Venezuela en zona económica",
+   "original": "Embajador de Colombia propone integrar frontera con Venezuela en zona económica",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "Soy Nueva Prensa Digital",
+   "url": "https://soynuevaprensadigital.com/npd/embajador-de-colombia-propone-integrar-frontera-con-venezuela-en-zona-economica/",
+   "publicado": "2026-12-22T15:22+00:00",
+   "generado": "2026-12-22T21:20+00:00",
+   "otros": []
+  },
+  {
    "id": "c1e77c843466",
    "tipo": "titular",
    "titular": "Los 3 escenarios que describe el banco británico Barclays en su más reciente informe sobre Venezuela",
@@ -630,6 +644,20 @@
    "otros": []
   },
   {
+   "id": "cd7b7eb66f9a",
+   "tipo": "titular",
+   "titular": "Fedeindustria valora anuncio del acuerdo arancelario con Europa",
+   "original": "Fedeindustria valora anuncio del acuerdo arancelario con Europa",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "CiudadCCS",
+   "url": "https://www.ciudadccs.info/publicacion/55457",
+   "publicado": "2026-12-22T08:21+00:00",
+   "generado": "2026-12-22T21:20+00:00",
+   "otros": []
+  },
+  {
    "id": "e9be8fd2fb2d",
    "tipo": "titular",
    "titular": "Profranquicias prevé llegada de empresas y marcas extranjeras a Venezuela en 2027 – Noticias de Barquisimeto",
@@ -683,6 +711,34 @@
    "url": "https://www.economiadigital.es/economia/acuerdo-nabep-da-trump-control-petroleo-venezolano-buscaba-hace-decadas-the-new-york-times.html",
    "publicado": "2026-12-22T05:00+00:00",
    "generado": "2026-12-22T06:34+00:00",
+   "otros": []
+  },
+  {
+   "id": "2e3a43bb3384",
+   "tipo": "titular",
+   "titular": "Corporación VNET C.A. | Oferta Pública de Papeles Comerciales al Portador. Emisión 2026 Serie V",
+   "original": "Corporación VNET C.A. | Oferta Pública de Papeles Comerciales al Portador. Emisión 2026 Serie V",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/clasificado/vnet-papeles-comerciales-emision-2026-serie-v/",
+   "publicado": "2026-12-22T04:05+00:00",
+   "generado": "2026-12-22T21:20+00:00",
+   "otros": []
+  },
+  {
+   "id": "a3f7f61d6350",
+   "tipo": "titular",
+   "titular": "Pensionados reciben este lunes apenas 260 bolívares por pensión y aguinaldo",
+   "original": "Pensionados reciben este lunes apenas 260 bolívares por pensión y aguinaldo",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 7,
+   "fuente": "Correo del Caroní",
+   "url": "https://correodelcaroni.com/laboral-economia/pensionados-reciben-este-lunes-apenas-260-bolivares-por-pension-y-aguinaldo/",
+   "publicado": "2026-12-22T03:16+00:00",
+   "generado": "2026-12-22T21:20+00:00",
    "otros": []
   },
   {
@@ -755,6 +811,20 @@
    "url": "https://www.valoraanalitik.com/aprobada-reforma-tributaria-en-venezuela-para-bajar-impuestos-atraer-inversion-y-repatriar-recursos/",
    "publicado": "2026-12-22T02:00+00:00",
    "generado": "2026-12-22T02:50+00:00",
+   "otros": []
+  },
+  {
+   "id": "68ac934fb3ec",
+   "tipo": "titular",
+   "titular": "De US$20 a US$208 por noche: el auge petrolero impulsa los hoteles de lujo en Venezuela",
+   "original": "De US$20 a US$208 por noche: el auge petrolero impulsa los hoteles de lujo en Venezuela",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "Bloomberg Línea",
+   "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/de-us20-a-us208-por-noche-el-auge-petrolero-impulsa-los-hoteles-de-lujo-en-venezuela/",
+   "publicado": "2026-12-22T01:46+00:00",
+   "generado": "2026-12-22T21:20+00:00",
    "otros": []
   },
   {
@@ -4203,76 +4273,6 @@
    "url": "https://www.instagram.com/reel/DhHNGlCN11N/",
    "publicado": "2026-12-19T02:01+00:00",
    "generado": "2026-12-19T02:14+00:00",
-   "otros": []
-  },
-  {
-   "id": "93a8d7312dc7",
-   "tipo": "titular",
-   "titular": "Petróleo repunta en la semana por ataques en Ormuz",
-   "original": "Petróleo repunta en la semana por ataques en Ormuz",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 7,
-   "fuente": "Extra News Mundo",
-   "url": "https://extranewsmundo.com/petroleo-repunta-por-ataques-en-ormuz/",
-   "publicado": "2026-12-19T02:00+00:00",
-   "generado": "2026-12-19T04:23+00:00",
-   "otros": []
-  },
-  {
-   "id": "bcd1c47aa7c8",
-   "tipo": "titular",
-   "titular": "Datos clave: Reliance paga sus obligaciones por el gas, compromete $110 mil millones para IA y recibe más crudo ruso en Jamnagar",
-   "original": "Datos clave: Reliance paga sus obligaciones por el gas, compromete $110 mil millones para IA y recibe más crudo ruso en Jamnagar",
-   "resumen": "",
-   "categoria": "Internacional",
-   "puntaje": 6,
-   "fuente": "TradingView",
-   "url": "https://es.tradingview.com/news/tradingview:f1a6b63f8a44d:0/",
-   "publicado": "2026-12-19T02:00+00:00",
-   "generado": "2026-12-19T03:38+00:00",
-   "otros": []
-  },
-  {
-   "id": "6710a4b30f9f",
-   "tipo": "titular",
-   "titular": "Asdrúbal Oliveros estima que inflación en Venezuela terminará el año por debajo de 200%",
-   "original": "Asdrúbal Oliveros estima que inflación en Venezuela terminará el año por debajo de 200%",
-   "resumen": "",
-   "categoria": "Precios",
-   "puntaje": 8,
-   "fuente": "El Nacional",
-   "url": "https://www.elnacional.com/economia/asdrubal-oliveros-estima-que-inflacion-en-venezuela-terminara-el-ano-por-debajo-de-200/?utm_source=Whatsapp&utm_medium=Social&utm_campaign=social",
-   "publicado": "2026-12-19T01:01+00:00",
-   "generado": "2026-12-19T13:50+00:00",
-   "otros": []
-  },
-  {
-   "id": "2722b15fe7c9",
-   "tipo": "titular",
-   "titular": "Asamblea Nacional avanza hasta el artículo 192 de la reforma de la Ley de ISLR y prevé sancionar el Código Orgánico Tributario el lunes",
-   "original": "Asamblea Nacional avanza hasta el artículo 192 de la reforma de la Ley de ISLR y prevé sancionar el Código Orgánico Tributario el lunes",
-   "resumen": "La AN avanzó hasta el artículo 192 de la reforma de la Ley de ISLR; el lunes prevé sancionar el Código Orgánico Tributario.",
-   "categoria": "Fiscal",
-   "puntaje": 9,
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/reforma-ley-islr-codigo-organico-tributario-asamblea-nacional/",
-   "publicado": "2026-12-19T00:35+00:00",
-   "generado": "2026-12-19T01:25+00:00",
-   "otros": []
-  },
-  {
-   "id": "92a8563090fd",
-   "tipo": "titular",
-   "titular": "Banco del Tesoro restablece corresponsalía con Amerant Bank tras más de 10 años",
-   "original": "Banco del Tesoro restablece corresponsalía con Amerant Bank tras más de 10 años",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 8,
-   "fuente": "El Cooperante",
-   "url": "https://elcooperante.com/banco-del-tesoro-restablece-corresponsalia-con-amerant-bank-tras-mas-de-10-anos/",
-   "publicado": "2026-12-19T00:34+00:00",
-   "generado": "2026-12-19T22:12+00:00",
    "otros": []
   }
  ]

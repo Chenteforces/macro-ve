@@ -1,18 +1,5 @@
 {
  "vistos": {
-  "2d32e93ca803": "2026-12-18T21:06+00:00",
-  "146b9af9eee1": "2026-12-18T21:06+00:00",
-  "fbaa12c137bc": "2026-12-18T21:06+00:00",
-  "ce315f5000be": "2026-12-18T21:06+00:00",
-  "4b40da9140d3": "2026-12-18T21:06+00:00",
-  "456ddb40d437": "2026-12-18T21:06+00:00",
-  "531538a3f93d": "2026-12-18T21:06+00:00",
-  "b5e88c20d236": "2026-12-18T21:06+00:00",
-  "2c2e5721839c": "2026-12-18T21:06+00:00",
-  "0bf1310cc450": "2026-12-18T21:06+00:00",
-  "c1dc453e905f": "2026-12-18T21:06+00:00",
-  "0756a3d44151": "2026-12-18T21:06+00:00",
-  "89718d9f484a": "2026-12-18T21:06+00:00",
   "7b2c71a832f8": "2026-12-18T21:49+00:00",
   "c2a08ed76b17": "2026-12-18T21:49+00:00",
   "afca256c6b7b": "2026-12-18T21:49+00:00",
@@ -1409,57 +1396,25 @@
   "d8c659df4a8f": "2026-12-22T20:43+00:00",
   "38da28f28956": "2026-12-22T20:43+00:00",
   "a2e0068a7504": "2026-12-22T20:43+00:00",
-  "aa8875f93c70": "2026-12-22T20:43+00:00"
+  "aa8875f93c70": "2026-12-22T20:43+00:00",
+  "939d21efc39e": "2026-12-22T21:20+00:00",
+  "b8e072cabe7a": "2026-12-22T21:20+00:00",
+  "d07f044c447d": "2026-12-22T21:20+00:00",
+  "a7ae1d6ef8fd": "2026-12-22T21:20+00:00",
+  "ca8b1b2fc298": "2026-12-22T21:20+00:00",
+  "9126d1474b12": "2026-12-22T21:20+00:00",
+  "9c68705e94bf": "2026-12-22T21:20+00:00",
+  "73afe70b7d53": "2026-12-22T21:20+00:00",
+  "df3c5c714185": "2026-12-22T21:20+00:00",
+  "d6b30821a876": "2026-12-22T21:20+00:00",
+  "f74a2b61ab02": "2026-12-22T21:20+00:00",
+  "868b91f4cc26": "2026-12-22T21:20+00:00",
+  "d643189a041c": "2026-12-22T21:20+00:00",
+  "6c120c1e5912": "2026-12-22T21:20+00:00",
+  "570538dddd0d": "2026-12-22T21:20+00:00",
+  "2187c02f0198": "2026-12-22T21:20+00:00"
  },
  "pendientes": [
-  {
-   "id": "cd7b7eb66f9a",
-   "titulo": "Fedeindustria valora anuncio del acuerdo arancelario con Europa",
-   "fuente": "CiudadCCS",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5IeVphV3VNTUswMTgtUEVTUlFjMC1GRnJ4bjZXdU5HbjRZSnlsVXkzcXZhaGVJcW02RDJxYlk4Y05xVFlNU1o5b2tNS0E3X0gzY0w0d3hjYw?oc=5",
-   "fecha": "2026-12-22T08:21+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Comercio exterior",
-   "relacionados": []
-  },
-  {
-   "id": "2e3a43bb3384",
-   "titulo": "Corporación VNET C.A. | Oferta Pública de Papeles Comerciales al Portador. Emisión 2026 Serie V",
-   "fuente": "Finanzas Digital",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaml4MFBRMUNiZGdUSEU1QU0xMmpWUFl4N3J1d2NWSEFtbmJsa2d0MWZZLUR0cFo0UEVFQ0xCa1FPSHd5RlZaOEZjV1V3ME4wUlJBd2JFd3lxS3UzUXAyV3VPMU05ekNTYUdCQmtiM3lzSjE3MkhrUHp0R0swWTBSSlFBbkhZbVpUZk9rdUY3QQ?oc=5",
-   "fecha": "2026-12-22T04:05+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Finanzas y banca",
-   "relacionados": []
-  },
-  {
-   "id": "a3f7f61d6350",
-   "titulo": "Pensionados reciben este lunes apenas 260 bolívares por pensión y aguinaldo",
-   "fuente": "Correo del Caroní",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVndsZTlLakU5VWRtUEdGcU1wTmhtdVNDT3g5N1FuaW03YmVxZFVCSEc5UVAyTEFGUVRMNHM2cmZSLU83Yl8wY1dnaWU5Q0ZMM2dTb1lMUExBanYzOVVSQk56Zmx4LTJnWW5NaXA0RWpwcnJkR3I2eHpYWDVHeXY3UWRWVTBUUC1BUklrNWpfM1g1MXRsWGJhZHl3V0JQZkJKNDh0bUlPeGtKOTZWN0pfR1FfZ25SSm8tNm9pc2h3?oc=5",
-   "fecha": "2026-12-22T03:16+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Fiscal",
-   "relacionados": []
-  },
-  {
-   "id": "68ac934fb3ec",
-   "titulo": "De US$20 a US$208 por noche: el auge petrolero impulsa los hoteles de lujo en Venezuela",
-   "fuente": "Bloomberg Línea",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV1lMQXJ0eVR2M3VGZWtSejdNbkJiYzk2X05zM3ZTRGtVb0FmeWxOZU1nMmZVYlM5Q2dvOU9RLXczV25GRF9LbDM2QlVrTDR4VmFkLWtscDJDbk1HVXBMZk16eDZxTWo1dGs1VGtHQkw5QWRwOEE5X0hnZjd6Z21pMlFEcThzUW1hTDJEUHJiUmtJb3d2VE4tRjhiaW9YYUY4cDBkNzU4NlltcklVaUtIZW1GMFREclREZGFmLTNZSXotOEJXQmFuVmw4VUFQRFBxb2dwa0tTRdIB6wFBVV95cUxPV0dHblpRRW1KV2dCUWpadXRxUUtjYWU3eGdrWXlzbWRVWjQzU0l4R2ZfMFZiTHMwMmMwQzhKT0tHTWVCcEp4ZTE4V0RqMHM0aEh4Z0JfNnV4d05Zb09Jb3dKY3VXNy1IaWFvZ1lzNFl3TUs1RkQ0SGRQZlpmanpVb0txM0JRYzhLd0RDaXpMM3lQWGZRWnY5aWJZTVA3eElDVWl3MjlRS0xoUVdCWUNoQ2xyLTBmQkR4WGVQMzNEYVNQcERjalRwSVFvR3ZVTmQwMkttNFhpRGVkRjF5aE1DQmY0RW5nNkFvdHlv?oc=5",
-   "fecha": "2026-12-22T01:46+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Empresas e inversión",
-   "relacionados": []
-  },
   {
    "id": "93f08894e266",
    "titulo": "TSJ dicta embargo preventivo por más de $3,4 millones contra contratista demandada por Petroboscán",
@@ -1469,6 +1424,18 @@
    "resumen": "",
    "gn": true,
    "puntaje": 7,
+   "categoria": "Empresas e inversión",
+   "relacionados": []
+  },
+  {
+   "id": "df3c5c714185",
+   "titulo": "Crisis eléctrica asfixia al comercio en Barinas: reportan cierre de 200 carnicerías",
+   "fuente": "El Pitazo",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbHFQR1hTelNkMVNPM2d3dzd4Z1ZsODgxOWVvNml0QWtFd293ZUx1Q3BleDdqbEd3X2syODVKT1o4bFNtOWI2Y0kyYzlDUUlqdllzSlZlNEZsVEM1Q3Nmd2JqX0d0LUR2bWJPTFVXRUlLUzFsRGlaSDR0YXdzNVJVeW50cll2czdqTHhnRzVrSHVuUW1tWDh6NHN6YWZGT0x1amZWV3pGaHN3Z3puT1pFaGhSVQ?oc=5",
+   "fecha": "2026-12-22T20:44+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
    "categoria": "Empresas e inversión",
    "relacionados": []
   },
@@ -1535,28 +1502,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-22",
-  "llamadas": 35,
-  "notas": 80
+  "llamadas": 36,
+  "notas": 85
  },
  "ultima": {
-  "hora": "2026-12-22T20:43+00:00",
-  "titulares": 333,
-  "nuevos": 25,
+  "hora": "2026-12-22T21:20+00:00",
+  "titulares": 325,
+  "nuevos": 16,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "20:43:35 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "20:43:35 333 titulares recientes; 25 nuevos a evaluar; 10 pendientes",
-   "20:43:35 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "20:43:36 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "20:43:43 Titular (10): BCV prevé reducir gradualmente el encaje legal para impulsar el crédito bancario",
-   "20:43:43 Titular (9): Venezuela ha suscrito 92 CPP durante 2026 con empresas...",
-   "20:43:43 Titular (9): Delcy Rodríguez destaca alcance de 92 contratos energéticos tras acuerdos con Shell y Enev",
-   "20:43:43 Titular (9): #EnVideo📹 | Vicepresidente comercial de Shell, Elías Nucette, agradeció la firma del acuer",
-   "20:43:43 Titular (7): ANSA: Se abrieron más 131 supermercados en toda Venezuela durante el 2026"
+   "21:20:07 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "21:20:07 325 titulares recientes; 16 nuevos a evaluar; 10 pendientes",
+   "21:20:07 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "21:20:13 Titular (7): Embajador de Colombia propone integrar frontera con Venezuela en zona económica",
+   "21:20:14 Titular (7): Fedeindustria valora anuncio del acuerdo arancelario con Europa",
+   "21:20:14 Titular (7): Corporación VNET C.A. | Oferta Pública de Papeles Comerciales al Portador. Emisión 2026 Se",
+   "21:20:14 Titular (7): Pensionados reciben este lunes apenas 260 bolívares por pensión y aguinaldo",
+   "21:20:15 Titular (7): De US$20 a US$208 por noche: el auge petrolero impulsa los hoteles de lujo en Venezuela"
   ]
  }
 }
