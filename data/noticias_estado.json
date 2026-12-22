@@ -1485,21 +1485,24 @@
   "33eded78bace": "2026-12-21T23:48+00:00",
   "012ecffaee3c": "2026-12-21T23:48+00:00",
   "5b0358985e03": "2026-12-21T23:48+00:00",
-  "a74a9e5b973f": "2026-12-21T23:48+00:00"
+  "a74a9e5b973f": "2026-12-21T23:48+00:00",
+  "368c07e9f9e1": "2026-12-22T00:53+00:00",
+  "8a2ab84e46ef": "2026-12-22T00:53+00:00",
+  "386ef106540e": "2026-12-22T00:53+00:00",
+  "1ae5954641e3": "2026-12-22T00:53+00:00",
+  "b9989475da93": "2026-12-22T00:53+00:00",
+  "fb82289e0064": "2026-12-22T00:53+00:00",
+  "d5c0bafaf0e0": "2026-12-22T00:53+00:00",
+  "bdbfbc4f3807": "2026-12-22T00:53+00:00",
+  "397de4ccff1d": "2026-12-22T00:53+00:00",
+  "1b800086bc4a": "2026-12-22T00:53+00:00",
+  "5c6924ebd181": "2026-12-22T00:53+00:00",
+  "eae6a72d879d": "2026-12-22T00:53+00:00",
+  "4f33e129c546": "2026-12-22T00:53+00:00",
+  "fb906fe01dfc": "2026-12-22T00:53+00:00",
+  "f850b10a936d": "2026-12-22T00:53+00:00"
  },
  "pendientes": [
-  {
-   "id": "4baef69e072b",
-   "titulo": "Airtm activa pagos en bolívares para Venezuela: conozca los límites y cómo realizarlos",
-   "fuente": "2001 Online",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOXpsWUFNZUxwV1c3NDRBRGJwRndDSUlNc0thRXVsd0Zkd05nR2FHT0RoRWYydGlzTGw3TmUzbnhLMDRmWXFFaUlBMmZBOEhTVm41OW1wTUM4V0N5ekwtN0NpNUx6X0hSY1pYMzBkZEdvd0pIMHo4eDUtblQwSTB2RVdnc3BOTzYzVWNyVUc0Z19LRW5kT2FkZWxkSi1hd0xHNjRRcUQwYUtaam1lM1doeGQzQl84b05DLWtIbUgxalFGVU9Vb3hWX2xsMUVvQQ?oc=5",
-   "fecha": "2026-12-21T17:21+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Finanzas y banca",
-   "relacionados": []
-  },
   {
    "id": "a81f3093aa5f",
    "titulo": "Gobierno presenta en Egipto el Plan Venezuela Renace en el ECFA",
@@ -1550,28 +1553,28 @@
   }
  ],
  "cuota": {
-  "fecha": "2026-12-21",
-  "llamadas": 31,
-  "notas": 86
+  "fecha": "2026-12-22",
+  "llamadas": 1,
+  "notas": 5
  },
  "ultima": {
-  "hora": "2026-12-21T23:48+00:00",
-  "titulares": 300,
-  "nuevos": 8,
+  "hora": "2026-12-22T00:53+00:00",
+  "titulares": 313,
+  "nuevos": 15,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "23:48:26 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "23:48:26 300 titulares recientes; 8 nuevos a evaluar; 9 pendientes",
-   "23:48:26 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "23:48:33 Titular (7): Este es el monto que recibirán los pensionados por el Ingreso Integral de diciembre",
-   "23:48:33 Titular (7): Federación de Caficultores proyecta cerrar 2026 con 3,8 millones de plantas sembradas en V",
-   "23:48:33 Titular (7): Feijoo Colomine Durán: Por qué Venezuela tiene respaldo para salarizar y reactivar el créd",
-   "23:48:34 Titular (6): La Sundde cayó de sorpresa al Terminal de La Bandera: supervisan tarifas",
-   "23:48:34 Titular (6): Objuve propone reformar la normativa laboral para dar oportunidades de empleo a los jóvene"
+   "00:53:31 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "00:53:31 313 titulares recientes; 15 nuevos a evaluar; 5 pendientes",
+   "00:53:32 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "00:53:38 Titular (9): Asamblea Nacional aprueba por unanimidad paquete de reformas tributarias",
+   "00:53:38 Titular (8): El comercio entre Venezuela y la Unión Europea supera en diez meses el doble de todo 2025",
+   "00:53:39 Titular (7): Cendas Canasta Alimentaria Noviembre 2026 – Infografía",
+   "00:53:39 Titular (7): Venezuela establece alianzas con firmas internacionales para reconstruir La Guaira",
+   "00:53:39 Titular (6): Airtm activa pagos en bolívares para Venezuela: conozca los límites y cómo realizarlos"
   ]
  }
 }
