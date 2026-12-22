@@ -1,6 +1,37 @@
 {
- "generado": "2026-12-22T17:18+00:00",
+ "generado": "2026-12-22T18:11+00:00",
  "notas": [
+  {
+   "id": "efa62ac03519",
+   "tipo": "titular",
+   "titular": "CAF y Bancaribe abren línea de USD 20 MM para empresas venezolana",
+   "original": "CAF y Bancaribe abren línea de USD 20 MM para empresas venezolana",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 9,
+   "fuente": "Confirmado",
+   "url": "https://confirmado.com.ve/caf-y-bancaribe-abren-linea-de-usd-20-mm-para-empresas-venezolana/",
+   "publicado": "2026-12-22T17:46+00:00",
+   "generado": "2026-12-22T18:11+00:00",
+   "otros": []
+  },
+  {
+   "id": "6ccf9f15ff2b",
+   "tipo": "titular",
+   "titular": "Táchira cierra 2026 con el peso como moneda reina en las transacciones",
+   "original": "Táchira cierra 2026 con el peso como moneda reina en las transacciones",
+   "resumen": "",
+   "categoria": "Cambiario",
+   "puntaje": 7,
+   "fuente": "Diario La Nación – Lo dice siempre",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVXByWk8xaVNjWlNBSEktYmsxc2tZU1VJalh3Tm1RSkV1M1M2bVpPNnBKSXEyNlRtSmljX19HNDM0ejd0TFR5dTFCZlB0TUppRE9HQzE4T0E2RHM5SVBjUEtTSDhGYkpDMmxyeEJMbmVIQTg3RV9rSGVHbndWMU5GS3NyeERXTU1ZSHlQb285b2QxcDlNSjctLU5nSzRUTXI0UkNUUHA0Zw?oc=5",
+   "publicado": "2026-12-22T17:25+00:00",
+   "generado": "2026-12-22T18:11+00:00",
+   "otros": [
+    "David Morán Bohórquez: Por qué será cuesta arriba aumentar la producción petrolera de Venezuela en 2027 (Tenemos Noticias)",
+    "Reuters: Deterioro de infraestructura petrolera compromete meta de producción de barriles en 2027 (TalCual Digital)"
+   ]
+  },
   {
    "id": "06456686a2d4",
    "tipo": "titular",
@@ -32,6 +63,38 @@
    "otros": []
   },
   {
+   "id": "edeeffe3be7e",
+   "tipo": "titular",
+   "titular": "TSJ ordena embargo millonario contra Inversiones Dahmo tras demanda de Petroboscán",
+   "original": "TSJ ordena embargo millonario contra Inversiones Dahmo tras demanda de Petroboscán",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "Diario Versión Final",
+   "url": "https://diarioversionfinal.com/politica-dinero/tsj-ordena-embargo-millonario-contra-inversiones-dahmo-tras-demanda-de-petroboscan/",
+   "publicado": "2026-12-22T16:57+00:00",
+   "generado": "2026-12-22T18:11+00:00",
+   "otros": [
+    "TSJ ordena embargo por mÃ¡s de 3,4 millones de dÃ³lares contra Inversiones Dahmo tras demanda de empresa mixta de PDVSA y Chevron (Aporrea)",
+    "Venezuela anuncia la reducción de aranceles europeos a productos venezolanos (Yahoo)",
+    "TSJ ordena embargo por más de 3,4 millones de dólares contra contratista de Petroboscán (Primera Edición Col)"
+   ]
+  },
+  {
+   "id": "0054e1d81b99",
+   "tipo": "titular",
+   "titular": "Venezuela busca potenciar sus ventas al mercado europeo",
+   "original": "Venezuela busca potenciar sus ventas al mercado europeo",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "Agroempresario",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcmw1cE5kSG9paXI1R3BoQW0tNDVVZ2pLODNReXVMWWZla2VsMTVlYUtnZDFETUt3TC1LSWh2QVctTGpsR3VVN2pFMUtTNHlwbkhaTU9WbWpwaUpjNUJZeTZfcUtyT1EtdWpwa0pNdkFmWk01dmY2RHJmZUN4aHRqLVBJejBUTVFaQkZpVGtYS1FVTXVTQkVOZ2xYLWtrSEFlVHBj?oc=5",
+   "publicado": "2026-12-22T16:51+00:00",
+   "generado": "2026-12-22T18:11+00:00",
+   "otros": []
+  },
+  {
    "id": "56a6daf69bf0",
    "tipo": "titular",
    "titular": "Banco Central de Venezuela promete cambio en la política monetaria para aumentar el crédito",
@@ -43,6 +106,20 @@
    "url": "https://www.infobae.com/venezuela/2026/12/22/banco-central-de-venezuela-promete-cambio-en-la-politica-monetaria-para-aumentar-el-credito/",
    "publicado": "2026-12-22T16:36+00:00",
    "generado": "2026-12-22T17:18+00:00",
+   "otros": []
+  },
+  {
+   "id": "dbf7b3352eb7",
+   "tipo": "titular",
+   "titular": "Disputa por oro en Venezuela: una demanda alcanza a la Casa Blanca",
+   "original": "Disputa por oro en Venezuela: una demanda alcanza a la Casa Blanca",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 7,
+   "fuente": "El Argentino Diario",
+   "url": "https://elargentino.com.ar/mundo/22/12/2026/disputa-por-oro-en-venezuela-una-demanda-alcanza-a-la-casa-blanca/",
+   "publicado": "2026-12-22T16:28+00:00",
+   "generado": "2026-12-22T18:11+00:00",
    "otros": []
   },
   {
@@ -4190,76 +4267,6 @@
    "url": "https://elestimulo.com/elinteres/banca/2026-12-18/n58-banco-digital-venezuela-aplicacion-movil/",
    "publicado": "2026-12-18T21:39+00:00",
    "generado": "2026-12-19T01:25+00:00",
-   "otros": []
-  },
-  {
-   "id": "063e71220b18",
-   "tipo": "titular",
-   "titular": "NABEP, la petrolera socia de EE.UU. en Venezuela, abrirá una sede en Texas",
-   "original": "NABEP, la petrolera socia de EE.UU. en Venezuela, abrirá una sede en Texas",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "Banca y Negocios",
-   "url": "https://www.bancaynegocios.com/nabep-la-petrolera-socia-de-ee-uu-en-venezuela-abrira-una-sede-en-texas/",
-   "publicado": "2026-12-18T21:33+00:00",
-   "generado": "2026-12-18T21:49+00:00",
-   "otros": []
-  },
-  {
-   "id": "8da5e6d70bab",
-   "tipo": "titular",
-   "titular": "Atención pensionados: El lunes 21 de diciembre pagarán el Bono Contra la Guerra Económica",
-   "original": "Atención pensionados: El lunes 21 de diciembre pagarán el Bono Contra la Guerra Económica",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 6,
-   "fuente": "Noticias Barquisimeto",
-   "url": "https://www.noticiasbarquisimeto.com/atencion-pensionados-el-lunes-21-de-diciembre-pagaran-el-bono-contra-la-guerra-economica/",
-   "publicado": "2026-12-18T21:23+00:00",
-   "generado": "2026-12-19T13:50+00:00",
-   "otros": []
-  },
-  {
-   "id": "0c0d8c756a0d",
-   "tipo": "titular",
-   "titular": "Índice Bursátil Caracas cayó 3,90% en la semana y cerró en 8.918,26 puntos",
-   "original": "Índice Bursátil Caracas cayó 3,90% en la semana y cerró en 8.918,26 puntos",
-   "resumen": "El Índice Bursátil Caracas cayó 3,90% en la semana y cerró en 8.918,26 puntos. Protinal lideró las negociaciones en la bolsa venezolana.",
-   "categoria": "Finanzas y banca",
-   "puntaje": 7,
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/bolsa-de-valores-de-caracas-18-diciembre-2026/",
-   "publicado": "2026-12-18T21:17+00:00",
-   "generado": "2026-12-19T01:25+00:00",
-   "otros": []
-  },
-  {
-   "id": "3097f17957b2",
-   "tipo": "titular",
-   "titular": "Chile realizará misión empresarial a Venezuela el 25 y 26 de enero, con el fin de explorar oportunidades de comercio e inversión",
-   "original": "Chile realizará misión empresarial a Venezuela el 25 y 26 de enero, con el fin de explorar oportunidades de comercio e inversión",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 7,
-   "fuente": "Tenemos Noticias",
-   "url": "https://tenemosnoticias.com/nacionales/noticiasaldiayalahora-co/chile-realizara-mision-empresarial-a-venezuela-el-25-y-26-de-enero-con-el-fin-de-explorar-oportunidades-de-comercio-e-inversion/",
-   "publicado": "2026-12-18T21:06+00:00",
-   "generado": "2026-12-19T17:56+00:00",
-   "otros": []
-  },
-  {
-   "id": "146b9af9eee1",
-   "tipo": "titular",
-   "titular": "Los cambios que tendría Venezuela si el bono de guerra pasa a ser salario en 2027",
-   "original": "Los cambios que tendría Venezuela si el bono de guerra pasa a ser salario en 2027",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 8,
-   "fuente": "Minuto60",
-   "url": "https://www.minuto60.com/economia/que-cambia-si-bono-guerra-se-convierte-salario-venezuela/21219",
-   "publicado": "2026-12-18T21:01+00:00",
-   "generado": "2026-12-18T23:44+00:00",
    "otros": []
   }
  ]
