@@ -1,6 +1,48 @@
 {
- "generado": "2026-12-22T21:20+00:00",
+ "generado": "2026-12-22T22:10+00:00",
  "notas": [
+  {
+   "id": "3145a148eac3",
+   "tipo": "titular",
+   "titular": "Mercado bursátil venezolano registra 16 mil nuevos inversionistas en 2026",
+   "original": "Mercado bursátil venezolano registra 16 mil nuevos inversionistas en 2026",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "Radio Miraflores",
+   "url": "https://radiomiraflores.net.ve/mercado-bursatil-venezolano-registra-16-mil-nuevos-inversionistas-en-2026/",
+   "publicado": "2026-12-22T21:42+00:00",
+   "generado": "2026-12-22T22:10+00:00",
+   "otros": []
+  },
+  {
+   "id": "c197a03638c6",
+   "tipo": "titular",
+   "titular": "Tasa de Cambio BCV 23 de diciembre de 2026: 948,9664 Bs/USD (+0,053%)",
+   "original": "Tasa de Cambio BCV 23 de diciembre de 2026: 948,9664 Bs/USD (+0,053%)",
+   "resumen": "Consulta aquí la tasa de cambio publicada al 23 de diciembre de 2026 por el Banco Central de Venezuela. Tipo de cambio actualizado hoy.",
+   "categoria": "Cambiario",
+   "puntaje": 6,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/tasa-de-cambio-bcv-23-diciembre-2026/",
+   "publicado": "2026-12-22T21:28+00:00",
+   "generado": "2026-12-22T22:10+00:00",
+   "otros": []
+  },
+  {
+   "id": "f2ef8958c72e",
+   "tipo": "titular",
+   "titular": "Estelar Latinoamérica obtiene el Registro IOSA, el más alto estándar internacional de seguridad operacional",
+   "original": "Estelar Latinoamérica obtiene el Registro IOSA, el más alto estándar internacional de seguridad operacional",
+   "resumen": "Estelar Latinoamérica, C.A. obtuvo el Registro IOSA (IATA Operational Safety Audit), tras completar satisfactoriamente una exhaustiva auditoría internacional realizada bajo los estándares de la Asociación de Transporte A",
+   "categoria": "Empresas e inversión",
+   "puntaje": 6,
+   "fuente": "Descifrado",
+   "url": "https://www.descifrado.com/2026/12/22/estelar-latinoamerica-obtiene-el-registro-iosa-el-mas-alto-estandar-internacional-de-seguridad-operacional/",
+   "publicado": "2026-12-22T21:20+00:00",
+   "generado": "2026-12-22T22:10+00:00",
+   "otros": []
+  },
   {
    "id": "2a6f193fb482",
    "tipo": "titular",
@@ -428,6 +470,20 @@
    "otros": []
   },
   {
+   "id": "3d4b2bf1ad20",
+   "tipo": "titular",
+   "titular": "Incendio consume galpones de Tiendas Damasco en Guatire y alcanza a otras dos empresas: un trabajador resultó lesionado",
+   "original": "Incendio consume galpones de Tiendas Damasco en Guatire y alcanza a otras dos empresas: un trabajador resultó lesionado",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "El Pitazo",
+   "url": "https://elpitazo.net/sucesos/incendio-consume-galpones-de-tiendas-damasco-en-guatire-y-alcanza-a-otras-dos-empresas-un-trabajador-resulto-lesionado/",
+   "publicado": "2026-12-22T14:17+00:00",
+   "generado": "2026-12-22T22:10+00:00",
+   "otros": []
+  },
+  {
    "id": "08f12d6576db",
    "tipo": "titular",
    "titular": "El desafío de Venezuela para aumentar la producción de petróleo: inversiones y obras pendientes",
@@ -839,6 +895,20 @@
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOTJ4Q1V5N3ZadTU5emRVYUNIeGF5OGJ5QWRVa3lOVVdJcTdRX2hkcVpQaGlzbDJpeTBoZXg5T1FPMkhudFh4bzZuZDBQLVNvS3pjUXBrTzZhUnpMLUlXLUp3UVYybUpSSmhtaDZYS3lsSDNFSE5GU1BfMVZpcmNkSFBaSTkzMjkxYzZIZ0JOcGZXMm45dDJhbVZFUmRENTZUMUphbExZNnhqVTdObFdXOWE3RDBYVGhSY1VkTmYwZ0h0R1FFYkhjNEREMGg4bmNmVGc?oc=5",
    "publicado": "2026-12-22T01:29+00:00",
    "generado": "2026-12-22T14:23+00:00",
+   "otros": []
+  },
+  {
+   "id": "93f08894e266",
+   "tipo": "titular",
+   "titular": "TSJ dicta embargo preventivo por más de $3,4 millones contra contratista demandada por Petroboscán",
+   "original": "TSJ dicta embargo preventivo por más de $3,4 millones contra contratista demandada por Petroboscán",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "2001 Online",
+   "url": "https://2001online.com/nacionales/tsj-dicta-embargo-preventivo-por-mas-de-3-4-millones-contra-contratista-demandada-por-petroboscan-20261221210500",
+   "publicado": "2026-12-22T01:17+00:00",
+   "generado": "2026-12-22T22:10+00:00",
    "otros": []
   },
   {
@@ -4203,76 +4273,6 @@
    "url": "https://ultimasnoticias.com.ve/balances/banco-central-de-venezuela-balance-al-30-11-2026/",
    "publicado": "2026-12-19T05:01+00:00",
    "generado": "2026-12-19T05:50+00:00",
-   "otros": []
-  },
-  {
-   "id": "11e13400f1cc",
-   "tipo": "titular",
-   "titular": "Las inversiones españolas en Venezuela, en riesgo por el choque diplomático entre Delcy Rodríguez y Feijóo",
-   "original": "Las inversiones españolas en Venezuela, en riesgo por el choque diplomático entre Delcy Rodríguez y Feijóo",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "Elplural.com",
-   "url": "https://www.elplural.com/economia/inversiones-espanolas-venezuela-riesgo-choque-diplomatico-entre-delcy-rodriguez-feijoo_807632102",
-   "publicado": "2026-12-19T05:00+00:00",
-   "generado": "2026-12-19T05:50+00:00",
-   "otros": []
-  },
-  {
-   "id": "f89fafb38291",
-   "tipo": "titular",
-   "titular": "Colombia y Venezuela: el embajador anticipó que el gasoducto de 220 kilómetros volverá a funcionar en 2027",
-   "original": "Colombia y Venezuela: el embajador anticipó que el gasoducto de 220 kilómetros volverá a funcionar en 2027",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "Radio Mitre",
-   "url": "https://radiomitre.cienradios.com/internacionales/colombia-y-venezuela-el-embajador-anticipo-que-el-gasoducto-de-220-kilometros-volvera-a-funcionar-en-2027/",
-   "publicado": "2026-12-19T04:11+00:00",
-   "generado": "2026-12-19T05:07+00:00",
-   "otros": []
-  },
-  {
-   "id": "1cecc6a5fbd1",
-   "tipo": "titular",
-   "titular": "Daniela Cabello, hija del número dos del chavismo, sale de la lista negra de Estados Unidos",
-   "original": "Daniela Cabello, hija del número dos del chavismo, sale de la lista negra de Estados Unidos",
-   "resumen": "",
-   "categoria": "Internacional",
-   "puntaje": 6,
-   "fuente": "Artículo 14",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTXluWkk2TFJJUHBSZ1JfT1ctcWxRV09LVXZXOWNzNm9QT0g0MzZjczJVT25xNUgyclkxTFNBRF9Yd2NDc3NSd2ZUalN0NUlKQ0ZJS1c3Q2IzRG1QSGVFSjN2c0s3dTR4QUlNVkFWM2RRekFRMTlkRG5kXzYyV192aV9mc0ZpNWxaenJQNUhaSENRYXI2ckRETE10UTJYM0QtRUU5X1FfcXRDUlpZWS1aTWVtRHlybmdRWExESTFULVJMTU90ODFPOVJySFlxWEtNWUVXLTVVd09IX3c?oc=5",
-   "publicado": "2026-12-19T03:30+00:00",
-   "generado": "2026-12-19T05:07+00:00",
-   "otros": []
-  },
-  {
-   "id": "72248fd2ba60",
-   "tipo": "titular",
-   "titular": "Buques con destino a China que transportan 1,3 millones de barriles de petrÃ³leo venezolano dan vuelta en U",
-   "original": "Buques con destino a China que transportan 1,3 millones de barriles de petrÃ³leo venezolano dan vuelta en U",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "Aporrea",
-   "url": "https://www.aporrea.org/actualidad/n427608.html",
-   "publicado": "2026-12-19T02:03+00:00",
-   "generado": "2026-12-19T03:38+00:00",
-   "otros": []
-  },
-  {
-   "id": "e652391a32d2",
-   "tipo": "titular",
-   "titular": "#EnVideo📹l Diputado a la Asamblea Nacional, Omar Farías, resaltó el momento estratégico que atraviesa la industria de los hidrocarburos en #Venezuela y las proyecciones de crecimiento para el sector energético nacional. En sus declaraciones, el parlam",
-   "original": "#EnVideo📹l Diputado a la Asamblea Nacional, Omar Farías, resaltó el momento estratégico que atraviesa la industria de los hidrocarburos en #Venezuela y las proyecciones de crecimiento para el sector energético nacional. En sus declaraciones, el parlam",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 7,
-   "fuente": "Instagram",
-   "url": "https://www.instagram.com/reel/DhHNGlCN11N/",
-   "publicado": "2026-12-19T02:01+00:00",
-   "generado": "2026-12-19T02:14+00:00",
    "otros": []
   }
  ]
