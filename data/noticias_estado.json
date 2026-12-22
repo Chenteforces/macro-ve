@@ -1564,32 +1564,34 @@
   "86d59f507a7d": "2026-12-22T09:47+00:00",
   "dc7bc994c4d2": "2026-12-22T09:47+00:00",
   "e1f70e4ff30d": "2026-12-22T09:47+00:00",
-  "082a425268f7": "2026-12-22T09:47+00:00"
+  "082a425268f7": "2026-12-22T09:47+00:00",
+  "2af1126c6bc2": "2026-12-22T10:44+00:00",
+  "d239b1357130": "2026-12-22T10:44+00:00",
+  "59c9706adc53": "2026-12-22T10:44+00:00",
+  "e09a8bada2ca": "2026-12-22T10:44+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-22",
-  "llamadas": 12,
-  "notas": 31
+  "llamadas": 13,
+  "notas": 32
  },
  "ultima": {
-  "hora": "2026-12-22T09:47+00:00",
-  "titulares": 316,
-  "nuevos": 12,
-  "redactadas": 4,
+  "hora": "2026-12-22T10:44+00:00",
+  "titulares": 274,
+  "nuevos": 4,
+  "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "09:47:51 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "09:47:51 316 titulares recientes; 12 nuevos a evaluar; 0 pendientes",
-   "09:47:51 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "09:47:52 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "09:48:01 Titular (9): ExxonMobil negocia volver a Venezuela entre el laudo de 2007 y Rusia",
-   "09:48:02 Titular (8): BCV y ABV abordan agenda 2027 en ciberseguridad, crédito, estabilidad macroeconómica en el",
-   "09:48:02 Titular (7): Banca internacional, pagos transfronterizos y el reto de producir en Venezuela",
-   "09:48:02 Titular (7): Bloomberg: El renacer de los hoteles de lujo en Venezuela"
+   "10:44:59 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "10:44:59 Fuente con problema: GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "10:44:59 274 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
+   "10:44:59 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "10:45:05 Titular (9): Cotización oficial del dólar y euro del 22 de diciembre: precio fijado por el BCV"
   ]
  }
 }

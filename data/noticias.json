@@ -1,6 +1,22 @@
 {
- "generado": "2026-12-22T09:47+00:00",
+ "generado": "2026-12-22T10:44+00:00",
  "notas": [
+  {
+   "id": "59c9706adc53",
+   "tipo": "titular",
+   "titular": "Cotización oficial del dólar y euro del 22 de diciembre: precio fijado por el BCV",
+   "original": "Cotización oficial del dólar y euro del 22 de diciembre: precio fijado por el BCV",
+   "resumen": "",
+   "categoria": "Cambiario",
+   "puntaje": 9,
+   "fuente": "2001 Online",
+   "url": "https://2001online.com/dolarlatam/cotizacion-oficial-del-dolar-y-euro-del-22-de-diciembre-precio-fijado-por-el-bcv-20261222060000",
+   "publicado": "2026-12-22T10:12+00:00",
+   "generado": "2026-12-22T10:44+00:00",
+   "otros": [
+    "Cotización del Dólar en Venezuela este lunes 21 de diciembre 2026 (Aporrea)"
+   ]
+  },
   {
    "id": "2c52941b6253",
    "tipo": "titular",
@@ -4290,25 +4306,6 @@
    "publicado": "2026-12-18T14:14+00:00",
    "generado": "2026-12-19T09:07+00:00",
    "otros": []
-  },
-  {
-   "titular": "Ejecutivo firma contrato de participación productiva con empresas internacionales",
-   "bajada": "El acuerdo con Repsol, ONGC y Reliance busca incrementar la capacidad de extracción y exportación de hidrocarburos en Venezuela.",
-   "cuerpo": [
-    "El Gobierno venezolano suscribió un contrato de participación productiva con las empresas Repsol (España), ONGC (India) y Reliance para optimizar la producción petrolera.",
-    "El convenio contempla la modernización de infraestructura y la cooperación técnica para elevar los niveles de exportación, fortaleciendo los ingresos fiscales del Estado para 2027."
-   ],
-   "importa": "El incremento en la producción petrolera es fundamental para aumentar los ingresos en divisas y estabilizar la economía nacional.",
-   "dato": null,
-   "solo_titular": false,
-   "id": "250d75553cb8",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "TVES | Sonríe Contigo",
-   "url": "https://www.tves.gob.ve/presidenta-rodriguez-lidera-firma-de-contrato-de-participacion-productiva-de-hidrocarburos/",
-   "publicado": "2026-12-18T13:31+00:00",
-   "generado": "2026-12-18T15:29+00:00",
-   "original": "Presidenta Rodríguez lidera firma de contrato de participación productiva de Hidrocarburos"
   }
  ]
 }
