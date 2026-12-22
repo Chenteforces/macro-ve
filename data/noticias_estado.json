@@ -1,22 +1,5 @@
 {
  "vistos": {
-  "3f2da1ca7a7b": "2026-12-18T22:30+00:00",
-  "022c40ad3845": "2026-12-18T22:30+00:00",
-  "2a239ab78d13": "2026-12-18T22:30+00:00",
-  "d363235ed083": "2026-12-18T22:30+00:00",
-  "2c60a72058d0": "2026-12-18T22:30+00:00",
-  "33fdb247d546": "2026-12-18T22:30+00:00",
-  "bde3d5a8c298": "2026-12-18T22:30+00:00",
-  "b72081f64d33": "2026-12-18T22:30+00:00",
-  "f94f25839644": "2026-12-18T22:30+00:00",
-  "bf546c43c4af": "2026-12-18T22:30+00:00",
-  "874af68be2ba": "2026-12-18T22:30+00:00",
-  "ac101a3c8ddf": "2026-12-18T22:30+00:00",
-  "65daaafb523b": "2026-12-18T22:30+00:00",
-  "b66c37999518": "2026-12-18T22:30+00:00",
-  "11f736512b0d": "2026-12-18T22:30+00:00",
-  "d157f209fbc4": "2026-12-18T22:30+00:00",
-  "8b42bd41574f": "2026-12-18T22:30+00:00",
   "0c5eaefe0234": "2026-12-18T23:05+00:00",
   "91eaac6f438f": "2026-12-18T23:05+00:00",
   "c0a61325e775": "2026-12-18T23:05+00:00",
@@ -1431,33 +1414,19 @@
   "e53f1f0b2ce0": "2026-12-22T22:10+00:00",
   "1c2b4e8436a6": "2026-12-22T22:10+00:00",
   "6473a22b735b": "2026-12-22T22:10+00:00",
-  "57e4e9b26fb4": "2026-12-22T22:10+00:00"
+  "57e4e9b26fb4": "2026-12-22T22:10+00:00",
+  "de1e3940cacd": "2026-12-22T22:50+00:00",
+  "96b477889d15": "2026-12-22T22:50+00:00",
+  "9c8b26402c3a": "2026-12-22T22:50+00:00",
+  "313d53169464": "2026-12-22T22:50+00:00",
+  "1d911ce270eb": "2026-12-22T22:50+00:00",
+  "27dc1dab577d": "2026-12-22T22:50+00:00",
+  "403237fbf015": "2026-12-22T22:50+00:00",
+  "2e3b11c12922": "2026-12-22T22:50+00:00",
+  "dfa79289b201": "2026-12-22T22:50+00:00",
+  "6d9b8cb6e4b8": "2026-12-22T22:50+00:00"
  },
  "pendientes": [
-  {
-   "id": "df3c5c714185",
-   "titulo": "Crisis eléctrica asfixia al comercio en Barinas: reportan cierre de 200 carnicerías",
-   "fuente": "El Pitazo",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbHFQR1hTelNkMVNPM2d3dzd4Z1ZsODgxOWVvNml0QWtFd293ZUx1Q3BleDdqbEd3X2syODVKT1o4bFNtOWI2Y0kyYzlDUUlqdllzSlZlNEZsVEM1Q3Nmd2JqX0d0LUR2bWJPTFVXRUlLUzFsRGlaSDR0YXdzNVJVeW50cll2czdqTHhnRzVrSHVuUW1tWDh6NHN6YWZGT0x1amZWV3pGaHN3Z3puT1pFaGhSVQ?oc=5",
-   "fecha": "2026-12-22T20:44+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Empresas e inversión",
-   "relacionados": []
-  },
-  {
-   "id": "17a8351f8556",
-   "titulo": "Venezuela y Egipto impulsan sus vínculos económicos y energéticos en El Cairo",
-   "fuente": "Diario La Calle",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ1pMMnZrSDU4NC1ITVJkbWlHNk02SEY4aFdldlFkV1pIcXZjZlFuNXNuNlRiVm00WmVweXUyQkY3a1AtaXF3b0N1VjI4OVhseXI3c3ZfdlRKTDFick9pX1FTTEpHZ2QxM2x2QmdRSDlmdUZlUllpMXlQaFdSMjJ4ZmE5T0doOVFBbS0tZUt5UzROd2hsZGRCRExTZUY0YXQ5X3FN?oc=5",
-   "fecha": "2026-12-22T19:41+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Internacional",
-   "relacionados": []
-  },
   {
    "id": "cbe2ba93229f",
    "titulo": "Estiman que Nueva Esparta cerrara el año con un crecimiento del 88% en el flujo de pasajeros aéreos",
@@ -1509,27 +1478,31 @@
  ],
  "cuota": {
   "fecha": "2026-12-22",
-  "llamadas": 37,
-  "notas": 90
+  "llamadas": 38,
+  "notas": 95
  },
  "ultima": {
-  "hora": "2026-12-22T22:10+00:00",
-  "titulares": 318,
-  "nuevos": 40,
+  "hora": "2026-12-22T22:50+00:00",
+  "titulares": 261,
+  "nuevos": 10,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "22:11:03 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "22:11:03 318 titulares recientes; 40 nuevos a evaluar; 7 pendientes",
-   "22:11:03 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "22:11:12 Titular (7): Mercado bursátil venezolano registra 16 mil nuevos inversionistas en 2026",
-   "22:11:12 Titular (7): Incendio consume galpones de Tiendas Damasco en Guatire y alcanza a otras dos empresas: un",
-   "22:11:13 Titular (7): TSJ dicta embargo preventivo por más de $3,4 millones contra contratista demandada por Pet",
-   "22:11:13 Titular (6): Tasa de Cambio BCV 23 de diciembre de 2026: 948,9664 Bs/USD (+0,053%)",
-   "22:11:13 Titular (6): Estelar Latinoamérica obtiene el Registro IOSA, el más alto estándar internacional de segu"
+   "22:50:57 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "22:50:57 Fuente con problema: GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "22:50:57 Fuente con problema: GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "22:50:58 261 titulares recientes; 10 nuevos a evaluar; 6 pendientes",
+   "22:50:58 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "22:51:04 Titular (9): Venezuela entrega licencia de gas a Shell y sella pacto con Eneva",
+   "22:51:04 Titular (9): (VENEZUELA) AN SANCIONA REFORMA DEL CÓDIGO ORGÁNICO TRIBUTARIO",
+   "22:51:04 Titular (8): #EnVideo| El director general de Eneva Venezuela, Iván del Jesús Betancourt, calificó la s",
+   "22:51:05 Titular (6): Crisis eléctrica asfixia al comercio en Barinas: reportan cierre de 200 carnicerías",
+   "22:51:05 Titular (6): Venezuela y Egipto impulsan sus vínculos económicos y energéticos en El Cairo"
   ]
  }
 }
