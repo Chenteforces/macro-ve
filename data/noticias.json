@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-22T04:47+00:00",
+ "generado": "2026-12-22T05:46+00:00",
  "notas": [
+  {
+   "id": "f814d2737dd4",
+   "tipo": "titular",
+   "titular": "Un cierre de año en buen camino de mejora fiscal",
+   "original": "Un cierre de año en buen camino de mejora fiscal",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 7,
+   "fuente": "LaRepublica.co",
+   "url": "https://www.larepublica.co/opinion/editorial/un-cierre-de-ano-en-buen-camino-de-mejora-fiscal-4551224",
+   "publicado": "2026-12-22T05:01+00:00",
+   "generado": "2026-12-22T05:46+00:00",
+   "otros": []
+  },
   {
    "id": "0444496ec8b7",
    "tipo": "titular",
@@ -225,6 +239,20 @@
    "url": "https://lapatilla.com/2026/12/21/dolar-bcv-registro-nuevo-movimiento-alcista-que-lo-acerca-a-otro-techo-inflacionario/",
    "publicado": "2026-12-21T21:38+00:00",
    "generado": "2026-12-21T22:23+00:00",
+   "otros": []
+  },
+  {
+   "id": "a76a17050662",
+   "tipo": "titular",
+   "titular": "El petróleo de Texas sube un 0,85%, impulsado por los últimos ataques en Oriente Medio",
+   "original": "El petróleo de Texas sube un 0,85%, impulsado por los últimos ataques en Oriente Medio",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 6,
+   "fuente": "Banca y Negocios",
+   "url": "https://www.bancaynegocios.com/el-petroleo-de-texas-sube-un-0punto85-porciento-impulsado-por-los-ultimos-ataques-en-oriente-medio/",
+   "publicado": "2026-12-21T21:33+00:00",
+   "generado": "2026-12-22T05:46+00:00",
    "otros": []
   },
   {
@@ -4323,47 +4351,6 @@
    "publicado": "2026-12-18T02:03+00:00",
    "generado": "2026-12-18T15:40+00:00",
    "original": "SENIAT impulsa alivio fiscal para el año 2027"
-  },
-  {
-   "titular": "Gobierno anuncia llegada de repuestos para planta Termozulia",
-   "bajada": "La presidenta Delcy Rodríguez informó que los nuevos componentes permitirán recuperar 600 megavatios de capacidad eléctrica.",
-   "cuerpo": [
-    "La presidenta de Venezuela, Delcy Rodríguez, anunció el 16 de diciembre la recepción de repuestos para la planta termoeléctrica Termozulia. El equipamiento, proveniente de la empresa alemana Siemens, está destinado a mejorar la operatividad de la infraestructura.",
-    "Según la información oficial, la incorporación de estos componentes permitirá recuperar 600 megavatios de capacidad de generación para el Sistema Eléctrico Nacional. No se ofrecieron detalles sobre el cronograma de instalación de las piezas."
-   ],
-   "importa": "La estabilización del suministro eléctrico es un factor crítico para la operatividad industrial y comercial, influyendo en la productividad necesaria para sostener el crecimiento del PIB, que registró un 7,4 % en el IIIT-2026.",
-   "dato": {
-    "v": "600 megavatios",
-    "t": "capacidad de generación a recuperar"
-   },
-   "solo_titular": false,
-   "id": "abc5487160f2",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "Prensa Oriente",
-   "url": "https://prensaoriente.com.ve/2026/12/18/delcy-rodriguez-anuncia-llegada-de-repuestos-a-termozulia-para-recuperar-600-megavatios",
-   "publicado": "2026-12-18T01:44+00:00",
-   "generado": "2026-12-18T15:40+00:00",
-   "original": "Delcy Rodríguez anuncia llegada de repuestos a Termozulia para recuperar 600 megavatios"
-  },
-  {
-   "titular": "EE. UU. retira a Daniella Cabello de la lista de sancionados de la OFAC",
-   "bajada": "La ministra de Turismo fue excluida de la lista de la Oficina de Control de Activos Extranjeros del Departamento del Tesoro estadounidense.",
-   "cuerpo": [
-    "Daniella Cabello, actual ministra de Turismo de Venezuela, fue retirada de la lista de sancionados de la Oficina de Control de Activos Extranjeros (OFAC) del Departamento del Tesoro de Estados Unidos. La medida levanta el bloqueo de bienes y la prohibición de realizar negocios con ella.",
-    "La funcionaria había sido incluida en la lista el 27 de noviembre de 2024. Previamente, en 2026, las autoridades estadounidenses también retiraron de este listado a Delcy Rodríguez y Jorge Rodríguez."
-   ],
-   "importa": "La flexibilización de sanciones individuales puede incidir en la percepción de riesgo país y en las posibilidades de intermediación financiera internacional para el sector público.",
-   "dato": null,
-   "solo_titular": false,
-   "id": "12ab99617149",
-   "categoria": "Internacional",
-   "puntaje": 9,
-   "fuente": "Minuto60",
-   "url": "https://www.minuto60.com/mundo/quien-es-daniella-cabello-hija-diosdado-que-salio-lista-ofac/21162",
-   "publicado": "2026-12-18T01:41+00:00",
-   "generado": "2026-12-18T15:40+00:00",
-   "original": "¿Quién es Daniella Cabello, la hija de Diosdado Cabello que EE. UU. sacó de la lista Ofac?"
   }
  ]
 }
