@@ -1514,31 +1514,36 @@
   "fba3e9fb5f78": "2026-12-22T02:50+00:00",
   "ad150f3c5c38": "2026-12-22T02:50+00:00",
   "8008e938188e": "2026-12-22T02:50+00:00",
-  "e752dc03ff3c": "2026-12-22T02:50+00:00"
+  "e752dc03ff3c": "2026-12-22T02:50+00:00",
+  "cddabbcdbd32": "2026-12-22T03:47+00:00",
+  "0444496ec8b7": "2026-12-22T03:47+00:00",
+  "c3da46ae54e6": "2026-12-22T03:47+00:00",
+  "a4d3dde5684c": "2026-12-22T03:47+00:00",
+  "53acf149a52d": "2026-12-22T03:47+00:00",
+  "59708d551e2d": "2026-12-22T03:47+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-22",
-  "llamadas": 3,
-  "notas": 14
+  "llamadas": 4,
+  "notas": 17
  },
  "ultima": {
-  "hora": "2026-12-22T02:50+00:00",
-  "titulares": 310,
-  "nuevos": 4,
-  "redactadas": 4,
+  "hora": "2026-12-22T03:47+00:00",
+  "titulares": 304,
+  "nuevos": 6,
+  "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "02:50:16 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "02:50:16 310 titulares recientes; 4 nuevos a evaluar; 1 pendientes",
-   "02:50:16 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "02:50:22 Titular (9): Asamblea Nacional venezolana aprueba por unanimidad la reforma tributaria y remite el text",
-   "02:50:23 Titular (8): Venezuela retorna al SGP de la Unión Europea y proyecta diversificar exportaciones",
-   "02:50:24 Titular (7): ENTÉRESE | Bolsa de Valores de Caracas cierra 2026 con más de 1.400 millones de dólares tr",
-   "02:50:24 Titular (6): Irán busca rutas alternativas para exportar petróleo tras el bloqueo naval de EE.UU."
+   "03:47:30 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "03:47:30 304 titulares recientes; 6 nuevos a evaluar; 0 pendientes",
+   "03:47:31 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "03:47:38 Titular (9): AN sanciona por unanimidad ley de Remisión de Deudas Tributarias y Amnistía Fiscal",
+   "03:47:38 Titular (8): Petroleros en Venezuela enfrentan la gigantesca tarea de reparar la infraestructura para e",
+   "03:47:39 Titular (7): Cabello: Todo el que quiera invertir en Venezuela debe hablar con la presidenta Delcy Rodr"
   ]
  }
 }

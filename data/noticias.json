@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-22T02:50+00:00",
+ "generado": "2026-12-22T03:47+00:00",
  "notas": [
+  {
+   "id": "0444496ec8b7",
+   "tipo": "titular",
+   "titular": "Cabello: Todo el que quiera invertir en Venezuela debe hablar con la presidenta Delcy Rodríguez",
+   "original": "Cabello: Todo el que quiera invertir en Venezuela debe hablar con la presidenta Delcy Rodríguez",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "DiarioVea",
+   "url": "https://diariovea.com.ve/cabello-todo-el-que-quiera-invertir-en-venezuela-debe-hablar-con-la-presidenta-delcy-rodriguez/",
+   "publicado": "2026-12-22T03:13+00:00",
+   "generado": "2026-12-22T03:47+00:00",
+   "otros": []
+  },
   {
    "id": "fba3e9fb5f78",
    "tipo": "titular",
@@ -71,6 +85,20 @@
    "url": "https://www.instagram.com/p/DhO0NIlMSfU/",
    "publicado": "2026-12-22T00:56+00:00",
    "generado": "2026-12-22T01:57+00:00",
+   "otros": []
+  },
+  {
+   "id": "c3da46ae54e6",
+   "tipo": "titular",
+   "titular": "AN sanciona por unanimidad ley de Remisión de Deudas Tributarias y Amnistía Fiscal",
+   "original": "AN sanciona por unanimidad ley de Remisión de Deudas Tributarias y Amnistía Fiscal",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 9,
+   "fuente": "2001 Online",
+   "url": "https://2001online.com/nacionales/an-sanciona-por-unanimidad-ley-de-remision-de-deudas-tributarias-y-amnistia-fiscal-20261221203000",
+   "publicado": "2026-12-22T00:42+00:00",
+   "generado": "2026-12-22T03:47+00:00",
    "otros": []
   },
   {
@@ -1112,6 +1140,22 @@
    "publicado": "2026-12-21T12:33+00:00",
    "generado": "2026-12-21T13:28+00:00",
    "otros": []
+  },
+  {
+   "id": "a4d3dde5684c",
+   "tipo": "titular",
+   "titular": "Petroleros en Venezuela enfrentan la gigantesca tarea de reparar la infraestructura para elevar la producción en 2027",
+   "original": "Petroleros en Venezuela enfrentan la gigantesca tarea de reparar la infraestructura para elevar la producción en 2027",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "Tenemos Noticias",
+   "url": "https://tenemosnoticias.com/economia-y-finanzas/lapatilla-com/petroleros-en-venezuela-enfrentan-la-gigantesca-tarea-de-reparar-la-infraestructura-para-elevar-la-produccion-en-2027/",
+   "publicado": "2026-12-21T12:18+00:00",
+   "generado": "2026-12-22T03:47+00:00",
+   "otros": [
+    "Los productores de petróleo de Venezuela se enfrentan en 2027 a la gigantesca tarea de reparar la infraestructura para impulsar la producción (TradingView)"
+   ]
   },
   {
    "id": "7bbbff174348",
@@ -4340,60 +4384,6 @@
    "publicado": "2026-12-18T00:53+00:00",
    "generado": "2026-12-18T16:39+00:00",
    "original": "Exportaciones petroleras de Venezuela a EE UU caen casi 40% y bajan al cuarto lugar"
-  },
-  {
-   "id": "d4772dce96c9",
-   "tipo": "titular",
-   "titular": "EE. UU. levanta sanciones de la OFAC a Daniella Cabello",
-   "original": "EE. UU. levanta sanciones de la OFAC a Daniella Cabello",
-   "resumen": "",
-   "categoria": "Internacional",
-   "puntaje": 9,
-   "fuente": "Prensa Oriente",
-   "url": "https://prensaoriente.com.ve/2026/12/18/ee-uu-levanta-sanciones-de-la-ofac-a-daniella-cabello",
-   "publicado": "2026-12-18T00:48+00:00",
-   "generado": "2026-12-18T21:49+00:00",
-   "otros": [
-    "Daniella Cabello sale de la lista de sancionados de EE.UU. (Cubanos por el Mundo)",
-    "EU levanta sanciones financieras a ministra de Turismo de Venezuela, Daniella Cabello (MVS Noticias)",
-    "EE.UU. levanta sanciones a la ministra de Turismo de Venezuela e hija de Diosdado Cabello (El Nacional — La voz de todos)"
-   ]
-  },
-  {
-   "id": "d4d8f30b2007",
-   "tipo": "titular",
-   "titular": "EEUU negocia acuerdo para aumentar las ventas de petróleo venezolano a China",
-   "original": "EEUU negocia acuerdo para aumentar las ventas de petróleo venezolano a China",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "Banca y Negocios",
-   "url": "https://www.bancaynegocios.com/eeuu-negocia-acuerdo-para-aumentar-las-ventas-de-petroleo-venezolano-a-china/",
-   "publicado": "2026-12-18T00:33+00:00",
-   "generado": "2026-12-18T21:49+00:00",
-   "otros": [
-    "EU mantiene conversaciones preliminares para enviar petróleo a China para su refinación (El Economista)",
-    "EEUU mantiene diálogos preliminares con China sobre exportaciones de crudo (Finanzas Digital)",
-    "A EE.UU. le \"encantaría ver\" que más petróleo venezolano y estadounidense llegue a China, dice Wright (Notitarde)"
-   ]
-  },
-  {
-   "id": "fba5563ebe87",
-   "tipo": "titular",
-   "titular": "Chris Wright asegura que no hay ventas significativas de crudo venezolano a China",
-   "original": "Chris Wright asegura que no hay ventas significativas de crudo venezolano a China",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "TalCual Digital",
-   "url": "https://talcualdigital.com/noticias/chris-wright-asegura-que-no-hay-ventas-significativas-de-crudo-venezolano-a-china/",
-   "publicado": "2026-12-17T23:36+00:00",
-   "generado": "2026-12-18T22:30+00:00",
-   "otros": [
-    "Secretario de Energía de EE. UU. asegura que les “encantaría ver” más petróleo estadounidense y venezolano rumbo a China (Howl.Link)",
-    "Estados Unidos mantiene conversaciones preliminares para enviar petróleo a China para su refinación: secretario de Energía (El Nuevo Herald)",
-    "¡ESTRATEGIA ENERGÉTICA! Chris Wright afirma que EE. UU. busca mayor envío de petróleo venezolano a China (Howl.Link)"
-   ]
   }
  ]
 }
