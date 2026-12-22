@@ -1,6 +1,38 @@
 {
- "generado": "2026-12-22T12:14+00:00",
+ "generado": "2026-12-22T13:22+00:00",
  "notas": [
+  {
+   "id": "bf0ae89be0cd",
+   "tipo": "titular",
+   "titular": "Venezuela volvería al Sistema de Preferencias Generalizadas de la UE con aranceles reducidos desde enero de 2027",
+   "original": "Venezuela volvería al Sistema de Preferencias Generalizadas de la UE con aranceles reducidos desde enero de 2027",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 9,
+   "fuente": "Confirmado",
+   "url": "https://confirmado.com.ve/venezuela-volveria-al-sistema-de-preferencias-generalizadas-de-la-ue-con-aranceles-reducidos-desde-enero-de-2027/",
+   "publicado": "2026-12-22T13:15+00:00",
+   "generado": "2026-12-22T13:22+00:00",
+   "otros": [
+    "Venezuela prevé que reingreso al SPG de la UE impulse explotaciones no petroleras y el empleo (El Diario de Guayana)",
+    "Venezuela reingresa al Sistema de Preferencias Generalizadas de la UE (Yvke Mundial)",
+    "Venezuela | Ministro para Relaciones Exteriores anuncia la reincorporación del país al Sistema Generalizado de Preferencias de la Unión Europea (NODAL - Noticias de América Latina y el Caribe)"
+   ]
+  },
+  {
+   "id": "4eb6a81b20a6",
+   "tipo": "titular",
+   "titular": "Sector farmacéutico sumó siete años seguidos de crecimiento con un alza de 14,81% en 2026",
+   "original": "Sector farmacéutico sumó siete años seguidos de crecimiento con un alza de 14,81% en 2026",
+   "resumen": "El sector farmacéutico venezolano superó la barrera de los 400 millones de unidades comercializadas en el acumulado entre enero y noviembre de 2026, alcanzando exactamente 407.718.139 unidades —con un crecimiento interan",
+   "categoria": "Empresas e inversión",
+   "puntaje": 8,
+   "fuente": "Descifrado",
+   "url": "https://www.descifrado.com/2026/12/22/sector-farmaceutico-sumo-siete-anos-seguidos-de-crecimiento-con-un-alza-de-1481-en-2026/",
+   "publicado": "2026-12-22T12:21+00:00",
+   "generado": "2026-12-22T13:22+00:00",
+   "otros": []
+  },
   {
    "id": "354167494338",
    "tipo": "titular",
@@ -4242,41 +4274,6 @@
    "publicado": "2026-12-18T15:47+00:00",
    "generado": "2026-12-18T16:39+00:00",
    "original": "¡En claves! Conozca los aspectos más importantes de la reforma tributaria 2027"
-  },
-  {
-   "id": "dcf1c5eecc41",
-   "tipo": "titular",
-   "titular": "CrÃ©dito privado enfrenta dilema de tasas altas en 2027",
-   "original": "CrÃ©dito privado enfrenta dilema de tasas altas en 2027",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 8,
-   "fuente": "Aporrea",
-   "url": "https://www.aporrea.org/actualidad/n427595.html",
-   "publicado": "2026-12-18T15:37+00:00",
-   "generado": "2026-12-19T02:14+00:00",
-   "otros": []
-  },
-  {
-   "titular": "AN avanza en la reforma del Código Orgánico Tributario",
-   "bajada": "El parlamento ha aprobado 356 artículos del proyecto de reforma orientado a la automatización tributaria.",
-   "cuerpo": [
-    "La Asamblea Nacional aprobó 356 artículos correspondientes al Proyecto de Reforma del Código Orgánico Tributario. El diputado José Gregorio Vielma Mora indicó que la iniciativa se centra en la automatización de los sistemas de la administración tributaria mediante el uso de información cifrada."
-   ],
-   "importa": "La modernización de los sistemas de recaudación podría influir en la eficiencia de los ingresos fiscales, que en noviembre de 2026 alcanzaron los 1.410 millones de dólares.",
-   "dato": {
-    "v": "356 artículos",
-    "t": "artículos aprobados"
-   },
-   "solo_titular": true,
-   "id": "e371175f2b96",
-   "categoria": "Fiscal",
-   "puntaje": 9,
-   "fuente": "Notitarde",
-   "url": "https://www.notitarde.com.ve/pais/112322/an-aprueba-356-articulos-del-proyecto-de-reforma-del-codigo-organico-tributario",
-   "publicado": "2026-12-18T15:28+00:00",
-   "generado": "2026-12-18T15:33+00:00",
-   "original": "AN aprueba 356 artículos del Proyecto de Reforma del Código Orgánico Tributario"
   }
  ]
 }

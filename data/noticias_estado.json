@@ -1599,31 +1599,49 @@
   "4bc4f691dac8": "2026-12-22T12:14+00:00",
   "bee0b9e4e214": "2026-12-22T12:14+00:00",
   "1565999768b3": "2026-12-22T12:14+00:00",
-  "3fb876a5b2fd": "2026-12-22T12:14+00:00"
+  "3fb876a5b2fd": "2026-12-22T12:14+00:00",
+  "bf0ae89be0cd": "2026-12-22T13:22+00:00",
+  "56151fdf4f65": "2026-12-22T13:22+00:00",
+  "57a470623903": "2026-12-22T13:22+00:00",
+  "4355b17370e2": "2026-12-22T13:22+00:00",
+  "2214004e7dda": "2026-12-22T13:22+00:00",
+  "7e5ff180fc6d": "2026-12-22T13:22+00:00",
+  "4eb6a81b20a6": "2026-12-22T13:22+00:00",
+  "37058901f116": "2026-12-22T13:22+00:00",
+  "3cd18c6026bc": "2026-12-22T13:22+00:00",
+  "ab1b40a69adb": "2026-12-22T13:22+00:00",
+  "c75da29550b3": "2026-12-22T13:22+00:00",
+  "f87b110126a7": "2026-12-22T13:22+00:00",
+  "3902a6aae22f": "2026-12-22T13:22+00:00",
+  "d6c3131ecefd": "2026-12-22T13:22+00:00",
+  "52b6fa7bd343": "2026-12-22T13:22+00:00",
+  "6d1673a7770e": "2026-12-22T13:22+00:00",
+  "74b7b0c1aa5e": "2026-12-22T13:22+00:00",
+  "65c7b51c49f1": "2026-12-22T13:22+00:00",
+  "36a6e6967674": "2026-12-22T13:22+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-22",
-  "llamadas": 16,
-  "notas": 39
+  "llamadas": 18,
+  "notas": 41
  },
  "ultima": {
-  "hora": "2026-12-22T12:14+00:00",
-  "titulares": 329,
-  "nuevos": 15,
-  "redactadas": 4,
+  "hora": "2026-12-22T13:22+00:00",
+  "titulares": 336,
+  "nuevos": 19,
+  "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "12:14:10 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "12:14:10 329 titulares recientes; 15 nuevos a evaluar; 0 pendientes",
-   "12:14:10 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "12:14:18 Titular (8): Reuters: Marco Rubio frenó un acuerdo minero en Venezuela por presunto conflicto de intere",
-   "12:14:18 Titular (8): Petroleros venezolanos deberán reparar infraestructura deteriorada en 2027",
-   "12:14:19 Titular (7): Venezuela: Parlamento da paso a derogación de ley que castiga pedido de sanciones",
-   "12:14:19 Titular (6): Cotización del oro pierde más de 33% desde enero"
+   "13:22:32 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "13:22:32 336 titulares recientes; 19 nuevos a evaluar; 0 pendientes",
+   "13:22:32 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "13:22:33 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "13:22:42 Titular (9): Venezuela volvería al Sistema de Preferencias Generalizadas de la UE con aranceles reducid",
+   "13:22:42 Titular (8): Sector farmacéutico sumó siete años seguidos de crecimiento con un alza de 14,81% en 2026"
   ]
  }
 }
