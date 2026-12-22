@@ -1,6 +1,36 @@
 {
- "generado": "2026-12-22T19:09+00:00",
+ "generado": "2026-12-22T19:59+00:00",
  "notas": [
+  {
+   "id": "2a5baa4455c2",
+   "tipo": "titular",
+   "titular": "Exportaciones de crudo venezolano a Estados Unidos superaron los 740.000 barriles diarios",
+   "original": "Exportaciones de crudo venezolano a Estados Unidos superaron los 740.000 barriles diarios",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Prensa Oriente",
+   "url": "https://prensaoriente.com.ve/2026/12/22/exportaciones-de-crudo-venezolano-a-estados-unidos-superaron-los-740000-barriles-diarios",
+   "publicado": "2026-12-22T19:54+00:00",
+   "generado": "2026-12-22T19:59+00:00",
+   "otros": []
+  },
+  {
+   "id": "26b2574863e5",
+   "tipo": "titular",
+   "titular": "Producción petrolera en Venezuela alcanza 1,2 millones de barriles diarios según experto",
+   "original": "Producción petrolera en Venezuela alcanza 1,2 millones de barriles diarios según experto",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "Noticiascol.com",
+   "url": "https://www.noticiascol.com/2026/12/22/produccion-petrolera-en-venezuela-alcanza-12-millones-de-barriles-diarios-segun-experto/",
+   "publicado": "2026-12-22T19:24+00:00",
+   "generado": "2026-12-22T19:59+00:00",
+   "otros": [
+    "Producción petrolera del país ha ido creciendo poquito a poquito: Experto Heliodoro Quintero (Noticia al Dia)"
+   ]
+  },
   {
    "id": "46a71ead4eaa",
    "tipo": "titular",
@@ -268,6 +298,20 @@
    "otros": []
   },
   {
+   "id": "73f276120165",
+   "tipo": "titular",
+   "titular": "Baños y revistas millonarias, junto a comida para animales: rarezas del Presupuesto 2027",
+   "original": "Baños y revistas millonarias, junto a comida para animales: rarezas del Presupuesto 2027",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 7,
+   "fuente": "El Carabobeño",
+   "url": "https://www.el-carabobeno.com/banos-y-revistas-millonarias-junto-a-comida-para-animales-rarezas-del-presupuesto-2027/",
+   "publicado": "2026-12-22T14:33+00:00",
+   "generado": "2026-12-22T19:59+00:00",
+   "otros": []
+  },
+  {
    "id": "56149be4b67b",
    "tipo": "titular",
    "titular": "Ingeniería salarial: Cómo el sector privado sostiene al talento venezolano tras más de una década de caída del poder adquisitivo",
@@ -352,6 +396,20 @@
    "otros": []
   },
   {
+   "id": "b8f7e6cd281a",
+   "tipo": "titular",
+   "titular": "Batalla por el oro en Venezuela: dos compañías mineras chocan por un yacimiento, con Trump en el medio",
+   "original": "Batalla por el oro en Venezuela: dos compañías mineras chocan por un yacimiento, con Trump en el medio",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "El Conquistador FM",
+   "url": "https://www.elconquistadorfm.net/noticia/batalla-por-el-oro-en-venezuela-dos-companias-mineras-chocan-por-un-ya-a29a51",
+   "publicado": "2026-12-22T13:18+00:00",
+   "generado": "2026-12-22T19:59+00:00",
+   "otros": []
+  },
+  {
    "id": "bf0ae89be0cd",
    "tipo": "titular",
    "titular": "Venezuela volvería al Sistema de Preferencias Generalizadas de la UE con aranceles reducidos desde enero de 2027",
@@ -381,6 +439,20 @@
    "url": "https://www.descifrado.com/2026/12/22/sector-farmaceutico-sumo-siete-anos-seguidos-de-crecimiento-con-un-alza-de-1481-en-2026/",
    "publicado": "2026-12-22T12:21+00:00",
    "generado": "2026-12-22T13:22+00:00",
+   "otros": []
+  },
+  {
+   "id": "8ba5ad5537f0",
+   "tipo": "titular",
+   "titular": "Banesco se consolida como líder de la banca privada en los principales indicadores financieros",
+   "original": "Banesco se consolida como líder de la banca privada en los principales indicadores financieros",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "Banca y Negocios",
+   "url": "https://www.bancaynegocios.com/banesco-se-consolida-como-lider-de-la-banca-privada-en-los-principales-indicadores-financieros/",
+   "publicado": "2026-12-22T12:18+00:00",
+   "generado": "2026-12-22T19:59+00:00",
    "otros": []
   },
   {
@@ -4197,76 +4269,6 @@
    "url": "https://www.descifrado.com/2026/12/18/gobierno-de-republica-dominicana-y-cavedom-buscan-portenciar-el-turismo-y-el-comercio/",
    "publicado": "2026-12-18T23:06+00:00",
    "generado": "2026-12-19T02:57+00:00",
-   "otros": []
-  },
-  {
-   "id": "0c5eaefe0234",
-   "tipo": "titular",
-   "titular": "EE. UU. afirma que Trump busca incrementar los envíos de petróleo estadounidense y venezolano hacia China",
-   "original": "EE. UU. afirma que Trump busca incrementar los envíos de petróleo estadounidense y venezolano hacia China",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "Confirmado",
-   "url": "https://confirmado.com.ve/ee-uu-afirma-que-trump-busca-incrementar-los-envios-de-petroleo-estadounidense-y-venezolano-hacia-china/",
-   "publicado": "2026-12-18T23:02+00:00",
-   "generado": "2026-12-18T23:05+00:00",
-   "otros": []
-  },
-  {
-   "id": "d7273e060864",
-   "tipo": "titular",
-   "titular": "En imágenes: destruyen más de 32 mil armas en la Sidor para convertirlas en cabillas",
-   "original": "En imágenes: destruyen más de 32 mil armas en la Sidor para convertirlas en cabillas",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 6,
-   "fuente": "2001 Online",
-   "url": "https://2001online.com/nacionales/en-imagenes-destruyen-mas-de-32-mil-armas-en-la-sidor-para-convertirlas-en-cabillas-20261218175800",
-   "publicado": "2026-12-18T22:45+00:00",
-   "generado": "2026-12-19T18:34+00:00",
-   "otros": []
-  },
-  {
-   "id": "0ec9eaba549a",
-   "tipo": "titular",
-   "titular": "Producción agrícola nacional alcanza 879.000 hectáreas en 2026",
-   "original": "Producción agrícola nacional alcanza 879.000 hectáreas en 2026",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "Radio Miraflores",
-   "url": "https://radiomiraflores.net.ve/produccion-agricola-nacional-alcanza-879-000-hectareas-en-2026/",
-   "publicado": "2026-12-18T22:40+00:00",
-   "generado": "2026-12-19T21:02+00:00",
-   "otros": []
-  },
-  {
-   "id": "c0a61325e775",
-   "tipo": "titular",
-   "titular": "Banco del Tesoro establece alianza con Amerant Bank para recuperar la corresponsalía bancaria en EE. UU.",
-   "original": "Banco del Tesoro establece alianza con Amerant Bank para recuperar la corresponsalía bancaria en EE. UU.",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 8,
-   "fuente": "Primera Edición Col",
-   "url": "https://primeraedicioncol.com/banco-del-tesoro-establece-alianza-con-amerant-bank-para-recuperar-la-corresponsalia-bancaria-en-ee-uu/",
-   "publicado": "2026-12-18T22:36+00:00",
-   "generado": "2026-12-18T23:05+00:00",
-   "otros": []
-  },
-  {
-   "id": "f7b2b8b57dc3",
-   "tipo": "titular",
-   "titular": "Cartera de crédito en Venezuela podría crecer entre 70% y 100% en 2027, según Pedro Pacheco",
-   "original": "Cartera de crédito en Venezuela podría crecer entre 70% y 100% en 2027, según Pedro Pacheco",
-   "resumen": "La cartera de crédito en Venezuela podría crecer entre 70% y 100% en 2027, según Pedro Pacheco, presidente de la Asociación Bancaria.",
-   "categoria": "Finanzas y banca",
-   "puntaje": 8,
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/cartera-de-credito-venezuela-2027/",
-   "publicado": "2026-12-18T22:32+00:00",
-   "generado": "2026-12-18T23:05+00:00",
    "otros": []
   }
  ]

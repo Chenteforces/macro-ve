@@ -1,25 +1,5 @@
 {
  "vistos": {
-  "1e8a15f7a314": "2026-12-18T19:45+00:00",
-  "91f98219fd17": "2026-12-18T19:45+00:00",
-  "9ea599727aa1": "2026-12-18T19:45+00:00",
-  "cb24f6a57f0c": "2026-12-18T19:45+00:00",
-  "0a67f389afe6": "2026-12-18T19:45+00:00",
-  "dbd3d8aeccfc": "2026-12-18T19:45+00:00",
-  "391cf88b9325": "2026-12-18T19:45+00:00",
-  "88bb1cf0d694": "2026-12-18T19:45+00:00",
-  "e1cf5192c4a5": "2026-12-18T19:45+00:00",
-  "0a00567fbd05": "2026-12-18T19:45+00:00",
-  "ccb409d1eece": "2026-12-18T19:45+00:00",
-  "7c6f86970794": "2026-12-18T19:45+00:00",
-  "11a22268d694": "2026-12-18T19:45+00:00",
-  "66da1a42fd18": "2026-12-18T19:45+00:00",
-  "284298bc0ebc": "2026-12-18T19:45+00:00",
-  "f6a1a2a6ffa1": "2026-12-18T19:45+00:00",
-  "d2834069cebf": "2026-12-18T19:45+00:00",
-  "1fbe9e87884a": "2026-12-18T19:45+00:00",
-  "ed60e6cfd946": "2026-12-18T19:45+00:00",
-  "547b149a5092": "2026-12-18T19:45+00:00",
   "28a84268d0a8": "2026-12-18T20:38+00:00",
   "715fba7c2ef8": "2026-12-18T20:38+00:00",
   "9fbfbedaaf16": "2026-12-18T20:38+00:00",
@@ -1414,27 +1394,44 @@
   "2d698e336f90": "2026-12-22T19:09+00:00",
   "9c01b5ce60e5": "2026-12-22T19:09+00:00",
   "497e22499434": "2026-12-22T19:09+00:00",
-  "1606b7123895": "2026-12-22T19:09+00:00"
+  "1606b7123895": "2026-12-22T19:09+00:00",
+  "2a5baa4455c2": "2026-12-22T19:59+00:00",
+  "17a8351f8556": "2026-12-22T19:59+00:00",
+  "5092d6b89e85": "2026-12-22T19:59+00:00",
+  "98b409f5f1e2": "2026-12-22T19:59+00:00",
+  "f1eaae3963ad": "2026-12-22T19:59+00:00",
+  "26b2574863e5": "2026-12-22T19:59+00:00",
+  "3fa17f29c904": "2026-12-22T19:59+00:00",
+  "085df5e941b8": "2026-12-22T19:59+00:00",
+  "4d430118a961": "2026-12-22T19:59+00:00",
+  "a899cdd2909a": "2026-12-22T19:59+00:00",
+  "1b7e4bb17e68": "2026-12-22T19:59+00:00",
+  "ca81232fdc7f": "2026-12-22T19:59+00:00",
+  "b8f7e6cd281a": "2026-12-22T19:59+00:00",
+  "87ba238909d9": "2026-12-22T19:59+00:00",
+  "cd7b7eb66f9a": "2026-12-22T19:59+00:00",
+  "2e3a43bb3384": "2026-12-22T19:59+00:00",
+  "8851192aca5d": "2026-12-22T19:59+00:00"
  },
  "pendientes": [
   {
-   "id": "73f276120165",
-   "titulo": "Baños y revistas millonarias, junto a comida para animales: rarezas del Presupuesto 2027",
-   "fuente": "El Carabobeño",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVnJDbFlPWDBscnNncTJ5VzR2S0pEaXhLUkVYUExtc29yMU1IYU9sSVRud0x3Z1pWT0lRWXZIdWFfVU03aHdXdnFrOTYwZWFfQTd5WjNna2hJdzlDTHczaEdIQUg4Qzhkc0FDeU1xbkhBbXdKN2JZTjFiMzZlMUVIam1hZFRXenRYbUx3UDR4OWxJb3Voc3JnMmdiQkNZeGZsdTFTemlVdGZUV25aQ082am5DdkdLaG8y?oc=5",
-   "fecha": "2026-12-22T14:33+00:00",
+   "id": "cd7b7eb66f9a",
+   "titulo": "Fedeindustria valora anuncio del acuerdo arancelario con Europa",
+   "fuente": "CiudadCCS",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5IeVphV3VNTUswMTgtUEVTUlFjMC1GRnJ4bjZXdU5HbjRZSnlsVXkzcXZhaGVJcW02RDJxYlk4Y05xVFlNU1o5b2tNS0E3X0gzY0w0d3hjYw?oc=5",
+   "fecha": "2026-12-22T08:21+00:00",
    "resumen": "",
    "gn": true,
    "puntaje": 7,
-   "categoria": "Fiscal",
+   "categoria": "Comercio exterior",
    "relacionados": []
   },
   {
-   "id": "8ba5ad5537f0",
-   "titulo": "Banesco se consolida como líder de la banca privada en los principales indicadores financieros",
-   "fuente": "Banca y Negocios",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNm5KN2s5UUV6TzlKSnI0VmNYajczZFZOa1ZvZ0treFQwN05aZEhIYzl6bHFQZ1B6YTBNS3ZKVjJVVjZld0ZuOGd3bTZMMzNCc3RBTVE1VjR3MUFtOGw5TUR1TlhtdVBiRDM3WHNEa2FucnRadW9vU3FSUkthbUNmMWpZZWI1WXlRRGZmVDk3NmkxVXFTV1ZuRnRiT0F4Zy10U3VYaDMzQlY3S2RWd1I0YVUwZEJXT0NtM0dEOWd6TkdvN1M3?oc=5",
-   "fecha": "2026-12-22T12:18+00:00",
+   "id": "2e3a43bb3384",
+   "titulo": "Corporación VNET C.A. | Oferta Pública de Papeles Comerciales al Portador. Emisión 2026 Serie V",
+   "fuente": "Finanzas Digital",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaml4MFBRMUNiZGdUSEU1QU0xMmpWUFl4N3J1d2NWSEFtbmJsa2d0MWZZLUR0cFo0UEVFQ0xCa1FPSHd5RlZaOEZjV1V3ME4wUlJBd2JFd3lxS3UzUXAyV3VPMU05ekNTYUdCQmtiM3lzSjE3MkhrUHp0R0swWTBSSlFBbkhZbVpUZk9rdUY3QQ?oc=5",
+   "fecha": "2026-12-22T04:05+00:00",
    "resumen": "",
    "gn": true,
    "puntaje": 7,
@@ -1475,6 +1472,18 @@
    "gn": true,
    "puntaje": 7,
    "categoria": "Empresas e inversión",
+   "relacionados": []
+  },
+  {
+   "id": "17a8351f8556",
+   "titulo": "Venezuela y Egipto impulsan sus vínculos económicos y energéticos en El Cairo",
+   "fuente": "Diario La Calle",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ1pMMnZrSDU4NC1ITVJkbWlHNk02SEY4aFdldlFkV1pIcXZjZlFuNXNuNlRiVm00WmVweXUyQkY3a1AtaXF3b0N1VjI4OVhseXI3c3ZfdlRKTDFick9pX1FTTEpHZ2QxM2x2QmdRSDlmdUZlUllpMXlQaFdSMjJ4ZmE5T0doOVFBbS0tZUt5UzROd2hsZGRCRExTZUY0YXQ5X3FN?oc=5",
+   "fecha": "2026-12-22T19:41+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Internacional",
    "relacionados": []
   },
   {
@@ -1528,28 +1537,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-22",
-  "llamadas": 32,
-  "notas": 70
+  "llamadas": 33,
+  "notas": 75
  },
  "ultima": {
-  "hora": "2026-12-22T19:09+00:00",
-  "titulares": 343,
-  "nuevos": 32,
+  "hora": "2026-12-22T19:59+00:00",
+  "titulares": 338,
+  "nuevos": 17,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "19:09:24 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "19:09:24 343 titulares recientes; 32 nuevos a evaluar; 10 pendientes",
-   "19:09:24 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "19:09:25 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "19:09:32 Titular (9): Economía venezolana perdió reservas y creció menos que en 2025 pese a duplicarse los ingre",
-   "19:09:32 Titular (9): OPEP respalda plan de Venezuela para elevar producción petrolera",
-   "19:09:32 Titular (8): Beneficios arancelarios de la UE impactarán inicialmente a 26% de las exportaciones no pet",
-   "19:09:33 Titular (7): Revelan qué porcentaje de la población usa Cashea: estudio",
-   "19:09:33 Titular (7): La vicepresidencia sectorial de economía proyecta alza en exportaciones no petroleras"
+   "19:59:26 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "19:59:26 338 titulares recientes; 17 nuevos a evaluar; 9 pendientes",
+   "19:59:26 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "19:59:33 Titular (9): Exportaciones de crudo venezolano a Estados Unidos superaron los 740.000 barriles diarios",
+   "19:59:33 Titular (8): Producción petrolera en Venezuela alcanza 1,2 millones de barriles diarios según experto",
+   "19:59:33 Titular (7): Baños y revistas millonarias, junto a comida para animales: rarezas del Presupuesto 2027",
+   "19:59:34 Titular (7): Batalla por el oro en Venezuela: dos compañías mineras chocan por un yacimiento, con Trump",
+   "19:59:34 Titular (7): Banesco se consolida como líder de la banca privada en los principales indicadores financi"
   ]
  }
 }
