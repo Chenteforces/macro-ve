@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-22T06:34+00:00",
+ "generado": "2026-12-22T07:50+00:00",
  "notas": [
+  {
+   "id": "68782bae15ef",
+   "tipo": "titular",
+   "titular": "¿Debe Venezuela abandonar la OPEP? Inversión, cuotas y riesgos de competir frente a la OPEP+",
+   "original": "¿Debe Venezuela abandonar la OPEP? Inversión, cuotas y riesgos de competir frente a la OPEP+",
+   "resumen": "¿Debe Venezuela abandonar la OPEP? Enrique González Porras analiza los riesgos para la inversión petrolera, las cuotas de producción y la renta nacional.",
+   "categoria": "Petróleo y energía",
+   "puntaje": 7,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/venezuela-abandonar-opep-riesgos-inversion/",
+   "publicado": "2026-12-22T07:10+00:00",
+   "generado": "2026-12-22T07:50+00:00",
+   "otros": []
+  },
   {
    "id": "f814d2737dd4",
    "tipo": "titular",
@@ -86,6 +100,22 @@
    "publicado": "2026-12-22T02:00+00:00",
    "generado": "2026-12-22T02:50+00:00",
    "otros": []
+  },
+  {
+   "id": "c83edf4511bc",
+   "tipo": "titular",
+   "titular": "Gerardo Lucas: El Presupuesto Chucuto 2027 y más inflación",
+   "original": "Gerardo Lucas: El Presupuesto Chucuto 2027 y más inflación",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 7,
+   "fuente": "LaPatilla.com",
+   "url": "https://lapatilla.com/2026/12/21/gerardo-lucas-el-presupuesto-chucuto-2027-y-mas-inflacion/",
+   "publicado": "2026-12-22T01:11+00:00",
+   "generado": "2026-12-22T07:50+00:00",
+   "otros": [
+    "#EnVideo📹l La Bolsa de Valores de Caracas registra una expansión relevante entre 2020 y 2026, reflejada en el aumento del interés por la inversión y en el mayor dinamismo del financiamiento empresarial. Según lo expuesto por el Superintendente Nacion (Instagram)"
+   ]
   },
   {
    "id": "e1b8dc3b4df8",
@@ -4305,39 +4335,6 @@
    "publicado": "2026-12-18T03:35+00:00",
    "generado": "2026-12-18T15:36+00:00",
    "original": "EEUU levanta sanciones contra hija de poderoso ministro del Interior de Venezuela"
-  },
-  {
-   "id": "7b68e33da067",
-   "tipo": "titular",
-   "titular": "EU quiere que energéticas refinen en China • Internacional",
-   "original": "EU quiere que energéticas refinen en China • Internacional",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "Forbes México",
-   "url": "https://forbes.com.mx/eu-quiere-que-energeticas-refinen-en-china/",
-   "publicado": "2026-12-18T03:00+00:00",
-   "generado": "2026-12-19T00:16+00:00",
-   "otros": []
-  },
-  {
-   "titular": "BCV y Comité de Tesoreros instalan mesa técnica de coordinación financiera",
-   "bajada": "El ente emisor y la banca nacional establecieron un espacio de trabajo para armonizar la política monetaria y fortalecer el sistema financiero.",
-   "cuerpo": [
-    "El Banco Central de Venezuela (BCV) y el Comité de Tesoreros de la banca nacional instalaron una mesa técnica el 17 de diciembre. El objetivo es coordinar la operatividad y el intercambio de información entre ambas partes.",
-    "La instancia busca armonizar los lineamientos de la política monetaria con la dinámica diaria de las instituciones bancarias, analizando las principales variables financieras del país para preservar la estabilidad del sistema."
-   ],
-   "importa": "La coordinación técnica es fundamental para la gestión de la liquidez y el control de la brecha cambiaria, que se ubicó en 14,1 % al 18 de diciembre de 2026.",
-   "dato": null,
-   "solo_titular": true,
-   "id": "0304d0b61971",
-   "categoria": "Finanzas y banca",
-   "puntaje": 9,
-   "fuente": "Noticias Venevisión",
-   "url": "https://noticiasvenevision.com/noticias/nacional/bcv-y-comite-de-tesoreros-instalan-mesa-tecnica-para-coordinar-operatividad-y-fortalecer-el-mercado-monetario",
-   "publicado": "2026-12-18T02:51+00:00",
-   "generado": "2026-12-18T15:36+00:00",
-   "original": "BCV y Comité de Tesoreros instalan mesa técnica para coordinar operatividad y fortalecer el mercado monetario"
   }
  ]
 }

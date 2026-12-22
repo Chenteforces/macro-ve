@@ -1542,29 +1542,39 @@
   "fce322b72a6e": "2026-12-22T06:34+00:00",
   "34eed2fff4d7": "2026-12-22T06:34+00:00",
   "3492a7d1a1d8": "2026-12-22T06:34+00:00",
-  "d6312c8f0365": "2026-12-22T06:34+00:00"
+  "d6312c8f0365": "2026-12-22T06:34+00:00",
+  "68782bae15ef": "2026-12-22T07:50+00:00",
+  "fb084b31b2cb": "2026-12-22T07:50+00:00",
+  "4b6543fb7dc6": "2026-12-22T07:50+00:00",
+  "c83edf4511bc": "2026-12-22T07:50+00:00",
+  "7a319c693956": "2026-12-22T07:50+00:00",
+  "ad764f87ce8b": "2026-12-22T07:50+00:00",
+  "4edb36aa0a3d": "2026-12-22T07:50+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-22",
-  "llamadas": 7,
-  "notas": 24
+  "llamadas": 9,
+  "notas": 26
  },
  "ultima": {
-  "hora": "2026-12-22T06:34+00:00",
-  "titulares": 314,
-  "nuevos": 4,
+  "hora": "2026-12-22T07:50+00:00",
+  "titulares": 289,
+  "nuevos": 7,
   "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'Venezuela exportaciones OR importaciones OR aranceles': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "06:34:04 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "06:34:04 314 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
-   "06:34:04 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "06:34:12 Titular (9): El acuerdo con Nabep da a Trump el control del petróleo venezolano que buscaba desde hace ",
-   "06:34:12 Titular (7): Delcy Rodríguez recibe en Caracas a directivos de firmas internacionales de ingeniería y a"
+   "07:51:01 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "07:51:01 Fuente con problema: GN 'Venezuela exportaciones OR importaciones OR aranceles': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "07:51:01 289 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
+   "07:51:02 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "07:51:04 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "07:51:10 Titular (7): ¿Debe Venezuela abandonar la OPEP? Inversión, cuotas y riesgos de competir frente a la OPE",
+   "07:51:11 Titular (7): Gerardo Lucas: El Presupuesto Chucuto 2027 y más inflación"
   ]
  }
 }
