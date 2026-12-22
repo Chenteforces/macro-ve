@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T05:46+00:00",
+ "generado": "2026-12-22T06:34+00:00",
  "notas": [
   {
    "id": "f814d2737dd4",
@@ -13,6 +13,20 @@
    "url": "https://www.larepublica.co/opinion/editorial/un-cierre-de-ano-en-buen-camino-de-mejora-fiscal-4551224",
    "publicado": "2026-12-22T05:01+00:00",
    "generado": "2026-12-22T05:46+00:00",
+   "otros": []
+  },
+  {
+   "id": "34eed2fff4d7",
+   "tipo": "titular",
+   "titular": "El acuerdo con Nabep da a Trump el control del petróleo venezolano que buscaba desde hace décadas, según ‘The New York Times’",
+   "original": "El acuerdo con Nabep da a Trump el control del petróleo venezolano que buscaba desde hace décadas, según ‘The New York Times’",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Economía Digital",
+   "url": "https://www.economiadigital.es/economia/acuerdo-nabep-da-trump-control-petroleo-venezolano-buscaba-hace-decadas-the-new-york-times.html",
+   "publicado": "2026-12-22T05:00+00:00",
+   "generado": "2026-12-22T06:34+00:00",
    "otros": []
   },
   {
@@ -169,6 +183,20 @@
    "url": "https://americaeconomica.com/noticia/venezuela/el-comercio-entre-venezuela-y-la-union-europea-supera-en-diez-meses-el-doble-de-todo-2025.html",
    "publicado": "2026-12-21T23:45+00:00",
    "generado": "2026-12-22T00:53+00:00",
+   "otros": []
+  },
+  {
+   "id": "d6312c8f0365",
+   "tipo": "titular",
+   "titular": "Delcy Rodríguez recibe en Caracas a directivos de firmas internacionales de ingeniería y arquitectura",
+   "original": "Delcy Rodríguez recibe en Caracas a directivos de firmas internacionales de ingeniería y arquitectura",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "La Radio del Sur",
+   "url": "https://www.laradiodelsur.com.ve/delcy-rodriguez-recibe-en-caracas-a-directivos-de-firmas-internacionales-de-ingenieria-y-arquitectura/",
+   "publicado": "2026-12-21T23:30+00:00",
+   "generado": "2026-12-22T06:34+00:00",
    "otros": []
   },
   {
@@ -4310,47 +4338,6 @@
    "publicado": "2026-12-18T02:51+00:00",
    "generado": "2026-12-18T15:36+00:00",
    "original": "BCV y Comité de Tesoreros instalan mesa técnica para coordinar operatividad y fortalecer el mercado monetario"
-  },
-  {
-   "titular": "BCV y banca nacional coordinan políticas para el Plan Venezuela Renace",
-   "bajada": "La mesa técnica busca fortalecer la confianza en la moneda nacional y acompañar los objetivos de crecimiento productivo del país.",
-   "cuerpo": [
-    "El BCV y el Comité de Tesoreros de la banca nacional establecieron canales permanentes de articulación técnica. Esta iniciativa forma parte de la agenda de diálogo institucional del ente emisor.",
-    "El organismo destacó que este trabajo conjunto acompaña el Plan Venezuela Renace, con el fin de consolidar la confianza en el bolívar y fomentar el crecimiento productivo nacional."
-   ],
-   "importa": "El fortalecimiento de la confianza en la moneda nacional es un objetivo central frente a una inflación interanual de 306,8 % registrada en noviembre de 2026.",
-   "dato": null,
-   "solo_titular": false,
-   "id": "9e11c3dce407",
-   "categoria": "Finanzas y banca",
-   "puntaje": 9,
-   "fuente": "La Prensa de Monagas",
-   "url": "https://laprensademonagas.com/bcv-instala-mesa-tecnica-con-el-comite-de-tesoreros-de-la-banca-nacional/",
-   "publicado": "2026-12-18T02:40+00:00",
-   "generado": "2026-12-18T15:36+00:00",
-   "original": "BCV abre mesa de trabajo con tesoreros de la banca para coordinar políticas monetarias"
-  },
-  {
-   "titular": "SENIAT anuncia reforma tributaria para 2027 con alivios fiscales",
-   "bajada": "El plan contempla la eliminación de multas, intereses y aportes parafiscales, además de un umbral de exención de 700 euros.",
-   "cuerpo": [
-    "El superintendente del SENIAT, Román Maniglia, presentó la Reforma Tributaria 2027 bajo el Plan Venezuela Renace. La propuesta incluye la eliminación de multas e intereses para quienes se adhieran a una amnistía fiscal, buscando iniciar el ejercicio con parámetros definidos.",
-    "El esquema propone anclar la Unidad Tributaria al tipo de cambio oficial del BCV y reducir la carga parafiscal en áreas como ciencia, tecnología y turismo, lo que representaría una rebaja de entre 7,5 % y 11 %. Asimismo, se establece un umbral de exención para quienes perciban el equivalente a 700 euros."
-   ],
-   "importa": "La reducción de la carga fiscal podría incentivar la formalización económica y mejorar el flujo de caja de las empresas, impactando positivamente en la recaudación que alcanzó 1.410 MM US$ en noviembre de 2026.",
-   "dato": {
-    "v": "700 euros",
-    "t": "umbral de exención de declaración"
-   },
-   "solo_titular": false,
-   "id": "a02597bc7a51",
-   "categoria": "Fiscal",
-   "puntaje": 9,
-   "fuente": "Noticias Barquisimeto",
-   "url": "https://www.noticiasbarquisimeto.com/seniat-impulsa-alivio-fiscal-para-el-ano-2027/",
-   "publicado": "2026-12-18T02:03+00:00",
-   "generado": "2026-12-18T15:40+00:00",
-   "original": "SENIAT impulsa alivio fiscal para el año 2027"
   }
  ]
 }

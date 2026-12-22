@@ -1538,29 +1538,33 @@
   "19f841a3c960": "2026-12-22T05:46+00:00",
   "ebde31713df8": "2026-12-22T05:46+00:00",
   "2c45288c5e72": "2026-12-22T05:46+00:00",
-  "a76a17050662": "2026-12-22T05:46+00:00"
+  "a76a17050662": "2026-12-22T05:46+00:00",
+  "fce322b72a6e": "2026-12-22T06:34+00:00",
+  "34eed2fff4d7": "2026-12-22T06:34+00:00",
+  "3492a7d1a1d8": "2026-12-22T06:34+00:00",
+  "d6312c8f0365": "2026-12-22T06:34+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-22",
-  "llamadas": 6,
-  "notas": 22
+  "llamadas": 7,
+  "notas": 24
  },
  "ultima": {
-  "hora": "2026-12-22T05:46+00:00",
-  "titulares": 313,
-  "nuevos": 5,
+  "hora": "2026-12-22T06:34+00:00",
+  "titulares": 314,
+  "nuevos": 4,
   "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "05:46:51 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "05:46:51 313 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
-   "05:46:52 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "05:46:58 Titular (7): Un cierre de año en buen camino de mejora fiscal",
-   "05:46:58 Titular (6): El petróleo de Texas sube un 0,85%, impulsado por los últimos ataques en Oriente Medio"
+   "06:34:04 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "06:34:04 314 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
+   "06:34:04 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "06:34:12 Titular (9): El acuerdo con Nabep da a Trump el control del petróleo venezolano que buscaba desde hace ",
+   "06:34:12 Titular (7): Delcy Rodríguez recibe en Caracas a directivos de firmas internacionales de ingeniería y a"
   ]
  }
 }
