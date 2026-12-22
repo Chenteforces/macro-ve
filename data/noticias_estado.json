@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "0c5eaefe0234": "2026-12-18T23:05+00:00",
-  "91eaac6f438f": "2026-12-18T23:05+00:00",
-  "c0a61325e775": "2026-12-18T23:05+00:00",
-  "f7b2b8b57dc3": "2026-12-18T23:05+00:00",
-  "d53de7927510": "2026-12-18T23:05+00:00",
-  "eb0ce020caeb": "2026-12-18T23:05+00:00",
-  "188ee97f9809": "2026-12-18T23:05+00:00",
-  "53be13d29ea2": "2026-12-18T23:05+00:00",
   "6612bd22ce1f": "2026-12-18T23:44+00:00",
   "9edddf145ec1": "2026-12-18T23:44+00:00",
   "182f5d0da22a": "2026-12-18T23:44+00:00",
@@ -1424,43 +1416,34 @@
   "403237fbf015": "2026-12-22T22:50+00:00",
   "2e3b11c12922": "2026-12-22T22:50+00:00",
   "dfa79289b201": "2026-12-22T22:50+00:00",
-  "6d9b8cb6e4b8": "2026-12-22T22:50+00:00"
+  "6d9b8cb6e4b8": "2026-12-22T22:50+00:00",
+  "66299c227590": "2026-12-22T23:33+00:00",
+  "0c22ac3f3ab6": "2026-12-22T23:33+00:00",
+  "a2525014488d": "2026-12-22T23:33+00:00",
+  "6ed9cfc1bdb2": "2026-12-22T23:33+00:00",
+  "200f5fabd600": "2026-12-22T23:33+00:00",
+  "3d1628301032": "2026-12-22T23:33+00:00",
+  "df67ba02cf60": "2026-12-22T23:33+00:00",
+  "3d152c5e8f66": "2026-12-22T23:33+00:00",
+  "39aee626f340": "2026-12-22T23:33+00:00",
+  "76b3e9674a51": "2026-12-22T23:33+00:00",
+  "680fafd69586": "2026-12-22T23:33+00:00",
+  "73e81f88c3a0": "2026-12-22T23:33+00:00",
+  "b956aa1a2490": "2026-12-22T23:33+00:00",
+  "d31e1bf066dc": "2026-12-22T23:33+00:00",
+  "04ffab461089": "2026-12-22T23:33+00:00"
  },
  "pendientes": [
   {
-   "id": "cbe2ba93229f",
-   "titulo": "Estiman que Nueva Esparta cerrara el año con un crecimiento del 88% en el flujo de pasajeros aéreos",
-   "fuente": "Banca y Negocios",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd2N0Q244cmJ3MFA4RFFVdHFXUTRYMEtURUt3NXFSeGF0ZGJxUlA5T1F0MTdHN0tjMnY0dVNzckJJNzRhMFFwcFEtdEs0a2dUVVVfLUViYVp5dHA3bklRMXo1LVNNcW4wSUxQY3lLcjczQl9SRWFURGhadi1tY1hwQVBkeG16VVV6aDN3anFDT2ZoTlZwaGhhYnc0c184NmJuMnAxb09jZ0VGbnEwem9FNk52ZzhNVUhFdGFmaTd6RUE0M3lmeXhvb3VOS2RRQjRyeUlsUmpSdw?oc=5",
-   "fecha": "2026-12-22T18:03+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Comercio exterior",
-   "relacionados": []
-  },
-  {
-   "id": "8f694c3f57e5",
-   "titulo": "Integridad de activos ante el reto de la reactivación petrolera",
-   "fuente": "Inspenet",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15aXpzTFdhdE85T3dVWi1TbXVXOVhVN2VKblZvdUljaTdBcC1Ta3BDcGIyazVLRXY0MkF0eGQwR0ZqXzJqMUpDazY2NjF3YVRLRHFkUy1jRkhJNHlkOUJ4VGZvaGFBdHl4eGprVlcxd1F6dDRTeDRJ?oc=5",
-   "fecha": "2026-12-22T14:47+00:00",
+   "id": "b956aa1a2490",
+   "titulo": "El crudo Merey venezolano afronta problemas de agua y fletes - Noticias y Estadísticas",
+   "fuente": "IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQWQyYzY3UVowdmNybFlKS0lyeUg5bEpWX25KUnlhNmw0OGxXY1I2d0xPelhSTGhOckV0Y3FwVTllc2RldjdKUmhBX1FkM0ZfYTBydzEteGhmaW8tQnFCbk4wZS1RbHF1NmtvRENDV2JydEE0TjJaNkN5Vi1TTzZ3N2dyQlJ2MGo0a2lvbFYxMnlEMWljakE?oc=5",
+   "fecha": "2026-12-22T13:24+00:00",
    "resumen": "",
    "gn": true,
    "puntaje": 6,
    "categoria": "Petróleo y energía",
-   "relacionados": []
-  },
-  {
-   "id": "445ff41ddade",
-   "titulo": "¡Al rescate del Niño Jesús! Venezolanos gastan un promedio de 20 dólares por regalo y se apoyan en compras a cuotas",
-   "fuente": "La Otra Versión",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZmUyUnllRWEwQVlRdFVIT0dIT1NrN2p4VnB6S1lBMkotYzFNQkszdnIxTHk4cDd0cHhGUlR1cXRsUTRHaWpLYmVKVktGRkVMNEpxZUJod0lteWpDUVlxazhnTE9JNHdSby1lYVdwaGJMcnZaQkxsT09jVi1uRVliMzJSVjNTc1EtT3JzOXFZSF9RcE9oUlZNRUp5QmFUS2hER3ZKRlNQLXphSlZUNTNQbjBrNnVEVVVwRnBYS040NWlPdmpHUmxkMVY0OWhHVFNJNDJEaUc2WQ?oc=5",
-   "fecha": "2026-12-22T14:17+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Precios",
    "relacionados": []
   },
   {
@@ -1478,31 +1461,29 @@
  ],
  "cuota": {
   "fecha": "2026-12-22",
-  "llamadas": 38,
-  "notas": 95
+  "llamadas": 39,
+  "notas": 100
  },
  "ultima": {
-  "hora": "2026-12-22T22:50+00:00",
-  "titulares": 261,
-  "nuevos": 10,
+  "hora": "2026-12-22T23:33+00:00",
+  "titulares": 291,
+  "nuevos": 15,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "GN 'Venezuela exportaciones OR importaciones OR aranceles': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "22:50:57 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "22:50:57 Fuente con problema: GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "22:50:57 Fuente con problema: GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "22:50:58 261 titulares recientes; 10 nuevos a evaluar; 6 pendientes",
-   "22:50:58 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "22:51:04 Titular (9): Venezuela entrega licencia de gas a Shell y sella pacto con Eneva",
-   "22:51:04 Titular (9): (VENEZUELA) AN SANCIONA REFORMA DEL CÓDIGO ORGÁNICO TRIBUTARIO",
-   "22:51:04 Titular (8): #EnVideo| El director general de Eneva Venezuela, Iván del Jesús Betancourt, calificó la s",
-   "22:51:05 Titular (6): Crisis eléctrica asfixia al comercio en Barinas: reportan cierre de 200 carnicerías",
-   "22:51:05 Titular (6): Venezuela y Egipto impulsan sus vínculos económicos y energéticos en El Cairo"
+   "23:33:12 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "23:33:12 Fuente con problema: GN 'Venezuela exportaciones OR importaciones OR aranceles': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "23:33:12 291 titulares recientes; 15 nuevos a evaluar; 4 pendientes",
+   "23:33:12 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "23:33:22 Titular (8): Valero y Citgo fueron los principales compradores de petróleo venezolano en el tercer trim",
+   "23:33:22 Titular (8): Venezuela tendría un crecimiento económico de hasta 12,8% en 2027, pero la recuperación aú",
+   "23:33:23 Titular (6): Estiman que Nueva Esparta cerrara el año con un crecimiento del 88% en el flujo de pasajer",
+   "23:33:23 Titular (6): Integridad de activos ante el reto de la reactivación petrolera",
+   "23:33:23 Titular (6): ¡Al rescate del Niño Jesús! Venezolanos gastan un promedio de 20 dólares por regalo y se a"
   ]
  }
 }
