@@ -1552,32 +1552,44 @@
   "4edb36aa0a3d": "2026-12-22T07:50+00:00",
   "e9be8fd2fb2d": "2026-12-22T08:51+00:00",
   "64a7fb5934da": "2026-12-22T08:51+00:00",
-  "3d945714e7f6": "2026-12-22T08:51+00:00"
+  "3d945714e7f6": "2026-12-22T08:51+00:00",
+  "2c52941b6253": "2026-12-22T09:47+00:00",
+  "cae2edf2f986": "2026-12-22T09:47+00:00",
+  "1832885dc541": "2026-12-22T09:47+00:00",
+  "fd1bd16b442b": "2026-12-22T09:47+00:00",
+  "f39e1550d31a": "2026-12-22T09:47+00:00",
+  "3dc061f2f321": "2026-12-22T09:47+00:00",
+  "7b2da0127904": "2026-12-22T09:47+00:00",
+  "3d3120bd44dd": "2026-12-22T09:47+00:00",
+  "86d59f507a7d": "2026-12-22T09:47+00:00",
+  "dc7bc994c4d2": "2026-12-22T09:47+00:00",
+  "e1f70e4ff30d": "2026-12-22T09:47+00:00",
+  "082a425268f7": "2026-12-22T09:47+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-22",
-  "llamadas": 10,
-  "notas": 27
+  "llamadas": 12,
+  "notas": 31
  },
  "ultima": {
-  "hora": "2026-12-22T08:51+00:00",
-  "titulares": 274,
-  "nuevos": 3,
-  "redactadas": 1,
+  "hora": "2026-12-22T09:47+00:00",
+  "titulares": 316,
+  "nuevos": 12,
+  "redactadas": 4,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "GN 'Venezuela exportaciones OR importaciones OR aranceles': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "08:51:07 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "08:51:07 Fuente con problema: GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "08:51:07 Fuente con problema: GN 'Venezuela exportaciones OR importaciones OR aranceles': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "08:51:07 274 titulares recientes; 3 nuevos a evaluar; 0 pendientes",
-   "08:51:07 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "08:51:18 Titular (7): Profranquicias prevé llegada de empresas y marcas extranjeras a Venezuela en 2027 – Notici"
+   "09:47:51 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "09:47:51 316 titulares recientes; 12 nuevos a evaluar; 0 pendientes",
+   "09:47:51 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "09:47:52 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "09:48:01 Titular (9): ExxonMobil negocia volver a Venezuela entre el laudo de 2007 y Rusia",
+   "09:48:02 Titular (8): BCV y ABV abordan agenda 2027 en ciberseguridad, crédito, estabilidad macroeconómica en el",
+   "09:48:02 Titular (7): Banca internacional, pagos transfronterizos y el reto de producir en Venezuela",
+   "09:48:02 Titular (7): Bloomberg: El renacer de los hoteles de lujo en Venezuela"
   ]
  }
 }
