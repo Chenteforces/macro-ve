@@ -1568,30 +1568,47 @@
   "2af1126c6bc2": "2026-12-22T10:44+00:00",
   "d239b1357130": "2026-12-22T10:44+00:00",
   "59c9706adc53": "2026-12-22T10:44+00:00",
-  "e09a8bada2ca": "2026-12-22T10:44+00:00"
+  "e09a8bada2ca": "2026-12-22T10:44+00:00",
+  "f88dff9be7bd": "2026-12-22T11:25+00:00",
+  "655938a6d080": "2026-12-22T11:25+00:00",
+  "ca9bc293d57f": "2026-12-22T11:25+00:00",
+  "30dbc6e5653c": "2026-12-22T11:25+00:00",
+  "6192fcb051e6": "2026-12-22T11:25+00:00",
+  "23410162c0a0": "2026-12-22T11:25+00:00",
+  "3b2f3ab4d434": "2026-12-22T11:25+00:00",
+  "0c046cc1ae9d": "2026-12-22T11:25+00:00",
+  "d6b48efb412f": "2026-12-22T11:25+00:00",
+  "8ffac324a9fd": "2026-12-22T11:25+00:00",
+  "e57c0da195e5": "2026-12-22T11:25+00:00",
+  "4ba21cce336e": "2026-12-22T11:25+00:00",
+  "e1cfe76e6586": "2026-12-22T11:25+00:00",
+  "64a6ab4aa761": "2026-12-22T11:25+00:00",
+  "180a7d554422": "2026-12-22T11:25+00:00",
+  "4cfe51139c02": "2026-12-22T11:25+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-22",
-  "llamadas": 13,
-  "notas": 32
+  "llamadas": 15,
+  "notas": 35
  },
  "ultima": {
-  "hora": "2026-12-22T10:44+00:00",
-  "titulares": 274,
-  "nuevos": 4,
-  "redactadas": 1,
+  "hora": "2026-12-22T11:25+00:00",
+  "titulares": 324,
+  "nuevos": 16,
+  "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "10:44:59 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "10:44:59 Fuente con problema: GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "10:44:59 274 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
-   "10:44:59 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "10:45:05 Titular (9): Cotización oficial del dólar y euro del 22 de diciembre: precio fijado por el BCV"
+   "11:26:01 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "11:26:01 324 titulares recientes; 16 nuevos a evaluar; 0 pendientes",
+   "11:26:01 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "11:26:01 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "11:26:13 Titular (9): AN sanciona reforma de la Ley de Impuesto Sobre la Renta",
+   "11:26:13 Titular (7): Dólar Binance hoy en Venezuela: 1085.7 bolívares, brecha de 14.47%",
+   "11:26:13 Titular (6): Betancourt, petróleo venezolano y legado de Rubio"
   ]
  }
 }

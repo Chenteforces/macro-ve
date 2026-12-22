@@ -1,6 +1,34 @@
 {
- "generado": "2026-12-22T10:44+00:00",
+ "generado": "2026-12-22T11:25+00:00",
  "notas": [
+  {
+   "id": "ca9bc293d57f",
+   "tipo": "titular",
+   "titular": "AN sanciona reforma de la Ley de Impuesto Sobre la Renta",
+   "original": "AN sanciona reforma de la Ley de Impuesto Sobre la Renta",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 9,
+   "fuente": "Analitica.com",
+   "url": "https://www.analitica.com/actualidad/actualidad-nacional/an-sanciona-reforma-de-la-ley-de-impuesto-sobre-la-renta/",
+   "publicado": "2026-12-22T10:58+00:00",
+   "generado": "2026-12-22T11:25+00:00",
+   "otros": []
+  },
+  {
+   "id": "0c046cc1ae9d",
+   "tipo": "titular",
+   "titular": "Dólar Binance hoy en Venezuela: 1085.7 bolívares, brecha de 14.47%",
+   "original": "Dólar Binance hoy en Venezuela: 1085.7 bolívares, brecha de 14.47%",
+   "resumen": "",
+   "categoria": "Cambiario",
+   "puntaje": 7,
+   "fuente": "Criptotendencias",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaEZjUUx1MGwweTYwaWxCaTN0TndXWU9IdkdTNW9LcUIwVzdvdjh5SUxGTU91YlVQXzlTS2lyM2Z4cWNwcnJoTWtHQXRWUFFJbDBuNzc4QVBpN0RDTDBIWVg2UGNSMnpNUUJMaVdIRTNrblZ3eW51d2dkRDlFR1pqZWh5WC1heWF1RzNyM2VfMTBlVnJTekE?oc=5",
+   "publicado": "2026-12-22T10:31+00:00",
+   "generado": "2026-12-22T11:25+00:00",
+   "otros": []
+  },
   {
    "id": "59c9706adc53",
    "tipo": "titular",
@@ -483,6 +511,20 @@
    "url": "https://www.portafolio.co/internacional/union-europea-reducira-aranceles-a-productos-de-venezuela-desde-2027-estos-seran-los-beneficiados-508763",
    "publicado": "2026-12-21T20:11+00:00",
    "generado": "2026-12-21T23:09+00:00",
+   "otros": []
+  },
+  {
+   "id": "180a7d554422",
+   "tipo": "titular",
+   "titular": "Betancourt, petróleo venezolano y legado de Rubio",
+   "original": "Betancourt, petróleo venezolano y legado de Rubio",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 6,
+   "fuente": "Fox News",
+   "url": "https://www.foxnews.com/video/6410004020112",
+   "publicado": "2026-12-21T20:05+00:00",
+   "generado": "2026-12-22T11:25+00:00",
    "otros": []
   },
   {
@@ -4247,64 +4289,6 @@
    "url": "https://holanews.com/ministro-cree-que-el-entendimiento-politico-en-venezuela-permite-nuevas-inversiones-2/",
    "publicado": "2026-12-18T14:55+00:00",
    "generado": "2026-12-19T14:28+00:00",
-   "otros": []
-  },
-  {
-   "titular": "Asamblea Nacional realiza consulta sobre reforma tributaria",
-   "bajada": "Parlamento y sectores productivos discuten el proyecto de reforma del Código Orgánico Tributario y leyes conexas.",
-   "cuerpo": [
-    "La Asamblea Nacional llevó a cabo una consulta pública sobre el Proyecto de Reforma del Código Orgánico Tributario (COT) en el Palacio Federal Legislativo, con la participación de representantes de gremios, empresas y especialistas.",
-    "Durante la jornada, la Comisión Permanente de Economía, Finanzas y Desarrollo Nacional revisó los 356 artículos aprobados en segunda discusión. El diputado José Gregorio Vielma Mora señaló que la agenda legislativa abarca las reformas de las leyes de Impuesto sobre la Renta y del IVA, además de propuestas de amnistía."
-   ],
-   "importa": "La discusión de estas normativas impacta directamente sobre la estructura impositiva y la formalización de los contribuyentes en el sistema económico nacional.",
-   "dato": {
-    "v": "356 artículos",
-    "t": "revisados del proyecto del COT"
-   },
-   "solo_titular": false,
-   "id": "0627ae158a8b",
-   "categoria": "Fiscal",
-   "puntaje": 9,
-   "fuente": "Correo del Orinoco",
-   "url": "http://www.correodelorinoco.gob.ve/asamblea-nacional-consulta-reforma-tributaria-sectores-productivos/",
-   "publicado": "2026-12-18T14:39+00:00",
-   "generado": "2026-12-18T16:39+00:00",
-   "original": "Asamblea Nacional consulta reforma tributaria con sectores productivos"
-  },
-  {
-   "titular": "Fitch Ratings valora normalización financiera de Venezuela con organismos multilaterales",
-   "bajada": "La calificadora destaca el pago de deuda al BID y acuerdos con la CAF como pasos positivos para el perfil crediticio de estas instituciones.",
-   "cuerpo": [
-    "Fitch Ratings señaló que la cancelación de 2.870 millones de dólares en obligaciones vencidas con el Banco Interamericano de Desarrollo (BID) mejora el perfil crediticio de la entidad al eliminar activos improductivos.",
-    "Respecto a la CAF, la calificadora valoró el acuerdo de suscripción de capital a 15 años, aunque advirtió que Venezuela mantiene deudas pendientes con este organismo."
-   ],
-   "importa": "La regularización con multilaterales es clave para que Venezuela recupere acceso al crédito internacional, actualmente limitado.",
-   "dato": {
-    "v": "2.870 millones de US$",
-    "t": "Deuda cancelada con el BID"
-   },
-   "solo_titular": false,
-   "id": "a4d2fd6eff82",
-   "categoria": "Internacional",
-   "puntaje": 9,
-   "fuente": "Bloomberg Línea",
-   "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/fitch-ratings-destaca-el-impacto-positivo-de-los-acuerdos-con-venezuela-en-el-bid-y-la-caf/",
-   "publicado": "2026-12-18T14:34+00:00",
-   "generado": "2026-12-18T15:29+00:00",
-   "original": "Fitch Ratings destaca el impacto positivo de los acuerdos con Venezuela en el BID y la CAF"
-  },
-  {
-   "id": "8410affa27fe",
-   "tipo": "titular",
-   "titular": "Venezuela central bank boosts dollar sales to $19.3bn",
-   "original": "Venezuela central bank boosts dollar sales to $19.3bn",
-   "resumen": "",
-   "categoria": "Cambiario",
-   "puntaje": 10,
-   "fuente": "TradingView",
-   "url": "https://es.tradingview.com/news/moodys:b056efbdc66ca:0-venezuela-central-bank-boosts-dollar-sales-to-19-3bn/",
-   "publicado": "2026-12-18T14:14+00:00",
-   "generado": "2026-12-19T09:07+00:00",
    "otros": []
   }
  ]
