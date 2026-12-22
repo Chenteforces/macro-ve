@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-22T07:50+00:00",
+ "generado": "2026-12-22T08:51+00:00",
  "notas": [
+  {
+   "id": "e9be8fd2fb2d",
+   "tipo": "titular",
+   "titular": "Profranquicias prevé llegada de empresas y marcas extranjeras a Venezuela en 2027 – Noticias de Barquisimeto",
+   "original": "Profranquicias prevé llegada de empresas y marcas extranjeras a Venezuela en 2027 – Noticias de Barquisimeto",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "Promar TV",
+   "url": "https://www.promar.tv/2026/12/09/profranquicias-preve-llegada-de-empresas-y-marcas-extranjeras-a-venezuela-en-2027/",
+   "publicado": "2026-12-22T07:41+00:00",
+   "generado": "2026-12-22T08:51+00:00",
+   "otros": []
+  },
   {
    "id": "68782bae15ef",
    "tipo": "titular",
@@ -4316,25 +4330,6 @@
    "publicado": "2026-12-18T04:32+00:00",
    "generado": "2026-12-18T23:44+00:00",
    "otros": []
-  },
-  {
-   "titular": "EE. UU. levanta sanciones contra la ministra de Turismo, Daniella Cabello",
-   "bajada": "La medida se enmarca en el contexto de cambios políticos tras la captura de Nicolás Maduro y la apertura de sectores estratégicos a capital privado.",
-   "cuerpo": [
-    "El Departamento del Tesoro estadounidense levantó las sanciones contra Daniella Cabello, actual ministra de Turismo. La funcionaria estaba sancionada desde 2024 por su vinculación con la reelección de Nicolás Maduro.",
-    "El reporte destaca que esta acción ocurre tras la captura de Maduro en enero de 2026. Actualmente, el gobierno interino de Delcy Rodríguez mantiene la apertura de los sectores petrolero, minero y eléctrico a la inversión privada."
-   ],
-   "importa": "La progresiva eliminación de sanciones personales y económicas es un factor clave en la actual política de apertura hacia capitales privados en sectores estratégicos.",
-   "dato": null,
-   "solo_titular": false,
-   "id": "b586b8d5be9e",
-   "categoria": "Internacional",
-   "puntaje": 9,
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/estados-unidos/eeuu-levanta-sanciones-contra-hija-de-poderoso-ministro-del-interior-de-venezuela-nid18122026/",
-   "publicado": "2026-12-18T03:35+00:00",
-   "generado": "2026-12-18T15:36+00:00",
-   "original": "EEUU levanta sanciones contra hija de poderoso ministro del Interior de Venezuela"
   }
  ]
 }

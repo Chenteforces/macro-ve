@@ -1549,32 +1549,35 @@
   "c83edf4511bc": "2026-12-22T07:50+00:00",
   "7a319c693956": "2026-12-22T07:50+00:00",
   "ad764f87ce8b": "2026-12-22T07:50+00:00",
-  "4edb36aa0a3d": "2026-12-22T07:50+00:00"
+  "4edb36aa0a3d": "2026-12-22T07:50+00:00",
+  "e9be8fd2fb2d": "2026-12-22T08:51+00:00",
+  "64a7fb5934da": "2026-12-22T08:51+00:00",
+  "3d945714e7f6": "2026-12-22T08:51+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-22",
-  "llamadas": 9,
-  "notas": 26
+  "llamadas": 10,
+  "notas": 27
  },
  "ultima": {
-  "hora": "2026-12-22T07:50+00:00",
-  "titulares": 289,
-  "nuevos": 7,
-  "redactadas": 2,
+  "hora": "2026-12-22T08:51+00:00",
+  "titulares": 274,
+  "nuevos": 3,
+  "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
    "GN 'Venezuela exportaciones OR importaciones OR aranceles': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "07:51:01 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "07:51:01 Fuente con problema: GN 'Venezuela exportaciones OR importaciones OR aranceles': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "07:51:01 289 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
-   "07:51:02 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "07:51:04 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "07:51:10 Titular (7): ¿Debe Venezuela abandonar la OPEP? Inversión, cuotas y riesgos de competir frente a la OPE",
-   "07:51:11 Titular (7): Gerardo Lucas: El Presupuesto Chucuto 2027 y más inflación"
+   "08:51:07 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "08:51:07 Fuente con problema: GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "08:51:07 Fuente con problema: GN 'Venezuela exportaciones OR importaciones OR aranceles': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "08:51:07 274 titulares recientes; 3 nuevos a evaluar; 0 pendientes",
+   "08:51:07 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "08:51:18 Titular (7): Profranquicias prevé llegada de empresas y marcas extranjeras a Venezuela en 2027 – Notici"
   ]
  }
 }
