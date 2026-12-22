@@ -1618,30 +1618,78 @@
   "6d1673a7770e": "2026-12-22T13:22+00:00",
   "74b7b0c1aa5e": "2026-12-22T13:22+00:00",
   "65c7b51c49f1": "2026-12-22T13:22+00:00",
-  "36a6e6967674": "2026-12-22T13:22+00:00"
+  "36a6e6967674": "2026-12-22T13:22+00:00",
+  "e8589dac33db": "2026-12-22T14:23+00:00",
+  "08f12d6576db": "2026-12-22T14:23+00:00",
+  "0541eeba3819": "2026-12-22T14:23+00:00",
+  "43bda2a5ec56": "2026-12-22T14:23+00:00",
+  "ca6ccd01e464": "2026-12-22T14:23+00:00",
+  "e6ecd3335f57": "2026-12-22T14:23+00:00",
+  "8585b2ecba07": "2026-12-22T14:23+00:00",
+  "95cb8e14ea61": "2026-12-22T14:23+00:00",
+  "6733857adff9": "2026-12-22T14:23+00:00",
+  "afd2194bc7fb": "2026-12-22T14:23+00:00",
+  "84da88da4064": "2026-12-22T14:23+00:00",
+  "35b1373c9d6d": "2026-12-22T14:23+00:00",
+  "c5ac7b8bbb85": "2026-12-22T14:23+00:00",
+  "03208f9ceff2": "2026-12-22T14:23+00:00",
+  "1ebc61e25ac4": "2026-12-22T14:23+00:00",
+  "6fefcb5cf10b": "2026-12-22T14:23+00:00",
+  "bb03ec99d102": "2026-12-22T14:23+00:00",
+  "bcbb0cfb9853": "2026-12-22T14:23+00:00",
+  "e53799af96df": "2026-12-22T14:23+00:00",
+  "3344ddd5dd8b": "2026-12-22T14:23+00:00"
  },
- "pendientes": [],
+ "pendientes": [
+  {
+   "id": "e53799af96df",
+   "titulo": "Estudio reporta que el 60 % de los venezolanos utilizan Cashea",
+   "fuente": "Radio America",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYW4wWEVBSFRaX2ttdC1xMXdQSnM5LWFwY0hkcGtIUGxrdm45cWdxZWhZVWJ0V3BaZjVWRTZ5ZU9ab1l4eGEySGJtN0lSZkJOREIzZkFJQzV3b0l6R2lkdDRONGJfNDV6bjd6bl9VUEZrRHNVVVl6Qks1RXNGalhBRFBIRnV3RzUxQTZuUTlacmRULVZxVlE?oc=5",
+   "fecha": "2026-12-21T17:39+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 7,
+   "categoria": "Finanzas y banca",
+   "relacionados": []
+  },
+  {
+   "id": "0541eeba3819",
+   "titulo": "Informe de energía y petróleo: El impredecible 2026 cede el paso a un 2027 aún más incierto",
+   "fuente": "LaPatilla.com",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdXpuYVBDWkplMzFDYTBlQzRmSmdOOW0wYkhsWm5KcE81a1pYY2VtWk5ZOXRlVm9HUjcwdnk0RXFzdjEzMks0VXhSYXpmdmNCRGhaSFNzS3cwbW5td1JxV1ZiR3hsei1rWlNwa1hCVm5TbmFZRHlaS1FTRk1TU3otN3lELTVoVm85SllxTkNwc0FiVE4zTnhyRDlqYXRTVTB1MEN3MVhpcHQwdWZlMkN1Zy1lX2dZWkstWnF1QVM1T3VoZw?oc=5",
+   "fecha": "2026-12-22T13:52+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Petróleo y energía",
+   "relacionados": []
+  }
+ ],
  "cuota": {
   "fecha": "2026-12-22",
-  "llamadas": 18,
-  "notas": 41
+  "llamadas": 20,
+  "notas": 46
  },
  "ultima": {
-  "hora": "2026-12-22T13:22+00:00",
-  "titulares": 336,
-  "nuevos": 19,
-  "redactadas": 2,
+  "hora": "2026-12-22T14:23+00:00",
+  "titulares": 348,
+  "nuevos": 20,
+  "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "13:22:32 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "13:22:32 336 titulares recientes; 19 nuevos a evaluar; 0 pendientes",
-   "13:22:32 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "13:22:33 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "13:22:42 Titular (9): Venezuela volvería al Sistema de Preferencias Generalizadas de la UE con aranceles reducid",
-   "13:22:42 Titular (8): Sector farmacéutico sumó siete años seguidos de crecimiento con un alza de 14,81% en 2026"
+   "14:24:00 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "14:24:00 348 titulares recientes; 20 nuevos a evaluar; 0 pendientes",
+   "14:24:00 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "14:24:02 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "14:24:10 Titular (10): Reforma del ISLR: AN elimina Impuesto a los Grandes Patrimonios, redefine ajuste por infla",
+   "14:24:10 Titular (10): Reforma del Código Orgánico Tributario: bajan multas y eliminan aportes, pero la UT salta ",
+   "14:24:11 Titular (8): Cuatro aumentos salariales forman parte de la hoja de ruta en Venezuela para el 2027",
+   "14:24:11 Titular (8): ¡REVELA INFORME! Oikos Research: La economía de Venezuela se desaceleró pese aumento de in",
+   "14:24:11 Titular (7): El desafío de Venezuela para aumentar la producción de petróleo: inversiones y obras pendi"
   ]
  }
 }
