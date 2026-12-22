@@ -1520,30 +1520,43 @@
   "c3da46ae54e6": "2026-12-22T03:47+00:00",
   "a4d3dde5684c": "2026-12-22T03:47+00:00",
   "53acf149a52d": "2026-12-22T03:47+00:00",
-  "59708d551e2d": "2026-12-22T03:47+00:00"
+  "59708d551e2d": "2026-12-22T03:47+00:00",
+  "2bea8f2ab3e5": "2026-12-22T04:47+00:00",
+  "ca0ce8575f51": "2026-12-22T04:47+00:00",
+  "1563b6fd7490": "2026-12-22T04:47+00:00",
+  "9d4362c02c5e": "2026-12-22T04:47+00:00",
+  "a6f678b98acb": "2026-12-22T04:47+00:00",
+  "eb640b6c61a0": "2026-12-22T04:47+00:00",
+  "930b774bda8e": "2026-12-22T04:47+00:00",
+  "97e608df0533": "2026-12-22T04:47+00:00",
+  "e7e94563d86f": "2026-12-22T04:47+00:00",
+  "579308483bcf": "2026-12-22T04:47+00:00",
+  "8ae8a3590ecc": "2026-12-22T04:47+00:00",
+  "4939d589cc24": "2026-12-22T04:47+00:00",
+  "4d1194c35e4a": "2026-12-22T04:47+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-22",
-  "llamadas": 4,
-  "notas": 17
+  "llamadas": 5,
+  "notas": 20
  },
  "ultima": {
-  "hora": "2026-12-22T03:47+00:00",
-  "titulares": 304,
-  "nuevos": 6,
+  "hora": "2026-12-22T04:47+00:00",
+  "titulares": 308,
+  "nuevos": 13,
   "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "03:47:30 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "03:47:30 304 titulares recientes; 6 nuevos a evaluar; 0 pendientes",
-   "03:47:31 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "03:47:38 Titular (9): AN sanciona por unanimidad ley de Remisión de Deudas Tributarias y Amnistía Fiscal",
-   "03:47:38 Titular (8): Petroleros en Venezuela enfrentan la gigantesca tarea de reparar la infraestructura para e",
-   "03:47:39 Titular (7): Cabello: Todo el que quiera invertir en Venezuela debe hablar con la presidenta Delcy Rodr"
+   "04:47:57 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "04:47:57 308 titulares recientes; 13 nuevos a evaluar; 0 pendientes",
+   "04:47:58 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "04:48:05 Titular (8): Produtoras de petróleo na Venezuela terão enorme desafio para recuperar infraestrutura em ",
+   "04:48:05 Titular (7): Pensionados del IVSS recibirán en total 260 bolívares por enero y el segundo mes de aguina",
+   "04:48:05 Titular (6): Gilles Bertrand ofrece cifras alentadoras sobre alianzas"
   ]
  }
 }

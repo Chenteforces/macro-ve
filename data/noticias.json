@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T03:47+00:00",
+ "generado": "2026-12-22T04:47+00:00",
  "notas": [
   {
    "id": "0444496ec8b7",
@@ -127,6 +127,20 @@
    "url": "https://primicia.com.ve/economia/venezuela-establece-alianzas-con-firmas-internacionales-para-reconstruccion-de-la-guaira/",
    "publicado": "2026-12-22T00:33+00:00",
    "generado": "2026-12-22T00:53+00:00",
+   "otros": []
+  },
+  {
+   "id": "eb640b6c61a0",
+   "tipo": "titular",
+   "titular": "Gilles Bertrand ofrece cifras alentadoras sobre alianzas",
+   "original": "Gilles Bertrand ofrece cifras alentadoras sobre alianzas",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 6,
+   "fuente": "La iguana TV",
+   "url": "https://www.laiguana.tv/articulos/1672357-gilles-bertrand/",
+   "publicado": "2026-12-22T00:12+00:00",
+   "generado": "2026-12-22T04:47+00:00",
    "otros": []
   },
   {
@@ -1156,6 +1170,34 @@
    "otros": [
     "Los productores de petróleo de Venezuela se enfrentan en 2027 a la gigantesca tarea de reparar la infraestructura para impulsar la producción (TradingView)"
    ]
+  },
+  {
+   "id": "4939d589cc24",
+   "tipo": "titular",
+   "titular": "Produtoras de petróleo na Venezuela terão enorme desafio para recuperar infraestrutura em 2027",
+   "original": "Produtoras de petróleo na Venezuela terão enorme desafio para recuperar infraestrutura em 2027",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "TradingView",
+   "url": "https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47W0MN:0/",
+   "publicado": "2026-12-21T12:06+00:00",
+   "generado": "2026-12-22T04:47+00:00",
+   "otros": []
+  },
+  {
+   "id": "4d1194c35e4a",
+   "tipo": "titular",
+   "titular": "Pensionados del IVSS recibirán en total 260 bolívares por enero y el segundo mes de aguinaldo",
+   "original": "Pensionados del IVSS recibirán en total 260 bolívares por enero y el segundo mes de aguinaldo",
+   "resumen": "El IVSS informó que este lunes 21 de diciembre depositará las dos asignaciones, calculadas sobre el salario mínimo vigente, congelado desde marzo de 2022. The post Pensionados del IVSS recibirán en total 260 bolívares po",
+   "categoria": "Fiscal",
+   "puntaje": 7,
+   "fuente": "El Nacional",
+   "url": "https://www.elnacional.com/2026/12/pensionados-recibiran-pension-de-enero-y-mes-de-aguinaldo/",
+   "publicado": "2026-12-21T12:01+00:00",
+   "generado": "2026-12-22T04:47+00:00",
+   "otros": []
   },
   {
    "id": "7bbbff174348",
@@ -4322,68 +4364,6 @@
    "publicado": "2026-12-18T01:41+00:00",
    "generado": "2026-12-18T15:40+00:00",
    "original": "¿Quién es Daniella Cabello, la hija de Diosdado Cabello que EE. UU. sacó de la lista Ofac?"
-  },
-  {
-   "titular": "EE. UU. reporta triplicación de importaciones de crudo venezolano desde enero",
-   "bajada": "El Departamento de Energía estadounidense informó que el flujo de petróleo desde Venezuela se ha multiplicado por tres durante 2026.",
-   "cuerpo": [
-    "El Departamento de Energía de Estados Unidos comunicó el 17 de diciembre que las importaciones de crudo venezolano se han triplicado desde enero de 2026. El organismo indicó que este flujo contribuye al suministro energético y a la seguridad regional.",
-    "La información fue difundida a través de canales institucionales sin precisar volúmenes diarios, condiciones contractuales o líneas base mensuales de comparación."
-   ],
-   "importa": "El incremento en las exportaciones de crudo es fundamental para la entrada de divisas al país, lo cual es determinante para la estabilidad de la tasa de cambio oficial, situada en 940,77 Bs/US$ al 18 de diciembre de 2026.",
-   "dato": {
-    "v": "3x",
-    "t": "aumento de importaciones de crudo"
-   },
-   "solo_titular": false,
-   "id": "59253fd2b4fa",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "Noticia al Dia",
-   "url": "https://noticialdia.com/al-dia/departamento-de-energia-de-ee-uu-reporta-que-las-importaciones-de-crudo-venezolano-se-triplicaron-desde-enero/",
-   "publicado": "2026-12-18T01:28+00:00",
-   "generado": "2026-12-18T15:40+00:00",
-   "original": "Departamento de Energía de EE UU reporta que las importaciones de crudo venezolano se triplicaron desde enero"
-  },
-  {
-   "titular": "EEUU busca ampliar envíos de petróleo venezolano a China",
-   "bajada": "Según reporta Howl.Link, Estados Unidos busca ampliar envíos de petróleo venezolano a China tras once meses sin ventas significativas.",
-   "cuerpo": [
-    "De acuerdo con el medio Howl.Link, Estados Unidos busca ampliar los envíos de petróleo venezolano hacia China tras registrarse un periodo de once meses sin ventas significativas."
-   ],
-   "importa": "Una eventual reactivación de estos flujos podría influir en los ingresos petroleros del país.",
-   "dato": null,
-   "solo_titular": true,
-   "id": "2621a8af51cc",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "Howl.Link",
-   "url": "https://t.co/qVzcU09JW9",
-   "publicado": "2026-12-18T01:13+00:00",
-   "generado": "2026-12-18T16:39+00:00",
-   "original": "EEUU busca ampliar envíos de petróleo venezolano a China tras once meses sin ventas significativas"
-  },
-  {
-   "titular": "Exportaciones petroleras de Venezuela a EE UU caen casi 40%",
-   "bajada": "Las importaciones estadounidenses de crudo venezolano bajaron a 234.000 barriles diarios en la semana cerrada el 11 de diciembre de 2026.",
-   "cuerpo": [
-    "Las importaciones estadounidenses de petróleo venezolano cayeron a 234.000 barriles diarios durante la semana cerrada el 11 de diciembre de 2026, lo que representa una disminución cercana al 40 % frente a los siete días previos, según datos preliminares de la Administración de Información Energética de Estados Unidos (EIA).",
-    "El descenso supone una contracción de 153.000 barriles diarios y sitúa a Venezuela en el cuarto puesto entre los proveedores externos de Estados Unidos, por detrás de Canadá, Brasil y Guyana. Informes atribuyen el retroceso a fallas operativas de Pdvsa, tarifas elevadas de transporte y competencia internacional."
-   ],
-   "importa": "Esta contracción en los despachos externos contrasta con la producción reportada de 1.303.000 barriles diarios y evidencia cuellos de botella logísticos que afectan la generación de divisas.",
-   "dato": {
-    "v": "234.000 barriles diarios",
-    "t": "importaciones estadounidenses de petróleo venezolano"
-   },
-   "solo_titular": false,
-   "id": "f108cabd981f",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "El Nacional",
-   "url": "https://www.elnacional.com/2026/12/exportaciones-petroleras-de-venezuela-a-ee-uu-caen-casi-40-y-bajan-al-cuarto-lugar/",
-   "publicado": "2026-12-18T00:53+00:00",
-   "generado": "2026-12-18T16:39+00:00",
-   "original": "Exportaciones petroleras de Venezuela a EE UU caen casi 40% y bajan al cuarto lugar"
   }
  ]
 }
