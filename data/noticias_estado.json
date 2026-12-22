@@ -1638,27 +1638,40 @@
   "bb03ec99d102": "2026-12-22T14:23+00:00",
   "bcbb0cfb9853": "2026-12-22T14:23+00:00",
   "e53799af96df": "2026-12-22T14:23+00:00",
-  "3344ddd5dd8b": "2026-12-22T14:23+00:00"
+  "3344ddd5dd8b": "2026-12-22T14:23+00:00",
+  "c1e77c843466": "2026-12-22T15:19+00:00",
+  "a24a1d36b21f": "2026-12-22T15:19+00:00",
+  "b5638962a05a": "2026-12-22T15:19+00:00",
+  "77f6bb438e96": "2026-12-22T15:19+00:00",
+  "9cb9063acf37": "2026-12-22T15:19+00:00",
+  "4a066bfcac00": "2026-12-22T15:19+00:00",
+  "a015c6914a89": "2026-12-22T15:19+00:00",
+  "ed55f5e21d54": "2026-12-22T15:19+00:00",
+  "56149be4b67b": "2026-12-22T15:19+00:00",
+  "69f2c8bcd674": "2026-12-22T15:19+00:00",
+  "fa6f6359184e": "2026-12-22T15:19+00:00",
+  "10e7d638660d": "2026-12-22T15:19+00:00",
+  "6f35dec62241": "2026-12-22T15:19+00:00",
+  "23b70ce24220": "2026-12-22T15:19+00:00",
+  "a37e99aeeec4": "2026-12-22T15:19+00:00",
+  "eb2de34723d9": "2026-12-22T15:19+00:00",
+  "0aa360a566b9": "2026-12-22T15:19+00:00",
+  "4cfdd4f1a842": "2026-12-22T15:19+00:00",
+  "d424111f137c": "2026-12-22T15:19+00:00",
+  "4aa3a7e5e416": "2026-12-22T15:19+00:00",
+  "15a2014beb1c": "2026-12-22T15:19+00:00",
+  "96d0eec21325": "2026-12-22T15:19+00:00",
+  "b92ac3b97f06": "2026-12-22T15:19+00:00",
+  "456068b7b889": "2026-12-22T15:19+00:00",
+  "dcd0b8252152": "2026-12-22T15:19+00:00"
  },
  "pendientes": [
   {
-   "id": "e53799af96df",
-   "titulo": "Estudio reporta que el 60 % de los venezolanos utilizan Cashea",
-   "fuente": "Radio America",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYW4wWEVBSFRaX2ttdC1xMXdQSnM5LWFwY0hkcGtIUGxrdm45cWdxZWhZVWJ0V3BaZjVWRTZ5ZU9ab1l4eGEySGJtN0lSZkJOREIzZkFJQzV3b0l6R2lkdDRONGJfNDV6bjd6bl9VUEZrRHNVVVl6Qks1RXNGalhBRFBIRnV3RzUxQTZuUTlacmRULVZxVlE?oc=5",
-   "fecha": "2026-12-21T17:39+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Finanzas y banca",
-   "relacionados": []
-  },
-  {
-   "id": "0541eeba3819",
-   "titulo": "Informe de energía y petróleo: El impredecible 2026 cede el paso a un 2027 aún más incierto",
-   "fuente": "LaPatilla.com",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdXpuYVBDWkplMzFDYTBlQzRmSmdOOW0wYkhsWm5KcE81a1pYY2VtWk5ZOXRlVm9HUjcwdnk0RXFzdjEzMks0VXhSYXpmdmNCRGhaSFNzS3cwbW5td1JxV1ZiR3hsei1rWlNwa1hCVm5TbmFZRHlaS1FTRk1TU3otN3lELTVoVm85SllxTkNwc0FiVE4zTnhyRDlqYXRTVTB1MEN3MVhpcHQwdWZlMkN1Zy1lX2dZWkstWnF1QVM1T3VoZw?oc=5",
-   "fecha": "2026-12-22T13:52+00:00",
+   "id": "b92ac3b97f06",
+   "titulo": "Derrame petrolero obliga a desalojar tres playas en Puerto Cabello",
+   "fuente": "Diario Versión Final",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUWt3TnYzTnEyb1p6UVQ5YXZ1UTNtaXNIYzc2R0kzQmZWR2ZIWmlRRkdwY0VsWUFjX2NpRVZnM2piZG15akNIbzBqRUgxRHlTOGlfWnYzQ0x4LW5iTHlLOW1EMmNQZWNNd2hGd0IxYkdLZlRZTFBJd3B2SjQ1VVFmQzY2alZpVmdSeS1EOXh3aGx1YUxJdlFCRk5hYUdFbGtWVTJOUlFYSlU?oc=5",
+   "fecha": "2026-12-21T16:40+00:00",
    "resumen": "",
    "gn": true,
    "puntaje": 6,
@@ -1668,28 +1681,30 @@
  ],
  "cuota": {
   "fecha": "2026-12-22",
-  "llamadas": 20,
-  "notas": 46
+  "llamadas": 24,
+  "notas": 51
  },
  "ultima": {
-  "hora": "2026-12-22T14:23+00:00",
-  "titulares": 348,
-  "nuevos": 20,
+  "hora": "2026-12-22T15:19+00:00",
+  "titulares": 350,
+  "nuevos": 25,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "14:24:00 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "14:24:00 348 titulares recientes; 20 nuevos a evaluar; 0 pendientes",
-   "14:24:00 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "14:24:02 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "14:24:10 Titular (10): Reforma del ISLR: AN elimina Impuesto a los Grandes Patrimonios, redefine ajuste por infla",
-   "14:24:10 Titular (10): Reforma del Código Orgánico Tributario: bajan multas y eliminan aportes, pero la UT salta ",
-   "14:24:11 Titular (8): Cuatro aumentos salariales forman parte de la hoja de ruta en Venezuela para el 2027",
-   "14:24:11 Titular (8): ¡REVELA INFORME! Oikos Research: La economía de Venezuela se desaceleró pese aumento de in",
-   "14:24:11 Titular (7): El desafío de Venezuela para aumentar la producción de petróleo: inversiones y obras pendi"
+   "15:19:39 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "15:19:39 350 titulares recientes; 25 nuevos a evaluar; 2 pendientes",
+   "15:19:39 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "15:19:42 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "15:19:57 IA gemini-3.1-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "15:19:57 IA gemini-2.5-flash-lite: 404 [{\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code ",
+   "15:20:06 Titular (9): Los datos de la AIE contradicen el repunte petrolero que anuncia el Gobierno",
+   "15:20:07 Titular (8): Los 3 escenarios que describe el banco británico Barclays en su más reciente informe sobre",
+   "15:20:07 Titular (7): Ingeniería salarial: Cómo el sector privado sostiene al talento venezolano tras más de una",
+   "15:20:07 Titular (7): Estudio reporta que el 60 % de los venezolanos utilizan Cashea",
+   "15:20:08 Titular (6): Informe de energía y petróleo: El impredecible 2026 cede el paso a un 2027 aún más inciert"
   ]
  }
 }

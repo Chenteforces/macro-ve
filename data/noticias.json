@@ -1,6 +1,48 @@
 {
- "generado": "2026-12-22T14:23+00:00",
+ "generado": "2026-12-22T15:19+00:00",
  "notas": [
+  {
+   "id": "c1e77c843466",
+   "tipo": "titular",
+   "titular": "Los 3 escenarios que describe el banco británico Barclays en su más reciente informe sobre Venezuela",
+   "original": "Los 3 escenarios que describe el banco británico Barclays en su más reciente informe sobre Venezuela",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 8,
+   "fuente": "Banca y Negocios",
+   "url": "https://www.bancaynegocios.com/los-3-escenarios-que-describe-el-banco-britanico-barclays-en-su-mas-reciente-informe-sobre-venezuela/",
+   "publicado": "2026-12-22T15:18+00:00",
+   "generado": "2026-12-22T15:19+00:00",
+   "otros": []
+  },
+  {
+   "id": "56149be4b67b",
+   "tipo": "titular",
+   "titular": "Ingeniería salarial: Cómo el sector privado sostiene al talento venezolano tras más de una década de caída del poder adquisitivo",
+   "original": "Ingeniería salarial: Cómo el sector privado sostiene al talento venezolano tras más de una década de caída del poder adquisitivo",
+   "resumen": "Rafael Arias / Especial Descifrado En el recibo de nómina de noviembre de 2026, el salario base de Fiorella figura como una cifra que parece un error del sistema: 900 bolívares quincenales. Al cambio oficial, menos de do",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "Descifrado",
+   "url": "https://www.descifrado.com/2026/12/22/ingenieria-salarial-como-el-sector-privado-sostiene-al-talento-venezolano-tras-mas-de-una-decada-de-caida-del-poder-adquisitivo/",
+   "publicado": "2026-12-22T14:30+00:00",
+   "generado": "2026-12-22T15:19+00:00",
+   "otros": []
+  },
+  {
+   "id": "fa6f6359184e",
+   "tipo": "titular",
+   "titular": "Los datos de la AIE contradicen el repunte petrolero que anuncia el Gobierno",
+   "original": "Los datos de la AIE contradicen el repunte petrolero que anuncia el Gobierno",
+   "resumen": "Los datos de la aie contradicen el repunte petrolero que anuncia el gobierno: estiman 1,11 millones de bpd en noviembre.",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/los-datos-de-la-aie-contradicen-el-repunte-petrolero-que-anuncia-el-gobierno/",
+   "publicado": "2026-12-22T14:27+00:00",
+   "generado": "2026-12-22T15:19+00:00",
+   "otros": []
+  },
   {
    "id": "08f12d6576db",
    "tipo": "titular",
@@ -13,6 +55,20 @@
    "url": "https://mase.lmneuquen.com/internacionales/el-desafio-venezuela-aumentar-la-produccion-petroleo-inversiones-y-obras-pendientes-n1265828",
    "publicado": "2026-12-22T13:59+00:00",
    "generado": "2026-12-22T14:23+00:00",
+   "otros": []
+  },
+  {
+   "id": "0541eeba3819",
+   "tipo": "titular",
+   "titular": "Informe de energía y petróleo: El impredecible 2026 cede el paso a un 2027 aún más incierto",
+   "original": "Informe de energía y petróleo: El impredecible 2026 cede el paso a un 2027 aún más incierto",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 6,
+   "fuente": "LaPatilla.com",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdXpuYVBDWkplMzFDYTBlQzRmSmdOOW0wYkhsWm5KcE81a1pYY2VtWk5ZOXRlVm9HUjcwdnk0RXFzdjEzMks0VXhSYXpmdmNCRGhaSFNzS3cwbW5td1JxV1ZiR3hsei1rWlNwa1hCVm5TbmFZRHlaS1FTRk1TU3otN3lELTVoVm85SllxTkNwc0FiVE4zTnhyRDlqYXRTVTB1MEN3MVhpcHQwdWZlMkN1Zy1lX2dZWkstWnF1QVM1T3VoZw?oc=5",
+   "publicado": "2026-12-22T13:52+00:00",
+   "generado": "2026-12-22T15:19+00:00",
    "otros": []
   },
   {
@@ -928,6 +984,20 @@
    "otros": [
     "Volumen de negociación de la Bolsa de Valores de Caracas se duplicó en 2026 hasta alcanzar cerca de US$1.700 millones (Banca y Negocios)"
    ]
+  },
+  {
+   "id": "e53799af96df",
+   "tipo": "titular",
+   "titular": "Estudio reporta que el 60 % de los venezolanos utilizan Cashea",
+   "original": "Estudio reporta que el 60 % de los venezolanos utilizan Cashea",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "Radio America",
+   "url": "https://radioamerica.com.ve/estudios-reportan-que-el-60-de-los-venezolanos-utilizan-cashea/",
+   "publicado": "2026-12-21T17:39+00:00",
+   "generado": "2026-12-22T15:19+00:00",
+   "otros": []
   },
   {
    "id": "a839a86fbc9d",
@@ -4185,78 +4255,6 @@
    "url": "https://t.co/rjv1HDbMjn",
    "publicado": "2026-12-18T19:51+00:00",
    "generado": "2026-12-19T02:14+00:00",
-   "otros": []
-  },
-  {
-   "id": "f6f3769906f1",
-   "tipo": "titular",
-   "titular": "Canasta alimentaria de noviembre superó los 766 dólares: se requieren 5.367 salarios mínimos para pagarla",
-   "original": "Canasta alimentaria de noviembre superó los 766 dólares: se requieren 5.367 salarios mínimos para pagarla",
-   "resumen": "",
-   "categoria": "Precios",
-   "puntaje": 8,
-   "fuente": "El Pitazo",
-   "url": "https://elpitazo.net/economia/canasta-alimentaria-de-noviembre-supero-los-766-dolares-se-requieren-5-367-salarios-minimos-para-pagarla/",
-   "publicado": "2026-12-18T19:51+00:00",
-   "generado": "2026-12-18T23:44+00:00",
-   "otros": []
-  },
-  {
-   "id": "1e8a15f7a314",
-   "tipo": "titular",
-   "titular": "BCV planea iniciar una reducción gradual del encaje legal, según Asdrúbal Oliveros",
-   "original": "BCV planea iniciar una reducción gradual del encaje legal, según Asdrúbal Oliveros",
-   "resumen": "El economista Asdrúbal Oliveros adelantó que el Banco Central de Venezuela (BCV) estaría considerando un cambio importante en su política monetaria para el 2027. «Una de las señales más relevantes para el sistema financi",
-   "categoria": "Finanzas y banca",
-   "puntaje": 10,
-   "fuente": "Descifrado",
-   "url": "https://www.descifrado.com/2026/12/18/bcv-planea-iniciar-una-reduccion-gradual-del-encaje-legal-segun-asdrubal-oliveros/",
-   "publicado": "2026-12-18T19:31+00:00",
-   "generado": "2026-12-18T21:49+00:00",
-   "otros": []
-  },
-  {
-   "id": "91f98219fd17",
-   "tipo": "titular",
-   "titular": "La refinadora tailandesa Tipco Asphalt busca un acuerdo de suministro para importar crudo venezolano, pero los recursos siguen sin llegar al ciudadano de a pie",
-   "original": "La refinadora tailandesa Tipco Asphalt busca un acuerdo de suministro para importar crudo venezolano, pero los recursos siguen sin llegar al ciudadano de a pie",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "Howl.link",
-   "url": "https://t.co/qFbwJDobXy",
-   "publicado": "2026-12-18T19:30+00:00",
-   "generado": "2026-12-19T00:16+00:00",
-   "otros": [
-    "Tipco Asphalt de Tailandia busca un acuerdo para importar petróleo venezolano y asegurar suministro: Reuters (HispanoPost)"
-   ]
-  },
-  {
-   "id": "e5614fcbd07f",
-   "tipo": "titular",
-   "titular": "Contratistas de Pdvsa Gas - Anaco entregaron pliego en La Campiña para exigir pagos",
-   "original": "Contratistas de Pdvsa Gas - Anaco entregaron pliego en La Campiña para exigir pagos",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 6,
-   "fuente": "El Tiempo - Informando al pueblo oriental",
-   "url": "https://eltiempove.com/contratistas-de-pdvsa-gas-anaco-entregaron-pliego-en-la-campina-para-exigir-pagos/",
-   "publicado": "2026-12-18T19:28+00:00",
-   "generado": "2026-12-19T02:57+00:00",
-   "otros": []
-  },
-  {
-   "id": "c8c7ef07b404",
-   "tipo": "titular",
-   "titular": "Primer fondo de capital de riesgo de Venezuela debuta en bolsa y capta a 2.200 inversionistas con entradas desde US$ 1",
-   "original": "Primer fondo de capital de riesgo de Venezuela debuta en bolsa y capta a 2.200 inversionistas con entradas desde US$ 1",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 8,
-   "fuente": "Diario Financiero",
-   "url": "https://www.df.cl/internacional/multinacionales/primer-fondo-de-capital-de-riesgo-de-venezuela-debuta-en-bolsa-y-capta-a",
-   "publicado": "2026-12-18T19:20+00:00",
-   "generado": "2026-12-19T17:56+00:00",
    "otros": []
   }
  ]
