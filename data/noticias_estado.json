@@ -1500,45 +1500,19 @@
   "eae6a72d879d": "2026-12-22T00:53+00:00",
   "4f33e129c546": "2026-12-22T00:53+00:00",
   "fb906fe01dfc": "2026-12-22T00:53+00:00",
-  "f850b10a936d": "2026-12-22T00:53+00:00"
+  "f850b10a936d": "2026-12-22T00:53+00:00",
+  "62a7d0ece2bd": "2026-12-22T01:57+00:00",
+  "b299ce819517": "2026-12-22T01:57+00:00",
+  "fcae5df469c5": "2026-12-22T01:57+00:00",
+  "dee19c58cb34": "2026-12-22T01:57+00:00",
+  "e1b8dc3b4df8": "2026-12-22T01:57+00:00",
+  "e9a820c1e20f": "2026-12-22T01:57+00:00",
+  "3ba83a00e22c": "2026-12-22T01:57+00:00",
+  "55db3acb3991": "2026-12-22T01:57+00:00",
+  "ba2dd5855e5f": "2026-12-22T01:57+00:00",
+  "5c8bc8df817f": "2026-12-22T01:57+00:00"
  },
  "pendientes": [
-  {
-   "id": "a81f3093aa5f",
-   "titulo": "Gobierno presenta en Egipto el Plan Venezuela Renace en el ECFA",
-   "fuente": "CiudadCCS",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdVM5cDh5M1llQ3JIWkt1cEkzVlZJZTZWakthc0ZtWmpPOE1fSVQ5X0g5bkV6dkpFMU4xWXc2b25Pek1rQjFITjZmWGNsTTBCUUdOVExVRDd0YWJRUnN4MDIyaVdKZnBUaFpkVjQwSWhMWGlHN1FiclhFQnZobV9MZ1hHUjdxN1ZqTzV6MUdzcnJLMFVPSnBmWE82aFhnRFhPSGpLUXVkd1RIVHNN?oc=5",
-   "fecha": "2026-12-21T16:06+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Comercio exterior",
-   "relacionados": []
-  },
-  {
-   "id": "4d16e9ac7aca",
-   "titulo": "Sistema Patria entregará tres bonos entre el 21 y el 26 de diciembre",
-   "fuente": "El Pitazo",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRW9jUzNIdHM1OF9xNTU0TVI0ZTRIa056UU14d25sYklMejNGS3RiaWJRckRKVTQ2RXlFb283X21hN21LbXNCbHFta0Fmc2I4THJBMnladjdLYl9QTWdFM2V3RU5rTWExblN5TnFIZ05naFRnWDRZcWNYNDAwNEd5VC1lNnh4c3JQMlJCQWsxbTFzTXZCZTFBb18wdUhGRWZy?oc=5",
-   "fecha": "2026-12-21T15:20+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Fiscal",
-   "relacionados": []
-  },
-  {
-   "id": "cf1f4799bac6",
-   "titulo": "Delcy Rodríguez acuerda con firma italiana GKSD modernizar tres hospitales en Venezuela",
-   "fuente": "El Aragueño",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOTdhM2VhSWV1LVI2ZmxCanpMWU50N0pyYWxfcFM1bW5waEVWR3FEWGpzMzM5Tmg5cUp0R0NjZ203U1pXdnp2cDJjcXRBaEh4UUVSNEFkNE5xUGwyLUVGWm0wZkxDWWRrZGlCNnEtYjRHVGJ2cjVYQmhDeUxTT2w3Mm5QbVE1cWJib0RGeldQU2RIYXYydVZUbGpKUE1IaTZWM3NHbjVRWHhBbTdaX1hEb19yR0o?oc=5",
-   "fecha": "2026-12-21T12:40+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Fiscal",
-   "relacionados": []
-  },
   {
    "id": "0aaf3b87b8d3",
    "titulo": "Irán busca rutas alternativas para exportar petróleo tras el bloqueo naval de EE.UU.",
@@ -1554,27 +1528,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-22",
-  "llamadas": 1,
-  "notas": 5
+  "llamadas": 2,
+  "notas": 10
  },
  "ultima": {
-  "hora": "2026-12-22T00:53+00:00",
-  "titulares": 313,
-  "nuevos": 15,
+  "hora": "2026-12-22T01:57+00:00",
+  "titulares": 315,
+  "nuevos": 10,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "00:53:31 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "00:53:31 313 titulares recientes; 15 nuevos a evaluar; 5 pendientes",
-   "00:53:32 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "00:53:38 Titular (9): Asamblea Nacional aprueba por unanimidad paquete de reformas tributarias",
-   "00:53:38 Titular (8): El comercio entre Venezuela y la Unión Europea supera en diez meses el doble de todo 2025",
-   "00:53:39 Titular (7): Cendas Canasta Alimentaria Noviembre 2026 – Infografía",
-   "00:53:39 Titular (7): Venezuela establece alianzas con firmas internacionales para reconstruir La Guaira",
-   "00:53:39 Titular (6): Airtm activa pagos en bolívares para Venezuela: conozca los límites y cómo realizarlos"
+   "01:57:51 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "01:57:51 315 titulares recientes; 10 nuevos a evaluar; 4 pendientes",
+   "01:57:51 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "01:58:01 Titular (7): Ministro Carlos Alvarado se reúne con representantes de la empresa GKSD Investment Holding",
+   "01:58:01 Titular (6): Después de 16 años apagado, el histórico letrero de Polar volvió a iluminar Plaza Venezuel",
+   "01:58:01 Titular (6): Gobierno presenta en Egipto el Plan Venezuela Renace en el ECFA",
+   "01:58:01 Titular (6): Sistema Patria entregará tres bonos entre el 21 y el 26 de diciembre",
+   "01:58:02 Titular (6): Delcy Rodríguez acuerda con firma italiana GKSD modernizar tres hospitales en Venezuela"
   ]
  }
 }
