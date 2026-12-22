@@ -1584,31 +1584,46 @@
   "e1cfe76e6586": "2026-12-22T11:25+00:00",
   "64a6ab4aa761": "2026-12-22T11:25+00:00",
   "180a7d554422": "2026-12-22T11:25+00:00",
-  "4cfe51139c02": "2026-12-22T11:25+00:00"
+  "4cfe51139c02": "2026-12-22T11:25+00:00",
+  "354167494338": "2026-12-22T12:14+00:00",
+  "ca6ff4af6cd8": "2026-12-22T12:14+00:00",
+  "e8cf0c58e32f": "2026-12-22T12:14+00:00",
+  "d2746271bf19": "2026-12-22T12:14+00:00",
+  "afc7efacc9ea": "2026-12-22T12:14+00:00",
+  "456c5e225037": "2026-12-22T12:14+00:00",
+  "81c9edde76c6": "2026-12-22T12:14+00:00",
+  "662be8ab0b7e": "2026-12-22T12:14+00:00",
+  "ba89359786e5": "2026-12-22T12:14+00:00",
+  "e208e206a6f8": "2026-12-22T12:14+00:00",
+  "61e10f3d0367": "2026-12-22T12:14+00:00",
+  "4bc4f691dac8": "2026-12-22T12:14+00:00",
+  "bee0b9e4e214": "2026-12-22T12:14+00:00",
+  "1565999768b3": "2026-12-22T12:14+00:00",
+  "3fb876a5b2fd": "2026-12-22T12:14+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-22",
-  "llamadas": 15,
-  "notas": 35
+  "llamadas": 16,
+  "notas": 39
  },
  "ultima": {
-  "hora": "2026-12-22T11:25+00:00",
-  "titulares": 324,
-  "nuevos": 16,
-  "redactadas": 3,
+  "hora": "2026-12-22T12:14+00:00",
+  "titulares": 329,
+  "nuevos": 15,
+  "redactadas": 4,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "11:26:01 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "11:26:01 324 titulares recientes; 16 nuevos a evaluar; 0 pendientes",
-   "11:26:01 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "11:26:01 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "11:26:13 Titular (9): AN sanciona reforma de la Ley de Impuesto Sobre la Renta",
-   "11:26:13 Titular (7): Dólar Binance hoy en Venezuela: 1085.7 bolívares, brecha de 14.47%",
-   "11:26:13 Titular (6): Betancourt, petróleo venezolano y legado de Rubio"
+   "12:14:10 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "12:14:10 329 titulares recientes; 15 nuevos a evaluar; 0 pendientes",
+   "12:14:10 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "12:14:18 Titular (8): Reuters: Marco Rubio frenó un acuerdo minero en Venezuela por presunto conflicto de intere",
+   "12:14:18 Titular (8): Petroleros venezolanos deberán reparar infraestructura deteriorada en 2027",
+   "12:14:19 Titular (7): Venezuela: Parlamento da paso a derogación de ley que castiga pedido de sanciones",
+   "12:14:19 Titular (6): Cotización del oro pierde más de 33% desde enero"
   ]
  }
 }

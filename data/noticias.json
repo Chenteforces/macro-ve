@@ -1,6 +1,34 @@
 {
- "generado": "2026-12-22T11:25+00:00",
+ "generado": "2026-12-22T12:14+00:00",
  "notas": [
+  {
+   "id": "354167494338",
+   "tipo": "titular",
+   "titular": "Cotización del oro pierde más de 33% desde enero",
+   "original": "Cotización del oro pierde más de 33% desde enero",
+   "resumen": "Cotización del oro pierde mas de 33% desde enero tras tocar US$5.595 la onza, golpeada por el alza del petróleo.",
+   "categoria": "Internacional",
+   "puntaje": 6,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/cotizacion-del-oro-pierde-mas-de-un-tercio-desde-enero/",
+   "publicado": "2026-12-22T11:49+00:00",
+   "generado": "2026-12-22T12:14+00:00",
+   "otros": []
+  },
+  {
+   "id": "e8cf0c58e32f",
+   "tipo": "titular",
+   "titular": "Reuters: Marco Rubio frenó un acuerdo minero en Venezuela por presunto conflicto de intereses con la familia Trump",
+   "original": "Reuters: Marco Rubio frenó un acuerdo minero en Venezuela por presunto conflicto de intereses con la familia Trump",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 8,
+   "fuente": "Tenemos Noticias",
+   "url": "https://tenemosnoticias.com/economia-y-finanzas/lapatilla-com/reuters-marco-rubio-freno-un-acuerdo-minero-en-venezuela-por-presunto-conflicto-de-intereses-con-la-familia-trump/",
+   "publicado": "2026-12-22T11:46+00:00",
+   "generado": "2026-12-22T12:14+00:00",
+   "otros": []
+  },
   {
    "id": "ca9bc293d57f",
    "tipo": "titular",
@@ -141,6 +169,20 @@
    "url": "https://diariovea.com.ve/cabello-todo-el-que-quiera-invertir-en-venezuela-debe-hablar-con-la-presidenta-delcy-rodriguez/",
    "publicado": "2026-12-22T03:13+00:00",
    "generado": "2026-12-22T03:47+00:00",
+   "otros": []
+  },
+  {
+   "id": "e208e206a6f8",
+   "tipo": "titular",
+   "titular": "Venezuela: Parlamento da paso a derogación de ley que castiga pedido de sanciones",
+   "original": "Venezuela: Parlamento da paso a derogación de ley que castiga pedido de sanciones",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 7,
+   "fuente": "Diario Las Américas",
+   "url": "https://www.diariolasamericas.com/america-latina/venezuela-parlamento-da-paso-derogacion-ley-que-castiga-pedido-sanciones-n5407142",
+   "publicado": "2026-12-22T02:38+00:00",
+   "generado": "2026-12-22T12:14+00:00",
    "otros": []
   },
   {
@@ -1241,6 +1283,20 @@
    "url": "https://elaragueno.com.ve/asdrubal-oliveros-asegura-que-el-bcv-evaluaria-reducir-gradualmente-el-encaje-legal-en-2027/",
    "publicado": "2026-12-21T13:00+00:00",
    "generado": "2026-12-21T16:18+00:00",
+   "otros": []
+  },
+  {
+   "id": "3fb876a5b2fd",
+   "tipo": "titular",
+   "titular": "Petroleros venezolanos deberán reparar infraestructura deteriorada en 2027",
+   "original": "Petroleros venezolanos deberán reparar infraestructura deteriorada en 2027",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "LaRepublica.co",
+   "url": "https://www.larepublica.co/globoeconomia/petroleros-venezolanos-deberan-reparar-infraestructura-deteriorada-en-2027-4551291",
+   "publicado": "2026-12-21T12:58+00:00",
+   "generado": "2026-12-22T12:14+00:00",
    "otros": []
   },
   {
@@ -4221,75 +4277,6 @@
    "publicado": "2026-12-18T15:28+00:00",
    "generado": "2026-12-18T15:33+00:00",
    "original": "AN aprueba 356 artículos del Proyecto de Reforma del Código Orgánico Tributario"
-  },
-  {
-   "id": "59d4df8d6ae3",
-   "tipo": "titular",
-   "titular": "Aumento de salario en enero de 2027",
-   "original": "Aumento de salario en enero de 2027",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 8,
-   "fuente": "La Propuesta Digital",
-   "url": "https://lapropuestadigital.com/aumento-de-salario-en-enero-de-2027",
-   "publicado": "2026-12-18T15:26+00:00",
-   "generado": "2026-12-19T11:00+00:00",
-   "otros": []
-  },
-  {
-   "titular": "BCV proyecta inyectar más de 1.600 millones de dólares en diciembre",
-   "bajada": "El ente emisor busca cerrar el año con una oferta cambiaria superior a los 20.000 millones de dólares para contener la brecha cambiaria.",
-   "cuerpo": [
-    "El Banco Central de Venezuela (BCV) prevé inyectar más de 1.600 millones de dólares al mercado cambiario al cierre de diciembre de 2026. Esta cifra se suma a los 19.282,51 millones de dólares colocados entre enero y el 11 de diciembre, principalmente mediante intervención directa.",
-    "La estrategia, alimentada por ingresos petroleros, busca atender la demanda de divisas de fin de año. Según reportes, la tasa oficial se situó en 940,7704 Bs/USD el 18 de diciembre, mientras las reservas internacionales cerraron la semana del 11 de diciembre en 12.046 millones de dólares."
-   ],
-   "importa": "La intervención masiva busca moderar la brecha cambiaria, que se sitúa en 14,1% al 18 de diciembre, y estabilizar el tipo de cambio oficial frente a la presión de demanda estacional.",
-   "dato": {
-    "v": "1.600 millones de dólares",
-    "t": "inyección proyectada para diciembre"
-   },
-   "solo_titular": false,
-   "id": "bc131faced42",
-   "categoria": "Cambiario",
-   "puntaje": 10,
-   "fuente": "Noticia al Dia",
-   "url": "https://noticialdia.com/economia/n-mil-600-millones-de-dolares-al-mercado-cambiario/",
-   "publicado": "2026-12-18T15:18+00:00",
-   "generado": "2026-12-18T15:33+00:00",
-   "original": "Al cierre de diciembre el BCV inyectará más de 1.600 millones de dólares al mercado cambiario"
-  },
-  {
-   "titular": "EE. UU. explora acuerdos privados para suministro de crudo a China",
-   "bajada": "Washington y Pekín mantienen conversaciones preliminares para facilitar contratos comerciales de suministro energético entre empresas privadas.",
-   "cuerpo": [
-    "El secretario de Energía de Estados Unidos, Chris Wright, informó que la administración estadounidense evalúa fomentar el envío de crudo hacia China mediante acuerdos entre compañías privadas. El funcionario aclaró que no se trata de pactos entre gobiernos, sino de condiciones marco para aprovechar la capacidad de refinación china.",
-    "Wright señaló que, tras los eventos del 3 de enero, no se han registrado ventas significativas de petróleo venezolano hacia China. Actualmente, las conversaciones se encuentran en una fase inicial sin estimaciones oficiales sobre volúmenes de exportación."
-   ],
-   "importa": "La posible reactivación de flujos de crudo hacia China bajo esquemas privados podría impactar los ingresos petroleros del país y la dinámica de las exportaciones nacionales.",
-   "dato": null,
-   "solo_titular": false,
-   "id": "b5148bd16dd5",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "Descifrado",
-   "url": "https://www.descifrado.com/2026/12/18/eeuu-negocia-acuerdos-para-vender-mas-petroleo-venezolano-a-china/",
-   "publicado": "2026-12-18T15:18+00:00",
-   "generado": "2026-12-18T15:33+00:00",
-   "original": "Washington promueve acuerdos privados para vender crudo venezolano a Pekín"
-  },
-  {
-   "id": "560d1acf1289",
-   "tipo": "titular",
-   "titular": "Ministro cree que el «entendimiento político» en Venezuela permite nuevas inversiones",
-   "original": "Ministro cree que el «entendimiento político» en Venezuela permite nuevas inversiones",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "HolaNews",
-   "url": "https://holanews.com/ministro-cree-que-el-entendimiento-politico-en-venezuela-permite-nuevas-inversiones-2/",
-   "publicado": "2026-12-18T14:55+00:00",
-   "generado": "2026-12-19T14:28+00:00",
-   "otros": []
   }
  ]
 }
