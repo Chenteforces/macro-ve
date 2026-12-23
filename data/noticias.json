@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-23T05:22+00:00",
+ "generado": "2026-12-23T06:19+00:00",
  "notas": [
+  {
+   "id": "168bef7cbd71",
+   "tipo": "titular",
+   "titular": "Repsol reactiva la operación de crudo en Venezuela",
+   "original": "Repsol reactiva la operación de crudo en Venezuela",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 10,
+   "fuente": "infoperiodistas",
+   "url": "https://diario.infoperiodistas.info/repsol-reactiva-la-operacion-de-crudo-en-venezuela/",
+   "publicado": "2026-12-23T05:54+00:00",
+   "generado": "2026-12-23T06:19+00:00",
+   "otros": []
+  },
   {
    "id": "c47d5989c4e0",
    "tipo": "titular",
@@ -233,6 +247,20 @@
    "url": "https://finanzasdigital.com/tasa-de-cambio-bcv-23-diciembre-2026/",
    "publicado": "2026-12-22T21:28+00:00",
    "generado": "2026-12-22T22:10+00:00",
+   "otros": []
+  },
+  {
+   "id": "4ecce05c7f84",
+   "tipo": "titular",
+   "titular": "Primera barcaza eléctrica para el Zulia llega a Curazao y avanza hacia Venezuela",
+   "original": "Primera barcaza eléctrica para el Zulia llega a Curazao y avanza hacia Venezuela",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "Noticia al Dia",
+   "url": "https://www.noticialdia.com/zulia/primera-barcaza-electrica-para-el-zulia-llega-a-curazao-y-avanza-hacia-venezuela/",
+   "publicado": "2026-12-22T21:22+00:00",
+   "generado": "2026-12-23T06:19+00:00",
    "otros": []
   },
   {
@@ -4255,36 +4283,6 @@
    "url": "https://extranewsmundo.com/venezuelaen-el-cairo-el-plan-venezuela-renace/",
    "publicado": "2026-12-19T17:18+00:00",
    "generado": "2026-12-19T22:45+00:00",
-   "otros": []
-  },
-  {
-   "id": "a264c269d69b",
-   "tipo": "titular",
-   "titular": "EE.UU. reconoce inmunidad judicial a Delcy Rodríguez \"mientras permanezca en el cargo\"",
-   "original": "EE.UU. reconoce inmunidad judicial a Delcy Rodríguez \"mientras permanezca en el cargo\"",
-   "resumen": "",
-   "categoria": "Internacional",
-   "puntaje": 6,
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/america/agencias/2026/12/19/eeuu-reconoce-inmunidad-judicial-a-delcy-rodriguez-mientras-permanezca-en-el-cargo/",
-   "publicado": "2026-12-19T17:15+00:00",
-   "generado": "2026-12-19T22:12+00:00",
-   "otros": [
-    "Juez de Miami reconoce inmunidad de Delcy Rodríguez (BeritaJejaring.co.id)"
-   ]
-  },
-  {
-   "id": "37b1f8c29d11",
-   "tipo": "titular",
-   "titular": "Presentan detalles de la Reforma Tributaria 2027 ante el sector económico",
-   "original": "Presentan detalles de la Reforma Tributaria 2027 ante el sector económico",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 9,
-   "fuente": "Diario La Calle",
-   "url": "https://lacalle.com.ve/presentan-detalles-de-la-reforma-tributaria-2027-ante-el-sector-economico/",
-   "publicado": "2026-12-19T17:10+00:00",
-   "generado": "2026-12-19T17:27+00:00",
    "otros": []
   }
  ]

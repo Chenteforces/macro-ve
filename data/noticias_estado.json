@@ -1,9 +1,5 @@
 {
  "vistos": {
-  "daaca71fdcf2": "2026-12-19T05:50+00:00",
-  "11e13400f1cc": "2026-12-19T05:50+00:00",
-  "4d76a2522ce6": "2026-12-19T05:50+00:00",
-  "606efd187e96": "2026-12-19T05:50+00:00",
   "620bdc7c967d": "2026-12-19T06:44+00:00",
   "f07595e853cb": "2026-12-19T06:44+00:00",
   "7fdd7b9750c6": "2026-12-19T06:44+00:00",
@@ -1424,28 +1420,34 @@
   "73fb87c4cd6c": "2026-12-23T05:22+00:00",
   "8d65f85a51fe": "2026-12-23T05:22+00:00",
   "0cdb41858b8f": "2026-12-23T05:22+00:00",
-  "19bbf5a4abb9": "2026-12-23T05:22+00:00"
+  "19bbf5a4abb9": "2026-12-23T05:22+00:00",
+  "168bef7cbd71": "2026-12-23T06:19+00:00",
+  "d1bf795508b2": "2026-12-23T06:19+00:00",
+  "4ecce05c7f84": "2026-12-23T06:19+00:00",
+  "d377f934bb6f": "2026-12-23T06:19+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-23",
-  "llamadas": 6,
-  "notas": 20
+  "llamadas": 8,
+  "notas": 22
  },
  "ultima": {
-  "hora": "2026-12-23T05:22+00:00",
-  "titulares": 276,
-  "nuevos": 9,
-  "redactadas": 1,
+  "hora": "2026-12-23T06:19+00:00",
+  "titulares": 275,
+  "nuevos": 4,
+  "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "05:22:28 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "05:22:28 276 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
-   "05:22:28 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "05:22:34 Titular (6): Gobierno nacional presentará al país el plan \"Venezuela..."
+   "06:19:09 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "06:19:09 275 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
+   "06:19:09 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "06:19:09 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "06:19:16 Titular (10): Repsol reactiva la operación de crudo en Venezuela",
+   "06:19:16 Titular (8): Primera barcaza eléctrica para el Zulia llega a Curazao y avanza hacia Venezuela"
   ]
  }
 }
