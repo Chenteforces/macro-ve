@@ -1,6 +1,34 @@
 {
- "generado": "2026-12-23T20:37+00:00",
+ "generado": "2026-12-23T21:20+00:00",
  "notas": [
+  {
+   "id": "9a14784ca2e7",
+   "tipo": "titular",
+   "titular": "AmCham: \"Resulta fundamental acompañar los ajustes salariales con productividad\"",
+   "original": "AmCham: \"Resulta fundamental acompañar los ajustes salariales con productividad\"",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 7,
+   "fuente": "republica.com",
+   "url": "https://republica.com/actualidad/amcham-resulta-fundamental-acompanar-los-ajustes-salariales-con-productividad-20261223150200",
+   "publicado": "2026-12-23T21:14+00:00",
+   "generado": "2026-12-23T21:20+00:00",
+   "otros": []
+  },
+  {
+   "id": "64cbc63624b9",
+   "tipo": "titular",
+   "titular": "Pago de atrasos de Venezuela al BID es positivo para los multilaterales, según Fitch Ratings",
+   "original": "Pago de atrasos de Venezuela al BID es positivo para los multilaterales, según Fitch Ratings",
+   "resumen": "Pago de atrasos de Venezuela al BID es positivo para los multilaterales junto a la suscripción de capital en la CAF, señala Fitch Ratings.",
+   "categoria": "Internacional",
+   "puntaje": 8,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/pago-de-atrasos-de-venezuela-al-bid-es-positivo-para-los-multilaterales/",
+   "publicado": "2026-12-23T20:36+00:00",
+   "generado": "2026-12-23T21:20+00:00",
+   "otros": []
+  },
   {
    "id": "bea877c52e0a",
    "tipo": "titular",
@@ -200,6 +228,20 @@
    "otros": []
   },
   {
+   "id": "bfb59ca8d4ab",
+   "tipo": "titular",
+   "titular": "Sunaval: volumen transado en la Bolsa de Valores de Caracas supera los $1.800 millones al cierre de 2026",
+   "original": "Sunaval: volumen transado en la Bolsa de Valores de Caracas supera los $1.800 millones al cierre de 2026",
+   "resumen": "Volumen transado en la Bolsa de Valores de Caracas supera los $1.800 millones al cierre de 2026, multiplicándose 80 veces desde 2020 Sunaval.",
+   "categoria": "Finanzas y banca",
+   "puntaje": 8,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/volumen-transado-en-la-bolsa-de-valores-de-caracas/",
+   "publicado": "2026-12-23T17:30+00:00",
+   "generado": "2026-12-23T21:20+00:00",
+   "otros": []
+  },
+  {
    "id": "ea1728c8c013",
    "tipo": "titular",
    "titular": "ANSA: Aperturas y remodelaciones de grandes tiendas creció el doble en 2026",
@@ -309,6 +351,20 @@
    "url": "https://elcooperante.com/asdrubal-oliveros-el-acceso-al-financiamiento-estaria-cambiando-las-decisiones-de-compra-de-los-venezolanos/",
    "publicado": "2026-12-23T15:51+00:00",
    "generado": "2026-12-23T16:32+00:00",
+   "otros": []
+  },
+  {
+   "id": "d1c59dbf81c6",
+   "tipo": "titular",
+   "titular": "Con votación unánime, deroga Venezuela la Ley Simón Bolívar",
+   "original": "Con votación unánime, deroga Venezuela la Ley Simón Bolívar",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 8,
+   "fuente": "NVI Noticias",
+   "url": "https://www.nvinoticias.com/mundo/con-votacion-unanime-deroga-venezuela-la-ley-simon-bolivar/198012",
+   "publicado": "2026-12-23T15:09+00:00",
+   "generado": "2026-12-23T21:20+00:00",
    "otros": []
   },
   {
@@ -549,6 +605,20 @@
    "url": "https://www.laradiodelsur.com.ve/mercado-de-valores-venezolano-cierra-2026-con-balance-altamente-positivo/",
    "publicado": "2026-12-23T03:01+00:00",
    "generado": "2026-12-23T04:24+00:00",
+   "otros": []
+  },
+  {
+   "id": "ecbb49bf20a4",
+   "tipo": "titular",
+   "titular": "Venezuela firma acuerdos con Shell y la brasileña Eneva para impulsar proyectos de hidrocarburos",
+   "original": "Venezuela firma acuerdos con Shell y la brasileña Eneva para impulsar proyectos de hidrocarburos",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "El Cooperante",
+   "url": "https://elcooperante.com/venezuela-firma-acuerdos-con-shell-y-la-brasilena-eneva-para-impulsar-proyectos-de-hidrocarburos/",
+   "publicado": "2026-12-23T02:49+00:00",
+   "generado": "2026-12-23T21:20+00:00",
    "otros": []
   },
   {
@@ -4211,76 +4281,6 @@
    "url": "https://www.aporrea.org/energia/a359784.html",
    "publicado": "2026-12-20T11:13+00:00",
    "generado": "2026-12-20T14:58+00:00",
-   "otros": []
-  },
-  {
-   "id": "a419e9e08b9a",
-   "tipo": "titular",
-   "titular": "La deuda comercial de PDVSA debería quedar detrás de los bonistas en una reestructuración: economista",
-   "original": "La deuda comercial de PDVSA debería quedar detrás de los bonistas en una reestructuración: economista",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "Bloomberg Línea",
-   "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/la-deuda-comercial-de-pdvsa-deberia-quedar-detras-de-los-bonistas-en-una-reestructuracion-economista/",
-   "publicado": "2026-12-20T11:00+00:00",
-   "generado": "2026-12-20T11:34+00:00",
-   "otros": []
-  },
-  {
-   "id": "8e0f9b79daa3",
-   "tipo": "titular",
-   "titular": "¿Es verdad que de ahora en adelante todo ingreso será salario?",
-   "original": "¿Es verdad que de ahora en adelante todo ingreso será salario?",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 6,
-   "fuente": "Diario La Nación – Lo dice siempre",
-   "url": "https://lanacionweb.com/opinion/es-verdad-que-de-ahora-en-adelante-todo-ingreso-sera-salario/",
-   "publicado": "2026-12-20T11:00+00:00",
-   "generado": "2026-12-20T11:34+00:00",
-   "otros": []
-  },
-  {
-   "id": "1f4d339afc93",
-   "tipo": "titular",
-   "titular": "Oro venezolano es, su sangre no ves",
-   "original": "Oro venezolano es, su sangre no ves",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 7,
-   "fuente": "Armando.info",
-   "url": "https://armando.info/oro-venezolano-es-su-sangre-no-ves/",
-   "publicado": "2026-12-20T10:56+00:00",
-   "generado": "2026-12-20T11:34+00:00",
-   "otros": []
-  },
-  {
-   "id": "67c7b5daef60",
-   "tipo": "titular",
-   "titular": "Alejandro Betancourt propone que Venezuela evalúe su salida de la OPEP",
-   "original": "Alejandro Betancourt propone que Venezuela evalúe su salida de la OPEP",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "El Regional del Zulia",
-   "url": "https://diarioelregionaldelzulia.com/alejandro-betancourt-propone-que-venezuela-evalue-su-salida-de-la-opep/",
-   "publicado": "2026-12-20T10:29+00:00",
-   "generado": "2026-12-21T03:21+00:00",
-   "otros": []
-  },
-  {
-   "id": "f76016d0659d",
-   "tipo": "titular",
-   "titular": "El Parlamento iraní ratifica al ministro de Petróleo en pleno bloqueo naval de EEUU",
-   "original": "El Parlamento iraní ratifica al ministro de Petróleo en pleno bloqueo naval de EEUU",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 7,
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/america/agencias/2026/12/20/el-parlamento-irani-ratifica-al-ministro-de-petroleo-en-pleno-bloqueo-naval-de-eeuu/",
-   "publicado": "2026-12-20T10:15+00:00",
-   "generado": "2026-12-20T13:11+00:00",
    "otros": []
   }
  ]

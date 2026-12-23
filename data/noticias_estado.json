@@ -1,16 +1,5 @@
 {
  "vistos": {
-  "68a16f8b1ea3": "2026-12-19T21:02+00:00",
-  "df146402ce16": "2026-12-19T21:02+00:00",
-  "3f3c005b400c": "2026-12-19T21:02+00:00",
-  "6afc59eec2c9": "2026-12-19T21:02+00:00",
-  "ac98802757c2": "2026-12-19T21:02+00:00",
-  "a54d766e850e": "2026-12-19T21:02+00:00",
-  "a73752894bc2": "2026-12-19T21:02+00:00",
-  "a7621df78b46": "2026-12-19T21:02+00:00",
-  "a05407825d6f": "2026-12-19T21:02+00:00",
-  "0ec9eaba549a": "2026-12-19T21:02+00:00",
-  "0b4d575ffa90": "2026-12-19T21:02+00:00",
   "2b0f10f5f0ff": "2026-12-19T21:32+00:00",
   "c53019e05ecb": "2026-12-19T21:32+00:00",
   "fb5645975663": "2026-12-19T21:32+00:00",
@@ -1464,9 +1453,38 @@
   "bc7a929128c1": "2026-12-23T20:37+00:00",
   "024e03c90246": "2026-12-23T20:37+00:00",
   "a775705478e6": "2026-12-23T20:37+00:00",
-  "876abe730528": "2026-12-23T20:37+00:00"
+  "876abe730528": "2026-12-23T20:37+00:00",
+  "5b33a5853edd": "2026-12-23T21:20+00:00",
+  "9a14784ca2e7": "2026-12-23T21:20+00:00",
+  "d52101ec4f6d": "2026-12-23T21:20+00:00",
+  "f8864a2e8ce2": "2026-12-23T21:20+00:00",
+  "f75b7566e7a0": "2026-12-23T21:20+00:00",
+  "64cbc63624b9": "2026-12-23T21:20+00:00",
+  "325ce425a197": "2026-12-23T21:20+00:00",
+  "e38f44188bb9": "2026-12-23T21:20+00:00",
+  "93ef5fdb8ba4": "2026-12-23T21:20+00:00",
+  "d4faabaf6588": "2026-12-23T21:20+00:00",
+  "3a03925e417d": "2026-12-23T21:20+00:00",
+  "853dbf4791b2": "2026-12-23T21:20+00:00",
+  "bfb59ca8d4ab": "2026-12-23T21:20+00:00",
+  "826e1063e91c": "2026-12-23T21:20+00:00",
+  "d1c59dbf81c6": "2026-12-23T21:20+00:00",
+  "83f221441148": "2026-12-23T21:20+00:00",
+  "ecbb49bf20a4": "2026-12-23T21:20+00:00"
  },
  "pendientes": [
+  {
+   "id": "d4faabaf6588",
+   "titulo": "PulsoEmpresarial Industria petrolera requiere soluciones energéticas especializadas para ampliar sus operaciones en Venezuela",
+   "fuente": "El Impulso",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQS2V5dzZpSkp6X3ZTczVISXJRQzhNR1h3RmU0bUlISi1yQ1VZOWJJcjFRN3pRS0I2Y3l4eFBFd25faC1QZnJ1WUgwVUh6YmxmY3F4a1ZBLWxVM2k4Zi14M0VYdllkZldPS2hBU0E2NnNYb3pQOC1MQUlnbnNrNTYxd1ZlZWMwY3AyMUVNQ0JoMTUyVTB0STdTYWtnR1htQl9Da2ZoS0gwaERXRjA0MEEyZ3A3aEFoV3NBV0Y4eW8tMUU5cWw3ckh5VkpZYUhlLXp6VzlrT3ZwbW53cnUtQTkzM09NbDRaejlSaUZaNi0zdURZZWZnZnc?oc=5",
+   "fecha": "2026-12-23T19:40+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 7,
+   "categoria": "Petróleo y energía",
+   "relacionados": []
+  },
   {
    "id": "5815e8a01354",
    "titulo": "España revisa al alza su PIB trimestral en 0,7%",
@@ -1602,29 +1620,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-23",
-  "llamadas": 28,
-  "notas": 65
+  "llamadas": 29,
+  "notas": 70
  },
  "ultima": {
-  "hora": "2026-12-23T20:37+00:00",
-  "titulares": 257,
+  "hora": "2026-12-23T21:20+00:00",
+  "titulares": 269,
   "nuevos": 17,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "20:37:25 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "20:37:25 Fuente con problema: GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "20:37:25 257 titulares recientes; 17 nuevos a evaluar; 7 pendientes",
-   "20:37:25 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "20:37:32 Titular (9): La Unión Europea reducirá los aranceles a las exportaciones no petroleras de Venezuela en ",
-   "20:37:32 Titular (7): Resumen semanal del mercado bursátil #23Dic",
-   "20:37:33 Titular (7): ¿Por qué detuvieron a Wilmer Ruperti? Esta fue la razón según Reuters",
-   "20:37:33 Titular (7): Fedenaga asegura abastecimiento de carne y leche ante El Niño y exige combustible, segurid",
-   "20:37:33 Titular (6): Demanda eléctrica incrementó en más de 10% en 2026..."
+   "21:20:34 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "21:20:34 269 titulares recientes; 17 nuevos a evaluar; 11 pendientes",
+   "21:20:34 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "21:20:44 Titular (9): Venezuela firma acuerdos con Shell y la brasileña Eneva para impulsar proyectos de hidroca",
+   "21:20:44 Titular (8): Pago de atrasos de Venezuela al BID es positivo para los multilaterales, según Fitch Ratin",
+   "21:20:44 Titular (8): Sunaval: volumen transado en la Bolsa de Valores de Caracas supera los $1.800 millones al ",
+   "21:20:44 Titular (8): Con votación unánime, deroga Venezuela la Ley Simón Bolívar",
+   "21:20:45 Titular (7): AmCham: \"Resulta fundamental acompañar los ajustes salariales con productividad\""
   ]
  }
 }
