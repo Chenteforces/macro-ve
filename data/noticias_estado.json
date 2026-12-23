@@ -1,6 +1,5 @@
 {
  "vistos": {
-  "29fd5672523e": "2026-12-19T08:22+00:00",
   "1b9e2e20027b": "2026-12-19T09:07+00:00",
   "3fbb0af67454": "2026-12-19T09:07+00:00",
   "4d22db363e5e": "2026-12-19T09:07+00:00",
@@ -1425,29 +1424,32 @@
   "d3938470eb4c": "2026-12-23T07:43+00:00",
   "4ee4d520a216": "2026-12-23T07:43+00:00",
   "95153f07b2f2": "2026-12-23T07:43+00:00",
-  "194c4eda731e": "2026-12-23T07:43+00:00"
+  "194c4eda731e": "2026-12-23T07:43+00:00",
+  "3bc86c3390de": "2026-12-23T08:37+00:00",
+  "62dd56221617": "2026-12-23T08:37+00:00",
+  "524e7454cb0e": "2026-12-23T08:37+00:00",
+  "65f7445c78b8": "2026-12-23T08:37+00:00",
+  "ea7a396003d0": "2026-12-23T08:37+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-23",
-  "llamadas": 9,
+  "llamadas": 10,
   "notas": 24
  },
  "ultima": {
-  "hora": "2026-12-23T07:43+00:00",
+  "hora": "2026-12-23T08:37+00:00",
   "titulares": 279,
-  "nuevos": 7,
-  "redactadas": 2,
-  "avisos": 1,
+  "nuevos": 5,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "07:43:14 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "07:43:14 279 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
-   "07:43:14 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "07:43:21 Titular (8): ¿Cuánto puede pagar realmente Venezuela y qué tipo de acuerdo evitaría comprometer la recu",
-   "07:43:21 Titular (8): Venezuela - Actualización de mensajes clave: La inflación persistente limita el poder adqu"
+   "08:37:46 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "08:37:46 279 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
+   "08:37:46 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
