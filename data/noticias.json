@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-23T03:18+00:00",
+ "generado": "2026-12-23T04:24+00:00",
  "notas": [
+  {
+   "id": "c47d5989c4e0",
+   "tipo": "titular",
+   "titular": "Mercado de valores venezolano cierra 2026 con balance altamente positivo",
+   "original": "Mercado de valores venezolano cierra 2026 con balance altamente positivo",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "La Radio del Sur",
+   "url": "https://www.laradiodelsur.com.ve/mercado-de-valores-venezolano-cierra-2026-con-balance-altamente-positivo/",
+   "publicado": "2026-12-23T03:01+00:00",
+   "generado": "2026-12-23T04:24+00:00",
+   "otros": []
+  },
   {
    "id": "a2a167edcb27",
    "tipo": "titular",
@@ -324,6 +338,20 @@
    "otros": []
   },
   {
+   "id": "3b84935f5f22",
+   "tipo": "titular",
+   "titular": "Venezuela aprueba derogar la Ley Simón Bolívar: ¿qué establecía?",
+   "original": "Venezuela aprueba derogar la Ley Simón Bolívar: ¿qué establecía?",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 8,
+   "fuente": "Heraldo USA",
+   "url": "https://www.heraldousa.com/es/actualidad/2026/12/22/venezuela-aprueba-derogar-la-ley-simon-bolivar-que-establecia-107750.html",
+   "publicado": "2026-12-22T19:52+00:00",
+   "generado": "2026-12-23T04:24+00:00",
+   "otros": []
+  },
+  {
    "id": "17a8351f8556",
    "tipo": "titular",
    "titular": "Venezuela y Egipto impulsan sus vínculos económicos y energéticos en El Cairo",
@@ -542,6 +570,20 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcmw1cE5kSG9paXI1R3BoQW0tNDVVZ2pLODNReXVMWWZla2VsMTVlYUtnZDFETUt3TC1LSWh2QVctTGpsR3VVN2pFMUtTNHlwbkhaTU9WbWpwaUpjNUJZeTZfcUtyT1EtdWpwa0pNdkFmWk01dmY2RHJmZUN4aHRqLVBJejBUTVFaQkZpVGtYS1FVTXVTQkVOZ2xYLWtrSEFlVHBj?oc=5",
    "publicado": "2026-12-22T16:51+00:00",
    "generado": "2026-12-22T18:11+00:00",
+   "otros": []
+  },
+  {
+   "id": "e68194a898dc",
+   "tipo": "titular",
+   "titular": "Bolsa de Valores de Caracas superó los $1.400 millones",
+   "original": "Bolsa de Valores de Caracas superó los $1.400 millones",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "Diario Primicia",
+   "url": "https://primicia.com.ve/economia/bolsa-valores-caracas-supera-1400-millones-2026/",
+   "publicado": "2026-12-22T16:39+00:00",
+   "generado": "2026-12-23T04:24+00:00",
    "otros": []
   },
   {
@@ -799,6 +841,20 @@
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdXpuYVBDWkplMzFDYTBlQzRmSmdOOW0wYkhsWm5KcE81a1pYY2VtWk5ZOXRlVm9HUjcwdnk0RXFzdjEzMks0VXhSYXpmdmNCRGhaSFNzS3cwbW5td1JxV1ZiR3hsei1rWlNwa1hCVm5TbmFZRHlaS1FTRk1TU3otN3lELTVoVm85SllxTkNwc0FiVE4zTnhyRDlqYXRTVTB1MEN3MVhpcHQwdWZlMkN1Zy1lX2dZWkstWnF1QVM1T3VoZw?oc=5",
    "publicado": "2026-12-22T13:52+00:00",
    "generado": "2026-12-22T15:19+00:00",
+   "otros": []
+  },
+  {
+   "id": "e6b5c73a4392",
+   "tipo": "titular",
+   "titular": "ARCA Sociedad Titularizadora C.A. | Oferta Pública de Títulos de Participación. Emisión 2026 Serie VI",
+   "original": "ARCA Sociedad Titularizadora C.A. | Oferta Pública de Títulos de Participación. Emisión 2026 Serie VI",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/clasificado/arca-sociedad-titularizadora-aviso-oferta-publica-emision-2026-serie-vi/",
+   "publicado": "2026-12-22T13:46+00:00",
+   "generado": "2026-12-23T04:24+00:00",
    "otros": []
   },
   {
@@ -4229,62 +4285,6 @@
    "url": "https://radioamerica.com.ve/plantean-construir-una-termoelectrica-en-monagas-para-generar-100-mw-y-aprovechar-el-gas-asociado/",
    "publicado": "2026-12-19T16:51+00:00",
    "generado": "2026-12-19T21:02+00:00",
-   "otros": []
-  },
-  {
-   "id": "e32eb34d61a1",
-   "tipo": "titular",
-   "titular": "Aerocentro Parque Industrial proyecta más de 1.500 nuevos empleos y 40 empresas con su quinta y última etapa",
-   "original": "Aerocentro Parque Industrial proyecta más de 1.500 nuevos empleos y 40 empresas con su quinta y última etapa",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 6,
-   "fuente": "EL UNIVERSAL",
-   "url": "https://www.eluniversal.com/venezuela/247718/aerocentro-parque-industrial-proyecta-mas-de-1500-nuevos-empleos-y-40-empresas-con-su-quinta-y",
-   "publicado": "2026-12-19T16:30+00:00",
-   "generado": "2026-12-19T16:54+00:00",
-   "otros": []
-  },
-  {
-   "id": "ff6f880d26e2",
-   "tipo": "titular",
-   "titular": "Latinoamérica cierra 2026 con bajo crecimiento, Argentina en recesión y Chile en contracción económica",
-   "original": "Latinoamérica cierra 2026 con bajo crecimiento, Argentina en recesión y Chile en contracción económica",
-   "resumen": "",
-   "categoria": "Internacional",
-   "puntaje": 6,
-   "fuente": "EL UNIVERSAL",
-   "url": "https://www.eluniversal.com/economia/247738/latinoamerica-cierra-2026-con-bajo-crecimiento-argentina-en-recesion-y-chile-en-contraccion",
-   "publicado": "2026-12-19T16:22+00:00",
-   "generado": "2026-12-19T16:54+00:00",
-   "otros": []
-  },
-  {
-   "id": "2d6a9f795ee7",
-   "tipo": "titular",
-   "titular": "Presidente de la Bolsa de Caracas promueve oportunidades de inversión en Venezuela durante visita a Wall Street",
-   "original": "Presidente de la Bolsa de Caracas promueve oportunidades de inversión en Venezuela durante visita a Wall Street",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "EL UNIVERSAL",
-   "url": "https://www.eluniversal.com/economia/247735/presidente-de-la-bolsa-de-caracas-promueve-oportunidades-de-inversion-en-venezuela-durante-visita-a",
-   "publicado": "2026-12-19T16:13+00:00",
-   "generado": "2026-12-19T16:15+00:00",
-   "otros": []
-  },
-  {
-   "id": "b8ee6980a729",
-   "tipo": "titular",
-   "titular": "Luigi Pisella proyecta continuidad en la recuperación económica para 2027, pero advierte retrasos en inversiones y devolución de empresas",
-   "original": "Luigi Pisella proyecta continuidad en la recuperación económica para 2027, pero advierte retrasos en inversiones y devolución de empresas",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 8,
-   "fuente": "El Informador Venezuela",
-   "url": "https://elinformadorve.com/19/12/2026/actualidad/luigi-pisella-proyecta-continuidad-en-la-recuperacion-economica-para-2027-pero-advierte-retrasos-en-inversiones-y-devolucion-de-empresas/",
-   "publicado": "2026-12-19T15:58+00:00",
-   "generado": "2026-12-20T07:58+00:00",
    "otros": []
   }
  ]

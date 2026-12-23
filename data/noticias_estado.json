@@ -1,19 +1,5 @@
 {
  "vistos": {
-  "07dcb21214ac": "2026-12-19T03:38+00:00",
-  "72248fd2ba60": "2026-12-19T03:38+00:00",
-  "bcd1c47aa7c8": "2026-12-19T03:38+00:00",
-  "6b19a26b6af6": "2026-12-19T03:38+00:00",
-  "1227f0845ec3": "2026-12-19T03:38+00:00",
-  "58ec8f337607": "2026-12-19T03:38+00:00",
-  "29c89a8da9c1": "2026-12-19T04:23+00:00",
-  "c96990af18c5": "2026-12-19T04:23+00:00",
-  "4d49a72b8068": "2026-12-19T04:23+00:00",
-  "93a8d7312dc7": "2026-12-19T04:23+00:00",
-  "2c087c429b89": "2026-12-19T04:23+00:00",
-  "5f921d16aba9": "2026-12-19T04:23+00:00",
-  "6491f5f2f3f4": "2026-12-19T04:23+00:00",
-  "8d1c4ea2c937": "2026-12-19T04:23+00:00",
   "4e72323f4905": "2026-12-19T05:07+00:00",
   "f89fafb38291": "2026-12-19T05:07+00:00",
   "1cecc6a5fbd1": "2026-12-19T05:07+00:00",
@@ -1419,30 +1405,45 @@
   "a2a167edcb27": "2026-12-23T03:18+00:00",
   "8e1a21080c6e": "2026-12-23T03:18+00:00",
   "4ebd768b23c6": "2026-12-23T03:18+00:00",
-  "81da86fc8ac3": "2026-12-23T03:18+00:00"
+  "81da86fc8ac3": "2026-12-23T03:18+00:00",
+  "3bc158d74eac": "2026-12-23T04:24+00:00",
+  "9d595885ca2e": "2026-12-23T04:24+00:00",
+  "f040cf476d40": "2026-12-23T04:24+00:00",
+  "2392582140c4": "2026-12-23T04:24+00:00",
+  "d06987b2a144": "2026-12-23T04:24+00:00",
+  "c47d5989c4e0": "2026-12-23T04:24+00:00",
+  "948186038d46": "2026-12-23T04:24+00:00",
+  "f389645052f8": "2026-12-23T04:24+00:00",
+  "3b84935f5f22": "2026-12-23T04:24+00:00",
+  "e68194a898dc": "2026-12-23T04:24+00:00",
+  "4ddefd8b6866": "2026-12-23T04:24+00:00",
+  "e6b5c73a4392": "2026-12-23T04:24+00:00",
+  "09a5c8583c16": "2026-12-23T04:24+00:00",
+  "525e4d5f4083": "2026-12-23T04:24+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-23",
-  "llamadas": 4,
-  "notas": 15
+  "llamadas": 5,
+  "notas": 19
  },
  "ultima": {
-  "hora": "2026-12-23T03:18+00:00",
-  "titulares": 282,
-  "nuevos": 7,
-  "redactadas": 3,
+  "hora": "2026-12-23T04:24+00:00",
+  "titulares": 281,
+  "nuevos": 14,
+  "redactadas": 4,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "03:18:56 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "03:18:56 282 titulares recientes; 7 nuevos a evaluar; 2 pendientes",
-   "03:18:56 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "03:19:02 Titular (7): Especialista Andrés Rojas Jiménez analiza el alcance de los acuerdos energéticos de Venezu",
-   "03:19:02 Titular (7): Exportaciones de carne cayeron 18% en noviembre, pero el año ya es récord",
-   "03:19:03 Titular (6): El histórico letrero de Empresas Polar vuelve a iluminar Plaza Venezuela tras 16 años"
+   "04:24:28 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "04:24:28 281 titulares recientes; 14 nuevos a evaluar; 0 pendientes",
+   "04:24:28 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "04:24:36 Titular (8): Venezuela aprueba derogar la Ley Simón Bolívar: ¿qué establecía?",
+   "04:24:36 Titular (7): Mercado de valores venezolano cierra 2026 con balance altamente positivo",
+   "04:24:36 Titular (7): Bolsa de Valores de Caracas superó los $1.400 millones",
+   "04:24:37 Titular (7): ARCA Sociedad Titularizadora C.A. | Oferta Pública de Títulos de Participación. Emisión 20"
   ]
  }
 }
