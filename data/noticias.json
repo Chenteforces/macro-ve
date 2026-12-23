@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-23T02:24+00:00",
+ "generado": "2026-12-23T03:18+00:00",
  "notas": [
+  {
+   "id": "a2a167edcb27",
+   "tipo": "titular",
+   "titular": "Especialista Andrés Rojas Jiménez analiza el alcance de los acuerdos energéticos de Venezuela con Shell y la brasileña Eneva",
+   "original": "Especialista Andrés Rojas Jiménez analiza el alcance de los acuerdos energéticos de Venezuela con Shell y la brasileña Eneva",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 7,
+   "fuente": "Noticias Venevisión",
+   "url": "https://noticiasvenevision.com/noticias/economia/especialista-andres-rojas-jimenez-analiza-el-alcance-de-los-acuerdos-energeticos-de-venezuela-con-shell-y-la-brasilena-eneva",
+   "publicado": "2026-12-23T02:27+00:00",
+   "generado": "2026-12-23T03:18+00:00",
+   "otros": []
+  },
   {
    "id": "9da9af94e109",
    "tipo": "titular",
@@ -424,6 +438,20 @@
    "otros": []
   },
   {
+   "id": "c52e2000782e",
+   "tipo": "titular",
+   "titular": "Exportaciones de carne cayeron 18% en noviembre, pero el año ya es récord",
+   "original": "Exportaciones de carne cayeron 18% en noviembre, pero el año ya es récord",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "El Argentino Diario",
+   "url": "https://elargentino.com.ar/economia/22/12/2026/exportaciones-de-carne-cayeron-18-en-noviembre-pero-el-ano-ya-es-record/",
+   "publicado": "2026-12-22T17:26+00:00",
+   "generado": "2026-12-23T03:18+00:00",
+   "otros": []
+  },
+  {
    "id": "6ccf9f15ff2b",
    "tipo": "titular",
    "titular": "Táchira cierra 2026 con el peso como moneda reina en las transacciones",
@@ -772,6 +800,22 @@
    "publicado": "2026-12-22T13:52+00:00",
    "generado": "2026-12-22T15:19+00:00",
    "otros": []
+  },
+  {
+   "id": "3e9cbc187ab5",
+   "tipo": "titular",
+   "titular": "El histórico letrero de Empresas Polar vuelve a iluminar Plaza Venezuela tras 16 años",
+   "original": "El histórico letrero de Empresas Polar vuelve a iluminar Plaza Venezuela tras 16 años",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 6,
+   "fuente": "Noticiascol.com",
+   "url": "https://www.noticiascol.com/2026/12/22/el-historico-letrero-de-empresas-polar-vuelve-a-iluminar-plaza-venezuela-tras-16-anos/",
+   "publicado": "2026-12-22T13:36+00:00",
+   "generado": "2026-12-23T03:18+00:00",
+   "otros": [
+    "El histórico letrero de Polar volvió a iluminar Plaza Venezuela tras 16 años apagado (Monitoreamos)"
+   ]
   },
   {
    "id": "95cb8e14ea61",
@@ -4241,48 +4285,6 @@
    "url": "https://elinformadorve.com/19/12/2026/actualidad/luigi-pisella-proyecta-continuidad-en-la-recuperacion-economica-para-2027-pero-advierte-retrasos-en-inversiones-y-devolucion-de-empresas/",
    "publicado": "2026-12-19T15:58+00:00",
    "generado": "2026-12-20T07:58+00:00",
-   "otros": []
-  },
-  {
-   "id": "28d71425f891",
-   "tipo": "titular",
-   "titular": "José Guerra: Con el doble de ingresos petroleros, la economía de 2026 no mejoró",
-   "original": "José Guerra: Con el doble de ingresos petroleros, la economía de 2026 no mejoró",
-   "resumen": "José Guerra con el doble de ingresos petroleros la economía de 2026 no mejoro, señalando menor crecimiento del PIB, inflación de 290%.",
-   "categoria": "Política económica",
-   "puntaje": 8,
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/jose-guerra-con-el-doble-de-ingresos-petroleros-la-economia-de-2026-no-mejoro/",
-   "publicado": "2026-12-19T15:46+00:00",
-   "generado": "2026-12-19T16:15+00:00",
-   "otros": []
-  },
-  {
-   "id": "c381124a9743",
-   "tipo": "titular",
-   "titular": "Consecomercio llama a respetar la tasa oficial del BCV y advierte riesgos legales – Noticias de Barquisimeto",
-   "original": "Consecomercio llama a respetar la tasa oficial del BCV y advierte riesgos legales – Noticias de Barquisimeto",
-   "resumen": "",
-   "categoria": "Cambiario",
-   "puntaje": 7,
-   "fuente": "Promar TV",
-   "url": "https://www.promar.tv/2026/12/08/consecomercio-llama-a-respetar-la-tasa-oficial-del-bcv-y-advierte-riesgos-legales/",
-   "publicado": "2026-12-19T15:38+00:00",
-   "generado": "2026-12-19T23:42+00:00",
-   "otros": []
-  },
-  {
-   "id": "a1e993154577",
-   "tipo": "titular",
-   "titular": "Acuerdo Corpoelec y la turca Karpowership: contempla dos barcazas para aportar 200 megavatios al SEN",
-   "original": "Acuerdo Corpoelec y la turca Karpowership: contempla dos barcazas para aportar 200 megavatios al SEN",
-   "resumen": "Esta semana el gobierno interino firmó nuevos acuerdos de cooperación energética, se trata de uno entre la Corporación Eléctrica Nacional (Corpoelec) y la empresa de origen turco Karpowership, que supondría una mejora en",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "Descifrado",
-   "url": "https://www.descifrado.com/2026/12/19/acuerdo-corpoelec-y-la-turca-karpowership-contempla-dos-barcazas-para-aportar-200-megavatios-al-sen/",
-   "publicado": "2026-12-19T15:33+00:00",
-   "generado": "2026-12-19T16:15+00:00",
    "otros": []
   }
  ]

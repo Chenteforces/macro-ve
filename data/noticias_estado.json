@@ -1,6 +1,5 @@
 {
  "vistos": {
-  "e5614fcbd07f": "2026-12-19T02:57+00:00",
   "07dcb21214ac": "2026-12-19T03:38+00:00",
   "72248fd2ba60": "2026-12-19T03:38+00:00",
   "bcd1c47aa7c8": "2026-12-19T03:38+00:00",
@@ -1413,66 +1412,37 @@
   "e22dbaf01704": "2026-12-23T02:24+00:00",
   "3e9cbc187ab5": "2026-12-23T02:24+00:00",
   "dbdb257f123e": "2026-12-23T02:24+00:00",
-  "4ba58c2b06d6": "2026-12-23T02:24+00:00"
+  "4ba58c2b06d6": "2026-12-23T02:24+00:00",
+  "62726ef7d2ad": "2026-12-23T03:18+00:00",
+  "3c0e4b1f3857": "2026-12-23T03:18+00:00",
+  "990d9187f2ec": "2026-12-23T03:18+00:00",
+  "a2a167edcb27": "2026-12-23T03:18+00:00",
+  "8e1a21080c6e": "2026-12-23T03:18+00:00",
+  "4ebd768b23c6": "2026-12-23T03:18+00:00",
+  "81da86fc8ac3": "2026-12-23T03:18+00:00"
  },
- "pendientes": [
-  {
-   "id": "c52e2000782e",
-   "titulo": "Exportaciones de carne cayeron 18% en noviembre, pero el año ya es récord",
-   "fuente": "El Argentino Diario",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcDVia0stTDJOOXhNVC1GaHhCRWFHLUpyLVFVT3U4R1JoVkxBS3V4MXRfOVFTNnpjOTYtaGJPMW1wMUVSVUZoVzlLbzFlVkE5ZnNmOWpIYTBDS0h0dUR3QUxnM3djM1piQ2wtM2NWdG5TcmJSckZ3Tm5JMzRKcEN4aE5BVjlSdkFYSkdEYmRTV01fRksxSzQ1MXhiVHRPYUNrcTg1eXBKbmVPQzVPWjNKaExpZmlNUDRONklz?oc=5",
-   "fecha": "2026-12-22T17:26+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Comercio exterior",
-   "relacionados": []
-  },
-  {
-   "id": "3e9cbc187ab5",
-   "titulo": "El histórico letrero de Empresas Polar vuelve a iluminar Plaza Venezuela tras 16 años",
-   "fuente": "Noticiascol.com",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOUlYLWY2ZU5zMnVUdkJBTUNWaTRxR0NQSEpXeHlZV01qZnJMVFg5aWlhQ0xpbTdIZ2NqanFmYlhFWFVsZUZiZHVwZDRWcDdoenNDaHBSbVV4dVVQRXR2NXhFb3RERlFpLVdPYnJ5S0JpQUZyUHBMQjYtUGdCaVBnOUxMcU5aQkVMZjkyQVMtbVZpYUF2YWtDYm5Ld29ocGFmVlFTcGhIczhHaTgzZVctRWZIT3JyMUhZaDhlQ3FHTGJmZFU?oc=5",
-   "fecha": "2026-12-22T13:36+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Empresas e inversión",
-   "relacionados": [
-    "El histórico letrero de Polar volvió a iluminar Plaza Venezuela tras 16 años apagado (Monitoreamos)"
-   ],
-   "alternas": [
-    {
-     "titulo": "El histórico letrero de Polar volvió a iluminar Plaza Venezuela tras 16 años apagado",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ3FUZEdIWWxHN0EwdWtVRDRXQ0N2V01Sbm8xVDZHVFV6QXFueDlkcFNZaFdLRlBNdE96NndHTmdnTmhHZTJPaFNocENxMTdvYnA4RGtxYnptLU5nUkhtS29lYUtxUG5MRERJd2xWZXdfUUJ1ZElvT3l5UlluTTlHZzBZSnVuamVkM2sxVjViMG91MFZBWlNIQThqNUY1ZlRlZXFzRWdDaFQ4QmpybVV4RzhmTUpZaFk0MUJZ?oc=5",
-     "fuente": "Monitoreamos"
-    }
-   ]
-  }
- ],
+ "pendientes": [],
  "cuota": {
   "fecha": "2026-12-23",
-  "llamadas": 3,
-  "notas": 12
+  "llamadas": 4,
+  "notas": 15
  },
  "ultima": {
-  "hora": "2026-12-23T02:24+00:00",
-  "titulares": 291,
-  "nuevos": 11,
-  "redactadas": 5,
+  "hora": "2026-12-23T03:18+00:00",
+  "titulares": 282,
+  "nuevos": 7,
+  "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "02:24:15 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "02:24:15 291 titulares recientes; 11 nuevos a evaluar; 0 pendientes",
-   "02:24:15 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "02:24:21 Titular (9): Shell y la empresa brasileña Eneva suscriben acuerdos de cooperación en materia de hidroca",
-   "02:24:21 Titular (9): Shell explorará gas en más de 2.500 km² de la Plataforma Deltana Este junto a PDVSA",
-   "02:24:21 Titular (9): «Día histórico»: Eneva tras firma de acuerdo energético con Venezuela",
-   "02:24:22 Titular (8): Pisella: Reforma tributaria aumentará confianza de inversionistas internacionales",
-   "02:24:22 Titular (7): Supermercados venezolanos alcanzan 99 % de abastecimiento en 2026"
+   "03:18:56 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "03:18:56 282 titulares recientes; 7 nuevos a evaluar; 2 pendientes",
+   "03:18:56 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "03:19:02 Titular (7): Especialista Andrés Rojas Jiménez analiza el alcance de los acuerdos energéticos de Venezu",
+   "03:19:02 Titular (7): Exportaciones de carne cayeron 18% en noviembre, pero el año ya es récord",
+   "03:19:03 Titular (6): El histórico letrero de Empresas Polar vuelve a iluminar Plaza Venezuela tras 16 años"
   ]
  }
 }
