@@ -1,26 +1,5 @@
 {
  "vistos": {
-  "87bee14bb3e9": "2026-12-19T19:58+00:00",
-  "4fb92e5f3aec": "2026-12-19T19:58+00:00",
-  "b82bcaf4aea9": "2026-12-19T19:58+00:00",
-  "0a768d2890bd": "2026-12-19T19:58+00:00",
-  "fed979755643": "2026-12-19T19:58+00:00",
-  "4cdd9bbcfd1b": "2026-12-19T19:58+00:00",
-  "193c30b52950": "2026-12-19T19:58+00:00",
-  "b3e74a0036b1": "2026-12-19T19:58+00:00",
-  "179baa1216d3": "2026-12-19T19:58+00:00",
-  "113d12aed829": "2026-12-19T19:58+00:00",
-  "428d5cd9fb91": "2026-12-19T19:58+00:00",
-  "cd590d67885a": "2026-12-19T19:58+00:00",
-  "c44a9e82cc35": "2026-12-19T19:58+00:00",
-  "26289f68bdd2": "2026-12-19T20:31+00:00",
-  "1bb7796c698f": "2026-12-19T20:31+00:00",
-  "927eb6ca1a0a": "2026-12-19T20:31+00:00",
-  "b615531a9aa3": "2026-12-19T20:31+00:00",
-  "3ba9379e559a": "2026-12-19T20:31+00:00",
-  "66463ee3abec": "2026-12-19T20:31+00:00",
-  "9f01a5732dc4": "2026-12-19T20:31+00:00",
-  "2ffca4273632": "2026-12-19T20:31+00:00",
   "68a16f8b1ea3": "2026-12-19T21:02+00:00",
   "df146402ce16": "2026-12-19T21:02+00:00",
   "3f3c005b400c": "2026-12-19T21:02+00:00",
@@ -1468,9 +1447,38 @@
   "c8f2e6512e20": "2026-12-23T19:57+00:00",
   "719906984eed": "2026-12-23T19:57+00:00",
   "eecc395bea73": "2026-12-23T19:57+00:00",
-  "4b0f4d374e6a": "2026-12-23T19:57+00:00"
+  "4b0f4d374e6a": "2026-12-23T19:57+00:00",
+  "bea877c52e0a": "2026-12-23T20:37+00:00",
+  "1dd9644dd189": "2026-12-23T20:37+00:00",
+  "7f2c354b42e0": "2026-12-23T20:37+00:00",
+  "5815e8a01354": "2026-12-23T20:37+00:00",
+  "e558b8e5a2e6": "2026-12-23T20:37+00:00",
+  "e955e4daee74": "2026-12-23T20:37+00:00",
+  "a0f9e0d963cf": "2026-12-23T20:37+00:00",
+  "343abc96be43": "2026-12-23T20:37+00:00",
+  "1c67df03ca41": "2026-12-23T20:37+00:00",
+  "082fca1fa9cf": "2026-12-23T20:37+00:00",
+  "d6fe12270bbb": "2026-12-23T20:37+00:00",
+  "68501b6c4c13": "2026-12-23T20:37+00:00",
+  "dbe2cc5d93d5": "2026-12-23T20:37+00:00",
+  "bc7a929128c1": "2026-12-23T20:37+00:00",
+  "024e03c90246": "2026-12-23T20:37+00:00",
+  "a775705478e6": "2026-12-23T20:37+00:00",
+  "876abe730528": "2026-12-23T20:37+00:00"
  },
  "pendientes": [
+  {
+   "id": "5815e8a01354",
+   "titulo": "España revisa al alza su PIB trimestral en 0,7%",
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/espana-revisa-al-alza-su-pib-trimestral/",
+   "fecha": "2026-12-23T20:16+00:00",
+   "resumen": "Españaa revisa al alza su PIB trimestral en 0,7 para el tercer trimestre de 2026 según el INE, con máximo histórico de €449.396 millones.",
+   "gn": false,
+   "puntaje": 6,
+   "categoria": "Internacional",
+   "relacionados": []
+  },
   {
    "id": "26f882bd4cc5",
    "titulo": "Los dólares digitales ya son \"moneda corriente\" en Venezuela: ¿Pueden serlo otras criptomonedas?",
@@ -1505,6 +1513,18 @@
    "gn": true,
    "puntaje": 6,
    "categoria": "Empresas e inversión",
+   "relacionados": []
+  },
+  {
+   "id": "082fca1fa9cf",
+   "titulo": "Patria aprueba cestaticket navideño y otros beneficios para trabajadores universitarios",
+   "fuente": "TalCual Digital",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTmdnWnR2VHBXWG9JT19ZdTdDcU5NYjE5MjV6aFR6SW9qTVRNa2lUZlZUUlJwWGFHdzdvY2tqdEU1VUx4d1N3VW1sUmtDQWdXLTNnZW9hbEZlMjlzWlBvNXdhTGRFUkZ5Y2VNUzhJRF84ek1faElpcWZkLWRCVERHR1I3OGJVblE1UExIWFh3U1hSME9EWXo5TWdjN3hoTmV0YUg2SGhxN20xeW5tMmk1QndxWWNyUFNYaGZGZmdsWmplZw?oc=5",
+   "fecha": "2026-12-23T18:23+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Fiscal",
    "relacionados": []
   },
   {
@@ -1554,33 +1574,57 @@
    "puntaje": 6,
    "categoria": "Comercio exterior",
    "relacionados": []
+  },
+  {
+   "id": "bc7a929128c1",
+   "titulo": "Baños, revistas y comida animal: las rarezas del Presupuesto 2027",
+   "fuente": "Curadas.com",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUjRzRkNmZXh6TDJyMmNPUVRCajZJX21MQ2FqaWFaeThtb1BsTk56NHpMX1FRbjlua0h2cHZqOTFxR2t1UVBrSllENmdWUVFzVHg5S0QzRVAxd1lGRFdCZ2NXWlVvR2FXOUFpalhicmxTSjBNUGx2ZnpuTG9TMjJBMXdSaTlUYWJP?oc=5",
+   "fecha": "2026-12-23T11:19+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Fiscal",
+   "relacionados": []
+  },
+  {
+   "id": "a775705478e6",
+   "titulo": "Camacotur reportó 100% de la ocupación hotelera en Mochima para la navidad y año nuevo",
+   "fuente": "Prensa Oriente",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQ2hkUjFKam1JellRcU9mTWFEcEozWHFocF92OEtOZ0RGdUQ5T2drQ2wwT0pseDNta3hkUFBWT3VMYWtSLTlUWDEtb1JxalVvbk1CZFRQbUtjVGFBdjNHWEdyT25Gc0VPZGVQU3JrWDBteGJSTEt1VDBhVWpjenFGSlZNVG1rRnZIYlc4d2lCVWlQOTA3blN4Vnd0UnBGVkJkbnI1MVpSQklQVGtGeXk2dzN0UGNuTTZ2ekc3bVpuNjVxdEE?oc=5",
+   "fecha": "2026-12-22T21:12+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Empresas e inversión",
+   "relacionados": []
   }
  ],
  "cuota": {
   "fecha": "2026-12-23",
-  "llamadas": 27,
-  "notas": 60
+  "llamadas": 28,
+  "notas": 65
  },
  "ultima": {
-  "hora": "2026-12-23T19:57+00:00",
-  "titulares": 231,
-  "nuevos": 24,
+  "hora": "2026-12-23T20:37+00:00",
+  "titulares": 257,
+  "nuevos": 17,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'economía Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "19:57:06 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "19:57:06 Fuente con problema: GN 'economía Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "19:57:06 231 titulares recientes; 24 nuevos a evaluar; 7 pendientes",
-   "19:57:06 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "19:57:14 Titular (7): Medidas económicas y reformas importantes caracterizaron el año 2026: conozca el ranking d",
-   "19:57:14 Titular (7): Venezuela proyecta alza en exportaciones no petroleras",
-   "19:57:14 Titular (7): Industrias Iberia fortalece su capacidad productiva, comercial y tecnológica durante 2026",
-   "19:57:14 Titular (6): Así es cómo EE. UU. ejerce el control sobre Venezuela",
-   "19:57:14 Titular (6): Financiamiento de inteligencia artificial subirá 40% hasta $940.000 millones en 2027"
+   "20:37:25 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "20:37:25 Fuente con problema: GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "20:37:25 257 titulares recientes; 17 nuevos a evaluar; 7 pendientes",
+   "20:37:25 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "20:37:32 Titular (9): La Unión Europea reducirá los aranceles a las exportaciones no petroleras de Venezuela en ",
+   "20:37:32 Titular (7): Resumen semanal del mercado bursátil #23Dic",
+   "20:37:33 Titular (7): ¿Por qué detuvieron a Wilmer Ruperti? Esta fue la razón según Reuters",
+   "20:37:33 Titular (7): Fedenaga asegura abastecimiento de carne y leche ante El Niño y exige combustible, segurid",
+   "20:37:33 Titular (6): Demanda eléctrica incrementó en más de 10% en 2026..."
   ]
  }
 }
