@@ -1,14 +1,5 @@
 {
  "vistos": {
-  "350effe1153f": "2026-12-19T16:54+00:00",
-  "d850f1bbb05b": "2026-12-19T16:54+00:00",
-  "e32eb34d61a1": "2026-12-19T16:54+00:00",
-  "ff6f880d26e2": "2026-12-19T16:54+00:00",
-  "0539cbda9c8b": "2026-12-19T16:54+00:00",
-  "85cb23803d79": "2026-12-19T16:54+00:00",
-  "09b7740da4e3": "2026-12-19T16:54+00:00",
-  "3bdcfa122011": "2026-12-19T16:54+00:00",
-  "c54e5e533ffa": "2026-12-19T16:54+00:00",
   "5e1f04d28ffa": "2026-12-19T17:27+00:00",
   "37b1f8c29d11": "2026-12-19T17:27+00:00",
   "c8ae49185b60": "2026-12-19T17:27+00:00",
@@ -1424,31 +1415,79 @@
   "9cfffceb4c84": "2026-12-23T16:32+00:00",
   "26306d542ad1": "2026-12-23T16:32+00:00",
   "cfc36cdcb3bf": "2026-12-23T16:32+00:00",
-  "b29565581758": "2026-12-23T16:32+00:00"
+  "b29565581758": "2026-12-23T16:32+00:00",
+  "9863b2f02b26": "2026-12-23T17:24+00:00",
+  "978e750a2468": "2026-12-23T17:24+00:00",
+  "8d3ca54e661d": "2026-12-23T17:24+00:00",
+  "ad2da18d1161": "2026-12-23T17:24+00:00",
+  "014bc5042300": "2026-12-23T17:24+00:00",
+  "7c9be1f1173f": "2026-12-23T17:24+00:00",
+  "419573273eb5": "2026-12-23T17:24+00:00",
+  "049130abb729": "2026-12-23T17:24+00:00",
+  "a8fc23e179f9": "2026-12-23T17:24+00:00",
+  "5b17cb2dec59": "2026-12-23T17:24+00:00",
+  "34bd1e3ee2da": "2026-12-23T17:24+00:00",
+  "e885b0590f1b": "2026-12-23T17:24+00:00",
+  "39fc2c2ea2a7": "2026-12-23T17:24+00:00",
+  "93fd2bf8fec2": "2026-12-23T17:24+00:00",
+  "43edc2c6c4f7": "2026-12-23T17:24+00:00",
+  "82dfb93f5d7e": "2026-12-23T17:24+00:00",
+  "1fd828abd9aa": "2026-12-23T17:24+00:00",
+  "df8522794092": "2026-12-23T17:24+00:00",
+  "3fdbcaaa21a3": "2026-12-23T17:24+00:00",
+  "cce4649f8c2f": "2026-12-23T17:24+00:00",
+  "02b143d545c0": "2026-12-23T17:24+00:00",
+  "57573dd47592": "2026-12-23T17:24+00:00"
  },
- "pendientes": [],
+ "pendientes": [
+  {
+   "id": "df8522794092",
+   "titulo": "Alcalde Di Martino: “El presupuesto 2027 estará dirigido a revertir desinversión de los servicios públicos en Maracaibo”",
+   "fuente": "Noticia al Dia",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPLVJrbDd1YlB2SWZtZ0JaNm1wYzkyZkstanlka0FoMXNIdFpjVC1nbC1pazZLX2J0ZFo5OWhYTm5ycFM4Ui1rMGJYbmRYQkFlQ3NadUxiN19XN011WTNMQ0ZWSnVmMy1WY0hhTHdaWHFfVjNzNmE5dHNtUWVQeW01cXVZLUNUZkJ0TmZPaTI5RkRHckY2SVlMTUZsQmxNREhIZnI3c280eE1CbmQ4OHRudjh6ZDRBaXlLRzhxQ3RyaUwwSWVLODRFQnZCN0M0RUYzTWRLSUlab2hxa25QVWgySVVnMm44NnJs?oc=5",
+   "fecha": "2026-12-23T10:24+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 7,
+   "categoria": "Fiscal",
+   "relacionados": []
+  },
+  {
+   "id": "1fd828abd9aa",
+   "titulo": "Margarita se consolida como principal destino turístico de Venezuela: Flujo aéreo y marítimo supera registros de 2025",
+   "fuente": "La iguana TV",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNGpnS3FwVENIZ2lfQmsxcEhkNGNMcmRlSlNzZ0xLN1RUZlZLS1BvVFZGZ2Y3b05Db3VGMzBsWlhjOTBsVE1VNERHNkVQUFZrZzFGNGxodmVCX2hwazZUaF9HanhyUXFrZG52ZmlsRzhQNm54TEo5NU9sZmREN0I1eXAtWmFLWGc?oc=5",
+   "fecha": "2026-12-23T12:31+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Empresas e inversión",
+   "relacionados": []
+  }
+ ],
  "cuota": {
   "fecha": "2026-12-23",
-  "llamadas": 23,
-  "notas": 40
+  "llamadas": 24,
+  "notas": 45
  },
  "ultima": {
-  "hora": "2026-12-23T16:32+00:00",
-  "titulares": 259,
-  "nuevos": 13,
-  "redactadas": 3,
+  "hora": "2026-12-23T17:24+00:00",
+  "titulares": 252,
+  "nuevos": 22,
+  "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "16:32:09 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "16:32:09 259 titulares recientes; 13 nuevos a evaluar; 0 pendientes",
-   "16:32:09 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "16:32:10 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "16:32:17 Titular (8): Aumento salarial en Venezuela: cuánto aumentaría en enero de 2027 y qué se sabe del plan",
-   "16:32:17 Titular (8): Asdrúbal Oliveros: El acceso al financiamiento estaría cambiando las decisiones de compra ",
-   "16:32:17 Titular (7): Cavecom-e: Venezuela cierra 2026 con el 98 % de sus operaciones por canales digitales"
+   "17:24:45 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "17:24:45 252 titulares recientes; 22 nuevos a evaluar; 0 pendientes",
+   "17:24:45 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "17:24:55 Titular (9): Bloomberg: estudio estima en $41.700 millones la capacidad de pago de Venezuela para reest",
+   "17:24:55 Titular (8): Magnate venezolano Ruperti dice detención se dio tras intento de recuperar 610 millones dó",
+   "17:24:55 Titular (8): Barclays proyecta tres salidas para la deuda de Venezuela",
+   "17:24:56 Titular (7): Comercio formal gana terreno frente al informal en Venezuela, según Summa Consulting",
+   "17:24:56 Titular (7): La cena de Navidad cuesta casi cuatro veces más que en 2025"
   ]
  }
 }
