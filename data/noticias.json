@@ -1,6 +1,48 @@
 {
- "generado": "2026-12-23T17:24+00:00",
+ "generado": "2026-12-23T18:12+00:00",
  "notas": [
+  {
+   "id": "81b9f4c5018b",
+   "tipo": "titular",
+   "titular": "PDVSA alcanza exportación mensual de 22 millones de barriles y fortalece la refinación nacional",
+   "original": "PDVSA alcanza exportación mensual de 22 millones de barriles y fortalece la refinación nacional",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Noticias24hrs.com.ve",
+   "url": "https://www.noticias24hrs.com.ve/pdvsa-alcanza-exportacion-mensual-de-22-millones-de-barriles-y-fortalece-la-refinacion-nacional/",
+   "publicado": "2026-12-23T18:10+00:00",
+   "generado": "2026-12-23T18:12+00:00",
+   "otros": []
+  },
+  {
+   "id": "8ed04126e794",
+   "tipo": "titular",
+   "titular": "BCV: Oferta de divisas totalizó US$19.879,70 millones hasta el #18Dic y acumula alza de casi 175%",
+   "original": "BCV: Oferta de divisas totalizó US$19.879,70 millones hasta el #18Dic y acumula alza de casi 175%",
+   "resumen": "",
+   "categoria": "Cambiario",
+   "puntaje": 9,
+   "fuente": "Banca y Negocios",
+   "url": "https://www.bancaynegocios.com/bcv-oferta-de-divisas-totalizo-us19-87970-millones-hasta-el-18dic-y-acumula-alza-de-casi-175/",
+   "publicado": "2026-12-23T18:01+00:00",
+   "generado": "2026-12-23T18:12+00:00",
+   "otros": []
+  },
+  {
+   "id": "ea1728c8c013",
+   "tipo": "titular",
+   "titular": "ANSA: Aperturas y remodelaciones de grandes tiendas creció el doble en 2026",
+   "original": "ANSA: Aperturas y remodelaciones de grandes tiendas creció el doble en 2026",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "Ciudad Valencia",
+   "url": "https://www.ciudadvalencia.com.ve/ansa-apertura-tiendas/",
+   "publicado": "2026-12-23T17:22+00:00",
+   "generado": "2026-12-23T18:12+00:00",
+   "otros": []
+  },
   {
    "id": "014bc5042300",
    "tipo": "titular",
@@ -239,6 +281,20 @@
    "url": "https://www.fedeleche.cl/ww5/index.php/noticias/noticias-nacionales/10223-exportaciones-lacteas-equivalente-suben-8-7-hasta-noviembre-con-leche-en-polvo-entera-y-preparaciones-infantiles-a-la-cabeza",
    "publicado": "2026-12-23T10:33+00:00",
    "generado": "2026-12-23T11:59+00:00",
+   "otros": []
+  },
+  {
+   "id": "df8522794092",
+   "tipo": "titular",
+   "titular": "Alcalde Di Martino: “El presupuesto 2027 estará dirigido a revertir desinversión de los servicios públicos en Maracaibo”",
+   "original": "Alcalde Di Martino: “El presupuesto 2027 estará dirigido a revertir desinversión de los servicios públicos en Maracaibo”",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 7,
+   "fuente": "Noticia al Dia",
+   "url": "https://www.noticialdia.com/al-dia/alcalde-di-martino-el-presupuesto-2027-estara-dirigido-a-revertir-desinversion-de-los-servicios-publicos-en-maracaibo/",
+   "publicado": "2026-12-23T10:24+00:00",
+   "generado": "2026-12-23T18:12+00:00",
    "otros": []
   },
   {
@@ -773,6 +829,20 @@
    "url": "https://www.eloriente.com/articulo/opep-respalda-plan-de-venezuela-para-elevar-produccion-petrolera/60849",
    "publicado": "2026-12-22T18:33+00:00",
    "generado": "2026-12-22T19:09+00:00",
+   "otros": []
+  },
+  {
+   "id": "f77f9b59aa67",
+   "tipo": "titular",
+   "titular": "Dos mineras pelean por el oro venezolano; Trump queda en el medio",
+   "original": "Dos mineras pelean por el oro venezolano; Trump queda en el medio",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 8,
+   "fuente": "Diario Jornada",
+   "url": "https://www.diariojornada.com.ar/429300/internacional/dos_mineras_pelean_por_el_oro_venezolano_trump_queda_en_el_medio",
+   "publicado": "2026-12-22T18:22+00:00",
+   "generado": "2026-12-23T18:12+00:00",
    "otros": []
   },
   {
@@ -4209,78 +4279,6 @@
    "url": "https://www.tendenciainternacional.com/2026/12/19/miniso-abre-sus-puertas-a-nuevos-socios-la-marca-busca-subfranquiciados-en-venezuela/",
    "publicado": "2026-12-20T03:00+00:00",
    "generado": "2026-12-20T12:14+00:00",
-   "otros": []
-  },
-  {
-   "id": "7c587a888b1c",
-   "tipo": "titular",
-   "titular": "Inauguran planta de alimentos balanceados para animales en Maracay",
-   "original": "Inauguran planta de alimentos balanceados para animales en Maracay",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 6,
-   "fuente": "Diario Versión Final",
-   "url": "https://diarioversionfinal.com/politica-dinero/inauguran-planta-de-alimentos-balanceados-para-animales-en-maracay/",
-   "publicado": "2026-12-20T02:32+00:00",
-   "generado": "2026-12-20T03:20+00:00",
-   "otros": []
-  },
-  {
-   "id": "eab76d8889f3",
-   "tipo": "titular",
-   "titular": "#EnVideo | Presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, sella alianza con la empresa italiana GKSD investment Holding, para impulsar proyectos conjuntos en áreas de salud, energía e infraestructura.",
-   "original": "#EnVideo | Presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, sella alianza con la empresa italiana GKSD investment Holding, para impulsar proyectos conjuntos en áreas de salud, energía e infraestructura.",
-   "resumen": "",
-   "categoria": "Internacional",
-   "puntaje": 9,
-   "fuente": "Instagram",
-   "url": "https://www.instagram.com/reel/DhJsvWYRQL0/",
-   "publicado": "2026-12-20T01:21+00:00",
-   "generado": "2026-12-20T01:56+00:00",
-   "otros": [
-    "Venezuela sella alianza estratégica con la empresa italiana GKSD Investment Holding para impulsar proyectos de salud e infraestructura (Noticias24hrs.com.ve)"
-   ]
-  },
-  {
-   "id": "5f2eadcefd3e",
-   "tipo": "titular",
-   "titular": "Leonardo Palacios considera insuficiente la reforma tributaria en Venezuela y advierte sobre la falta de incentivos a la inversión",
-   "original": "Leonardo Palacios considera insuficiente la reforma tributaria en Venezuela y advierte sobre la falta de incentivos a la inversión",
-   "resumen": "El abogado Leonardo Palacios analiza en Noche D de Tal Cual Digital la reforma tributaria y su impacto en Venezuela.",
-   "categoria": "Fiscal",
-   "puntaje": 7,
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/leonardo-palacios-reforma-tributaria-venezuela/",
-   "publicado": "2026-12-19T23:55+00:00",
-   "generado": "2026-12-20T00:05+00:00",
-   "otros": []
-  },
-  {
-   "id": "7333f03b25cc",
-   "tipo": "titular",
-   "titular": "El 2027 será el año del despegue industrial en Venezuela: Exclusiva con Tito López, presidente de Conindustria",
-   "original": "El 2027 será el año del despegue industrial en Venezuela: Exclusiva con Tito López, presidente de Conindustria",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "La iguana TV",
-   "url": "https://www.laiguana.tv/articulos/1671094-venezuela-el-2027-sera-el-ano-del-despegue-industrial/",
-   "publicado": "2026-12-19T23:49+00:00",
-   "generado": "2026-12-20T00:05+00:00",
-   "otros": []
-  },
-  {
-   "id": "f712a0d1e09e",
-   "tipo": "titular",
-   "titular": "Cendas – FVM: precio en bolívares de una hallaca en 2026 aumentó 348 % respecto al año pasado",
-   "original": "Cendas – FVM: precio en bolívares de una hallaca en 2026 aumentó 348 % respecto al año pasado",
-   "resumen": "",
-   "categoria": "Precios",
-   "puntaje": 7,
-   "fuente": "Runrun.es",
-   "url": "https://runrun.es/noticias/628202/cendas-fvm-precio-en-bolivares-de-una-hallaca-en-2026-aumento-348-respecto-al-ano-pasado/",
-   "publicado": "2026-12-19T22:06+00:00",
-   "generado": "2026-12-19T22:45+00:00",
    "otros": []
   }
  ]

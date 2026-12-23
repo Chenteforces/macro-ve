@@ -1,22 +1,5 @@
 {
  "vistos": {
-  "5e1f04d28ffa": "2026-12-19T17:27+00:00",
-  "37b1f8c29d11": "2026-12-19T17:27+00:00",
-  "c8ae49185b60": "2026-12-19T17:27+00:00",
-  "f4f6267a4244": "2026-12-19T17:27+00:00",
-  "7e32d793c9c7": "2026-12-19T17:27+00:00",
-  "e56c531bd673": "2026-12-19T17:27+00:00",
-  "24f4cee00052": "2026-12-19T17:27+00:00",
-  "358f6b2ee477": "2026-12-19T17:27+00:00",
-  "0d88c83e2666": "2026-12-19T17:56+00:00",
-  "5effeebd52b1": "2026-12-19T17:56+00:00",
-  "0b1c211bd113": "2026-12-19T17:56+00:00",
-  "3c8c27debee7": "2026-12-19T17:56+00:00",
-  "6c138abda13a": "2026-12-19T17:56+00:00",
-  "c2d297698fe3": "2026-12-19T17:56+00:00",
-  "66e1c2f13e9f": "2026-12-19T17:56+00:00",
-  "3097f17957b2": "2026-12-19T17:56+00:00",
-  "c8c7ef07b404": "2026-12-19T17:56+00:00",
   "4a7fa84e0e9f": "2026-12-19T18:34+00:00",
   "e9b44eb5d2e2": "2026-12-19T18:34+00:00",
   "eb834ebdf00a": "2026-12-19T18:34+00:00",
@@ -1437,21 +1420,35 @@
   "3fdbcaaa21a3": "2026-12-23T17:24+00:00",
   "cce4649f8c2f": "2026-12-23T17:24+00:00",
   "02b143d545c0": "2026-12-23T17:24+00:00",
-  "57573dd47592": "2026-12-23T17:24+00:00"
+  "57573dd47592": "2026-12-23T17:24+00:00",
+  "81b9f4c5018b": "2026-12-23T18:12+00:00",
+  "18c51d04a108": "2026-12-23T18:12+00:00",
+  "8ed04126e794": "2026-12-23T18:12+00:00",
+  "2b997f2af3bc": "2026-12-23T18:12+00:00",
+  "317e29213008": "2026-12-23T18:12+00:00",
+  "f1da0ec278be": "2026-12-23T18:12+00:00",
+  "9c97bd512aac": "2026-12-23T18:12+00:00",
+  "d3e0989a8b93": "2026-12-23T18:12+00:00",
+  "91dbde7e0447": "2026-12-23T18:12+00:00",
+  "2182238d5a83": "2026-12-23T18:12+00:00",
+  "2681ad55409c": "2026-12-23T18:12+00:00",
+  "04e7017fa62b": "2026-12-23T18:12+00:00",
+  "ea1728c8c013": "2026-12-23T18:12+00:00",
+  "4f1fe06f01a5": "2026-12-23T18:12+00:00",
+  "44f355fa8768": "2026-12-23T18:12+00:00",
+  "497466b9f9df": "2026-12-23T18:12+00:00",
+  "13f959b216a5": "2026-12-23T18:12+00:00",
+  "620c1b45df9e": "2026-12-23T18:12+00:00",
+  "45ba8bfdc936": "2026-12-23T18:12+00:00",
+  "74c54438515a": "2026-12-23T18:12+00:00",
+  "8fc7807cc99c": "2026-12-23T18:12+00:00",
+  "a15fecdbb1fe": "2026-12-23T18:12+00:00",
+  "8fb87b57b916": "2026-12-23T18:12+00:00",
+  "6f9dd55574db": "2026-12-23T18:12+00:00",
+  "15513df7e9bf": "2026-12-23T18:12+00:00",
+  "f77f9b59aa67": "2026-12-23T18:12+00:00"
  },
  "pendientes": [
-  {
-   "id": "df8522794092",
-   "titulo": "Alcalde Di Martino: “El presupuesto 2027 estará dirigido a revertir desinversión de los servicios públicos en Maracaibo”",
-   "fuente": "Noticia al Dia",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPLVJrbDd1YlB2SWZtZ0JaNm1wYzkyZkstanlka0FoMXNIdFpjVC1nbC1pazZLX2J0ZFo5OWhYTm5ycFM4Ui1rMGJYbmRYQkFlQ3NadUxiN19XN011WTNMQ0ZWSnVmMy1WY0hhTHdaWHFfVjNzNmE5dHNtUWVQeW01cXVZLUNUZkJ0TmZPaTI5RkRHckY2SVlMTUZsQmxNREhIZnI3c280eE1CbmQ4OHRudjh6ZDRBaXlLRzhxQ3RyaUwwSWVLODRFQnZCN0M0RUYzTWRLSUlab2hxa25QVWgySVVnMm44NnJs?oc=5",
-   "fecha": "2026-12-23T10:24+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Fiscal",
-   "relacionados": []
-  },
   {
    "id": "1fd828abd9aa",
    "titulo": "Margarita se consolida como principal destino turístico de Venezuela: Flujo aéreo y marítimo supera registros de 2025",
@@ -1463,31 +1460,43 @@
    "puntaje": 6,
    "categoria": "Empresas e inversión",
    "relacionados": []
+  },
+  {
+   "id": "74c54438515a",
+   "titulo": "El dilema de los 3 millones: búfalos para Colombia, carne a pasto para el mundo y Venezuela en la puerta",
+   "fuente": "CONtexto ganadero",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kdjFrWG5oaERHc2N1RkF6bV95N3JMd0VoWnk5TDVTS3dmQ241SzZja1FCTVJ0REhZOTFSazR3U1VLN3c4eVBBVHNsaWxaX2N3dEMwV3F1dXNsb24wV3BSMFZjTVMycHcyck9JV1pEVmpxNG9OZ21N?oc=5",
+   "fecha": "2026-12-23T12:00+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Comercio exterior",
+   "relacionados": []
   }
  ],
  "cuota": {
   "fecha": "2026-12-23",
-  "llamadas": 24,
-  "notas": 45
+  "llamadas": 25,
+  "notas": 50
  },
  "ultima": {
-  "hora": "2026-12-23T17:24+00:00",
-  "titulares": 252,
-  "nuevos": 22,
+  "hora": "2026-12-23T18:12+00:00",
+  "titulares": 255,
+  "nuevos": 26,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "17:24:45 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "17:24:45 252 titulares recientes; 22 nuevos a evaluar; 0 pendientes",
-   "17:24:45 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "17:24:55 Titular (9): Bloomberg: estudio estima en $41.700 millones la capacidad de pago de Venezuela para reest",
-   "17:24:55 Titular (8): Magnate venezolano Ruperti dice detención se dio tras intento de recuperar 610 millones dó",
-   "17:24:55 Titular (8): Barclays proyecta tres salidas para la deuda de Venezuela",
-   "17:24:56 Titular (7): Comercio formal gana terreno frente al informal en Venezuela, según Summa Consulting",
-   "17:24:56 Titular (7): La cena de Navidad cuesta casi cuatro veces más que en 2025"
+   "18:12:16 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "18:12:17 255 titulares recientes; 26 nuevos a evaluar; 2 pendientes",
+   "18:12:17 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "18:12:24 Titular (9): PDVSA alcanza exportación mensual de 22 millones de barriles y fortalece la refinación nac",
+   "18:12:24 Titular (9): BCV: Oferta de divisas totalizó US$19.879,70 millones hasta el #18Dic y acumula alza de ca",
+   "18:12:24 Titular (8): Dos mineras pelean por el oro venezolano; Trump queda en el medio",
+   "18:12:25 Titular (7): ANSA: Aperturas y remodelaciones de grandes tiendas creció el doble en 2026",
+   "18:12:25 Titular (7): Alcalde Di Martino: “El presupuesto 2027 estará dirigido a revertir desinversión de los se"
   ]
  }
 }
