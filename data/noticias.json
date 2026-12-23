@@ -1,6 +1,48 @@
 {
- "generado": "2026-12-23T11:59+00:00",
+ "generado": "2026-12-23T13:56+00:00",
  "notas": [
+  {
+   "id": "462491be6d28",
+   "tipo": "titular",
+   "titular": "La producción de crudo en Suramérica",
+   "original": "La producción de crudo en Suramérica",
+   "resumen": "César Tinoco analiza el crecimiento de la producción de crudo en Suramérica y su importancia para el suministro mundial ante la crisis en Ormuz.",
+   "categoria": "Petróleo y energía",
+   "puntaje": 6,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/produccion-crudo-suramerica/",
+   "publicado": "2026-12-23T13:42+00:00",
+   "generado": "2026-12-23T13:56+00:00",
+   "otros": []
+  },
+  {
+   "id": "64443fe8f4f0",
+   "tipo": "titular",
+   "titular": "«Cerramos el año con nuevas inversiones para Venezuela»: Presidenta Delcy Rodríguez celebra alcance de contratos en el sector hidrocarburos",
+   "original": "«Cerramos el año con nuevas inversiones para Venezuela»: Presidenta Delcy Rodríguez celebra alcance de contratos en el sector hidrocarburos",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "La iguana TV",
+   "url": "https://www.laiguana.tv/articulos/1673682-delcy-rodriguez-contratos/",
+   "publicado": "2026-12-23T13:26+00:00",
+   "generado": "2026-12-23T13:56+00:00",
+   "otros": []
+  },
+  {
+   "id": "f8ef5f541e4d",
+   "tipo": "titular",
+   "titular": "Segunda fase de venta para Shakira: Bancamiga pone a Cashea al bate",
+   "original": "Segunda fase de venta para Shakira: Bancamiga pone a Cashea al bate",
+   "resumen": "Bancamiga y Cashea, la plataforma líder de compras, unen esfuerzos para que todos disfruten del fascinante espectáculo de Shakira, combinando innovación bancaria con un esquema de pago financiado al alcance del público. ",
+   "categoria": "Finanzas y banca",
+   "puntaje": 6,
+   "fuente": "Descifrado",
+   "url": "https://www.descifrado.com/2026/12/23/segunda-fase-de-venta-para-shakira-bancamiga-pone-a-cashea-al-bate/",
+   "publicado": "2026-12-23T13:04+00:00",
+   "generado": "2026-12-23T13:56+00:00",
+   "otros": []
+  },
   {
    "id": "1e11f0a6b83f",
    "tipo": "titular",
@@ -4239,48 +4281,6 @@
    "url": "https://www.noticiascol.com/2026/12/19/canasta-alimentaria-alcanzo-los-766-dolares-en-noviembre-segun-el-cendas/",
    "publicado": "2026-12-19T19:13+00:00",
    "generado": "2026-12-19T21:32+00:00",
-   "otros": []
-  },
-  {
-   "id": "b615531a9aa3",
-   "tipo": "titular",
-   "titular": "Nuevas aerolíneas extranjeras regresan a Venezuela: destinos y fechas de inicio",
-   "original": "Nuevas aerolíneas extranjeras regresan a Venezuela: destinos y fechas de inicio",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 6,
-   "fuente": "2001 Online",
-   "url": "https://2001online.com/nacionales/nuevas-aerolineas-extranjeras-regresan-a-venezuela-destinos-y-fechas-de-inicio-20261219150000",
-   "publicado": "2026-12-19T19:05+00:00",
-   "generado": "2026-12-19T21:02+00:00",
-   "otros": []
-  },
-  {
-   "id": "3ba9379e559a",
-   "tipo": "titular",
-   "titular": "Reforma del ISLR: el sector que dejaría de pagar este impuesto según nueva propuesta",
-   "original": "Reforma del ISLR: el sector que dejaría de pagar este impuesto según nueva propuesta",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 8,
-   "fuente": "2001 Online",
-   "url": "https://2001online.com/nacionales/reforma-del-islr-el-sector-que-dejaria-de-pagar-este-impuesto-segun-nueva-propuesta-20261219144100",
-   "publicado": "2026-12-19T18:46+00:00",
-   "generado": "2026-12-19T20:31+00:00",
-   "otros": []
-  },
-  {
-   "id": "1e89c9a8db74",
-   "tipo": "titular",
-   "titular": "El peso fiscal del campo",
-   "original": "El peso fiscal del campo",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 6,
-   "fuente": "El Diario Venezuela",
-   "url": "https://eldiario.com/2026/12/19/el-peso-fiscal-del-campo/",
-   "publicado": "2026-12-19T18:35+00:00",
-   "generado": "2026-12-19T19:22+00:00",
    "otros": []
   }
  ]

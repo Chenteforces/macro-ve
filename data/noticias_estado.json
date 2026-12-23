@@ -1,19 +1,5 @@
 {
  "vistos": {
-  "f1d20445e5af": "2026-12-19T13:06+00:00",
-  "7d7360dc8de3": "2026-12-19T13:06+00:00",
-  "a29bde3ef5cb": "2026-12-19T13:06+00:00",
-  "71969bfd6543": "2026-12-19T13:06+00:00",
-  "ea5b29513f99": "2026-12-19T13:06+00:00",
-  "28e40d3c9f39": "2026-12-19T13:06+00:00",
-  "05ca3858aad7": "2026-12-19T13:06+00:00",
-  "d000b2c46893": "2026-12-19T13:50+00:00",
-  "d2a5f0e35ccd": "2026-12-19T13:50+00:00",
-  "de531f4d8c91": "2026-12-19T13:50+00:00",
-  "e4d6a218f32c": "2026-12-19T13:50+00:00",
-  "6710a4b30f9f": "2026-12-19T13:50+00:00",
-  "8da5e6d70bab": "2026-12-19T13:50+00:00",
-  "a0a841c89283": "2026-12-19T13:50+00:00",
   "6bfcefd3fbda": "2026-12-19T14:28+00:00",
   "a7005ea290bc": "2026-12-19T14:28+00:00",
   "01fad8f2ab61": "2026-12-19T14:28+00:00",
@@ -1426,27 +1412,42 @@
   "1985353ca564": "2026-12-23T12:55+00:00",
   "3588db5c0bf0": "2026-12-23T12:55+00:00",
   "586342c3c20a": "2026-12-23T12:55+00:00",
-  "3eb9fb4f71ba": "2026-12-23T12:55+00:00"
+  "3eb9fb4f71ba": "2026-12-23T12:55+00:00",
+  "462491be6d28": "2026-12-23T13:56+00:00",
+  "550ae46287c3": "2026-12-23T13:56+00:00",
+  "05fade4d3c76": "2026-12-23T13:56+00:00",
+  "64443fe8f4f0": "2026-12-23T13:56+00:00",
+  "6b14c3db03d0": "2026-12-23T13:56+00:00",
+  "f8ef5f541e4d": "2026-12-23T13:56+00:00",
+  "4f7c1f781421": "2026-12-23T13:56+00:00",
+  "570dcd1719af": "2026-12-23T13:56+00:00",
+  "a0ca1cae5d15": "2026-12-23T13:56+00:00",
+  "66892a34ab8f": "2026-12-23T13:56+00:00",
+  "f6aa95dfe4fb": "2026-12-23T13:56+00:00",
+  "279279c62cc4": "2026-12-23T13:56+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-23",
-  "llamadas": 16,
-  "notas": 29
+  "llamadas": 17,
+  "notas": 32
  },
  "ultima": {
-  "hora": "2026-12-23T12:55+00:00",
-  "titulares": 260,
-  "nuevos": 9,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2026-12-23T13:56+00:00",
+  "titulares": 255,
+  "nuevos": 12,
+  "redactadas": 3,
+  "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "12:55:06 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "12:55:06 260 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
-   "12:55:07 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "13:56:42 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "13:56:42 255 titulares recientes; 12 nuevos a evaluar; 0 pendientes",
+   "13:56:42 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "13:56:52 Titular (8): «Cerramos el año con nuevas inversiones para Venezuela»: Presidenta Delcy Rodríguez celebr",
+   "13:56:52 Titular (6): La producción de crudo en Suramérica",
+   "13:56:52 Titular (6): Segunda fase de venta para Shakira: Bancamiga pone a Cashea al bate"
   ]
  }
 }
