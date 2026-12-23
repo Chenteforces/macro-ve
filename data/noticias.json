@@ -1,6 +1,48 @@
 {
- "generado": "2026-12-23T13:56+00:00",
+ "generado": "2026-12-23T14:49+00:00",
  "notas": [
+  {
+   "id": "ecdd63a46dff",
+   "tipo": "titular",
+   "titular": "Doble golpe al camarón ecuatoriano: menos financiamiento internacional por EE. UU. y mayor competencia venezolana en Europa",
+   "original": "Doble golpe al camarón ecuatoriano: menos financiamiento internacional por EE. UU. y mayor competencia venezolana en Europa",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "Diario La Hora",
+   "url": "https://www.lahora.com.ec/economia/doble-golpe-al-camaron-ecuatoriano-menos-financiamiento-internacional-por-ee.-uu.-y-mayor-competencia-venezolana-en-europa-20261223-0012.html",
+   "publicado": "2026-12-23T14:24+00:00",
+   "generado": "2026-12-23T14:49+00:00",
+   "otros": []
+  },
+  {
+   "id": "f633ae1adec2",
+   "tipo": "titular",
+   "titular": "Bloomberg | Barclays advierte que los bonos venezolanos podrían valer menos de lo que descuenta el mercado",
+   "original": "Bloomberg | Barclays advierte que los bonos venezolanos podrían valer menos de lo que descuenta el mercado",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 9,
+   "fuente": "AlbertoNews",
+   "url": "https://albertonews.com/economia/bloomberg-barclays-advierte-que-los-bonos-venezolanos-podrian-valer-menos-de-lo-que-descuenta-el-mercado/",
+   "publicado": "2026-12-23T14:15+00:00",
+   "generado": "2026-12-23T14:49+00:00",
+   "otros": []
+  },
+  {
+   "id": "1c949a025c52",
+   "tipo": "titular",
+   "titular": "SLB prestará servicios petroleros a Shell durante tres años en campos de Monagas",
+   "original": "SLB prestará servicios petroleros a Shell durante tres años en campos de Monagas",
+   "resumen": "El contrato contempla trabajos de intervención de pozos, pruebas y suministro de equipos de producción en Carito y Pirital, al norte del estado. The post SLB prestará servicios petroleros a Shell durante tres años en cam",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "El Nacional",
+   "url": "https://www.elnacional.com/2026/12/slb-prestara-servicios-petroleros-a-shell-en-campos-de-monagas/",
+   "publicado": "2026-12-23T13:58+00:00",
+   "generado": "2026-12-23T14:49+00:00",
+   "otros": []
+  },
   {
    "id": "462491be6d28",
    "tipo": "titular",
@@ -4239,48 +4281,6 @@
    "url": "https://www.bancaynegocios.com/tag/deuda-china/",
    "publicado": "2026-12-19T19:20+00:00",
    "generado": "2026-12-20T02:37+00:00",
-   "otros": []
-  },
-  {
-   "id": "a58ee6e551aa",
-   "tipo": "titular",
-   "titular": "WSJ: Alejandro Betancourt propone que Venezuela evalúe su salida de la OPEP",
-   "original": "WSJ: Alejandro Betancourt propone que Venezuela evalúe su salida de la OPEP",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "Banca y Negocios",
-   "url": "https://www.bancaynegocios.com/wsj-alejandro-betancourt-propone-que-venezuela-evalue-su-salida-de-la-opep/",
-   "publicado": "2026-12-19T19:18+00:00",
-   "generado": "2026-12-19T19:22+00:00",
-   "otros": []
-  },
-  {
-   "id": "af818514a70a",
-   "tipo": "titular",
-   "titular": "Pedraz rechaza ampliar el plazo para recabar cinco testimonios en la causa contra Betancourt",
-   "original": "Pedraz rechaza ampliar el plazo para recabar cinco testimonios en la causa contra Betancourt",
-   "resumen": "",
-   "categoria": "Internacional",
-   "puntaje": 6,
-   "fuente": "Diario Economia",
-   "url": "https://www.diarioeconomia.com/2026/12/19/pedraz-rechaza-ampliar-el-plazo-para-recabar-cinco-testimonios-en-la-causa-contra-betancourt/",
-   "publicado": "2026-12-19T19:13+00:00",
-   "generado": "2026-12-20T15:35+00:00",
-   "otros": []
-  },
-  {
-   "id": "fb5645975663",
-   "tipo": "titular",
-   "titular": "Canasta alimentaria alcanzó los 766 dólares en noviembre según el Cendas",
-   "original": "Canasta alimentaria alcanzó los 766 dólares en noviembre según el Cendas",
-   "resumen": "",
-   "categoria": "Precios",
-   "puntaje": 8,
-   "fuente": "Noticiascol.com",
-   "url": "https://www.noticiascol.com/2026/12/19/canasta-alimentaria-alcanzo-los-766-dolares-en-noviembre-segun-el-cendas/",
-   "publicado": "2026-12-19T19:13+00:00",
-   "generado": "2026-12-19T21:32+00:00",
    "otros": []
   }
  ]

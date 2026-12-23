@@ -1,21 +1,5 @@
 {
  "vistos": {
-  "6bfcefd3fbda": "2026-12-19T14:28+00:00",
-  "a7005ea290bc": "2026-12-19T14:28+00:00",
-  "01fad8f2ab61": "2026-12-19T14:28+00:00",
-  "21545c3a371e": "2026-12-19T14:28+00:00",
-  "bd217bd39370": "2026-12-19T14:28+00:00",
-  "0ff9e799671b": "2026-12-19T14:28+00:00",
-  "e020e34aa4cb": "2026-12-19T14:28+00:00",
-  "b64636f0372d": "2026-12-19T14:28+00:00",
-  "b3daff2ebe91": "2026-12-19T14:28+00:00",
-  "996aa02d679b": "2026-12-19T14:28+00:00",
-  "4207532cb851": "2026-12-19T14:28+00:00",
-  "02d9937042bb": "2026-12-19T14:28+00:00",
-  "3084bc2a55ab": "2026-12-19T14:28+00:00",
-  "fc236e074d67": "2026-12-19T14:28+00:00",
-  "bb6dc73da8db": "2026-12-19T14:28+00:00",
-  "560d1acf1289": "2026-12-19T14:28+00:00",
   "1bda324d76ee": "2026-12-19T15:00+00:00",
   "c89e63ab5fa0": "2026-12-19T15:00+00:00",
   "d4e7c0ee7703": "2026-12-19T15:00+00:00",
@@ -1424,30 +1408,44 @@
   "a0ca1cae5d15": "2026-12-23T13:56+00:00",
   "66892a34ab8f": "2026-12-23T13:56+00:00",
   "f6aa95dfe4fb": "2026-12-23T13:56+00:00",
-  "279279c62cc4": "2026-12-23T13:56+00:00"
+  "279279c62cc4": "2026-12-23T13:56+00:00",
+  "7c8e148097d5": "2026-12-23T14:49+00:00",
+  "ecdd63a46dff": "2026-12-23T14:49+00:00",
+  "1bc37dc98ed7": "2026-12-23T14:49+00:00",
+  "7186f6bf3d82": "2026-12-23T14:49+00:00",
+  "f633ae1adec2": "2026-12-23T14:49+00:00",
+  "bf5c03784cc9": "2026-12-23T14:49+00:00",
+  "409fd378d231": "2026-12-23T14:49+00:00",
+  "1c949a025c52": "2026-12-23T14:49+00:00",
+  "51025a14b20d": "2026-12-23T14:49+00:00",
+  "ecb23c967ea4": "2026-12-23T14:49+00:00",
+  "d5c05c639d39": "2026-12-23T14:49+00:00",
+  "a29bde3ef5cb": "2026-12-23T14:49+00:00",
+  "37903ff07ce1": "2026-12-23T14:49+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-23",
-  "llamadas": 17,
-  "notas": 32
+  "llamadas": 19,
+  "notas": 35
  },
  "ultima": {
-  "hora": "2026-12-23T13:56+00:00",
-  "titulares": 255,
-  "nuevos": 12,
+  "hora": "2026-12-23T14:49+00:00",
+  "titulares": 254,
+  "nuevos": 13,
   "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "13:56:42 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "13:56:42 255 titulares recientes; 12 nuevos a evaluar; 0 pendientes",
-   "13:56:42 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "13:56:52 Titular (8): «Cerramos el año con nuevas inversiones para Venezuela»: Presidenta Delcy Rodríguez celebr",
-   "13:56:52 Titular (6): La producción de crudo en Suramérica",
-   "13:56:52 Titular (6): Segunda fase de venta para Shakira: Bancamiga pone a Cashea al bate"
+   "14:49:32 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "14:49:32 254 titulares recientes; 13 nuevos a evaluar; 0 pendientes",
+   "14:49:32 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "14:49:34 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "14:49:41 Titular (9): Bloomberg | Barclays advierte que los bonos venezolanos podrían valer menos de lo que desc",
+   "14:49:41 Titular (8): SLB prestará servicios petroleros a Shell durante tres años en campos de Monagas",
+   "14:49:42 Titular (7): Doble golpe al camarón ecuatoriano: menos financiamiento internacional por EE. UU. y mayor"
   ]
  }
 }
