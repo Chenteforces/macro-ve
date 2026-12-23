@@ -1,11 +1,5 @@
 {
  "vistos": {
-  "620bdc7c967d": "2026-12-19T06:44+00:00",
-  "f07595e853cb": "2026-12-19T06:44+00:00",
-  "7fdd7b9750c6": "2026-12-19T06:44+00:00",
-  "8cc06636aea2": "2026-12-19T06:44+00:00",
-  "6a44c7b9ec61": "2026-12-19T06:44+00:00",
-  "620598c9cecc": "2026-12-19T07:34+00:00",
   "29fd5672523e": "2026-12-19T08:22+00:00",
   "1b9e2e20027b": "2026-12-19T09:07+00:00",
   "3fbb0af67454": "2026-12-19T09:07+00:00",
@@ -1424,30 +1418,36 @@
   "168bef7cbd71": "2026-12-23T06:19+00:00",
   "d1bf795508b2": "2026-12-23T06:19+00:00",
   "4ecce05c7f84": "2026-12-23T06:19+00:00",
-  "d377f934bb6f": "2026-12-23T06:19+00:00"
+  "d377f934bb6f": "2026-12-23T06:19+00:00",
+  "25f3bae9cddb": "2026-12-23T07:43+00:00",
+  "086b64d9e2ee": "2026-12-23T07:43+00:00",
+  "64ee554d6066": "2026-12-23T07:43+00:00",
+  "d3938470eb4c": "2026-12-23T07:43+00:00",
+  "4ee4d520a216": "2026-12-23T07:43+00:00",
+  "95153f07b2f2": "2026-12-23T07:43+00:00",
+  "194c4eda731e": "2026-12-23T07:43+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-23",
-  "llamadas": 8,
-  "notas": 22
+  "llamadas": 9,
+  "notas": 24
  },
  "ultima": {
-  "hora": "2026-12-23T06:19+00:00",
-  "titulares": 275,
-  "nuevos": 4,
+  "hora": "2026-12-23T07:43+00:00",
+  "titulares": 279,
+  "nuevos": 7,
   "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "06:19:09 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "06:19:09 275 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
-   "06:19:09 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "06:19:09 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "06:19:16 Titular (10): Repsol reactiva la operación de crudo en Venezuela",
-   "06:19:16 Titular (8): Primera barcaza eléctrica para el Zulia llega a Curazao y avanza hacia Venezuela"
+   "07:43:14 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "07:43:14 279 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
+   "07:43:14 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "07:43:21 Titular (8): ¿Cuánto puede pagar realmente Venezuela y qué tipo de acuerdo evitaría comprometer la recu",
+   "07:43:21 Titular (8): Venezuela - Actualización de mensajes clave: La inflación persistente limita el poder adqu"
   ]
  }
 }

@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-23T06:19+00:00",
+ "generado": "2026-12-23T07:43+00:00",
  "notas": [
+  {
+   "id": "25f3bae9cddb",
+   "tipo": "titular",
+   "titular": "¿Cuánto puede pagar realmente Venezuela y qué tipo de acuerdo evitaría comprometer la recuperación económica?",
+   "original": "¿Cuánto puede pagar realmente Venezuela y qué tipo de acuerdo evitaría comprometer la recuperación económica?",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 8,
+   "fuente": "Bloomberg Línea",
+   "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/cuanto-puede-pagar-realmente-venezuela-y-que-tipo-de-acuerdo-evitaria-comprometer-la-recuperacion-economica/",
+   "publicado": "2026-12-23T07:09+00:00",
+   "generado": "2026-12-23T07:43+00:00",
+   "otros": []
+  },
   {
    "id": "168bef7cbd71",
    "tipo": "titular",
@@ -13,6 +27,20 @@
    "url": "https://diario.infoperiodistas.info/repsol-reactiva-la-operacion-de-crudo-en-venezuela/",
    "publicado": "2026-12-23T05:54+00:00",
    "generado": "2026-12-23T06:19+00:00",
+   "otros": []
+  },
+  {
+   "id": "d3938470eb4c",
+   "tipo": "titular",
+   "titular": "Venezuela - Actualización de mensajes clave: La inflación persistente limita el poder adquisitivo pese a las nuevas iniciativas de apoyo público, Noviembre 2026 - Mayo 2027",
+   "original": "Venezuela - Actualización de mensajes clave: La inflación persistente limita el poder adquisitivo pese a las nuevas iniciativas de apoyo público, Noviembre 2026 - Mayo 2027",
+   "resumen": "",
+   "categoria": "Precios",
+   "puntaje": 8,
+   "fuente": "ReliefWeb",
+   "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/venezuela-actualizacion-de-mensajes-clave-la-inflacion-persistente-limita-el-poder-adquisitivo-pese-las-nuevas-iniciativas-de-apoyo-publico-noviembre-2026-mayo-2027",
+   "publicado": "2026-12-23T03:36+00:00",
+   "generado": "2026-12-23T07:43+00:00",
    "otros": []
   },
   {
@@ -4255,34 +4283,6 @@
    "url": "https://2001online.com/nacionales/panorama-para-los-creditos-segun-la-banca-venezolana-que-deben-hacer-las-empresas-en-2027-20261219133000",
    "publicado": "2026-12-19T17:36+00:00",
    "generado": "2026-12-19T19:58+00:00",
-   "otros": []
-  },
-  {
-   "id": "5effeebd52b1",
-   "tipo": "titular",
-   "titular": "Acuerdo por el oro venezolano abre nueva etapa en el litigio de Londres, pero no garantiza su liberación",
-   "original": "Acuerdo por el oro venezolano abre nueva etapa en el litigio de Londres, pero no garantiza su liberación",
-   "resumen": "El reconocimiento de una única autoridad del Banco Central de Venezuela busca destrabar la disputa por las 31 toneladas depositadas en el Banco de Inglaterra. Sin embargo, la justicia británica conserva la última palabra",
-   "categoria": "Internacional",
-   "puntaje": 9,
-   "fuente": "El Nacional",
-   "url": "https://www.elnacional.com/2026/12/oro-venezolano-acuerdo-no-garantiza-su-liberacion/",
-   "publicado": "2026-12-19T17:30+00:00",
-   "generado": "2026-12-19T17:56+00:00",
-   "otros": []
-  },
-  {
-   "id": "6c798ef74778",
-   "tipo": "titular",
-   "titular": "Venezuela presenta en Egipto el plan Venezuela Renace y propone una nueva agenda de cooperación económica",
-   "original": "Venezuela presenta en Egipto el plan Venezuela Renace y propone una nueva agenda de cooperación económica",
-   "resumen": "",
-   "categoria": "Internacional",
-   "puntaje": 7,
-   "fuente": "Extra News Mundo",
-   "url": "https://extranewsmundo.com/venezuelaen-el-cairo-el-plan-venezuela-renace/",
-   "publicado": "2026-12-19T17:18+00:00",
-   "generado": "2026-12-19T22:45+00:00",
    "otros": []
   }
  ]
