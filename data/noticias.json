@@ -1,6 +1,36 @@
 {
- "generado": "2026-12-23T14:49+00:00",
+ "generado": "2026-12-23T15:44+00:00",
  "notas": [
+  {
+   "id": "13736bcdbea4",
+   "tipo": "titular",
+   "titular": "La inflación PCE en Estados Unidos, clave para la Fed, sube al 3,8 % en noviembre de 2026",
+   "original": "La inflación PCE en Estados Unidos, clave para la Fed, sube al 3,8 % en noviembre de 2026",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 8,
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/america/agencias/2026/12/23/la-inflacion-pce-en-estados-unidos-clave-para-la-fed-sube-al-38-en-noviembre-de-2026/",
+   "publicado": "2026-12-23T15:00+00:00",
+   "generado": "2026-12-23T15:44+00:00",
+   "otros": [
+    "Inflación de EE. UU. supera lo esperado y bitcoin cae antes de la reunión de la Fed (CriptoNoticias)"
+   ]
+  },
+  {
+   "id": "787f3e34b3c7",
+   "tipo": "titular",
+   "titular": "Inflación sin freno: se disparó 4.68%, a tasa anual, en la primera quincena de diciembre por aumentos en frutas y verduras",
+   "original": "Inflación sin freno: se disparó 4.68%, a tasa anual, en la primera quincena de diciembre por aumentos en frutas y verduras",
+   "resumen": "",
+   "categoria": "Precios",
+   "puntaje": 8,
+   "fuente": "Howl.link",
+   "url": "https://t.co/5VaR4CSZy9",
+   "publicado": "2026-12-23T14:51+00:00",
+   "generado": "2026-12-23T15:44+00:00",
+   "otros": []
+  },
   {
    "id": "ecdd63a46dff",
    "tipo": "titular",
@@ -4253,34 +4283,6 @@
    "url": "https://elpitazo.net/economia/bono-navideno-de-6-000-el-reclamo-de-los-trabajadores-petroleros-frente-a-los-175-que-recibieron/",
    "publicado": "2026-12-19T19:31+00:00",
    "generado": "2026-12-19T20:31+00:00",
-   "otros": []
-  },
-  {
-   "id": "4cdd9bbcfd1b",
-   "tipo": "titular",
-   "titular": "Venezuela recupera conexión bancaria con EE. UU. y desafía el uso de USDT",
-   "original": "Venezuela recupera conexión bancaria con EE. UU. y desafía el uso de USDT",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 8,
-   "fuente": "CriptoNoticias",
-   "url": "https://www.criptonoticias.com/comunidad/adopcion/venezuela-recupera-conexion-bancaria-ee-uu-desafia-uso/",
-   "publicado": "2026-12-19T19:27+00:00",
-   "generado": "2026-12-19T19:58+00:00",
-   "otros": []
-  },
-  {
-   "id": "e7b45d6056da",
-   "tipo": "titular",
-   "titular": "deuda china",
-   "original": "deuda china",
-   "resumen": "",
-   "categoria": "Internacional",
-   "puntaje": 7,
-   "fuente": "Banca y Negocios",
-   "url": "https://www.bancaynegocios.com/tag/deuda-china/",
-   "publicado": "2026-12-19T19:20+00:00",
-   "generado": "2026-12-20T02:37+00:00",
    "otros": []
   }
  ]

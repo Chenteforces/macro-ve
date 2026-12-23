@@ -1,21 +1,5 @@
 {
  "vistos": {
-  "1bda324d76ee": "2026-12-19T15:00+00:00",
-  "c89e63ab5fa0": "2026-12-19T15:00+00:00",
-  "d4e7c0ee7703": "2026-12-19T15:00+00:00",
-  "29dd73be492b": "2026-12-19T15:00+00:00",
-  "6c164f6287c4": "2026-12-19T15:00+00:00",
-  "421863fde119": "2026-12-19T15:00+00:00",
-  "403eaa39b4a6": "2026-12-19T15:00+00:00",
-  "f6118f43ae1a": "2026-12-19T15:00+00:00",
-  "25cb77782109": "2026-12-19T15:00+00:00",
-  "9905b58e378f": "2026-12-19T15:34+00:00",
-  "edb3d1fb0c82": "2026-12-19T15:34+00:00",
-  "e8c5e517222b": "2026-12-19T15:34+00:00",
-  "61c2d6141fad": "2026-12-19T15:34+00:00",
-  "42e78b14aacd": "2026-12-19T15:34+00:00",
-  "9671aa282028": "2026-12-19T15:34+00:00",
-  "1847bf1a5b1d": "2026-12-19T15:34+00:00",
   "2d6a9f795ee7": "2026-12-19T16:15+00:00",
   "d7a4c1b3a8cf": "2026-12-19T16:15+00:00",
   "28d71425f891": "2026-12-19T16:15+00:00",
@@ -1421,31 +1405,51 @@
   "ecb23c967ea4": "2026-12-23T14:49+00:00",
   "d5c05c639d39": "2026-12-23T14:49+00:00",
   "a29bde3ef5cb": "2026-12-23T14:49+00:00",
-  "37903ff07ce1": "2026-12-23T14:49+00:00"
+  "37903ff07ce1": "2026-12-23T14:49+00:00",
+  "c8a95c320db0": "2026-12-23T15:44+00:00",
+  "b8413f808e7e": "2026-12-23T15:44+00:00",
+  "2a083c45b48f": "2026-12-23T15:44+00:00",
+  "0e4b513bf583": "2026-12-23T15:44+00:00",
+  "01746e1b2b9b": "2026-12-23T15:44+00:00",
+  "c59d4ec5f86a": "2026-12-23T15:44+00:00",
+  "f0a12816eb21": "2026-12-23T15:44+00:00",
+  "13736bcdbea4": "2026-12-23T15:44+00:00",
+  "52976c1ac4c9": "2026-12-23T15:44+00:00",
+  "acb27abb96b5": "2026-12-23T15:44+00:00",
+  "836fd884dbea": "2026-12-23T15:44+00:00",
+  "b1f9779453a4": "2026-12-23T15:44+00:00",
+  "787f3e34b3c7": "2026-12-23T15:44+00:00",
+  "77405871273d": "2026-12-23T15:44+00:00",
+  "e34e12c93796": "2026-12-23T15:44+00:00",
+  "4b0a71cdce89": "2026-12-23T15:44+00:00",
+  "4371c2b53f99": "2026-12-23T15:44+00:00",
+  "7af6ddf5f79b": "2026-12-23T15:44+00:00",
+  "9a14cdc358c4": "2026-12-23T15:44+00:00",
+  "c6daf313df75": "2026-12-23T15:44+00:00",
+  "cdb039972191": "2026-12-23T15:44+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-23",
-  "llamadas": 19,
-  "notas": 35
+  "llamadas": 21,
+  "notas": 37
  },
  "ultima": {
-  "hora": "2026-12-23T14:49+00:00",
-  "titulares": 254,
-  "nuevos": 13,
-  "redactadas": 3,
+  "hora": "2026-12-23T15:44+00:00",
+  "titulares": 258,
+  "nuevos": 21,
+  "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "14:49:32 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "14:49:32 254 titulares recientes; 13 nuevos a evaluar; 0 pendientes",
-   "14:49:32 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "14:49:34 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "14:49:41 Titular (9): Bloomberg | Barclays advierte que los bonos venezolanos podrían valer menos de lo que desc",
-   "14:49:41 Titular (8): SLB prestará servicios petroleros a Shell durante tres años en campos de Monagas",
-   "14:49:42 Titular (7): Doble golpe al camarón ecuatoriano: menos financiamiento internacional por EE. UU. y mayor"
+   "15:45:01 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "15:45:01 258 titulares recientes; 21 nuevos a evaluar; 0 pendientes",
+   "15:45:01 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "15:45:02 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "15:45:10 Titular (8): La inflación PCE en Estados Unidos, clave para la Fed, sube al 3,8 % en noviembre de 2026",
+   "15:45:10 Titular (8): Inflación sin freno: se disparó 4.68%, a tasa anual, en la primera quincena de diciembre p"
   ]
  }
 }
