@@ -1,25 +1,5 @@
 {
  "vistos": {
-  "6612bd22ce1f": "2026-12-18T23:44+00:00",
-  "9edddf145ec1": "2026-12-18T23:44+00:00",
-  "182f5d0da22a": "2026-12-18T23:44+00:00",
-  "705dad948ad3": "2026-12-18T23:44+00:00",
-  "7e248c308b05": "2026-12-18T23:44+00:00",
-  "d78f583b7975": "2026-12-18T23:44+00:00",
-  "fb129612566c": "2026-12-18T23:44+00:00",
-  "b384e27d9abe": "2026-12-18T23:44+00:00",
-  "9705766370e2": "2026-12-18T23:44+00:00",
-  "7f536a620b90": "2026-12-18T23:44+00:00",
-  "c007113a46b5": "2026-12-18T23:44+00:00",
-  "6e4a18db6c1e": "2026-12-18T23:44+00:00",
-  "052a1f52ca63": "2026-12-18T23:44+00:00",
-  "b852d450cd6e": "2026-12-19T00:16+00:00",
-  "0c4c0fceab38": "2026-12-19T00:16+00:00",
-  "c0dfb080c83a": "2026-12-19T00:16+00:00",
-  "41d127af9d80": "2026-12-19T00:16+00:00",
-  "4a3ec9b2cf66": "2026-12-19T00:16+00:00",
-  "e4d5b35a9677": "2026-12-19T00:16+00:00",
-  "7b68e33da067": "2026-12-19T00:16+00:00",
   "31e8cd0031e4": "2026-12-19T01:25+00:00",
   "4382950a1ce0": "2026-12-19T01:25+00:00",
   "2722b15fe7c9": "2026-12-19T01:25+00:00",
@@ -1431,59 +1411,38 @@
   "73e81f88c3a0": "2026-12-22T23:33+00:00",
   "b956aa1a2490": "2026-12-22T23:33+00:00",
   "d31e1bf066dc": "2026-12-22T23:33+00:00",
-  "04ffab461089": "2026-12-22T23:33+00:00"
+  "04ffab461089": "2026-12-22T23:33+00:00",
+  "d85d8d04481b": "2026-12-23T00:17+00:00",
+  "ad1e91b12ad2": "2026-12-23T00:17+00:00",
+  "ffe42459658f": "2026-12-23T00:17+00:00",
+  "3501c4448840": "2026-12-23T00:17+00:00",
+  "8087ce35b795": "2026-12-23T00:17+00:00",
+  "5ec2547b1ebe": "2026-12-23T00:17+00:00",
+  "63ba3c59f68a": "2026-12-23T00:17+00:00",
+  "7817a8e16651": "2026-12-23T00:17+00:00"
  },
- "pendientes": [
-  {
-   "id": "b956aa1a2490",
-   "titulo": "El crudo Merey venezolano afronta problemas de agua y fletes - Noticias y Estadísticas",
-   "fuente": "IndexBox",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQWQyYzY3UVowdmNybFlKS0lyeUg5bEpWX25KUnlhNmw0OGxXY1I2d0xPelhSTGhOckV0Y3FwVTllc2RldjdKUmhBX1FkM0ZfYTBydzEteGhmaW8tQnFCbk4wZS1RbHF1NmtvRENDV2JydEE0TjJaNkN5Vi1TTzZ3N2dyQlJ2MGo0a2lvbFYxMnlEMWljakE?oc=5",
-   "fecha": "2026-12-22T13:24+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Petróleo y energía",
-   "relacionados": []
-  },
-  {
-   "id": "e48d6407e5f1",
-   "titulo": "Representantes del Gobierno de Venezuela y ONU Turismo suscriben alianza estratégica en la Fitven",
-   "fuente": "Promar TV",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUW5NcnJJUTZsV0VOMjJXX05xelhtenhUaXh0OGdLUm5Lb2JMcmQyYzNJeTlXQ0Fsb3VkLXRBa0kwY1A5WW5MSC1XeXNILTltUU8tc0ZlR1lOY1pDdlE0SHVSUmZWUnd2TFFrN1ByYWJhQ0RZYk9YV09zSmVVeHU0Y0xHNHJza2Z0ODNJa3Rmc015VW9MdEtfM0hxMFotNnJja1dGR1FnLXB4Q2dxajVkWC14bmdQdDBVdGlkelJyVEh0LXNFSzY0RnlOaw?oc=5",
-   "fecha": "2026-12-22T12:10+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Comercio exterior",
-   "relacionados": []
-  }
- ],
+ "pendientes": [],
  "cuota": {
-  "fecha": "2026-12-22",
-  "llamadas": 39,
-  "notas": 100
+  "fecha": "2026-12-23",
+  "llamadas": 1,
+  "notas": 3
  },
  "ultima": {
-  "hora": "2026-12-22T23:33+00:00",
-  "titulares": 291,
-  "nuevos": 15,
-  "redactadas": 5,
+  "hora": "2026-12-23T00:17+00:00",
+  "titulares": 304,
+  "nuevos": 8,
+  "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'Venezuela exportaciones OR importaciones OR aranceles': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "23:33:12 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "23:33:12 Fuente con problema: GN 'Venezuela exportaciones OR importaciones OR aranceles': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "23:33:12 291 titulares recientes; 15 nuevos a evaluar; 4 pendientes",
-   "23:33:12 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "23:33:22 Titular (8): Valero y Citgo fueron los principales compradores de petróleo venezolano en el tercer trim",
-   "23:33:22 Titular (8): Venezuela tendría un crecimiento económico de hasta 12,8% en 2027, pero la recuperación aú",
-   "23:33:23 Titular (6): Estiman que Nueva Esparta cerrara el año con un crecimiento del 88% en el flujo de pasajer",
-   "23:33:23 Titular (6): Integridad de activos ante el reto de la reactivación petrolera",
-   "23:33:23 Titular (6): ¡Al rescate del Niño Jesús! Venezolanos gastan un promedio de 20 dólares por regalo y se a"
+   "00:17:20 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "00:17:21 304 titulares recientes; 8 nuevos a evaluar; 2 pendientes",
+   "00:17:21 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "00:17:28 Titular (8): Luigi Pisella estima un crecimiento de 7 % a 9 % en la economía venezolana en 2027",
+   "00:17:29 Titular (6): El crudo Merey venezolano afronta problemas de agua y fletes - Noticias y Estadísticas",
+   "00:17:29 Titular (6): Representantes del Gobierno de Venezuela y ONU Turismo suscriben alianza estratégica en la"
   ]
  }
 }

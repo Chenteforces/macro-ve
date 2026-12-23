@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T23:33+00:00",
+ "generado": "2026-12-23T00:17+00:00",
  "notas": [
   {
    "id": "66299c227590",
@@ -355,6 +355,20 @@
    "otros": []
   },
   {
+   "id": "7817a8e16651",
+   "tipo": "titular",
+   "titular": "Luigi Pisella estima un crecimiento de 7 % a 9 % en la economía venezolana en 2027",
+   "original": "Luigi Pisella estima un crecimiento de 7 % a 9 % en la economía venezolana en 2027",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 8,
+   "fuente": "Radio America",
+   "url": "https://radioamerica.com.ve/luigi-pisella-estima-un-crecimiento-de-7-a-9-en-la-economia-venezolana-en-2027/",
+   "publicado": "2026-12-22T16:59+00:00",
+   "generado": "2026-12-23T00:17+00:00",
+   "otros": []
+  },
+  {
    "id": "edeeffe3be7e",
    "tipo": "titular",
    "titular": "TSJ ordena embargo millonario contra Inversiones Dahmo tras demanda de Petroboscán",
@@ -672,6 +686,20 @@
    "otros": []
   },
   {
+   "id": "b956aa1a2490",
+   "tipo": "titular",
+   "titular": "El crudo Merey venezolano afronta problemas de agua y fletes - Noticias y Estadísticas",
+   "original": "El crudo Merey venezolano afronta problemas de agua y fletes - Noticias y Estadísticas",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 6,
+   "fuente": "IndexBox",
+   "url": "https://www.indexbox.io/es/blog/water-concerns-and-freight-costs-weigh-on-venezuelan-crude/",
+   "publicado": "2026-12-22T13:24+00:00",
+   "generado": "2026-12-23T00:17+00:00",
+   "otros": []
+  },
+  {
    "id": "b8f7e6cd281a",
    "tipo": "titular",
    "titular": "Batalla por el oro en Venezuela: dos compañías mineras chocan por un yacimiento, con Trump en el medio",
@@ -729,6 +757,20 @@
    "url": "https://www.bancaynegocios.com/banesco-se-consolida-como-lider-de-la-banca-privada-en-los-principales-indicadores-financieros/",
    "publicado": "2026-12-22T12:18+00:00",
    "generado": "2026-12-22T19:59+00:00",
+   "otros": []
+  },
+  {
+   "id": "e48d6407e5f1",
+   "tipo": "titular",
+   "titular": "Representantes del Gobierno de Venezuela y ONU Turismo suscriben alianza estratégica en la Fitven",
+   "original": "Representantes del Gobierno de Venezuela y ONU Turismo suscriben alianza estratégica en la Fitven",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 6,
+   "fuente": "Promar TV",
+   "url": "https://www.promar.tv/2026/12/07/representantes-del-gobierno-de-venezuela-y-onu-turismo-suscriben-alianza-estrategica-en-la-fitven/",
+   "publicado": "2026-12-22T12:10+00:00",
+   "generado": "2026-12-23T00:17+00:00",
    "otros": []
   },
   {
@@ -4237,48 +4279,6 @@
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5UDA2T25DMTU4SjJBVV9oNFo2QW1BNWgyN2stbGNuSUg1aWM1Nm9FQVRFaTMtZnAwUllKdXdkR3psRlp6d1ZPaXdXS2NPbXVzUTZjQ29RbmkwN0JibmMyMkFoR28tVW9OMXpyaklIaEtyWGZQ?oc=5",
    "publicado": "2026-12-19T13:17+00:00",
    "generado": "2026-12-19T13:50+00:00",
-   "otros": []
-  },
-  {
-   "id": "f1d20445e5af",
-   "tipo": "titular",
-   "titular": "La economía de las \"olas\": la recuperación será desigual en Venezuela",
-   "original": "La economía de las \"olas\": la recuperación será desigual en Venezuela",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 7,
-   "fuente": "https://ecosistemag.com/",
-   "url": "https://ecosistemag.com/economia-y-finanzas-economia-de-las-olas-recuperacion-desigual-venezuela/",
-   "publicado": "2026-12-19T12:53+00:00",
-   "generado": "2026-12-19T13:06+00:00",
-   "otros": []
-  },
-  {
-   "id": "1276139b6ffb",
-   "tipo": "titular",
-   "titular": "¡BANCO DEL TESORO AMPLÍA HORIZONTES! Retoma corresponsalía con Amerant Bank y se conecta con el sistema bancario internacional",
-   "original": "¡BANCO DEL TESORO AMPLÍA HORIZONTES! Retoma corresponsalía con Amerant Bank y se conecta con el sistema bancario internacional",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 8,
-   "fuente": "Howl.link",
-   "url": "https://t.co/Ejt2pVbikX",
-   "publicado": "2026-12-19T12:50+00:00",
-   "generado": "2026-12-20T07:10+00:00",
-   "otros": []
-  },
-  {
-   "id": "efc96f00799f",
-   "tipo": "titular",
-   "titular": "Contadores respaldan la modernización tributaria y plantean propuestas a las reformas tributarias",
-   "original": "Contadores respaldan la modernización tributaria y plantean propuestas a las reformas tributarias",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 7,
-   "fuente": "El Aragueño",
-   "url": "https://elaragueno.com.ve/contadores-respaldan-la-modernizacion-tributaria-y-plantean-propuestas-a-las-reformas-tributarias/",
-   "publicado": "2026-12-19T12:01+00:00",
-   "generado": "2026-12-19T22:45+00:00",
    "otros": []
   }
  ]
