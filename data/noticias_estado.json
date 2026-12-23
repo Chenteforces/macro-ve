@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "8728f4b9650e": "2026-12-19T12:14+00:00",
-  "fb9036e47b1e": "2026-12-19T12:14+00:00",
-  "7f2bda8e9d75": "2026-12-19T12:14+00:00",
-  "7ce25b67e926": "2026-12-19T12:14+00:00",
-  "5ccf78cebcb4": "2026-12-19T12:14+00:00",
-  "fa1ca38843b4": "2026-12-19T12:14+00:00",
-  "5be091910686": "2026-12-19T12:14+00:00",
-  "a9b74bc00454": "2026-12-19T12:14+00:00",
-  "7cbe225a5b23": "2026-12-19T12:14+00:00",
-  "91e43019ee82": "2026-12-19T12:14+00:00",
   "f1d20445e5af": "2026-12-19T13:06+00:00",
   "7d7360dc8de3": "2026-12-19T13:06+00:00",
   "a29bde3ef5cb": "2026-12-19T13:06+00:00",
@@ -1427,30 +1417,36 @@
   "d0bbf4786f3e": "2026-12-23T11:59+00:00",
   "49ad34698905": "2026-12-23T11:59+00:00",
   "4ed5bfb94084": "2026-12-23T11:59+00:00",
-  "7ff7d5f37a98": "2026-12-23T11:59+00:00"
+  "7ff7d5f37a98": "2026-12-23T11:59+00:00",
+  "214b2ce23cfa": "2026-12-23T12:55+00:00",
+  "458321a0654d": "2026-12-23T12:55+00:00",
+  "71b2bd53ebda": "2026-12-23T12:55+00:00",
+  "ae0d3ea5b91f": "2026-12-23T12:55+00:00",
+  "9cba47b8bbe6": "2026-12-23T12:55+00:00",
+  "1985353ca564": "2026-12-23T12:55+00:00",
+  "3588db5c0bf0": "2026-12-23T12:55+00:00",
+  "586342c3c20a": "2026-12-23T12:55+00:00",
+  "3eb9fb4f71ba": "2026-12-23T12:55+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-23",
-  "llamadas": 15,
+  "llamadas": 16,
   "notas": 29
  },
  "ultima": {
-  "hora": "2026-12-23T11:59+00:00",
-  "titulares": 266,
+  "hora": "2026-12-23T12:55+00:00",
+  "titulares": 260,
   "nuevos": 9,
-  "redactadas": 3,
-  "avisos": 1,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "11:59:25 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "11:59:25 266 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
-   "11:59:25 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "11:59:35 Titular (8): Esta es la proyección que tiene el Gobierno nacional en exportaciones no petroleras para e",
-   "11:59:35 Titular (7): Exportaciones lácteas equivalente suben 8,7% hasta noviembre, con leche en polvo entera y ",
-   "11:59:36 Titular (6): Seniat recuerda que declaración y pago del ISLR será hasta el 31 de marzo"
+   "12:55:06 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "12:55:06 260 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
+   "12:55:07 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
