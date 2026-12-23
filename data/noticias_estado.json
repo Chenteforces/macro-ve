@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "9c7ed3ae7d52": "2026-12-19T11:34+00:00",
-  "ca1e7168f1f9": "2026-12-19T11:34+00:00",
-  "767ee7826db2": "2026-12-19T11:34+00:00",
-  "defa7595cdb9": "2026-12-19T11:34+00:00",
-  "432699bf0377": "2026-12-19T11:34+00:00",
   "8728f4b9650e": "2026-12-19T12:14+00:00",
   "fb9036e47b1e": "2026-12-19T12:14+00:00",
   "7f2bda8e9d75": "2026-12-19T12:14+00:00",
@@ -1423,28 +1418,39 @@
   "e9462bd62108": "2026-12-23T11:17+00:00",
   "af20e22c5641": "2026-12-23T11:17+00:00",
   "9af45214cb82": "2026-12-23T11:17+00:00",
-  "e4ff363d1e4f": "2026-12-23T11:17+00:00"
+  "e4ff363d1e4f": "2026-12-23T11:17+00:00",
+  "317566c41772": "2026-12-23T11:59+00:00",
+  "f56190fdfb7c": "2026-12-23T11:59+00:00",
+  "c25c5b44dafe": "2026-12-23T11:59+00:00",
+  "5edac8a7be6f": "2026-12-23T11:59+00:00",
+  "1e11f0a6b83f": "2026-12-23T11:59+00:00",
+  "d0bbf4786f3e": "2026-12-23T11:59+00:00",
+  "49ad34698905": "2026-12-23T11:59+00:00",
+  "4ed5bfb94084": "2026-12-23T11:59+00:00",
+  "7ff7d5f37a98": "2026-12-23T11:59+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-23",
-  "llamadas": 14,
-  "notas": 26
+  "llamadas": 15,
+  "notas": 29
  },
  "ultima": {
-  "hora": "2026-12-23T11:17+00:00",
-  "titulares": 267,
-  "nuevos": 5,
-  "redactadas": 1,
+  "hora": "2026-12-23T11:59+00:00",
+  "titulares": 266,
+  "nuevos": 9,
+  "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "11:17:08 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "11:17:08 267 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
-   "11:17:08 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "11:17:15 Titular (7): Venezuela e Italia: Delcy Rodríguez firma un memorando con GKSD para hospitales y vivienda"
+   "11:59:25 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "11:59:25 266 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
+   "11:59:25 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "11:59:35 Titular (8): Esta es la proyección que tiene el Gobierno nacional en exportaciones no petroleras para e",
+   "11:59:35 Titular (7): Exportaciones lácteas equivalente suben 8,7% hasta noviembre, con leche en polvo entera y ",
+   "11:59:36 Titular (6): Seniat recuerda que declaración y pago del ISLR será hasta el 31 de marzo"
   ]
  }
 }

@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-23T11:17+00:00",
+ "generado": "2026-12-23T11:59+00:00",
  "notas": [
+  {
+   "id": "1e11f0a6b83f",
+   "tipo": "titular",
+   "titular": "Exportaciones lácteas equivalente suben 8,7% hasta noviembre, con leche en polvo entera y preparaciones infantiles a la cabeza",
+   "original": "Exportaciones lácteas equivalente suben 8,7% hasta noviembre, con leche en polvo entera y preparaciones infantiles a la cabeza",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "FEDELECHE F.G.",
+   "url": "https://www.fedeleche.cl/ww5/index.php/noticias/noticias-nacionales/10223-exportaciones-lacteas-equivalente-suben-8-7-hasta-noviembre-con-leche-en-polvo-entera-y-preparaciones-infantiles-a-la-cabeza",
+   "publicado": "2026-12-23T10:33+00:00",
+   "generado": "2026-12-23T11:59+00:00",
+   "otros": []
+  },
   {
    "id": "25f3bae9cddb",
    "tipo": "titular",
@@ -27,6 +41,20 @@
    "url": "https://diario.infoperiodistas.info/repsol-reactiva-la-operacion-de-crudo-en-venezuela/",
    "publicado": "2026-12-23T05:54+00:00",
    "generado": "2026-12-23T06:19+00:00",
+   "otros": []
+  },
+  {
+   "id": "d0bbf4786f3e",
+   "tipo": "titular",
+   "titular": "Seniat recuerda que declaración y pago del ISLR será hasta el 31 de marzo",
+   "original": "Seniat recuerda que declaración y pago del ISLR será hasta el 31 de marzo",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 6,
+   "fuente": "Radio Miraflores",
+   "url": "https://radiomiraflores.net.ve/seniat-recuerda-que-declaracion-y-pago-del-islr-sera-hasta-el-31-de-marzo/",
+   "publicado": "2026-12-23T04:18+00:00",
+   "generado": "2026-12-23T11:59+00:00",
    "otros": []
   },
   {
@@ -547,6 +575,20 @@
    "url": "https://confirmado.com.ve/caf-y-bancaribe-abren-linea-de-usd-20-mm-para-empresas-venezolana/",
    "publicado": "2026-12-22T17:46+00:00",
    "generado": "2026-12-22T18:11+00:00",
+   "otros": []
+  },
+  {
+   "id": "7ff7d5f37a98",
+   "tipo": "titular",
+   "titular": "Esta es la proyección que tiene el Gobierno nacional en exportaciones no petroleras para el 2031",
+   "original": "Esta es la proyección que tiene el Gobierno nacional en exportaciones no petroleras para el 2031",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 8,
+   "fuente": "La iguana TV",
+   "url": "https://www.laiguana.tv/articulos/1672876-exportaciones-no-petroleras/",
+   "publicado": "2026-12-22T17:38+00:00",
+   "generado": "2026-12-23T11:59+00:00",
    "otros": []
   },
   {
@@ -4239,48 +4281,6 @@
    "url": "https://eldiario.com/2026/12/19/el-peso-fiscal-del-campo/",
    "publicado": "2026-12-19T18:35+00:00",
    "generado": "2026-12-19T19:22+00:00",
-   "otros": []
-  },
-  {
-   "id": "b3e74a0036b1",
-   "tipo": "titular",
-   "titular": "El ajuste que propone el Seniat: toca la Unidad Tributaria",
-   "original": "El ajuste que propone el Seniat: toca la Unidad Tributaria",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 9,
-   "fuente": "2001 Online",
-   "url": "https://2001online.com/nacionales/el-ajuste-que-propone-el-seniat-toca-la-unidad-tributaria-20261219141500",
-   "publicado": "2026-12-19T18:21+00:00",
-   "generado": "2026-12-19T19:58+00:00",
-   "otros": []
-  },
-  {
-   "id": "4a7fa84e0e9f",
-   "tipo": "titular",
-   "titular": "#EnVideo📹l Diputado José Gregorio Vielma Mora, integrante de la Comisión Permanente de Economía, Finanzas y Desarrollo Nacional, ofreció detalles sobre la reforma tributaria en Venezuela, una iniciativa orientada a fortalecer la economía y ordenar la h",
-   "original": "#EnVideo📹l Diputado José Gregorio Vielma Mora, integrante de la Comisión Permanente de Economía, Finanzas y Desarrollo Nacional, ofreció detalles sobre la reforma tributaria en Venezuela, una iniciativa orientada a fortalecer la economía y ordenar la h",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 7,
-   "fuente": "Instagram",
-   "url": "https://www.instagram.com/reel/DhI87RJRJ-E/",
-   "publicado": "2026-12-19T18:17+00:00",
-   "generado": "2026-12-19T18:34+00:00",
-   "otros": []
-  },
-  {
-   "id": "eb834ebdf00a",
-   "tipo": "titular",
-   "titular": "Incertidumbre en China: se estancan los envíos de petróleo desde Venezuela",
-   "original": "Incertidumbre en China: se estancan los envíos de petróleo desde Venezuela",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "AlbertoNews",
-   "url": "https://albertonews.com/internacionales/incertidumbre-en-china-se-estancan-los-envios-de-petroleo-desde-venezuela/",
-   "publicado": "2026-12-19T18:14+00:00",
-   "generado": "2026-12-19T18:34+00:00",
    "otros": []
   }
  ]
