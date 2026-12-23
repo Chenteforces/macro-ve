@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "2d6a9f795ee7": "2026-12-19T16:15+00:00",
-  "d7a4c1b3a8cf": "2026-12-19T16:15+00:00",
-  "28d71425f891": "2026-12-19T16:15+00:00",
-  "78a2fc1bc1f2": "2026-12-19T16:15+00:00",
-  "fb51a0d40efa": "2026-12-19T16:15+00:00",
-  "ae304782cec7": "2026-12-19T16:15+00:00",
-  "a1e993154577": "2026-12-19T16:15+00:00",
-  "cd04ebfc7c0e": "2026-12-19T16:15+00:00",
-  "5856295e1918": "2026-12-19T16:15+00:00",
-  "973d30480aa2": "2026-12-19T16:15+00:00",
-  "5fd291cba46b": "2026-12-19T16:15+00:00",
-  "018b0ca145fc": "2026-12-19T16:15+00:00",
-  "421ee9baf241": "2026-12-19T16:15+00:00",
-  "eeaaedc5142e": "2026-12-19T16:15+00:00",
-  "55d6b15018fa": "2026-12-19T16:15+00:00",
   "350effe1153f": "2026-12-19T16:54+00:00",
   "d850f1bbb05b": "2026-12-19T16:54+00:00",
   "e32eb34d61a1": "2026-12-19T16:54+00:00",
@@ -1426,30 +1411,44 @@
   "7af6ddf5f79b": "2026-12-23T15:44+00:00",
   "9a14cdc358c4": "2026-12-23T15:44+00:00",
   "c6daf313df75": "2026-12-23T15:44+00:00",
-  "cdb039972191": "2026-12-23T15:44+00:00"
+  "cdb039972191": "2026-12-23T15:44+00:00",
+  "e37d40a2eb8d": "2026-12-23T16:32+00:00",
+  "d41b25f6f1ec": "2026-12-23T16:32+00:00",
+  "5338f4c04c1d": "2026-12-23T16:32+00:00",
+  "0f1f471c0044": "2026-12-23T16:32+00:00",
+  "93219d5e82f7": "2026-12-23T16:32+00:00",
+  "362f75aa8711": "2026-12-23T16:32+00:00",
+  "ffbbfbcd1e9e": "2026-12-23T16:32+00:00",
+  "20ae21615e0c": "2026-12-23T16:32+00:00",
+  "ba94fb719530": "2026-12-23T16:32+00:00",
+  "9cfffceb4c84": "2026-12-23T16:32+00:00",
+  "26306d542ad1": "2026-12-23T16:32+00:00",
+  "cfc36cdcb3bf": "2026-12-23T16:32+00:00",
+  "b29565581758": "2026-12-23T16:32+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-23",
-  "llamadas": 21,
-  "notas": 37
+  "llamadas": 23,
+  "notas": 40
  },
  "ultima": {
-  "hora": "2026-12-23T15:44+00:00",
-  "titulares": 258,
-  "nuevos": 21,
-  "redactadas": 2,
+  "hora": "2026-12-23T16:32+00:00",
+  "titulares": 259,
+  "nuevos": 13,
+  "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "15:45:01 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "15:45:01 258 titulares recientes; 21 nuevos a evaluar; 0 pendientes",
-   "15:45:01 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "15:45:02 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "15:45:10 Titular (8): La inflación PCE en Estados Unidos, clave para la Fed, sube al 3,8 % en noviembre de 2026",
-   "15:45:10 Titular (8): Inflación sin freno: se disparó 4.68%, a tasa anual, en la primera quincena de diciembre p"
+   "16:32:09 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "16:32:09 259 titulares recientes; 13 nuevos a evaluar; 0 pendientes",
+   "16:32:09 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "16:32:10 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "16:32:17 Titular (8): Aumento salarial en Venezuela: cuánto aumentaría en enero de 2027 y qué se sabe del plan",
+   "16:32:17 Titular (8): Asdrúbal Oliveros: El acceso al financiamiento estaría cambiando las decisiones de compra ",
+   "16:32:17 Titular (7): Cavecom-e: Venezuela cierra 2026 con el 98 % de sus operaciones por canales digitales"
   ]
  }
 }

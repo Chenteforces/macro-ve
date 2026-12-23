@@ -1,6 +1,48 @@
 {
- "generado": "2026-12-23T15:44+00:00",
+ "generado": "2026-12-23T16:32+00:00",
  "notas": [
+  {
+   "id": "d41b25f6f1ec",
+   "tipo": "titular",
+   "titular": "Cavecom-e: Venezuela cierra 2026 con el 98 % de sus operaciones por canales digitales",
+   "original": "Cavecom-e: Venezuela cierra 2026 con el 98 % de sus operaciones por canales digitales",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "Noticias Venevisión",
+   "url": "https://noticiasvenevision.com/noticias/economia/cavecom-e-venezuela-cierra-2026-con-el-98-de-sus-operaciones-por-canales-digitales",
+   "publicado": "2026-12-23T16:09+00:00",
+   "generado": "2026-12-23T16:32+00:00",
+   "otros": []
+  },
+  {
+   "id": "5338f4c04c1d",
+   "tipo": "titular",
+   "titular": "Aumento salarial en Venezuela: cuánto aumentaría en enero de 2027 y qué se sabe del plan",
+   "original": "Aumento salarial en Venezuela: cuánto aumentaría en enero de 2027 y qué se sabe del plan",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 8,
+   "fuente": "Minuto60",
+   "url": "https://www.minuto60.com/economia/esto-aumentaria-salario-venezuela-desde-enero-2027/21522",
+   "publicado": "2026-12-23T16:07+00:00",
+   "generado": "2026-12-23T16:32+00:00",
+   "otros": []
+  },
+  {
+   "id": "ffbbfbcd1e9e",
+   "tipo": "titular",
+   "titular": "Asdrúbal Oliveros: El acceso al financiamiento estaría cambiando las decisiones de compra de los venezolanos",
+   "original": "Asdrúbal Oliveros: El acceso al financiamiento estaría cambiando las decisiones de compra de los venezolanos",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 8,
+   "fuente": "El Cooperante",
+   "url": "https://elcooperante.com/asdrubal-oliveros-el-acceso-al-financiamiento-estaria-cambiando-las-decisiones-de-compra-de-los-venezolanos/",
+   "publicado": "2026-12-23T15:51+00:00",
+   "generado": "2026-12-23T16:32+00:00",
+   "otros": []
+  },
   {
    "id": "13736bcdbea4",
    "tipo": "titular",
@@ -4239,50 +4281,6 @@
    "url": "https://www.elimpulso.com/2026/12/19/pulsoempresarial-ceramica-carabobo-evoluciona-a-porcelanico-carabobo-tras-siete-decadas-de-historia-industrial/",
    "publicado": "2026-12-19T19:48+00:00",
    "generado": "2026-12-19T19:58+00:00",
-   "otros": []
-  },
-  {
-   "id": "b82bcaf4aea9",
-   "tipo": "titular",
-   "titular": "BBVA Provincial «Banco del Año 2026» reconocido por Revista The Banker",
-   "original": "BBVA Provincial «Banco del Año 2026» reconocido por Revista The Banker",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 7,
-   "fuente": "Ciudad Valencia",
-   "url": "https://www.ciudadvalencia.com.ve/bbva-provincial-banco-del-ano-2026-reconocido-por-revista-the-banker/",
-   "publicado": "2026-12-19T19:34+00:00",
-   "generado": "2026-12-19T19:58+00:00",
-   "otros": [
-    "Sectores productivos debaten reforma del Código Orgánico Tributario y agenda fiscal en la Asamblea Nacional (La iguana TV)"
-   ]
-  },
-  {
-   "id": "0a768d2890bd",
-   "tipo": "titular",
-   "titular": "Marca venezolana Erika's Cosmetic se expande a plataformas internacionales",
-   "original": "Marca venezolana Erika's Cosmetic se expande a plataformas internacionales",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 6,
-   "fuente": "El Estímulo",
-   "url": "https://elestimulo.com/empresas/2026-12-19/erikas-cosmetic/",
-   "publicado": "2026-12-19T19:32+00:00",
-   "generado": "2026-12-19T20:31+00:00",
-   "otros": []
-  },
-  {
-   "id": "fed979755643",
-   "tipo": "titular",
-   "titular": "Bono navideño de $6.000: el reclamo de los trabajadores petroleros frente a los $175 que recibieron",
-   "original": "Bono navideño de $6.000: el reclamo de los trabajadores petroleros frente a los $175 que recibieron",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 7,
-   "fuente": "El Pitazo",
-   "url": "https://elpitazo.net/economia/bono-navideno-de-6-000-el-reclamo-de-los-trabajadores-petroleros-frente-a-los-175-que-recibieron/",
-   "publicado": "2026-12-19T19:31+00:00",
-   "generado": "2026-12-19T20:31+00:00",
    "otros": []
   }
  ]
