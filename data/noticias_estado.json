@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "1b9e2e20027b": "2026-12-19T09:07+00:00",
-  "3fbb0af67454": "2026-12-19T09:07+00:00",
-  "4d22db363e5e": "2026-12-19T09:07+00:00",
-  "c40e5502164f": "2026-12-19T09:07+00:00",
-  "8410affa27fe": "2026-12-19T09:07+00:00",
   "bca612b715f5": "2026-12-19T09:50+00:00",
   "64975072692f": "2026-12-19T09:50+00:00",
   "0a9de9e62533": "2026-12-19T10:29+00:00",
@@ -1429,27 +1424,31 @@
   "62dd56221617": "2026-12-23T08:37+00:00",
   "524e7454cb0e": "2026-12-23T08:37+00:00",
   "65f7445c78b8": "2026-12-23T08:37+00:00",
-  "ea7a396003d0": "2026-12-23T08:37+00:00"
+  "ea7a396003d0": "2026-12-23T08:37+00:00",
+  "d4abd6651fbf": "2026-12-23T09:33+00:00",
+  "4fa932f41a39": "2026-12-23T09:33+00:00",
+  "3fd67570d5d9": "2026-12-23T09:33+00:00",
+  "ec583c9fbf40": "2026-12-23T09:33+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-23",
-  "llamadas": 10,
+  "llamadas": 11,
   "notas": 24
  },
  "ultima": {
-  "hora": "2026-12-23T08:37+00:00",
+  "hora": "2026-12-23T09:33+00:00",
   "titulares": 279,
-  "nuevos": 5,
+  "nuevos": 4,
   "redactadas": 0,
   "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "08:37:46 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "08:37:46 279 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
-   "08:37:46 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "09:33:34 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "09:33:34 279 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
+   "09:33:34 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
