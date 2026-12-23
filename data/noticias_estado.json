@@ -1,17 +1,5 @@
 {
  "vistos": {
-  "75ef6a96534c": "2026-12-19T22:45+00:00",
-  "1b0bf4135d68": "2026-12-19T22:45+00:00",
-  "310fc6fd2577": "2026-12-19T22:45+00:00",
-  "04961ba02bd0": "2026-12-19T22:45+00:00",
-  "9c6e61646b9f": "2026-12-19T22:45+00:00",
-  "325f2f3b9747": "2026-12-19T22:45+00:00",
-  "c68b6a204e3f": "2026-12-19T22:45+00:00",
-  "f712a0d1e09e": "2026-12-19T22:45+00:00",
-  "7b3e82388ffb": "2026-12-19T22:45+00:00",
-  "776cee3036c8": "2026-12-19T22:45+00:00",
-  "6c798ef74778": "2026-12-19T22:45+00:00",
-  "efc96f00799f": "2026-12-19T22:45+00:00",
   "f9b739dbeeaf": "2026-12-19T23:12+00:00",
   "11f03aaf3b4b": "2026-12-19T23:12+00:00",
   "83abfcbd4f2f": "2026-12-19T23:12+00:00",
@@ -1471,33 +1459,37 @@
   "e13566056cd4": "2026-12-23T22:12+00:00",
   "c7c5d2168775": "2026-12-23T22:12+00:00",
   "8e36d3b0d622": "2026-12-23T22:12+00:00",
-  "5496d14309d4": "2026-12-23T22:12+00:00"
+  "5496d14309d4": "2026-12-23T22:12+00:00",
+  "f459e85aad45": "2026-12-23T22:52+00:00",
+  "28a24db839ec": "2026-12-23T22:52+00:00",
+  "0d4a8ac737a0": "2026-12-23T22:52+00:00",
+  "c810ab710ac4": "2026-12-23T22:52+00:00",
+  "78093b40a72a": "2026-12-23T22:52+00:00",
+  "6bc85d64474d": "2026-12-23T22:52+00:00",
+  "9b38196cfba8": "2026-12-23T22:52+00:00",
+  "07b0495dc1e0": "2026-12-23T22:52+00:00",
+  "d9f493a64092": "2026-12-23T22:52+00:00",
+  "390cb9e29534": "2026-12-23T22:52+00:00",
+  "091bd4381099": "2026-12-23T22:52+00:00",
+  "84493c6b915c": "2026-12-23T22:52+00:00",
+  "0974be255181": "2026-12-23T22:52+00:00",
+  "f9f651bf5b78": "2026-12-23T22:52+00:00",
+  "ee44a51bcd91": "2026-12-23T22:52+00:00",
+  "179e7d5756eb": "2026-12-23T22:52+00:00",
+  "2f711de593e5": "2026-12-23T22:52+00:00",
+  "30e5d9f560c3": "2026-12-23T22:52+00:00",
+  "548b6f534a48": "2026-12-23T22:52+00:00",
+  "fe20d90f6103": "2026-12-23T22:52+00:00",
+  "867db39077c2": "2026-12-23T22:52+00:00",
+  "007a7f5407ad": "2026-12-23T22:52+00:00",
+  "64f0dcde69cd": "2026-12-23T22:52+00:00",
+  "104a3e3d5f94": "2026-12-23T22:52+00:00",
+  "50ccda4c4fcb": "2026-12-23T22:52+00:00",
+  "f198a9399031": "2026-12-23T22:52+00:00",
+  "d3f21c9d67e0": "2026-12-23T22:52+00:00",
+  "4fee85f8d7d4": "2026-12-23T22:52+00:00"
  },
  "pendientes": [
-  {
-   "id": "d4faabaf6588",
-   "titulo": "PulsoEmpresarial Industria petrolera requiere soluciones energéticas especializadas para ampliar sus operaciones en Venezuela",
-   "fuente": "El Impulso",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQS2V5dzZpSkp6X3ZTczVISXJRQzhNR1h3RmU0bUlISi1yQ1VZOWJJcjFRN3pRS0I2Y3l4eFBFd25faC1QZnJ1WUgwVUh6YmxmY3F4a1ZBLWxVM2k4Zi14M0VYdllkZldPS2hBU0E2NnNYb3pQOC1MQUlnbnNrNTYxd1ZlZWMwY3AyMUVNQ0JoMTUyVTB0STdTYWtnR1htQl9Da2ZoS0gwaERXRjA0MEEyZ3A3aEFoV3NBV0Y4eW8tMUU5cWw3ckh5VkpZYUhlLXp6VzlrT3ZwbW53cnUtQTkzM09NbDRaejlSaUZaNi0zdURZZWZnZnc?oc=5",
-   "fecha": "2026-12-23T19:40+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Petróleo y energía",
-   "relacionados": []
-  },
-  {
-   "id": "e645a231e073",
-   "titulo": "VIDEO | Primer aumento de 2027 será en enero: ¿Cómo se aplicará? En exclusiva Eduardo Piñate",
-   "fuente": "La iguana TV",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5VFJXcFAzUjhIUnRzT0diWDJsTmI5bUwxX1F0LXVLcG9OSTVDQUJTVDNCVmFkQ1RTSHNHZG1wVk5yakt6UFNXSmVWMUg5Y0V3VE82WHVhTmxnU3Uzb2s1NjhEUXJCRDMzU2ZTcHpqTm8xMzRZZGc?oc=5",
-   "fecha": "2026-12-23T18:01+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Política económica",
-   "relacionados": []
-  },
   {
    "id": "b5c3672096ee",
    "titulo": "Petróleo cae luego que Trump descartara planes inmediatos de reanudar ataques contra Irán",
@@ -1657,27 +1649,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-23",
-  "llamadas": 30,
-  "notas": 75
+  "llamadas": 31,
+  "notas": 80
  },
  "ultima": {
-  "hora": "2026-12-23T22:12+00:00",
-  "titulares": 275,
-  "nuevos": 27,
+  "hora": "2026-12-23T22:52+00:00",
+  "titulares": 289,
+  "nuevos": 28,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "22:12:11 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "22:12:11 275 titulares recientes; 27 nuevos a evaluar; 12 pendientes",
-   "22:12:11 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "22:12:18 Titular (10): Shell obtiene licencia de gas y Eneva firma contrato con Pdvsa",
-   "22:12:19 Titular (9): Venezuela ha suscrito 92 Contratos de Participación Productiva en 2026",
-   "22:12:19 Titular (8): Cadena colombiana D1 llegaría a Venezuela en 2027 y desafiaría a supermercados, abastos y ",
-   "22:12:19 Titular (8): Venezuela enfrenta el desafío de reparar su infraestructura petrolera para alcanzar 1,5 mi",
-   "22:12:20 Titular (7): BID Invest otorga financiación de 20 millones de dólares al grupo Megalabs en Venezuela"
+   "22:52:58 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "22:52:58 289 titulares recientes; 28 nuevos a evaluar; 15 pendientes",
+   "22:52:58 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "22:53:06 Titular (9): Presidenta Delcy Rodríguez lideró firma de acuerdos con Shell y Eneva",
+   "22:53:06 Titular (7): #EnVideo📹l El cierre de 2026 deja indicadores alentadores para el sector retail y de consu",
+   "22:53:06 Titular (7): Venezuela potenciará su red eléctrica junto a General Electric, Siemens, Mastec e IMSA",
+   "22:53:06 Titular (7): PulsoEmpresarial Industria petrolera requiere soluciones energéticas especializadas para a",
+   "22:53:07 Titular (7): VIDEO | Primer aumento de 2027 será en enero: ¿Cómo se aplicará? En exclusiva Eduardo Piña"
   ]
  }
 }
