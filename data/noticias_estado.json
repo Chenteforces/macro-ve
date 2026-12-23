@@ -1,18 +1,5 @@
 {
  "vistos": {
-  "a58ee6e551aa": "2026-12-19T19:22+00:00",
-  "1e89c9a8db74": "2026-12-19T19:22+00:00",
-  "df71051f3586": "2026-12-19T19:22+00:00",
-  "3e7f35357b95": "2026-12-19T19:22+00:00",
-  "0454bb1a8ec8": "2026-12-19T19:22+00:00",
-  "da6c09d42a72": "2026-12-19T19:22+00:00",
-  "516096a509f8": "2026-12-19T19:22+00:00",
-  "ec1f68b579cd": "2026-12-19T19:22+00:00",
-  "bfeebdab6510": "2026-12-19T19:22+00:00",
-  "e24ee89a1216": "2026-12-19T19:22+00:00",
-  "f087f017411b": "2026-12-19T19:22+00:00",
-  "98b32869421a": "2026-12-19T19:22+00:00",
-  "3e551a21416f": "2026-12-19T19:22+00:00",
   "87bee14bb3e9": "2026-12-19T19:58+00:00",
   "4fb92e5f3aec": "2026-12-19T19:58+00:00",
   "b82bcaf4aea9": "2026-12-19T19:58+00:00",
@@ -1457,19 +1444,43 @@
   "2b8aa68c6b48": "2026-12-23T19:08+00:00",
   "8679fa5d8cac": "2026-12-23T19:08+00:00",
   "b3a1d062d9cf": "2026-12-23T19:08+00:00",
-  "17b1b0d4ee30": "2026-12-23T19:08+00:00"
+  "17b1b0d4ee30": "2026-12-23T19:08+00:00",
+  "6d67e78abb45": "2026-12-23T19:57+00:00",
+  "d77c3d34dcfe": "2026-12-23T19:57+00:00",
+  "fe3270d91ee0": "2026-12-23T19:57+00:00",
+  "76abeeecc4b1": "2026-12-23T19:57+00:00",
+  "ebe93bdeb37e": "2026-12-23T19:57+00:00",
+  "89c8843dfcb3": "2026-12-23T19:57+00:00",
+  "1ba04e47ccc5": "2026-12-23T19:57+00:00",
+  "dcd9e9cd0297": "2026-12-23T19:57+00:00",
+  "ef55b137c5c0": "2026-12-23T19:57+00:00",
+  "26f882bd4cc5": "2026-12-23T19:57+00:00",
+  "a359c572a6a1": "2026-12-23T19:57+00:00",
+  "f05255a74c84": "2026-12-23T19:57+00:00",
+  "e759ccf49283": "2026-12-23T19:57+00:00",
+  "3580d36c5883": "2026-12-23T19:57+00:00",
+  "458f5880f6b0": "2026-12-23T19:57+00:00",
+  "97ee57dee6f3": "2026-12-23T19:57+00:00",
+  "4b2de16396ef": "2026-12-23T19:57+00:00",
+  "c2e63ad76b29": "2026-12-23T19:57+00:00",
+  "56d2edfa7361": "2026-12-23T19:57+00:00",
+  "e3e56fbde387": "2026-12-23T19:57+00:00",
+  "c8f2e6512e20": "2026-12-23T19:57+00:00",
+  "719906984eed": "2026-12-23T19:57+00:00",
+  "eecc395bea73": "2026-12-23T19:57+00:00",
+  "4b0f4d374e6a": "2026-12-23T19:57+00:00"
  },
  "pendientes": [
   {
-   "id": "8679fa5d8cac",
-   "titulo": "Industrias Iberia fortalece su capacidad productiva, comercial y tecnológica durante 2026",
-   "fuente": "Descifrado",
-   "url": "https://www.descifrado.com/2026/12/22/industrias-iberia-fortalece-su-capacidad-productiva-comercial-y-tecnologica-durante-2026/",
-   "fecha": "2026-12-22T23:18+00:00",
-   "resumen": "Industrias Iberia fortaleció durante 2026 su estructura comercial, amplió su portafolio y puso en marcha un segundo turno en una de sus líneas de producción de salsas. Estos avances, junto con el inicio de un proyecto de incorporación de inteligencia artificial, forman parte de una estrategia de crecimiento orientada a mejorar su capacidad de respuesta […] La entrada Industrias Iberia fortalece su",
-   "gn": false,
-   "puntaje": 7,
-   "categoria": "Empresas e inversión",
+   "id": "26f882bd4cc5",
+   "titulo": "Los dólares digitales ya son \"moneda corriente\" en Venezuela: ¿Pueden serlo otras criptomonedas?",
+   "fuente": "El Impulso",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS2hUdmlyRF9CLTF0Rmpva281R2YtdkdvaGN6ZjBkU3k5VjcwdWFBWmFrWUpwbDN3ODhTSHVOMjBYUTZ6UzBXYzlIRHlTSFdzUWk4c3VNUEhkRGtFaFNtNHNQN2hMci1VV2F4UlEyYk40cmtMMDN4MkZaLVRMN1ZKQ0FCeE9YSjVPV3dPdThlZlUyWjlpTVNSTG5xVGlvVUI5NlRWQk9kTDFJeDFXR3M1UEVrbFBqTDdINzRiRGU5ckhLVnh2dFI5cw?oc=5",
+   "fecha": "2026-12-23T19:10+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Finanzas y banca",
    "relacionados": []
   },
   {
@@ -1547,27 +1558,29 @@
  ],
  "cuota": {
   "fecha": "2026-12-23",
-  "llamadas": 26,
-  "notas": 55
+  "llamadas": 27,
+  "notas": 60
  },
  "ultima": {
-  "hora": "2026-12-23T19:08+00:00",
-  "titulares": 258,
-  "nuevos": 23,
+  "hora": "2026-12-23T19:57+00:00",
+  "titulares": 231,
+  "nuevos": 24,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'economía Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "19:08:40 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "19:08:40 258 titulares recientes; 23 nuevos a evaluar; 2 pendientes",
-   "19:08:40 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "19:08:50 Titular (9): ¿Cuántos dólares inyectó el BCV en el mercado cambiario durante 2026?",
-   "19:08:50 Titular (8): EXCLUSIVA | Comisionado Eduardo Piñate: «Tenemos 22 trimestres consecutivos de crecimiento",
-   "19:08:51 Titular (8): Israelí NewMed va por pozos petroleros en pr...",
-   "19:08:51 Titular (7): PIB de EEUU acelera a 4,3% en el tercer trimestre, su mayor ritmo en tres años",
-   "19:08:51 Titular (7): Supermercados RIOVIDA abre su sexta sede en Los Ruices"
+   "19:57:06 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "19:57:06 Fuente con problema: GN 'economía Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "19:57:06 231 titulares recientes; 24 nuevos a evaluar; 7 pendientes",
+   "19:57:06 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "19:57:14 Titular (7): Medidas económicas y reformas importantes caracterizaron el año 2026: conozca el ranking d",
+   "19:57:14 Titular (7): Venezuela proyecta alza en exportaciones no petroleras",
+   "19:57:14 Titular (7): Industrias Iberia fortalece su capacidad productiva, comercial y tecnológica durante 2026",
+   "19:57:14 Titular (6): Así es cómo EE. UU. ejerce el control sobre Venezuela",
+   "19:57:14 Titular (6): Financiamiento de inteligencia artificial subirá 40% hasta $940.000 millones en 2027"
   ]
  }
 }
