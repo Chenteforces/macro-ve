@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-23T21:20+00:00",
+ "generado": "2026-12-23T22:12+00:00",
  "notas": [
+  {
+   "id": "606ffa91d36b",
+   "tipo": "titular",
+   "titular": "BID Invest otorga financiación de 20 millones de dólares al grupo Megalabs en Venezuela",
+   "original": "BID Invest otorga financiación de 20 millones de dólares al grupo Megalabs en Venezuela",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "AlbertoNews",
+   "url": "https://albertonews.com/economia/ultima-hora-bid-invest-otorga-financiacion-de-20-millones-de-dolares-al-grupo-megalabs-en-venezuela/",
+   "publicado": "2026-12-23T22:05+00:00",
+   "generado": "2026-12-23T22:12+00:00",
+   "otros": []
+  },
   {
    "id": "9a14784ca2e7",
    "tipo": "titular",
@@ -13,6 +27,20 @@
    "url": "https://republica.com/actualidad/amcham-resulta-fundamental-acompanar-los-ajustes-salariales-con-productividad-20261223150200",
    "publicado": "2026-12-23T21:14+00:00",
    "generado": "2026-12-23T21:20+00:00",
+   "otros": []
+  },
+  {
+   "id": "d3188b87b388",
+   "tipo": "titular",
+   "titular": "Cadena colombiana D1 llegaría a Venezuela en 2027 y desafiaría a supermercados, abastos y bodegas – AlbertoNews",
+   "original": "Cadena colombiana D1 llegaría a Venezuela en 2027 y desafiaría a supermercados, abastos y bodegas – AlbertoNews",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 8,
+   "fuente": "Tenemos Noticias",
+   "url": "https://tenemosnoticias.com/internacionales/albertonews-com/cadena-colombiana-d1-llegaria-a-venezuela-en-2027-y-desafiaria-a-supermercados-abastos-y-bodegas-albertonews/",
+   "publicado": "2026-12-23T21:08+00:00",
+   "generado": "2026-12-23T22:12+00:00",
    "otros": []
   },
   {
@@ -323,6 +351,20 @@
    "url": "https://noticiasvenevision.com/noticias/economia/cavecom-e-venezuela-cierra-2026-con-el-98-de-sus-operaciones-por-canales-digitales",
    "publicado": "2026-12-23T16:09+00:00",
    "generado": "2026-12-23T16:32+00:00",
+   "otros": []
+  },
+  {
+   "id": "a0446f12fc63",
+   "tipo": "titular",
+   "titular": "Venezuela ha suscrito 92 Contratos de Participación Productiva en 2026",
+   "original": "Venezuela ha suscrito 92 Contratos de Participación Productiva en 2026",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "TVES | Sonríe Contigo",
+   "url": "https://www.tves.gob.ve/venezuela-ha-suscrito-92-contratos-de-participacion-productiva-en-2026/",
+   "publicado": "2026-12-23T16:08+00:00",
+   "generado": "2026-12-23T22:12+00:00",
    "otros": []
   },
   {
@@ -666,6 +708,23 @@
    ]
   },
   {
+   "id": "46fc99dc69f5",
+   "tipo": "titular",
+   "titular": "Shell obtiene licencia de gas y Eneva firma contrato con Pdvsa",
+   "original": "Shell obtiene licencia de gas y Eneva firma contrato con Pdvsa",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 10,
+   "fuente": "Tenemos Noticias",
+   "url": "https://tenemosnoticias.com/nacionales/clasificadas-tenemosnoticias-com/shell-obtiene-licencia-de-gas-y-eneva-firma-contrato-con-pdvsa/",
+   "publicado": "2026-12-23T01:54+00:00",
+   "generado": "2026-12-23T22:12+00:00",
+   "otros": [
+    "Venezuela concreta alianzas estratégicas con Shell y Eneva para impulsar el sector de hidrocarburos (Gobernación Bolivariana de Miranda |)",
+    "Venezuela concreta firma de acuerdos energéticos con Shell y Eneva Energía: ¿Cuál es el impacto proyectado? (2001 Online)"
+   ]
+  },
+  {
    "id": "be5fdc330d11",
    "tipo": "titular",
    "titular": "Shell explorará gas en más de 2.500 km² de la Plataforma Deltana Este junto a PDVSA",
@@ -705,6 +764,20 @@
    "url": "https://www.globovision.com/economia/66400/venezuela-incorpora-mas-de-1100-megavatios-termoelectricos-y-suma-600-adicionales-para-paliar-de-la",
    "publicado": "2026-12-23T01:06+00:00",
    "generado": "2026-12-23T01:30+00:00",
+   "otros": []
+  },
+  {
+   "id": "3f408706b92e",
+   "tipo": "titular",
+   "titular": "Venezuela enfrenta el desafío de reparar su infraestructura petrolera para alcanzar 1,5 millones de barriles diarios en 2027",
+   "original": "Venezuela enfrenta el desafío de reparar su infraestructura petrolera para alcanzar 1,5 millones de barriles diarios en 2027",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "Revista Digital Minera REDIMIN",
+   "url": "https://www.redimin.cl/venezuela-enfrenta-el-desafio-de-reparar-su-infraestructura-petrolera-para-alcanzar-1-5-millones-de-barriles-diarios-en-2027",
+   "publicado": "2026-12-23T00:46+00:00",
+   "generado": "2026-12-23T22:12+00:00",
    "otros": []
   },
   {
@@ -4211,76 +4284,6 @@
    "url": "https://www.eluniversal.com/economia/247505/afirman-que-la-economia-venezolana-necesita-la-estabilidad-del-bolivar",
    "publicado": "2026-12-20T12:53+00:00",
    "generado": "2026-12-20T13:11+00:00",
-   "otros": []
-  },
-  {
-   "id": "0be5ff8ef933",
-   "tipo": "titular",
-   "titular": "EEUU retira a Daniella Cabello de su lista de sancionados",
-   "original": "EEUU retira a Daniella Cabello de su lista de sancionados",
-   "resumen": "",
-   "categoria": "Internacional",
-   "puntaje": 7,
-   "fuente": "EL UNIVERSAL",
-   "url": "https://www.eluniversal.com/politica/247684/eeuu-retira-a-daniella-cabello-de-su-lista-de-sancionados",
-   "publicado": "2026-12-20T12:48+00:00",
-   "generado": "2026-12-20T13:11+00:00",
-   "otros": []
-  },
-  {
-   "id": "3f10754916cd",
-   "tipo": "titular",
-   "titular": "Oikos Research un informe sobre la economía venezolana y reveló que los cambios fueron derivados del 3 de enero de 2026",
-   "original": "Oikos Research un informe sobre la economía venezolana y reveló que los cambios fueron derivados del 3 de enero de 2026",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 7,
-   "fuente": "Emisora Costa del Sol 93.1 FM",
-   "url": "https://www.costadelsolfm.org/2026/12/oikos-research-un-informe-sobre-la-economia-venezolana-y-revelo-que-los-cambios-fueron-derivados-del-3-de-enero-de-2026/",
-   "publicado": "2026-12-20T12:42+00:00",
-   "generado": "2026-12-21T10:25+00:00",
-   "otros": []
-  },
-  {
-   "id": "431df72e562d",
-   "tipo": "titular",
-   "titular": "Presupuesto 2027 destina solo $312 millones a zonas sísmicas",
-   "original": "Presupuesto 2027 destina solo $312 millones a zonas sísmicas",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 7,
-   "fuente": "Curadas",
-   "url": "https://curadas.com/2026/12/20/reconstruccion-postsismos-presupuesto-2027-venezuela/",
-   "publicado": "2026-12-20T12:07+00:00",
-   "generado": "2026-12-20T12:14+00:00",
-   "otros": []
-  },
-  {
-   "id": "eed22c046906",
-   "tipo": "titular",
-   "titular": "Análisis de entorno: Venezuela 2027 y los tres relojes desincronizados",
-   "original": "Análisis de entorno: Venezuela 2027 y los tres relojes desincronizados",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 7,
-   "fuente": "El Nacional",
-   "url": "https://www.elnacional.com/2026/12/analisis-de-entorno-venezuela-2027-y-los-tres-relojes-desincronizados/",
-   "publicado": "2026-12-20T11:28+00:00",
-   "generado": "2026-12-20T11:34+00:00",
-   "otros": []
-  },
-  {
-   "id": "ed21da50b4cd",
-   "tipo": "titular",
-   "titular": "El cÃ¡lculo de Delcy: transiciÃ³n, barriles y asimetrÃ­a",
-   "original": "El cÃ¡lculo de Delcy: transiciÃ³n, barriles y asimetrÃ­a",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 6,
-   "fuente": "Aporrea",
-   "url": "https://www.aporrea.org/energia/a359784.html",
-   "publicado": "2026-12-20T11:13+00:00",
-   "generado": "2026-12-20T14:58+00:00",
    "otros": []
   }
  ]
