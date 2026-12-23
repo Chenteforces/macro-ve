@@ -1,6 +1,50 @@
 {
- "generado": "2026-12-23T00:17+00:00",
+ "generado": "2026-12-23T01:30+00:00",
  "notas": [
+  {
+   "id": "17eb54f02840",
+   "tipo": "titular",
+   "titular": "Venezuela incorpora más de 1.100 megavatios termoeléctricos y suma 600 adicionales para paliar impacto de la sequía",
+   "original": "Venezuela incorpora más de 1.100 megavatios termoeléctricos y suma 600 adicionales para paliar impacto de la sequía",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 6,
+   "fuente": "Globovisión",
+   "url": "https://www.globovision.com/economia/66400/venezuela-incorpora-mas-de-1100-megavatios-termoelectricos-y-suma-600-adicionales-para-paliar-de-la",
+   "publicado": "2026-12-23T01:06+00:00",
+   "generado": "2026-12-23T01:30+00:00",
+   "otros": []
+  },
+  {
+   "id": "2539b84689f8",
+   "tipo": "titular",
+   "titular": "CPI impulsa sistema financiero en euros para protegerse de sanciones de EE.UU.",
+   "original": "CPI impulsa sistema financiero en euros para protegerse de sanciones de EE.UU.",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 7,
+   "fuente": "teleSUR",
+   "url": "https://www.telesurtv.net/cpi-sistema-financiero-euros-sanciones-eeuu/",
+   "publicado": "2026-12-23T00:18+00:00",
+   "generado": "2026-12-23T01:30+00:00",
+   "otros": []
+  },
+  {
+   "id": "e0fa39e7e212",
+   "tipo": "titular",
+   "titular": "Reingreso de Venezuela al SPG europeo beneficiará al 66% del universo arancelario en 2027",
+   "original": "Reingreso de Venezuela al SPG europeo beneficiará al 66% del universo arancelario en 2027",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 8,
+   "fuente": "Radio Nacional de Venezuela - RNV",
+   "url": "https://rnv.gob.ve/reingreso-venezuela-spg-europeo-2027/",
+   "publicado": "2026-12-22T23:54+00:00",
+   "generado": "2026-12-23T01:30+00:00",
+   "otros": [
+    "Anuncia reducción de aranceles europeos para el cacao y otros rubros nacionales (El Aragueño)"
+   ]
+  },
   {
    "id": "66299c227590",
    "tipo": "titular",
@@ -236,6 +280,20 @@
    "otros": [
     "Producción petrolera del país ha ido creciendo poquito a poquito: Experto Heliodoro Quintero (Noticia al Dia)"
    ]
+  },
+  {
+   "id": "e40c11adb8e3",
+   "tipo": "titular",
+   "titular": "España aumenta un 54,24% el gasto en importar ron y otros aguardientes de caña de Venezuela",
+   "original": "España aumenta un 54,24% el gasto en importar ron y otros aguardientes de caña de Venezuela",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "Vinetur",
+   "url": "https://www.vinetur.com/es/20261222113898/spain-more-than-tripled-the-volume-of-its-venezuelan-rum-and-cane-spirit-imports.html",
+   "publicado": "2026-12-22T18:55+00:00",
+   "generado": "2026-12-23T01:30+00:00",
+   "otros": []
   },
   {
    "id": "46a71ead4eaa",
@@ -4223,62 +4281,6 @@
    "url": "https://efectococuyo.com/economia/una-familia-venezolana-necesita-766-dolares-solo-para-la-alimentacion-del-mes/",
    "publicado": "2026-12-19T14:33+00:00",
    "generado": "2026-12-19T15:00+00:00",
-   "otros": []
-  },
-  {
-   "id": "b64636f0372d",
-   "tipo": "titular",
-   "titular": "Juez español archiva investigación por blanqueo de capitales contra Alejandro Betancourt",
-   "original": "Juez español archiva investigación por blanqueo de capitales contra Alejandro Betancourt",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 6,
-   "fuente": "Diario Versión Final",
-   "url": "https://diarioversionfinal.com/mundo/juez-espanol-archiva-investigacion-por-blanqueo-de-capitales-contra-alejandro-betancourt/",
-   "publicado": "2026-12-19T13:44+00:00",
-   "generado": "2026-12-19T14:28+00:00",
-   "otros": []
-  },
-  {
-   "id": "a05407825d6f",
-   "tipo": "titular",
-   "titular": "Plan Venezuela Renace otorga 30 créditos hipotecarios a familias afectadas por sismos",
-   "original": "Plan Venezuela Renace otorga 30 créditos hipotecarios a familias afectadas por sismos",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 6,
-   "fuente": "Tenemos Noticias",
-   "url": "https://tenemosnoticias.com/nacionales/noticiasaldiayalahora-co/plan-venezuela-renace-otorga-30-creditos-hipotecarios-a-familias-afectadas-por-sismos/",
-   "publicado": "2026-12-19T13:20+00:00",
-   "generado": "2026-12-19T21:02+00:00",
-   "otros": []
-  },
-  {
-   "id": "403eaa39b4a6",
-   "tipo": "titular",
-   "titular": "El rendimiento de arroz de Venezuela en 2026 se ubica 4.790 kilos, 210 kilos menor al ciclo pasado",
-   "original": "El rendimiento de arroz de Venezuela en 2026 se ubica 4.790 kilos, 210 kilos menor al ciclo pasado",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 6,
-   "fuente": "Emisora Costa del Sol 93.1 FM",
-   "url": "https://www.costadelsolfm.org/2026/12/el-rendimiento-de-arroz-de-venezuela-en-2026-se-ubica-4-790-kilos-210-kilos-menor-al-ciclo-pasado/",
-   "publicado": "2026-12-19T13:17+00:00",
-   "generado": "2026-12-19T15:00+00:00",
-   "otros": []
-  },
-  {
-   "id": "de531f4d8c91",
-   "tipo": "titular",
-   "titular": "Reforma laboral para jóvenes en Venezuela",
-   "original": "Reforma laboral para jóvenes en Venezuela",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 6,
-   "fuente": "El Diario Venezuela",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5UDA2T25DMTU4SjJBVV9oNFo2QW1BNWgyN2stbGNuSUg1aWM1Nm9FQVRFaTMtZnAwUllKdXdkR3psRlp6d1ZPaXdXS2NPbXVzUTZjQ29RbmkwN0JibmMyMkFoR28tVW9OMXpyaklIaEtyWGZQ?oc=5",
-   "publicado": "2026-12-19T13:17+00:00",
-   "generado": "2026-12-19T13:50+00:00",
    "otros": []
   }
  ]

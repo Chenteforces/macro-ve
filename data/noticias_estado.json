@@ -1,24 +1,5 @@
 {
  "vistos": {
-  "31e8cd0031e4": "2026-12-19T01:25+00:00",
-  "4382950a1ce0": "2026-12-19T01:25+00:00",
-  "2722b15fe7c9": "2026-12-19T01:25+00:00",
-  "194d4ede93e2": "2026-12-19T01:25+00:00",
-  "2d52679614b3": "2026-12-19T01:25+00:00",
-  "f6c1acb89cc9": "2026-12-19T01:25+00:00",
-  "b1ee22382279": "2026-12-19T01:25+00:00",
-  "67dbb352256e": "2026-12-19T01:25+00:00",
-  "e56a6a749d49": "2026-12-19T01:25+00:00",
-  "3cf72736d5fa": "2026-12-19T01:25+00:00",
-  "0e2abac81a18": "2026-12-19T01:25+00:00",
-  "ce08adb18517": "2026-12-19T01:25+00:00",
-  "503e1b9ce482": "2026-12-19T01:25+00:00",
-  "4ecd99137889": "2026-12-19T01:25+00:00",
-  "7fb31aaa8455": "2026-12-19T01:25+00:00",
-  "0fa99420f081": "2026-12-19T01:25+00:00",
-  "35279b138e8c": "2026-12-19T01:25+00:00",
-  "cd83d87e4d34": "2026-12-19T01:25+00:00",
-  "f16040a3f7d0": "2026-12-19T01:25+00:00",
   "1d1c6e0a55b5": "2026-12-19T02:14+00:00",
   "e652391a32d2": "2026-12-19T02:14+00:00",
   "235587f61f5c": "2026-12-19T02:14+00:00",
@@ -1419,30 +1400,43 @@
   "8087ce35b795": "2026-12-23T00:17+00:00",
   "5ec2547b1ebe": "2026-12-23T00:17+00:00",
   "63ba3c59f68a": "2026-12-23T00:17+00:00",
-  "7817a8e16651": "2026-12-23T00:17+00:00"
+  "7817a8e16651": "2026-12-23T00:17+00:00",
+  "ebe4424db1ec": "2026-12-23T01:30+00:00",
+  "17eb54f02840": "2026-12-23T01:30+00:00",
+  "bee119a4291f": "2026-12-23T01:30+00:00",
+  "2539b84689f8": "2026-12-23T01:30+00:00",
+  "e0fa39e7e212": "2026-12-23T01:30+00:00",
+  "91fe7faa5e91": "2026-12-23T01:30+00:00",
+  "5d7d9b499708": "2026-12-23T01:30+00:00",
+  "afbfae8066df": "2026-12-23T01:30+00:00",
+  "e40c11adb8e3": "2026-12-23T01:30+00:00",
+  "2cccfa25f54e": "2026-12-23T01:30+00:00",
+  "7dcee963709d": "2026-12-23T01:30+00:00",
+  "4fc4f46115af": "2026-12-23T01:30+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-23",
-  "llamadas": 1,
-  "notas": 3
+  "llamadas": 2,
+  "notas": 7
  },
  "ultima": {
-  "hora": "2026-12-23T00:17+00:00",
-  "titulares": 304,
-  "nuevos": 8,
-  "redactadas": 3,
+  "hora": "2026-12-23T01:30+00:00",
+  "titulares": 296,
+  "nuevos": 12,
+  "redactadas": 4,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "00:17:20 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "00:17:21 304 titulares recientes; 8 nuevos a evaluar; 2 pendientes",
-   "00:17:21 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "00:17:28 Titular (8): Luigi Pisella estima un crecimiento de 7 % a 9 % en la economía venezolana en 2027",
-   "00:17:29 Titular (6): El crudo Merey venezolano afronta problemas de agua y fletes - Noticias y Estadísticas",
-   "00:17:29 Titular (6): Representantes del Gobierno de Venezuela y ONU Turismo suscriben alianza estratégica en la"
+   "01:30:22 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "01:30:22 296 titulares recientes; 12 nuevos a evaluar; 0 pendientes",
+   "01:30:22 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "01:30:31 Titular (8): Reingreso de Venezuela al SPG europeo beneficiará al 66% del universo arancelario en 2027",
+   "01:30:31 Titular (7): CPI impulsa sistema financiero en euros para protegerse de sanciones de EE.UU.",
+   "01:30:32 Titular (7): España aumenta un 54,24% el gasto en importar ron y otros aguardientes de caña de Venezuel",
+   "01:30:32 Titular (6): Venezuela incorpora más de 1.100 megavatios termoeléctricos y suma 600 adicionales para pa"
   ]
  }
 }
