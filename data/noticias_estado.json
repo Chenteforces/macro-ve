@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "bca612b715f5": "2026-12-19T09:50+00:00",
-  "64975072692f": "2026-12-19T09:50+00:00",
-  "0a9de9e62533": "2026-12-19T10:29+00:00",
-  "4c29e04762b8": "2026-12-19T10:29+00:00",
-  "60c1bfd747ad": "2026-12-19T10:29+00:00",
-  "08a2f334f82a": "2026-12-19T10:29+00:00",
-  "2cd61256837e": "2026-12-19T10:29+00:00",
-  "9af45214cb82": "2026-12-19T10:29+00:00",
   "e587500f3b04": "2026-12-19T11:00+00:00",
   "ad280822986a": "2026-12-19T11:00+00:00",
   "c00a9d6a287c": "2026-12-19T11:00+00:00",
@@ -1428,27 +1420,35 @@
   "d4abd6651fbf": "2026-12-23T09:33+00:00",
   "4fa932f41a39": "2026-12-23T09:33+00:00",
   "3fd67570d5d9": "2026-12-23T09:33+00:00",
-  "ec583c9fbf40": "2026-12-23T09:33+00:00"
+  "ec583c9fbf40": "2026-12-23T09:33+00:00",
+  "773e366b544b": "2026-12-23T10:31+00:00",
+  "9bdb8b60218f": "2026-12-23T10:31+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-23",
-  "llamadas": 11,
-  "notas": 24
+  "llamadas": 13,
+  "notas": 25
  },
  "ultima": {
-  "hora": "2026-12-23T09:33+00:00",
-  "titulares": 279,
-  "nuevos": 4,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2026-12-23T10:31+00:00",
+  "titulares": 242,
+  "nuevos": 2,
+  "redactadas": 1,
+  "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "GN 'Venezuela inversión OR empresas OR SENIAT': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "09:33:34 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "09:33:34 279 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
-   "09:33:34 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "10:31:34 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "10:31:34 Fuente con problema: GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "10:31:34 Fuente con problema: GN 'Venezuela inversión OR empresas OR SENIAT': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "10:31:34 242 titulares recientes; 2 nuevos a evaluar; 0 pendientes",
+   "10:31:34 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "10:31:35 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "10:31:42 Titular (7): Dernier Cosmetics S.A. | Oferta Pública de Papeles Comerciales. Emisión 2026 Serie III"
   ]
  }
 }
