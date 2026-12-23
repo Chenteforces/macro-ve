@@ -1,17 +1,5 @@
 {
  "vistos": {
-  "4a7fa84e0e9f": "2026-12-19T18:34+00:00",
-  "e9b44eb5d2e2": "2026-12-19T18:34+00:00",
-  "eb834ebdf00a": "2026-12-19T18:34+00:00",
-  "18ab417a6759": "2026-12-19T18:34+00:00",
-  "d92404c86544": "2026-12-19T18:34+00:00",
-  "51d7803ad0f6": "2026-12-19T18:34+00:00",
-  "07deb6246486": "2026-12-19T18:34+00:00",
-  "d7273e060864": "2026-12-19T18:34+00:00",
-  "7a6f2020de22": "2026-12-19T18:34+00:00",
-  "d5678cb70f6a": "2026-12-19T18:34+00:00",
-  "6e76dc90c590": "2026-12-19T18:34+00:00",
-  "6308fa08445a": "2026-12-19T18:34+00:00",
   "a58ee6e551aa": "2026-12-19T19:22+00:00",
   "1e89c9a8db74": "2026-12-19T19:22+00:00",
   "df71051f3586": "2026-12-19T19:22+00:00",
@@ -1446,9 +1434,92 @@
   "8fb87b57b916": "2026-12-23T18:12+00:00",
   "6f9dd55574db": "2026-12-23T18:12+00:00",
   "15513df7e9bf": "2026-12-23T18:12+00:00",
-  "f77f9b59aa67": "2026-12-23T18:12+00:00"
+  "f77f9b59aa67": "2026-12-23T18:12+00:00",
+  "fb456ca073a2": "2026-12-23T19:08+00:00",
+  "ff8933b2ffc2": "2026-12-23T19:08+00:00",
+  "a59469142ed3": "2026-12-23T19:08+00:00",
+  "93b802c84ea5": "2026-12-23T19:08+00:00",
+  "302c8b7f16a3": "2026-12-23T19:08+00:00",
+  "df0bd37c4294": "2026-12-23T19:08+00:00",
+  "be9c095bb64e": "2026-12-23T19:08+00:00",
+  "de8647cc783a": "2026-12-23T19:08+00:00",
+  "8d4a22708d90": "2026-12-23T19:08+00:00",
+  "338afcc4a6d2": "2026-12-23T19:08+00:00",
+  "548b7433cc6d": "2026-12-23T19:08+00:00",
+  "b8ff5b518175": "2026-12-23T19:08+00:00",
+  "d26f05e9f370": "2026-12-23T19:08+00:00",
+  "38eb007a5460": "2026-12-23T19:08+00:00",
+  "23d9c09178ab": "2026-12-23T19:08+00:00",
+  "97051cbe7a99": "2026-12-23T19:08+00:00",
+  "d8f3360bf7e9": "2026-12-23T19:08+00:00",
+  "1c60dbc5f775": "2026-12-23T19:08+00:00",
+  "f7970c0e335e": "2026-12-23T19:08+00:00",
+  "2b8aa68c6b48": "2026-12-23T19:08+00:00",
+  "8679fa5d8cac": "2026-12-23T19:08+00:00",
+  "b3a1d062d9cf": "2026-12-23T19:08+00:00",
+  "17b1b0d4ee30": "2026-12-23T19:08+00:00"
  },
  "pendientes": [
+  {
+   "id": "8679fa5d8cac",
+   "titulo": "Industrias Iberia fortalece su capacidad productiva, comercial y tecnológica durante 2026",
+   "fuente": "Descifrado",
+   "url": "https://www.descifrado.com/2026/12/22/industrias-iberia-fortalece-su-capacidad-productiva-comercial-y-tecnologica-durante-2026/",
+   "fecha": "2026-12-22T23:18+00:00",
+   "resumen": "Industrias Iberia fortaleció durante 2026 su estructura comercial, amplió su portafolio y puso en marcha un segundo turno en una de sus líneas de producción de salsas. Estos avances, junto con el inicio de un proyecto de incorporación de inteligencia artificial, forman parte de una estrategia de crecimiento orientada a mejorar su capacidad de respuesta […] La entrada Industrias Iberia fortalece su",
+   "gn": false,
+   "puntaje": 7,
+   "categoria": "Empresas e inversión",
+   "relacionados": []
+  },
+  {
+   "id": "302c8b7f16a3",
+   "titulo": "Tras golpe del terremoto en Maiquetía, sector aéreo proyecta repunte para 2027",
+   "fuente": "Correo del Caroní",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON0llVnQwbTFqQWJKTG5OQ2lPY3hMQnE2MEp0cDE0enR4N0JkUllPLVFSTk05aVNaUkxVbVM5SDV6WWt6QmVaMllqV1Q1OGZ3eHRLaWZLRjdiRjBxSlJFTU1CLWF1RXlvU2pIeHloUENzSzJ6WHRld29QWURoaVNyWW8zYWhzWHNzMWJjeTVIakItQnI5ZWY3N28tUEtBSlh0enhORWZDdW9LVXY2ZFQ0S1d4ZTZHbTNQdDhPSTVxaXQ?oc=5",
+   "fecha": "2026-12-23T18:50+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Empresas e inversión",
+   "relacionados": []
+  },
+  {
+   "id": "8d4a22708d90",
+   "titulo": "Tiendas Maiso se posiciona como la juguetería líder de Venezuela con la distribución de marcas americanas",
+   "fuente": "Radio America",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRjQ4WnMxQVk1QmpRSVhrNzhyVjBMdTR0N3BMSjFNUmh2d1FLM3lCMW1OV1pqZktESkRvOVNsWmhMenVBTmxtQ2l0Uk0wcGpGV3dnVnJ2Q1h2UGZXRndPYlBmZVJtLU9yUDh3Q0YwczR6QjhhVXV5eXVVQnpDcjEtaUFFMDBRSnk1cjRPUW9fTnl2dEF5MTBTOUtOUm1IOU9PWUxNTkZfTFJHUmR3ZUcyUVNqZmtVYUlLM0g4b2hyYUhLWE5ubnhSWDdRX0tCams?oc=5",
+   "fecha": "2026-12-23T18:33+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Empresas e inversión",
+   "relacionados": []
+  },
+  {
+   "id": "38eb007a5460",
+   "titulo": "Venezuela proyecta mejoras en su economía en los próximos...",
+   "fuente": "La iguana TV",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZHRfbTBrLUlsYUxzRmtCWmt0QlA0LW9QeFdFVTRKY1hEaXE0SWJ1a2JGMlB2QzMtdE83ZGtZcmlLRDEwUVMxQ3ZlQlVjamVldm5OZ2kydWRSbkhMMjdGT2c2MGNaVWhOcTNldTRKLTl4c3IzRmhQWmdYcDBncC0wQUt1bGY?oc=5",
+   "fecha": "2026-12-23T18:13+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Política económica",
+   "relacionados": []
+  },
+  {
+   "id": "97051cbe7a99",
+   "titulo": "Binance reportó un inconveniente temporal en su plataforma P2P",
+   "fuente": "El Diario Venezuela",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTzlMTjNVU0VSd09yWTdkdXNQR0Q3LUlkYVVPWGJWRXVLTGxsVFN4Z203aXFxcFppU0RYS29FYkJPek04VUdoRXBlakM2bkYyX1ktV29QdnNCTkF5cEVlbFN2OGFhQ2FYOUQ4ZXp6TzhOUTZ2OFdaUUliYXhGQlFBbUhNSllvWjliUGFDYjZnQQ?oc=5",
+   "fecha": "2026-12-23T16:45+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Finanzas y banca",
+   "relacionados": []
+  },
   {
    "id": "1fd828abd9aa",
    "titulo": "Margarita se consolida como principal destino turístico de Venezuela: Flujo aéreo y marítimo supera registros de 2025",
@@ -1476,27 +1547,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-23",
-  "llamadas": 25,
-  "notas": 50
+  "llamadas": 26,
+  "notas": 55
  },
  "ultima": {
-  "hora": "2026-12-23T18:12+00:00",
-  "titulares": 255,
-  "nuevos": 26,
+  "hora": "2026-12-23T19:08+00:00",
+  "titulares": 258,
+  "nuevos": 23,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "18:12:16 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "18:12:17 255 titulares recientes; 26 nuevos a evaluar; 2 pendientes",
-   "18:12:17 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "18:12:24 Titular (9): PDVSA alcanza exportación mensual de 22 millones de barriles y fortalece la refinación nac",
-   "18:12:24 Titular (9): BCV: Oferta de divisas totalizó US$19.879,70 millones hasta el #18Dic y acumula alza de ca",
-   "18:12:24 Titular (8): Dos mineras pelean por el oro venezolano; Trump queda en el medio",
-   "18:12:25 Titular (7): ANSA: Aperturas y remodelaciones de grandes tiendas creció el doble en 2026",
-   "18:12:25 Titular (7): Alcalde Di Martino: “El presupuesto 2027 estará dirigido a revertir desinversión de los se"
+   "19:08:40 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "19:08:40 258 titulares recientes; 23 nuevos a evaluar; 2 pendientes",
+   "19:08:40 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "19:08:50 Titular (9): ¿Cuántos dólares inyectó el BCV en el mercado cambiario durante 2026?",
+   "19:08:50 Titular (8): EXCLUSIVA | Comisionado Eduardo Piñate: «Tenemos 22 trimestres consecutivos de crecimiento",
+   "19:08:51 Titular (8): Israelí NewMed va por pozos petroleros en pr...",
+   "19:08:51 Titular (7): PIB de EEUU acelera a 4,3% en el tercer trimestre, su mayor ritmo en tres años",
+   "19:08:51 Titular (7): Supermercados RIOVIDA abre su sexta sede en Los Ruices"
   ]
  }
 }
