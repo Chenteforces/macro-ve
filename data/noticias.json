@@ -1,6 +1,50 @@
 {
- "generado": "2026-12-23T22:52+00:00",
+ "generado": "2026-12-23T23:35+00:00",
  "notas": [
+  {
+   "id": "5430a1932f8c",
+   "tipo": "titular",
+   "titular": "Estados Unidos y China definieron si sigue la tregua comercial tras la reunión entre Trump y Xi Jinping",
+   "original": "Estados Unidos y China definieron si sigue la tregua comercial tras la reunión entre Trump y Xi Jinping",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 6,
+   "fuente": "Revista Semana",
+   "url": "https://www.semana.com/mundo/articulo/estados-unidos-y-china-definieron-si-sigue-la-tregua-comercial-tras-la-reunion-entre-trump-y-xi-jinping/202655/",
+   "publicado": "2026-12-23T23:21+00:00",
+   "generado": "2026-12-23T23:35+00:00",
+   "otros": [
+    "Trump acordó al menos seis meses de tregua comercial con China en medio de tensiones por aranceles (LaPatilla.com)"
+   ]
+  },
+  {
+   "id": "aca52e652395",
+   "tipo": "titular",
+   "titular": "Eduardo Piñate asegura que los aumentos salariales aplicarán por igual a trabajadores públicos y privados",
+   "original": "Eduardo Piñate asegura que los aumentos salariales aplicarán por igual a trabajadores públicos y privados",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 7,
+   "fuente": "Cactus24",
+   "url": "https://cactus24.com.ve/eduardo-pinate-asegura-que-los-aumentos-salariales-aplicaran-por-igual-a-trabajadores-publicos-y-privados/",
+   "publicado": "2026-12-23T23:00+00:00",
+   "generado": "2026-12-23T23:35+00:00",
+   "otros": []
+  },
+  {
+   "id": "2dc5acca9fc5",
+   "tipo": "titular",
+   "titular": "Dólar BCV retomó tendencia alcista para recibir la Navidad al límite de romper otro récord inflacionario",
+   "original": "Dólar BCV retomó tendencia alcista para recibir la Navidad al límite de romper otro récord inflacionario",
+   "resumen": "",
+   "categoria": "Cambiario",
+   "puntaje": 9,
+   "fuente": "LaPatilla.com",
+   "url": "https://lapatilla.com/2026/12/23/dolar-bcv-retomo-tendencia-alcista-para-recibir-la-navidad-al-limite-de-romper-otro-record-inflacionario/",
+   "publicado": "2026-12-23T22:50+00:00",
+   "generado": "2026-12-23T23:35+00:00",
+   "otros": []
+  },
   {
    "id": "0d4a8ac737a0",
    "tipo": "titular",
@@ -395,6 +439,20 @@
    "url": "https://www.descifrado.com/2026/12/23/bloomberg-estudio-estima-en-41-700-millones-la-capacidad-de-pago-de-venezuela-para-reestructurar-deuda/",
    "publicado": "2026-12-23T16:30+00:00",
    "generado": "2026-12-23T17:24+00:00",
+   "otros": []
+  },
+  {
+   "id": "b5c3672096ee",
+   "tipo": "titular",
+   "titular": "Petróleo cae luego que Trump descartara planes inmediatos de reanudar ataques contra Irán",
+   "original": "Petróleo cae luego que Trump descartara planes inmediatos de reanudar ataques contra Irán",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 7,
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/mundo/internacional/petroleo-cae-luego-que-trump-descartara-planes-inmediatos-de-reanudar-ataques-contra-iran-noticia/",
+   "publicado": "2026-12-23T16:29+00:00",
+   "generado": "2026-12-23T23:35+00:00",
    "otros": []
   },
   {
@@ -922,6 +980,20 @@
    "url": "https://www.descifrado.com/2026/12/22/industrias-iberia-fortalece-su-capacidad-productiva-comercial-y-tecnologica-durante-2026/",
    "publicado": "2026-12-22T23:18+00:00",
    "generado": "2026-12-23T19:57+00:00",
+   "otros": []
+  },
+  {
+   "id": "8e36d3b0d622",
+   "tipo": "titular",
+   "titular": "Venezuela ha incorporado más de 1.100 MW termoeléctricos al SEN",
+   "original": "Venezuela ha incorporado más de 1.100 MW termoeléctricos al SEN",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 7,
+   "fuente": "La Radio del Sur",
+   "url": "https://www.laradiodelsur.com.ve/venezuela-ha-incorporado-mas-de-1-100-mw-termoelectricos-al-sen/",
+   "publicado": "2026-12-22T23:15+00:00",
+   "generado": "2026-12-23T23:35+00:00",
    "otros": []
   },
   {
@@ -4215,78 +4287,6 @@
    "publicado": "2026-12-20T14:01+00:00",
    "generado": "2026-12-20T22:24+00:00",
    "otros": []
-  },
-  {
-   "id": "30d630075067",
-   "tipo": "titular",
-   "titular": "Â¡Trump se convence de que Machado no es de fiar y advierte que EE. UU. no tolerarÃ¡ cambios en los acuerdos petroleros!",
-   "original": "Â¡Trump se convence de que Machado no es de fiar y advierte que EE. UU. no tolerarÃ¡ cambios en los acuerdos petroleros!",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "Aporrea",
-   "url": "https://www.aporrea.org/tiburon/a359797.html",
-   "publicado": "2026-12-20T13:57+00:00",
-   "generado": "2026-12-20T14:58+00:00",
-   "otros": []
-  },
-  {
-   "id": "7e4fb48c1407",
-   "tipo": "titular",
-   "titular": "N58 Banco Digital lanza su aplicación móvil en Venezuela: conoce los servicios que ofrece",
-   "original": "N58 Banco Digital lanza su aplicación móvil en Venezuela: conoce los servicios que ofrece",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 7,
-   "fuente": "Primera Edición Col",
-   "url": "https://primeraedicioncol.com/n58-banco-digital-lanza-su-aplicacion-movil-en-venezuela-conoce-los-servicios-que-ofrece/",
-   "publicado": "2026-12-20T13:57+00:00",
-   "generado": "2026-12-20T14:02+00:00",
-   "otros": []
-  },
-  {
-   "id": "3fcee62c5a0c",
-   "tipo": "titular",
-   "titular": "Kamel Ghribi destaca gestión de Delcy Rodríguez y ratifica respaldo de empresas europeas a Venezuela",
-   "original": "Kamel Ghribi destaca gestión de Delcy Rodríguez y ratifica respaldo de empresas europeas a Venezuela",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 8,
-   "fuente": "Globovisión",
-   "url": "https://www.globovision.com/politica/66309/kamel-ghribi-destaca-gestion-de-delcy-rodriguez-y-ratifica-respaldo-de-empresas-europeas-a",
-   "publicado": "2026-12-20T13:54+00:00",
-   "generado": "2026-12-20T14:02+00:00",
-   "otros": []
-  },
-  {
-   "id": "ac6463e581b0",
-   "tipo": "titular",
-   "titular": "Venezuela presenta en Egipto Plan Venezuela Renace y propone nueva agenda económica",
-   "original": "Venezuela presenta en Egipto Plan Venezuela Renace y propone nueva agenda económica",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 8,
-   "fuente": "Ciudad Valencia",
-   "url": "https://www.ciudadvalencia.com.ve/plan-venezuela-renace-egipto/",
-   "publicado": "2026-12-20T13:47+00:00",
-   "generado": "2026-12-20T22:24+00:00",
-   "otros": []
-  },
-  {
-   "id": "60258d85b16e",
-   "tipo": "titular",
-   "titular": "El salario mínimo para 2027: un incremento sensato, equilibrado y coherente con la realidad del país.",
-   "original": "El salario mínimo para 2027: un incremento sensato, equilibrado y coherente con la realidad del país.",
-   "resumen": "",
-   "categoria": "Precios",
-   "puntaje": 7,
-   "fuente": "Ecos del Combeima",
-   "url": "https://www.ecosdelcombeima.com/opinion/nota-199467-el-salario-minimo-para-2027-un-incremento-sensato-equilibrado-y-coherente-con",
-   "publicado": "2026-12-20T13:41+00:00",
-   "generado": "2026-12-20T14:02+00:00",
-   "otros": [
-    "Venezuela enfrenta en 2027 el desafío de sincronizar sus relojes social, electoral y eléctrico (Noticiascol.com)"
-   ]
   }
  ]
 }

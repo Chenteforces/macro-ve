@@ -1,11 +1,5 @@
 {
  "vistos": {
-  "f9b739dbeeaf": "2026-12-19T23:12+00:00",
-  "11f03aaf3b4b": "2026-12-19T23:12+00:00",
-  "83abfcbd4f2f": "2026-12-19T23:12+00:00",
-  "8d1499a04247": "2026-12-19T23:12+00:00",
-  "fcdbcc49e762": "2026-12-19T23:12+00:00",
-  "b21dc34c61d5": "2026-12-19T23:12+00:00",
   "fbde20b38ec3": "2026-12-19T23:42+00:00",
   "af41d1b1589d": "2026-12-19T23:42+00:00",
   "c381124a9743": "2026-12-19T23:42+00:00",
@@ -1487,33 +1481,20 @@
   "50ccda4c4fcb": "2026-12-23T22:52+00:00",
   "f198a9399031": "2026-12-23T22:52+00:00",
   "d3f21c9d67e0": "2026-12-23T22:52+00:00",
-  "4fee85f8d7d4": "2026-12-23T22:52+00:00"
+  "4fee85f8d7d4": "2026-12-23T22:52+00:00",
+  "018be12b6577": "2026-12-23T23:35+00:00",
+  "f1f127273ad8": "2026-12-23T23:35+00:00",
+  "2a3274a04b37": "2026-12-23T23:35+00:00",
+  "ad69df711d78": "2026-12-23T23:35+00:00",
+  "5430a1932f8c": "2026-12-23T23:35+00:00",
+  "9a1fa57ba792": "2026-12-23T23:35+00:00",
+  "aca52e652395": "2026-12-23T23:35+00:00",
+  "f2bf4303b23c": "2026-12-23T23:35+00:00",
+  "2dc5acca9fc5": "2026-12-23T23:35+00:00",
+  "6ee4fa24b314": "2026-12-23T23:35+00:00",
+  "2c32d0b69cbe": "2026-12-23T23:35+00:00"
  },
  "pendientes": [
-  {
-   "id": "b5c3672096ee",
-   "titulo": "Petróleo cae luego que Trump descartara planes inmediatos de reanudar ataques contra Irán",
-   "fuente": "Gestión",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRjFxRzNHc09PS25wMjVpTFRMMUwyRzJ4enJnak1fT0tSSnk4WXp4aVVyaERwVUZsMWtmQ3hkTlRxaG0yQVh3amNnOW5kb3JrN1hwTEJkeU5JTDl0ZHVHTjJXam4xd1lYNFlKNWx0d2k5ZndOOGVBZnVJaHhGak95STZ3QlVFTHJ3V1BVeVRUZnVHNU1PaWhVR0xqVWRYcnJiRzE5SzhnOWhLYTd3aW02eGlKQy15OHhUWEdEckNOelhaa1pwSUh1TVJyU1NzTTdxU200?oc=5",
-   "fecha": "2026-12-23T16:29+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Petróleo y energía",
-   "relacionados": []
-  },
-  {
-   "id": "8e36d3b0d622",
-   "titulo": "Venezuela ha incorporado más de 1.100 MW termoeléctricos al SEN",
-   "fuente": "La Radio del Sur",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVTduTDB6dUJEUFFkbWRSTWp4VGtZdWtNLTVXalllOGpSQWRQc2czUW1NYWoyQnM1eXZLQU5mdE5rVFAyaGZBd0FNVXVIcVdlQ2ZpSmZESWlJVXhMcU5qOGpfbXdXanhQaUFLVVY4OUM5aGNvb1JMM2FIWnhlblZheFdQSkx6WDJ3ZjJDTnBfdlZXVkNjRzdxME1xWTVMdw?oc=5",
-   "fecha": "2026-12-22T23:15+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Petróleo y energía",
-   "relacionados": []
-  },
   {
    "id": "5815e8a01354",
    "titulo": "España revisa al alza su PIB trimestral en 0,7%",
@@ -1649,27 +1630,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-23",
-  "llamadas": 31,
-  "notas": 80
+  "llamadas": 32,
+  "notas": 85
  },
  "ultima": {
-  "hora": "2026-12-23T22:52+00:00",
-  "titulares": 289,
-  "nuevos": 28,
+  "hora": "2026-12-23T23:35+00:00",
+  "titulares": 292,
+  "nuevos": 11,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "22:52:58 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "22:52:58 289 titulares recientes; 28 nuevos a evaluar; 15 pendientes",
-   "22:52:58 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "22:53:06 Titular (9): Presidenta Delcy Rodríguez lideró firma de acuerdos con Shell y Eneva",
-   "22:53:06 Titular (7): #EnVideo📹l El cierre de 2026 deja indicadores alentadores para el sector retail y de consu",
-   "22:53:06 Titular (7): Venezuela potenciará su red eléctrica junto a General Electric, Siemens, Mastec e IMSA",
-   "22:53:06 Titular (7): PulsoEmpresarial Industria petrolera requiere soluciones energéticas especializadas para a",
-   "22:53:07 Titular (7): VIDEO | Primer aumento de 2027 será en enero: ¿Cómo se aplicará? En exclusiva Eduardo Piña"
+   "23:35:08 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "23:35:08 292 titulares recientes; 11 nuevos a evaluar; 13 pendientes",
+   "23:35:08 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "23:35:17 Titular (9): Dólar BCV retomó tendencia alcista para recibir la Navidad al límite de romper otro récord",
+   "23:35:17 Titular (7): Eduardo Piñate asegura que los aumentos salariales aplicarán por igual a trabajadores públ",
+   "23:35:17 Titular (7): Petróleo cae luego que Trump descartara planes inmediatos de reanudar ataques contra Irán",
+   "23:35:18 Titular (7): Venezuela ha incorporado más de 1.100 MW termoeléctricos al SEN",
+   "23:35:18 Titular (6): Estados Unidos y China definieron si sigue la tregua comercial tras la reunión entre Trump"
   ]
  }
 }
