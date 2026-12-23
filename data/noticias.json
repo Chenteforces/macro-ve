@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T04:24+00:00",
+ "generado": "2026-12-23T05:22+00:00",
  "notas": [
   {
    "id": "c47d5989c4e0",
@@ -178,6 +178,20 @@
     "Empresa Eneva busca replicar en Venezuela su exitoso modelo energético de Brasil (Globovisión)",
     "#EnVideo📹| Director general de Eneva Venezuela, Iván del Jesús Betancourt, calificó la suscripción de instrumentos de cooperación con #PDVSA como el inicio de un proceso de inversión extranjera de una empresa brasileña en el sector energético venezol (Instagram)"
    ]
+  },
+  {
+   "id": "ceddbd0421e9",
+   "tipo": "titular",
+   "titular": "Gobierno nacional presentará al país el plan \"Venezuela...",
+   "original": "Gobierno nacional presentará al país el plan \"Venezuela...",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 6,
+   "fuente": "La iguana TV",
+   "url": "https://www.laiguana.tv/articulos/1673264-plan-venezuela-vive-clima/",
+   "publicado": "2026-12-22T22:28+00:00",
+   "generado": "2026-12-23T05:22+00:00",
+   "otros": []
   },
   {
    "id": "1d911ce270eb",
@@ -4271,20 +4285,6 @@
    "url": "https://lacalle.com.ve/presentan-detalles-de-la-reforma-tributaria-2027-ante-el-sector-economico/",
    "publicado": "2026-12-19T17:10+00:00",
    "generado": "2026-12-19T17:27+00:00",
-   "otros": []
-  },
-  {
-   "id": "a54d766e850e",
-   "tipo": "titular",
-   "titular": "Plantean construir una termoeléctrica en Monagas para generar 100 MW y aprovechar el gas asociado",
-   "original": "Plantean construir una termoeléctrica en Monagas para generar 100 MW y aprovechar el gas asociado",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 7,
-   "fuente": "Radio America",
-   "url": "https://radioamerica.com.ve/plantean-construir-una-termoelectrica-en-monagas-para-generar-100-mw-y-aprovechar-el-gas-asociado/",
-   "publicado": "2026-12-19T16:51+00:00",
-   "generado": "2026-12-19T21:02+00:00",
    "otros": []
   }
  ]

@@ -1,9 +1,5 @@
 {
  "vistos": {
-  "4e72323f4905": "2026-12-19T05:07+00:00",
-  "f89fafb38291": "2026-12-19T05:07+00:00",
-  "1cecc6a5fbd1": "2026-12-19T05:07+00:00",
-  "53ddcfeded55": "2026-12-19T05:07+00:00",
   "daaca71fdcf2": "2026-12-19T05:50+00:00",
   "11e13400f1cc": "2026-12-19T05:50+00:00",
   "4d76a2522ce6": "2026-12-19T05:50+00:00",
@@ -1419,31 +1415,37 @@
   "4ddefd8b6866": "2026-12-23T04:24+00:00",
   "e6b5c73a4392": "2026-12-23T04:24+00:00",
   "09a5c8583c16": "2026-12-23T04:24+00:00",
-  "525e4d5f4083": "2026-12-23T04:24+00:00"
+  "525e4d5f4083": "2026-12-23T04:24+00:00",
+  "6c06ba25c7d7": "2026-12-23T05:22+00:00",
+  "e6efd47b6fda": "2026-12-23T05:22+00:00",
+  "03f2025527da": "2026-12-23T05:22+00:00",
+  "a22c982b4996": "2026-12-23T05:22+00:00",
+  "ceddbd0421e9": "2026-12-23T05:22+00:00",
+  "73fb87c4cd6c": "2026-12-23T05:22+00:00",
+  "8d65f85a51fe": "2026-12-23T05:22+00:00",
+  "0cdb41858b8f": "2026-12-23T05:22+00:00",
+  "19bbf5a4abb9": "2026-12-23T05:22+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-23",
-  "llamadas": 5,
-  "notas": 19
+  "llamadas": 6,
+  "notas": 20
  },
  "ultima": {
-  "hora": "2026-12-23T04:24+00:00",
-  "titulares": 281,
-  "nuevos": 14,
-  "redactadas": 4,
+  "hora": "2026-12-23T05:22+00:00",
+  "titulares": 276,
+  "nuevos": 9,
+  "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "04:24:28 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "04:24:28 281 titulares recientes; 14 nuevos a evaluar; 0 pendientes",
-   "04:24:28 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "04:24:36 Titular (8): Venezuela aprueba derogar la Ley Simón Bolívar: ¿qué establecía?",
-   "04:24:36 Titular (7): Mercado de valores venezolano cierra 2026 con balance altamente positivo",
-   "04:24:36 Titular (7): Bolsa de Valores de Caracas superó los $1.400 millones",
-   "04:24:37 Titular (7): ARCA Sociedad Titularizadora C.A. | Oferta Pública de Títulos de Participación. Emisión 20"
+   "05:22:28 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "05:22:28 276 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
+   "05:22:28 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "05:22:34 Titular (6): Gobierno nacional presentará al país el plan \"Venezuela..."
   ]
  }
 }
