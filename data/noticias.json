@@ -1,6 +1,64 @@
 {
- "generado": "2026-12-23T01:30+00:00",
+ "generado": "2026-12-23T02:24+00:00",
  "notas": [
+  {
+   "id": "9da9af94e109",
+   "tipo": "titular",
+   "titular": "Supermercados venezolanos alcanzan 99 % de abastecimiento en 2026",
+   "original": "Supermercados venezolanos alcanzan 99 % de abastecimiento en 2026",
+   "resumen": "",
+   "categoria": "Precios",
+   "puntaje": 7,
+   "fuente": "Radio Miraflores",
+   "url": "https://radiomiraflores.net.ve/supermercados-venezolanos-alcanzan-99-de-abastecimiento-en-2026/",
+   "publicado": "2026-12-23T02:13+00:00",
+   "generado": "2026-12-23T02:24+00:00",
+   "otros": []
+  },
+  {
+   "id": "c544726d5d99",
+   "tipo": "titular",
+   "titular": "Shell y la empresa brasileña Eneva suscriben acuerdos de cooperación en materia de hidrocarburos con Venezuela",
+   "original": "Shell y la empresa brasileña Eneva suscriben acuerdos de cooperación en materia de hidrocarburos con Venezuela",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Analitica.com",
+   "url": "https://www.analitica.com/economia/shell-y-de-la-empresa-brasilena-eneva-suscriben-acuerdos-de-cooperacion-en-materia-de-hidrocarburos-con-venezuela/",
+   "publicado": "2026-12-23T02:03+00:00",
+   "generado": "2026-12-23T02:24+00:00",
+   "otros": [
+    "Venezuela busca inversión: Shell y Eneva firman acuerdos clave (Diario Las Américas)"
+   ]
+  },
+  {
+   "id": "be5fdc330d11",
+   "tipo": "titular",
+   "titular": "Shell explorará gas en más de 2.500 km² de la Plataforma Deltana Este junto a PDVSA",
+   "original": "Shell explorará gas en más de 2.500 km² de la Plataforma Deltana Este junto a PDVSA",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "La iguana TV",
+   "url": "https://www.laiguana.tv/articulos/1673582-shell-exploracion-gas-pdvsa/",
+   "publicado": "2026-12-23T01:42+00:00",
+   "generado": "2026-12-23T02:24+00:00",
+   "otros": []
+  },
+  {
+   "id": "abab839dc773",
+   "tipo": "titular",
+   "titular": "«Día histórico»: Eneva tras firma de acuerdo energético con Venezuela",
+   "original": "«Día histórico»: Eneva tras firma de acuerdo energético con Venezuela",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "La iguana TV",
+   "url": "https://www.laiguana.tv/articulos/1673567-director-eneva-dia-historico-firma/",
+   "publicado": "2026-12-23T01:38+00:00",
+   "generado": "2026-12-23T02:24+00:00",
+   "otros": []
+  },
   {
    "id": "17eb54f02840",
    "tipo": "titular",
@@ -902,6 +960,20 @@
    "otros": [
     "Cotización del Dólar en Venezuela este lunes 21 de diciembre 2026 (Aporrea)"
    ]
+  },
+  {
+   "id": "4ba58c2b06d6",
+   "tipo": "titular",
+   "titular": "Pisella: Reforma tributaria aumentará confianza de inversionistas internacionales",
+   "original": "Pisella: Reforma tributaria aumentará confianza de inversionistas internacionales",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 8,
+   "fuente": "El Aragueño",
+   "url": "https://elaragueno.com.ve/pisella-reforma-tributaria-aumentara-confianza-de-inversionistas-internacionales/",
+   "publicado": "2026-12-22T10:05+00:00",
+   "generado": "2026-12-23T02:24+00:00",
+   "otros": []
   },
   {
    "id": "2c52941b6253",
@@ -4211,76 +4283,6 @@
    "url": "https://www.descifrado.com/2026/12/19/acuerdo-corpoelec-y-la-turca-karpowership-contempla-dos-barcazas-para-aportar-200-megavatios-al-sen/",
    "publicado": "2026-12-19T15:33+00:00",
    "generado": "2026-12-19T16:15+00:00",
-   "otros": []
-  },
-  {
-   "id": "e8c5e517222b",
-   "tipo": "titular",
-   "titular": "Economista Asdrúbal Oliveros señaló que el BCV prevé reducir encaje legal en 2027 para otorgar préstamos",
-   "original": "Economista Asdrúbal Oliveros señaló que el BCV prevé reducir encaje legal en 2027 para otorgar préstamos",
-   "resumen": "El economista señaló que recuperar el crédito es fundamental para financiar la inversión, cubrir los gastos de operación de las empresas y sostener el consumo. The post Economista Asdrúbal Oliveros señaló que el BCV prev",
-   "categoria": "Finanzas y banca",
-   "puntaje": 10,
-   "fuente": "El Nacional",
-   "url": "https://www.elnacional.com/2026/12/economista-asdrubal-oliveros-senalo-que-el-bcv-preve-reducir-gradualmente-el-encaje-legal-en-2027-para-otorgar-prestamos/",
-   "publicado": "2026-12-19T15:14+00:00",
-   "generado": "2026-12-19T15:34+00:00",
-   "otros": []
-  },
-  {
-   "id": "445cb5aaa5b6",
-   "tipo": "titular",
-   "titular": "Chris Wright: «Estamos abriendo un nuevo capítulo en la cooperación energética entre Estados Unidos y Venezuela»",
-   "original": "Chris Wright: «Estamos abriendo un nuevo capítulo en la cooperación energética entre Estados Unidos y Venezuela»",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 10,
-   "fuente": "Noticia al Dia",
-   "url": "https://www.noticialdia.com/principal/chris-wright-estamos-abriendo-un-nuevo-capitulo-en-la-cooperacion-energetica-entre-estados-unidos-y-venezuela/",
-   "publicado": "2026-12-19T15:01+00:00",
-   "generado": "2026-12-19T21:32+00:00",
-   "otros": []
-  },
-  {
-   "id": "2271f4d9325f",
-   "tipo": "titular",
-   "titular": "Chile anuncia su primera misión empresarial oficial a Venezuela para enero de 2027",
-   "original": "Chile anuncia su primera misión empresarial oficial a Venezuela para enero de 2027",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 8,
-   "fuente": "La Prensa de Monagas",
-   "url": "https://laprensademonagas.com/chile-anuncia-su-primera-mision-empresarial-oficial-a-venezuela-para-enero-de-2027/",
-   "publicado": "2026-12-19T14:52+00:00",
-   "generado": "2026-12-20T13:11+00:00",
-   "otros": []
-  },
-  {
-   "id": "c89e63ab5fa0",
-   "tipo": "titular",
-   "titular": "Industria del café en Venezuela proyecta cerrar 2026 con 3,8 millones de plantas sembradas",
-   "original": "Industria del café en Venezuela proyecta cerrar 2026 con 3,8 millones de plantas sembradas",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 6,
-   "fuente": "Banca y Negocios",
-   "url": "https://www.bancaynegocios.com/industria-del-cafe-en-venezuela-proyecta-cerrar-2026-con-3punto8-millones-de-plantas-sembradas/",
-   "publicado": "2026-12-19T14:48+00:00",
-   "generado": "2026-12-19T15:00+00:00",
-   "otros": []
-  },
-  {
-   "id": "d4e7c0ee7703",
-   "tipo": "titular",
-   "titular": "Una familia venezolana necesita 766 dólares solo para la alimentación del mes",
-   "original": "Una familia venezolana necesita 766 dólares solo para la alimentación del mes",
-   "resumen": "",
-   "categoria": "Precios",
-   "puntaje": 8,
-   "fuente": "Efecto Cocuyo",
-   "url": "https://efectococuyo.com/economia/una-familia-venezolana-necesita-766-dolares-solo-para-la-alimentacion-del-mes/",
-   "publicado": "2026-12-19T14:33+00:00",
-   "generado": "2026-12-19T15:00+00:00",
    "otros": []
   }
  ]
