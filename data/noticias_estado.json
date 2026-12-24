@@ -1,21 +1,5 @@
 {
  "vistos": {
-  "0794816fa4a6": "2026-12-20T19:18+00:00",
-  "52366818a368": "2026-12-20T19:18+00:00",
-  "d491aa2dce33": "2026-12-20T19:18+00:00",
-  "c2f89d498725": "2026-12-20T19:18+00:00",
-  "7732fde4bd92": "2026-12-20T19:18+00:00",
-  "038e0dac189f": "2026-12-20T19:18+00:00",
-  "f2dc4241dfbe": "2026-12-20T19:18+00:00",
-  "356890e3320d": "2026-12-20T19:18+00:00",
-  "c292c4020ccb": "2026-12-20T19:18+00:00",
-  "79e7b127945f": "2026-12-20T19:18+00:00",
-  "ed961494c823": "2026-12-20T19:18+00:00",
-  "7e3554452cce": "2026-12-20T19:18+00:00",
-  "9c585fdff62a": "2026-12-20T19:18+00:00",
-  "8bda9799a5a1": "2026-12-20T19:18+00:00",
-  "e7a4e7c8ef59": "2026-12-20T19:18+00:00",
-  "30f3424d1b58": "2026-12-20T19:18+00:00",
   "802ba7489acd": "2026-12-20T20:00+00:00",
   "0706a362dae1": "2026-12-20T20:00+00:00",
   "07b13592aa53": "2026-12-20T20:00+00:00",
@@ -1537,7 +1521,26 @@
   "ee7307ca15ab": "2026-12-24T18:42+00:00",
   "a52c9ac909e8": "2026-12-24T18:42+00:00",
   "31e19544e2b3": "2026-12-24T18:42+00:00",
-  "15bdbe933448": "2026-12-24T18:42+00:00"
+  "15bdbe933448": "2026-12-24T18:42+00:00",
+  "0a44bd71517b": "2026-12-24T19:28+00:00",
+  "5c5df9c5e745": "2026-12-24T19:28+00:00",
+  "f15489481faa": "2026-12-24T19:28+00:00",
+  "0689ffd7dd2c": "2026-12-24T19:28+00:00",
+  "74a0429a0910": "2026-12-24T19:28+00:00",
+  "0b73d98d99de": "2026-12-24T19:28+00:00",
+  "a2949dae24be": "2026-12-24T19:28+00:00",
+  "eddbba6e7844": "2026-12-24T19:28+00:00",
+  "4d8621dbea2f": "2026-12-24T19:28+00:00",
+  "2a1388e85920": "2026-12-24T19:28+00:00",
+  "226789db007d": "2026-12-24T19:28+00:00",
+  "119074152e82": "2026-12-24T19:28+00:00",
+  "fe1b4cc7d8d1": "2026-12-24T19:28+00:00",
+  "5d30c16217b6": "2026-12-24T19:28+00:00",
+  "5a63be0d3557": "2026-12-24T19:28+00:00",
+  "25548f717afe": "2026-12-24T19:28+00:00",
+  "5c5683c5efbe": "2026-12-24T19:28+00:00",
+  "d563f73745d2": "2026-12-24T19:28+00:00",
+  "a3623674b1b2": "2026-12-24T19:28+00:00"
  },
  "pendientes": [
   {
@@ -1546,6 +1549,18 @@
    "fuente": "Banca y Negocios",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQ1VWSl9kUVl1aVpXWkcwbHBXSkctSHJTVl9WQ2g5d1ZPYXRRSjRLRmNLLV8wVUhvWWdiUHlGMFdaUnpmdlJIRW90RUk0VXpMT1lLTXhHZ1FNUmxmTUYzdjE0TWZkY0NVbVNrVHM4UU1MVjlWWlRyRjNtTGlkOE9ZTVg4eUEyRkRTenlBRmxQemZ5eW9mMjB4Y0EydTluTFpHb05jWWMwY2dfQjltZEg3RjE5NWlYQ09PejVYX19LYzRWVDhIdE8zcnl0SHBsbzNsUjZiXzl4eUo?oc=5",
    "fecha": "2026-12-24T16:46+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Empresas e inversión",
+   "relacionados": []
+  },
+  {
+   "id": "25548f717afe",
+   "titulo": "Lo que casi nadie nota en su perfil de Cashea: así desbloqueas el nuevo cupón de $10",
+   "fuente": "2001 Online",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUmE2ekNlN2RRaG9OU3VhbDZXUlY5aXNoc2hNbDA0Mkw1TjU3OTgyV2U1aFJjNVdDOXI3NnBob0xQTTRVNnlNSW5kQUFzVjE3UG9xcUEyYWk3S05DYlJNSXV6RUFTcEQxbi1mUXgzcHZ3XzJIb1U0SzZ3OTB1anlpOUZPS2VmYUtEdGNxLS15MDUzV0hhU2x6aWltUjJkS1lIRnJ5NlJVRVJGNnJMV3pDcGRBUHRwUlRXUzFxNVp6akY2RTJhWTRON1J3?oc=5",
+   "fecha": "2026-12-24T16:02+00:00",
    "resumen": "",
    "gn": true,
    "puntaje": 6,
@@ -1576,27 +1591,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-24",
-  "llamadas": 27,
-  "notas": 72
+  "llamadas": 28,
+  "notas": 77
  },
  "ultima": {
-  "hora": "2026-12-24T18:42+00:00",
-  "titulares": 280,
-  "nuevos": 22,
+  "hora": "2026-12-24T19:28+00:00",
+  "titulares": 281,
+  "nuevos": 19,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "18:42:36 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "18:42:36 280 titulares recientes; 22 nuevos a evaluar; 3 pendientes",
-   "18:42:37 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "18:42:44 Titular (9): Trump prioriza acuerdos petroleros y respalda la continuidad de Delcy Rodríguez, según The",
-   "18:42:44 Titular (8): Reportan aumento de límites en tarjetas de crédito del Banco de Venezuela: cómo consultar ",
-   "18:42:45 Titular (8): No tiene apuro en unas elecciones: The New York Times cuestiona estrategia de Trump en Ven",
-   "18:42:45 Titular (7): Caso PDVSA Cripto: seis vinculados a la red de corrupción de Tareck El Aissami recibieron ",
-   "18:42:45 Titular (6): Antigua y Barbuda apuesta por el mercado emisor venezolano tras la FITVEN 2026"
+   "19:28:40 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "19:28:40 281 titulares recientes; 19 nuevos a evaluar; 2 pendientes",
+   "19:28:40 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "19:28:47 Titular (9): Dólar BCV hoy, jueves 24 de diciembre: revisa aquí la cotización en Venezuela",
+   "19:28:47 Titular (8): Trump y Cuba, dos escenarios muy distintos: por qué el petróleo marcó la diferencia con Ve",
+   "19:28:47 Titular (7): Un año después de la captura de Maduro, Venezuela opera bajo la tutela de facto de Washing",
+   "19:28:48 Titular (7): Supermercados venezolanos alcanzan 99 % de abastecimiento en 2026 Los supermercados venezo",
+   "19:28:48 Titular (6): Análisis: América Latina enfrenta un menor crecimiento en 2026 por choques externos, infla"
   ]
  }
 }

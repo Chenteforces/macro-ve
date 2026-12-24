@@ -1,6 +1,48 @@
 {
- "generado": "2026-12-24T18:42+00:00",
+ "generado": "2026-12-24T19:28+00:00",
  "notas": [
+  {
+   "id": "0689ffd7dd2c",
+   "tipo": "titular",
+   "titular": "Análisis: América Latina enfrenta un menor crecimiento en 2026 por choques externos, inflación y factores estructurales",
+   "original": "Análisis: América Latina enfrenta un menor crecimiento en 2026 por choques externos, inflación y factores estructurales",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 6,
+   "fuente": "El Informador Venezuela",
+   "url": "https://elinformadorve.com/24/12/2026/actualidad/analisis-america-latina-enfrenta-un-menor-crecimiento-en-2026-por-choques-externos-inflacion-y-factores-estructurales/",
+   "publicado": "2026-12-24T19:12+00:00",
+   "generado": "2026-12-24T19:28+00:00",
+   "otros": []
+  },
+  {
+   "id": "a2949dae24be",
+   "tipo": "titular",
+   "titular": "Trump y Cuba, dos escenarios muy distintos: por qué el petróleo marcó la diferencia con Venezuela",
+   "original": "Trump y Cuba, dos escenarios muy distintos: por qué el petróleo marcó la diferencia con Venezuela",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "MUNDIARIO",
+   "url": "https://www.mundiario.com/internacional/trump-cuba-dos-escenarios-muy-distintos-que-petroleo-marco-diferencia-venezuela/20261224200702460502.html",
+   "publicado": "2026-12-24T19:07+00:00",
+   "generado": "2026-12-24T19:28+00:00",
+   "otros": []
+  },
+  {
+   "id": "119074152e82",
+   "tipo": "titular",
+   "titular": "Un año después de la captura de Maduro, Venezuela opera bajo la tutela de facto de Washington, según The New York Times",
+   "original": "Un año después de la captura de Maduro, Venezuela opera bajo la tutela de facto de Washington, según The New York Times",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 7,
+   "fuente": "Diario La Calle",
+   "url": "https://lacalle.com.ve/un-ano-despues-de-la-captura-de-maduro-venezuela-opera-bajo-la-tutela-de-facto-de-washington-segun-the-new-york-times/",
+   "publicado": "2026-12-24T18:50+00:00",
+   "generado": "2026-12-24T19:28+00:00",
+   "otros": []
+  },
   {
    "id": "aec8b54d039b",
    "tipo": "titular",
@@ -41,6 +83,20 @@
    "url": "https://finanzasdigital.com/comercio-formal-crece-a-dos-digitos-mientras-el-informal-se-estanca/",
    "publicado": "2026-12-24T17:24+00:00",
    "generado": "2026-12-24T17:57+00:00",
+   "otros": []
+  },
+  {
+   "id": "5d30c16217b6",
+   "tipo": "titular",
+   "titular": "Dólar BCV hoy, jueves 24 de diciembre: revisa aquí la cotización en Venezuela",
+   "original": "Dólar BCV hoy, jueves 24 de diciembre: revisa aquí la cotización en Venezuela",
+   "resumen": "",
+   "categoria": "Cambiario",
+   "puntaje": 9,
+   "fuente": "El Comercio Perú",
+   "url": "https://elcomercio.pe/respuestas/venezuela/dolar-bcv-hoy-revisa-la-cotizacion-de-la-tasa-oficial-en-venezuela-segun-el-banco-central-tdpe-noticia/",
+   "publicado": "2026-12-24T17:21+00:00",
+   "generado": "2026-12-24T19:28+00:00",
    "otros": []
   },
   {
@@ -505,6 +561,20 @@
    "url": "https://www.economiadigital.es/galicia/empresas/mapa-petroleo-gas-galicia-ee-uu-consolida-liderazgo-pero-rusia-venezuela-disparan-negocio.html",
    "publicado": "2026-12-24T03:55+00:00",
    "generado": "2026-12-24T04:36+00:00",
+   "otros": []
+  },
+  {
+   "id": "a3623674b1b2",
+   "tipo": "titular",
+   "titular": "Supermercados venezolanos alcanzan 99 % de abastecimiento en 2026 Los supermercados venezolanos abrieron, remodelaron o cambiaron el modelo de negocio en más de 131 tiendas en toda Venezuela durante 2026, así lo informó el presidente de la A",
+   "original": "Supermercados venezolanos alcanzan 99 % de abastecimiento en 2026 Los supermercados venezolanos abrieron, remodelaron o cambiaron el modelo de negocio en más de 131 tiendas en toda Venezuela durante 2026, así lo informó el presidente de la A",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "Instagram",
+   "url": "https://www.instagram.com/p/DhSyfOVRftj/",
+   "publicado": "2026-12-24T01:49+00:00",
+   "generado": "2026-12-24T19:28+00:00",
    "otros": []
   },
   {
@@ -4210,78 +4280,6 @@
    "url": "https://elperiodicodemonagas.com.ve/economia/arranca-pago-del-ingreso-integral-a-los-pensionados/",
    "publicado": "2026-12-21T16:08+00:00",
    "generado": "2026-12-21T16:18+00:00",
-   "otros": []
-  },
-  {
-   "id": "a81f3093aa5f",
-   "tipo": "titular",
-   "titular": "Gobierno presenta en Egipto el Plan Venezuela Renace en el ECFA",
-   "original": "Gobierno presenta en Egipto el Plan Venezuela Renace en el ECFA",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 6,
-   "fuente": "CiudadCCS",
-   "url": "https://www.ciudadccs.info/publicacion/55448-gobierno-presenta-en-egipto-el-plan-venezuela-renace-en-el-ecfa",
-   "publicado": "2026-12-21T16:06+00:00",
-   "generado": "2026-12-22T01:57+00:00",
-   "otros": []
-  },
-  {
-   "id": "9d97ade0aa31",
-   "tipo": "titular",
-   "titular": "VIDEO | Derrame de petróleo obliga a desalojar bañistas en playas de Puerto Cabello #21Dic",
-   "original": "VIDEO | Derrame de petróleo obliga a desalojar bañistas en playas de Puerto Cabello #21Dic",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 6,
-   "fuente": "El Impulso",
-   "url": "https://www.elimpulso.com/2026/12/21/video-derrame-de-petroleo-obliga-a-desalojar-banistas-en-playas-de-puerto-cabello-21dic/",
-   "publicado": "2026-12-21T16:02+00:00",
-   "generado": "2026-12-21T16:18+00:00",
-   "otros": [
-    "¡DE NUEVO LA CRISIS ELÉCTRICA! Cámara de Comercio de Maracaibo alerta de su impacto en la economía y la carga tributaria (Howl.link)"
-   ]
-  },
-  {
-   "id": "a1bb45751218",
-   "tipo": "titular",
-   "titular": "Oikos Research: economía de Venezuela se desaceleró pese aumento de ingresos petroleros",
-   "original": "Oikos Research: economía de Venezuela se desaceleró pese aumento de ingresos petroleros",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 9,
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/venezuela/2026/12/21/oikos-research-economia-de-venezuela-se-desacelero-pese-aumento-de-ingresos-petroleros/",
-   "publicado": "2026-12-21T15:50+00:00",
-   "generado": "2026-12-21T16:18+00:00",
-   "otros": []
-  },
-  {
-   "id": "4d16e9ac7aca",
-   "tipo": "titular",
-   "titular": "Sistema Patria entregará tres bonos entre el 21 y el 26 de diciembre",
-   "original": "Sistema Patria entregará tres bonos entre el 21 y el 26 de diciembre",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 6,
-   "fuente": "El Pitazo",
-   "url": "https://elpitazo.net/economia/sistema-patria-entregara-tres-bonos-entre-el-21-y-el-26-de-diciembre/",
-   "publicado": "2026-12-21T15:20+00:00",
-   "generado": "2026-12-22T01:57+00:00",
-   "otros": []
-  },
-  {
-   "id": "0f3ab2d44a83",
-   "tipo": "titular",
-   "titular": "Anatomía del desorden: ¿Por qué la reestructuración acelerada de la deuda venezolana corre el riesgo de ser la más desastrosa de la historia?",
-   "original": "Anatomía del desorden: ¿Por qué la reestructuración acelerada de la deuda venezolana corre el riesgo de ser la más desastrosa de la historia?",
-   "resumen": "De acuerdo con el informe La anatomía del desorden, elaborado por Oikos Research (Vzla-Sovereign) en diciembre de 2026, el proceso de reestructuración de la deuda externa soberana y de PDVSA enfrenta un alto riesgo de fr",
-   "categoria": "Finanzas y banca",
-   "puntaje": 8,
-   "fuente": "Descifrado",
-   "url": "https://www.descifrado.com/2026/12/21/anatomia-del-desorden-por-que-la-reestructuracion-acelerada-de-la-deuda-venezolana-corre-el-riesgo-de-ser-la-mas-desastrosa-de-la-historia/",
-   "publicado": "2026-12-21T15:03+00:00",
-   "generado": "2026-12-21T15:18+00:00",
    "otros": []
   }
  ]
