@@ -1,11 +1,5 @@
 {
  "vistos": {
-  "7067a4040eb2": "2026-12-20T04:14+00:00",
-  "78ad88c3acad": "2026-12-20T04:14+00:00",
-  "6ea51c47366a": "2026-12-20T04:14+00:00",
-  "a0048f5feab6": "2026-12-20T04:14+00:00",
-  "2defe6853927": "2026-12-20T04:14+00:00",
-  "281759688464": "2026-12-20T04:14+00:00",
   "3c212b20739c": "2026-12-20T04:56+00:00",
   "1b66a68c22d5": "2026-12-20T04:56+00:00",
   "d9eed4d79668": "2026-12-20T04:56+00:00",
@@ -1509,69 +1503,41 @@
   "43ec7e1c5b65": "2026-12-24T03:33+00:00",
   "0298cd27f2c6": "2026-12-24T03:33+00:00",
   "a415b35edf73": "2026-12-24T03:33+00:00",
-  "1b0bf4135d68": "2026-12-24T03:33+00:00"
+  "1b0bf4135d68": "2026-12-24T03:33+00:00",
+  "364dbf7ed3ac": "2026-12-24T04:36+00:00",
+  "da3a24419d39": "2026-12-24T04:36+00:00",
+  "7c19ee8c0633": "2026-12-24T04:36+00:00",
+  "7e23e209826a": "2026-12-24T04:36+00:00",
+  "347b2e38cd6c": "2026-12-24T04:36+00:00",
+  "74a770c41da1": "2026-12-24T04:36+00:00",
+  "9241b59e0940": "2026-12-24T04:36+00:00",
+  "8e4616d8089f": "2026-12-24T04:36+00:00"
  },
- "pendientes": [
-  {
-   "id": "1b0bf4135d68",
-   "titulo": "La Habana rechaza cualquier tutela de EEUU, pero ya Washington controla su economía",
-   "fuente": "DIARIO DE CUBA",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGWmg2N0Rkd0tFVmJ5d1hnTFlrUFZnTi1xTjBNS0Zmb053SWxsSjN5a0dGNW5hTHh4MGpaeHdkcEtUX0RrRkZZTDNvOXRnTHZvYjhwSmpVdWhNSWxhbVh6X0pGSWVtQQ?oc=5",
-   "fecha": "2026-12-23T11:49+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Internacional",
-   "relacionados": []
-  },
-  {
-   "id": "bc7a929128c1",
-   "titulo": "Baños, revistas y comida animal: las rarezas del Presupuesto 2027",
-   "fuente": "Curadas.com",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUjRzRkNmZXh6TDJyMmNPUVRCajZJX21MQ2FqaWFaeThtb1BsTk56NHpMX1FRbjlua0h2cHZqOTFxR2t1UVBrSllENmdWUVFzVHg5S0QzRVAxd1lGRFdCZ2NXWlVvR2FXOUFpalhicmxTSjBNUGx2ZnpuTG9TMjJBMXdSaTlUYWJP?oc=5",
-   "fecha": "2026-12-23T11:19+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Fiscal",
-   "relacionados": []
-  },
-  {
-   "id": "79b7362aef71",
-   "titulo": "Por falta de pagos, PBA puso bajo reserva total un contrato millonario con Venezuela",
-   "fuente": "La Tecla",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYTQyWFpydTBaSzBFS0FxZkgtcG1zYUx2WXZpR28zVzFiQUViMXJIZmR1VlRJOGQ5cnRmV2M4MVI4REFjVDctSE9rX3ROZTNTVUZyeWlPTUsycjBJTGVGOV9QVzJzUkRZZGJjSjFOU0xCWldRZW9mN0RaVkFyWjdSdHl5V282V3UzelNYNUI1aXpXNllPRkw2UlF2dEVzWXA1STd0QmNhbW9JeTZCY2xWQzA5OVFsTXRHZ19HRGQzR3JyMFhZQ2lF?oc=5",
-   "fecha": "2026-12-23T11:00+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Comercio exterior",
-   "relacionados": []
-  }
- ],
+ "pendientes": [],
  "cuota": {
   "fecha": "2026-12-24",
-  "llamadas": 5,
-  "notas": 20
+  "llamadas": 6,
+  "notas": 24
  },
  "ultima": {
-  "hora": "2026-12-24T03:33+00:00",
-  "titulares": 292,
-  "nuevos": 13,
-  "redactadas": 5,
+  "hora": "2026-12-24T04:36+00:00",
+  "titulares": 261,
+  "nuevos": 8,
+  "redactadas": 4,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "03:33:41 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "03:33:41 292 titulares recientes; 13 nuevos a evaluar; 6 pendientes",
-   "03:33:41 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "03:33:48 Titular (7): EE.UU. y China posponen hasta julio de 2027 el choque arancelario",
-   "03:33:48 Titular (6): Venezuela proyecta mejoras en su economía en los próximos...",
-   "03:33:48 Titular (6): Binance reportó un inconveniente temporal en su plataforma P2P",
-   "03:33:49 Titular (6): Margarita se consolida como principal destino turístico de Venezuela: Flujo aéreo y maríti",
-   "03:33:49 Titular (6): El dilema de los 3 millones: búfalos para Colombia, carne a pasto para el mundo y Venezuel"
+   "04:37:00 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "04:37:00 Fuente con problema: GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "04:37:00 261 titulares recientes; 8 nuevos a evaluar; 3 pendientes",
+   "04:37:00 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "04:37:08 Titular (7): El mapa del petróleo y el gas en Galicia: EE UU consolida liderazgo, pero Rusia y Venezuel",
+   "04:37:08 Titular (6): La Habana rechaza cualquier tutela de EEUU, pero ya Washington controla su economía",
+   "04:37:09 Titular (6): Baños, revistas y comida animal: las rarezas del Presupuesto 2027",
+   "04:37:09 Titular (6): Por falta de pagos, PBA puso bajo reserva total un contrato millonario con Venezuela"
   ]
  }
 }

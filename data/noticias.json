@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-24T03:33+00:00",
+ "generado": "2026-12-24T04:36+00:00",
  "notas": [
+  {
+   "id": "7c19ee8c0633",
+   "tipo": "titular",
+   "titular": "El mapa del petróleo y el gas en Galicia: EE UU consolida liderazgo, pero Rusia y Venezuela disparan su negocio",
+   "original": "El mapa del petróleo y el gas en Galicia: EE UU consolida liderazgo, pero Rusia y Venezuela disparan su negocio",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 7,
+   "fuente": "Economía Digital",
+   "url": "https://www.economiadigital.es/galicia/empresas/mapa-petroleo-gas-galicia-ee-uu-consolida-liderazgo-pero-rusia-venezuela-disparan-negocio.html",
+   "publicado": "2026-12-24T03:55+00:00",
+   "generado": "2026-12-24T04:36+00:00",
+   "otros": []
+  },
   {
    "id": "97c159aa96d9",
    "tipo": "titular",
@@ -950,6 +964,48 @@
    "url": "https://www.contextoganadero.com/columna/el-dilema-de-los-3-millones",
    "publicado": "2026-12-23T12:00+00:00",
    "generado": "2026-12-24T03:33+00:00",
+   "otros": []
+  },
+  {
+   "id": "1b0bf4135d68",
+   "tipo": "titular",
+   "titular": "La Habana rechaza cualquier tutela de EEUU, pero ya Washington controla su economía",
+   "original": "La Habana rechaza cualquier tutela de EEUU, pero ya Washington controla su economía",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 6,
+   "fuente": "DIARIO DE CUBA",
+   "url": "https://diariodecuba.com/economia/1797447221_70292.html",
+   "publicado": "2026-12-23T11:49+00:00",
+   "generado": "2026-12-24T04:36+00:00",
+   "otros": []
+  },
+  {
+   "id": "bc7a929128c1",
+   "tipo": "titular",
+   "titular": "Baños, revistas y comida animal: las rarezas del Presupuesto 2027",
+   "original": "Baños, revistas y comida animal: las rarezas del Presupuesto 2027",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 6,
+   "fuente": "Curadas.com",
+   "url": "https://curadas.com/2026/12/23/rarezas-presupuesto-2027-banos-revistas-venezuela/",
+   "publicado": "2026-12-23T11:19+00:00",
+   "generado": "2026-12-24T04:36+00:00",
+   "otros": []
+  },
+  {
+   "id": "79b7362aef71",
+   "tipo": "titular",
+   "titular": "Por falta de pagos, PBA puso bajo reserva total un contrato millonario con Venezuela",
+   "original": "Por falta de pagos, PBA puso bajo reserva total un contrato millonario con Venezuela",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 6,
+   "fuente": "La Tecla",
+   "url": "https://www.latecla.info/172082-astillero-rio-santiago-la-provincia-puso-bajo-reserva-total-un-contrato-millonario-con-venezuela",
+   "publicado": "2026-12-23T11:00+00:00",
+   "generado": "2026-12-24T04:36+00:00",
    "otros": []
   },
   {
@@ -4227,62 +4283,6 @@
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1c1ZENjFHNWJaQ3A0b3VCVjd3c0pKN2R3SVVtSmJFaXNhQmh4bnZ0SmhueU9EbDVTSkl5ekxLZDAyT2NUT093a0hYdnVLVUF4Q3h3QXlSa3RZeG1UV0FsMm5RQW9HeHBvRUJ4YVNXT0tJVTlE?oc=5",
    "publicado": "2026-12-20T19:45+00:00",
    "generado": "2026-12-20T20:00+00:00",
-   "otros": []
-  },
-  {
-   "id": "23e8d622a1b6",
-   "tipo": "titular",
-   "titular": "Salario universitario en Venezuela cae a 0,56 dólares mensuales",
-   "original": "Salario universitario en Venezuela cae a 0,56 dólares mensuales",
-   "resumen": "",
-   "categoria": "Precios",
-   "puntaje": 8,
-   "fuente": "Curadas.com",
-   "url": "https://curadas.com/2026/12/20/salario-universitario-en-venezuela/",
-   "publicado": "2026-12-20T19:32+00:00",
-   "generado": "2026-12-21T02:21+00:00",
-   "otros": []
-  },
-  {
-   "id": "0c81861d00f2",
-   "tipo": "titular",
-   "titular": "“Bre-B 2.0” es la apuesta de SUMIA para que las empresas automaticen sus cobros y pagos",
-   "original": "“Bre-B 2.0” es la apuesta de SUMIA para que las empresas automaticen sus cobros y pagos",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 6,
-   "fuente": "Howl.link",
-   "url": "https://t.co/KIYkpNHqcC",
-   "publicado": "2026-12-20T19:21+00:00",
-   "generado": "2026-12-20T20:00+00:00",
-   "otros": []
-  },
-  {
-   "id": "0794816fa4a6",
-   "tipo": "titular",
-   "titular": "Venezuela y la firma italiana GKSD sellan alianza estratégica para proyectos de salud y vivienda",
-   "original": "Venezuela y la firma italiana GKSD sellan alianza estratégica para proyectos de salud y vivienda",
-   "resumen": "",
-   "categoria": "Internacional",
-   "puntaje": 7,
-   "fuente": "teleSUR",
-   "url": "https://www.telesurtv.net/venezuela-italiana-alianza-proyectos-salud-vivienda/",
-   "publicado": "2026-12-20T19:07+00:00",
-   "generado": "2026-12-20T19:18+00:00",
-   "otros": []
-  },
-  {
-   "id": "0ed651a21081",
-   "tipo": "titular",
-   "titular": "TWP: Trump quiere una fiebre del oro en Venezuela, pero los grupos armados controlan las minas",
-   "original": "TWP: Trump quiere una fiebre del oro en Venezuela, pero los grupos armados controlan las minas",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "LaPatilla.com",
-   "url": "https://lapatilla.com/2026/12/20/twp-trump-quiere-una-fiebre-del-oro-en-venezuela-pero-los-grupos-armados-controlan-las-minas/",
-   "publicado": "2026-12-20T18:51+00:00",
-   "generado": "2026-12-21T18:45+00:00",
    "otros": []
   }
  ]
