@@ -1,17 +1,5 @@
 {
  "vistos": {
-  "0ed6fd619f7f": "2026-12-20T11:00+00:00",
-  "81695433224d": "2026-12-20T11:00+00:00",
-  "056cde84a5bf": "2026-12-20T11:00+00:00",
-  "687de61378df": "2026-12-20T11:00+00:00",
-  "eed22c046906": "2026-12-20T11:34+00:00",
-  "1a9e659f5844": "2026-12-20T11:34+00:00",
-  "8e0f9b79daa3": "2026-12-20T11:34+00:00",
-  "a419e9e08b9a": "2026-12-20T11:34+00:00",
-  "1f4d339afc93": "2026-12-20T11:34+00:00",
-  "aa63ef925c6a": "2026-12-20T11:34+00:00",
-  "74d4d90858d2": "2026-12-20T11:34+00:00",
-  "98b2792ddc37": "2026-12-20T11:34+00:00",
   "431df72e562d": "2026-12-20T12:14+00:00",
   "bd06e8ccbce1": "2026-12-20T12:14+00:00",
   "66807743a2b0": "2026-12-20T12:14+00:00",
@@ -1521,69 +1509,38 @@
   "00e91e4aa7c0": "2026-12-24T10:50+00:00",
   "644cc879ed1d": "2026-12-24T10:50+00:00",
   "5b539380b44d": "2026-12-24T10:50+00:00",
-  "ea0b1940e032": "2026-12-24T10:50+00:00"
+  "ea0b1940e032": "2026-12-24T10:50+00:00",
+  "f4d23aa0f491": "2026-12-24T11:43+00:00",
+  "09c27655f57b": "2026-12-24T11:43+00:00",
+  "3ab42416dc5c": "2026-12-24T11:43+00:00",
+  "d7b0dcbcb53c": "2026-12-24T11:43+00:00",
+  "ee8c23321fa3": "2026-12-24T11:43+00:00",
+  "7f2e1a3e1f8a": "2026-12-24T11:43+00:00",
+  "98ebac9f057d": "2026-12-24T11:43+00:00"
  },
- "pendientes": [
-  {
-   "id": "107426cc605a",
-   "titulo": "Dólar Binance cae 7.1 % en Venezuela y se ubica en 1014 bolívares",
-   "fuente": "Criptotendencias",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1laXV6QUtWNzRnazduLTQwVXctaGhmT1VBS2NWdVpzS3lHMlYtTHpGMWhJZ1ZyOE51SUo0NG1qUDdMeVJicllNci1WRE5FQ2ZKLU5QbVFHZWZtYVE3YXZsVk4yMFZabUFZR21wQ2VpT0ZwS19r?oc=5",
-   "fecha": "2026-12-24T04:15+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Cambiario",
-   "relacionados": []
-  },
-  {
-   "id": "00e91e4aa7c0",
-   "titulo": "Dólar BCV hoy 24 de diciembre: la tasa de Navidad y la del lunes",
-   "fuente": "Criptoinforme",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yMEpyQzNmem1pNlhESFNsV1Z1b2ZkMjlNdlJZT3FRYk42TTMydTFmNnZ2RmktMkNhc1ZBVFY0cnVHVXdZb3B5Nk05bE1HRFZITXVUa1R3Z3RhZzktcUJlSExQY1dtbm8zdTRCQVZOYWUwMDBG?oc=5",
-   "fecha": "2026-12-23T21:22+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Cambiario",
-   "relacionados": []
-  },
-  {
-   "id": "644cc879ed1d",
-   "titulo": "Julio Tocuyo: CPI y desmilitarización empresarial, claves para destrabar Venezuela en 2027",
-   "fuente": "Correo del Caroní",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTUY4Q01raGNRV3pCT1YxcEp4bktLWVktSXpxcTJaM1FRQnBpbkVzcWY0QmdVenlKaGNjeGkwWkx5ZWFJTWxrZU5VVkVKWmFYaFg3N3ExU3RHTGVQX3pmaER5YXgwMUFFWDZ6dEhjUGxGUGNsb1FBeGp1WmQyOWVuX1I2S3dtN0h1eFQ4X1JSNU5lWHZnMkFIX2xoaTlITDZRVVMzQVJXZlFoem1icXRIOTd2VzBiR3VOdkNzc0RDa01WNnktUVpjMXFNQQ?oc=5",
-   "fecha": "2026-12-23T16:48+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Empresas e inversión",
-   "relacionados": []
-  }
- ],
+ "pendientes": [],
  "cuota": {
   "fecha": "2026-12-24",
-  "llamadas": 16,
-  "notas": 39
+  "llamadas": 17,
+  "notas": 43
  },
  "ultima": {
-  "hora": "2026-12-24T10:50+00:00",
-  "titulares": 289,
-  "nuevos": 16,
-  "redactadas": 5,
+  "hora": "2026-12-24T11:43+00:00",
+  "titulares": 286,
+  "nuevos": 7,
+  "redactadas": 4,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "10:50:39 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "10:50:39 289 titulares recientes; 16 nuevos a evaluar; 0 pendientes",
-   "10:50:40 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "10:50:46 Titular (8): Reuters: Wilmer Ruperti afirma que fue detenido por reclamar una deuda de USD 610 millones",
-   "10:50:47 Titular (8): Se cumplen los compromisos primer aumento del 2027 serÃ¡ en enero, la presidenta Delcy cum",
-   "10:50:47 Titular (8): La estabilizaciÃ³n del bolÃ­var",
-   "10:50:48 Titular (7): Cavecom-e: 98 % de las transacciones en Venezuela se realizan por medios digitales",
-   "10:50:48 Titular (7): Por qué Venezuela tiene respaldo para salarizar y reactivar el crédito sin disparar la inf"
+   "11:43:39 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "11:43:39 286 titulares recientes; 7 nuevos a evaluar; 3 pendientes",
+   "11:43:39 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "11:43:46 Titular (8): Otorgan casa por cárcel para expresidente de Pdvsa",
+   "11:43:46 Titular (7): Dólar Binance cae 7.1 % en Venezuela y se ubica en 1014 bolívares",
+   "11:43:46 Titular (6): Dólar BCV hoy 24 de diciembre: la tasa de Navidad y la del lunes",
+   "11:43:46 Titular (6): Julio Tocuyo: CPI y desmilitarización empresarial, claves para destrabar Venezuela en 2027"
   ]
  }
 }

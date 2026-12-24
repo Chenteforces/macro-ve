@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-24T10:50+00:00",
+ "generado": "2026-12-24T11:43+00:00",
  "notas": [
+  {
+   "id": "f4d23aa0f491",
+   "tipo": "titular",
+   "titular": "Otorgan casa por cárcel para expresidente de Pdvsa",
+   "original": "Otorgan casa por cárcel para expresidente de Pdvsa",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 8,
+   "fuente": "Howl.link",
+   "url": "https://t.co/lJldOlR9PE",
+   "publicado": "2026-12-24T11:32+00:00",
+   "generado": "2026-12-24T11:43+00:00",
+   "otros": []
+  },
   {
    "id": "01241eee6978",
    "tipo": "titular",
@@ -125,6 +139,20 @@
    "url": "https://www.larepublica.co/empresas/entrevista-con-aldemar-rodriguez-ceo-de-reizen-sobre-su-expansion-4553259",
    "publicado": "2026-12-24T05:01+00:00",
    "generado": "2026-12-24T08:52+00:00",
+   "otros": []
+  },
+  {
+   "id": "107426cc605a",
+   "tipo": "titular",
+   "titular": "Dólar Binance cae 7.1 % en Venezuela y se ubica en 1014 bolívares",
+   "original": "Dólar Binance cae 7.1 % en Venezuela y se ubica en 1014 bolívares",
+   "resumen": "",
+   "categoria": "Cambiario",
+   "puntaje": 7,
+   "fuente": "Criptotendencias",
+   "url": "https://www.criptotendencias.com/stablecoins/dolar-binance-hoy-19/",
+   "publicado": "2026-12-24T04:15+00:00",
+   "generado": "2026-12-24T11:43+00:00",
    "otros": []
   },
   {
@@ -316,6 +344,20 @@
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tWF9BSmlxd0hpUmhDSFlSQWVJd280UmR0bm9OZE9pZ3hHa3BfUnhmMDBKUjk5ZVVSYkgtd3Mxby0xVUR3SjRiQVhfN1EyVzBV?oc=5",
    "publicado": "2026-12-23T21:42+00:00",
    "generado": "2026-12-24T01:41+00:00",
+   "otros": []
+  },
+  {
+   "id": "00e91e4aa7c0",
+   "tipo": "titular",
+   "titular": "Dólar BCV hoy 24 de diciembre: la tasa de Navidad y la del lunes",
+   "original": "Dólar BCV hoy 24 de diciembre: la tasa de Navidad y la del lunes",
+   "resumen": "",
+   "categoria": "Cambiario",
+   "puntaje": 6,
+   "fuente": "Criptoinforme",
+   "url": "https://criptoinforme.com/mercado/dolar-bcv-hoy-24-diciembre-2026/",
+   "publicado": "2026-12-23T21:22+00:00",
+   "generado": "2026-12-24T11:43+00:00",
    "otros": []
   },
   {
@@ -794,6 +836,20 @@
    "url": "https://lapatilla.com/2026/12/23/comercio-formal-gana-terreno-frente-al-informal-en-venezuela-segun-summa-consulting/",
    "publicado": "2026-12-23T16:51+00:00",
    "generado": "2026-12-23T17:24+00:00",
+   "otros": []
+  },
+  {
+   "id": "644cc879ed1d",
+   "tipo": "titular",
+   "titular": "Julio Tocuyo: CPI y desmilitarización empresarial, claves para destrabar Venezuela en 2027",
+   "original": "Julio Tocuyo: CPI y desmilitarización empresarial, claves para destrabar Venezuela en 2027",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 6,
+   "fuente": "Correo del Caroní",
+   "url": "https://correodelcaroni.com/pais-politico/julio-tocuyo-cpi-y-desmilitarizacion-empresarial-claves-para-destrabar-venezuela-en-2027/",
+   "publicado": "2026-12-23T16:48+00:00",
+   "generado": "2026-12-24T11:43+00:00",
    "otros": []
   },
   {
@@ -4226,62 +4282,6 @@
    "url": "https://www.agrolatam.com/agricultura-latam/el-ingreso-de-85-000-toneladas-de-azucar-importada-golpea-la-zafra-venezolana/",
    "publicado": "2026-12-21T09:55+00:00",
    "generado": "2026-12-21T10:25+00:00",
-   "otros": []
-  },
-  {
-   "id": "0feb87238b6a",
-   "tipo": "titular",
-   "titular": "Repsol se alía con la compañía estatal venezolana PDVSA para explotar el crudo de Carabobo",
-   "original": "Repsol se alía con la compañía estatal venezolana PDVSA para explotar el crudo de Carabobo",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "Energías Renovables, el periodismo de las energías limpias.",
-   "url": "https://www.energias-renovables.com/panorama/repsol-se-al-a-con-la-compa-20261221",
-   "publicado": "2026-12-21T08:42+00:00",
-   "generado": "2026-12-21T09:17+00:00",
-   "otros": []
-  },
-  {
-   "id": "467eed2ee836",
-   "tipo": "titular",
-   "titular": "Feijoo Colomine Durán: Por qué Venezuela tiene respaldo para salarizar y reactivar el crédito sin disparar la inflación",
-   "original": "Feijoo Colomine Durán: Por qué Venezuela tiene respaldo para salarizar y reactivar el crédito sin disparar la inflación",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 7,
-   "fuente": "Emisora Costa del Sol 93.1 FM",
-   "url": "https://www.costadelsolfm.org/2026/12/feijoo-colomine-duran-por-que-venezuela-tiene-respaldo-para-salarizar-y-reactivar-el-credito-sin-disparar-la-inflacion/",
-   "publicado": "2026-12-21T08:37+00:00",
-   "generado": "2026-12-21T23:48+00:00",
-   "otros": []
-  },
-  {
-   "id": "0952c8f76605",
-   "tipo": "titular",
-   "titular": "Trump recurrió a Alejandro Betancourt cuando las grandes petroleras se negaron a invertir en Venezuela, según 'The New York Times'",
-   "original": "Trump recurrió a Alejandro Betancourt cuando las grandes petroleras se negaron a invertir en Venezuela, según 'The New York Times'",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "Servimedia",
-   "url": "https://www.servimedia.es/noticias/trump-recurrio-alejandro-betancourt-cuando-grandes-petroleras-negaron-invertir-venezuela-the-new-york-times/1413748763",
-   "publicado": "2026-12-21T08:12+00:00",
-   "generado": "2026-12-21T09:17+00:00",
-   "otros": []
-  },
-  {
-   "id": "8eec01600d9d",
-   "tipo": "titular",
-   "titular": "Los intereses de las empresas españolas empujan a Feijóo al pragmatismo con Venezuela",
-   "original": "Los intereses de las empresas españolas empujan a Feijóo al pragmatismo con Venezuela",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "Diari ARA",
-   "url": "https://es.ara.cat/economia/intereses-empresas-espanolas-empujan-feijoo-pragmatismo-venezuela_1_5949874.html",
-   "publicado": "2026-12-21T06:10+00:00",
-   "generado": "2026-12-21T06:42+00:00",
    "otros": []
   }
  ]
