@@ -1,8 +1,5 @@
 {
  "vistos": {
-  "25aeabe5e7c9": "2026-12-20T09:16+00:00",
-  "e8799c0d7b55": "2026-12-20T09:16+00:00",
-  "58ae156191fe": "2026-12-20T09:16+00:00",
   "d47c9e33c6a0": "2026-12-20T09:54+00:00",
   "56dc1a80728a": "2026-12-20T09:54+00:00",
   "bfeed2d879f1": "2026-12-20T09:54+00:00",
@@ -1520,24 +1517,28 @@
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-24",
-  "llamadas": 10,
+  "llamadas": 15,
   "notas": 34
  },
  "ultima": {
-  "hora": "2026-12-24T08:52+00:00",
-  "titulares": 292,
-  "nuevos": 5,
-  "redactadas": 2,
-  "avisos": 1,
+  "hora": "2026-12-24T09:49+00:00",
+  "titulares": 294,
+  "nuevos": 8,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "08:53:00 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "08:53:00 292 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
-   "08:53:00 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "08:53:09 Titular (7): Ecuador, Venezuela y Uruguay actualizan sus normas tributarias",
-   "08:53:09 Titular (7): \"Esperamos empezar a rentar vehículos en Venezuela y El Salvador el próximo año\""
+   "09:49:09 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "09:49:09 294 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
+   "09:49:09 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "09:49:09 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "09:49:11 IA gemini-3.1-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "09:49:11 IA gemini-2.5-flash-lite: 404 [{\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code ",
+   "09:49:12 IA gemini-flash-lite-latest: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "09:49:14 IA gemini-flash-latest: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "09:49:14 Filtro detenido: ningún modelo respondió"
   ]
  }
 }
