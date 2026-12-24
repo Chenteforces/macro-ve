@@ -1,24 +1,5 @@
 {
  "vistos": {
-  "9ecbada14833": "2026-12-20T18:29+00:00",
-  "d0c6c09548e1": "2026-12-20T18:29+00:00",
-  "585d887972c7": "2026-12-20T18:29+00:00",
-  "97285d2a0646": "2026-12-20T18:29+00:00",
-  "064e491c330d": "2026-12-20T18:29+00:00",
-  "4267e40dd6c3": "2026-12-20T18:29+00:00",
-  "e2eeaa48c420": "2026-12-20T18:29+00:00",
-  "541ccbe38c56": "2026-12-20T18:29+00:00",
-  "8c2aeb2689b3": "2026-12-20T18:29+00:00",
-  "231a0c612b65": "2026-12-20T18:29+00:00",
-  "118dd0e422db": "2026-12-20T18:29+00:00",
-  "32fabd0c75c2": "2026-12-20T18:29+00:00",
-  "062a6adb38c4": "2026-12-20T18:29+00:00",
-  "b69388295191": "2026-12-20T18:29+00:00",
-  "0f22668a88f6": "2026-12-20T18:29+00:00",
-  "b6233bcdfeb1": "2026-12-20T18:29+00:00",
-  "6d79cec9b4f0": "2026-12-20T18:29+00:00",
-  "f18c493d9ffd": "2026-12-20T18:29+00:00",
-  "ec67cf45eafb": "2026-12-20T18:29+00:00",
   "0794816fa4a6": "2026-12-20T19:18+00:00",
   "52366818a368": "2026-12-20T19:18+00:00",
   "d491aa2dce33": "2026-12-20T19:18+00:00",
@@ -1534,21 +1515,31 @@
   "ff9b791f8897": "2026-12-24T17:57+00:00",
   "ec2f485425f8": "2026-12-24T17:57+00:00",
   "58541ada1810": "2026-12-24T17:57+00:00",
-  "c0bf101529eb": "2026-12-24T17:57+00:00"
+  "c0bf101529eb": "2026-12-24T17:57+00:00",
+  "3d32a7a066bb": "2026-12-24T18:42+00:00",
+  "bbfac9490efe": "2026-12-24T18:42+00:00",
+  "ffb7edbd75d2": "2026-12-24T18:42+00:00",
+  "ab19721586d1": "2026-12-24T18:42+00:00",
+  "79aab2b7284f": "2026-12-24T18:42+00:00",
+  "1577a9810591": "2026-12-24T18:42+00:00",
+  "e72696c25cc3": "2026-12-24T18:42+00:00",
+  "aec8b54d039b": "2026-12-24T18:42+00:00",
+  "538704dea9ea": "2026-12-24T18:42+00:00",
+  "986ea983e7a5": "2026-12-24T18:42+00:00",
+  "6c4d6e26f57d": "2026-12-24T18:42+00:00",
+  "e99495e6baab": "2026-12-24T18:42+00:00",
+  "6d9613eb2ab6": "2026-12-24T18:42+00:00",
+  "4791ecec0c36": "2026-12-24T18:42+00:00",
+  "6dcf34b05756": "2026-12-24T18:42+00:00",
+  "2e3b2bbfe4e0": "2026-12-24T18:42+00:00",
+  "7345615338cc": "2026-12-24T18:42+00:00",
+  "619ae0dcad16": "2026-12-24T18:42+00:00",
+  "ee7307ca15ab": "2026-12-24T18:42+00:00",
+  "a52c9ac909e8": "2026-12-24T18:42+00:00",
+  "31e19544e2b3": "2026-12-24T18:42+00:00",
+  "15bdbe933448": "2026-12-24T18:42+00:00"
  },
  "pendientes": [
-  {
-   "id": "7ad9ad4cb378",
-   "titulo": "Antigua y Barbuda apuesta por el mercado emisor venezolano tras la FITVEN 2026",
-   "fuente": "Expreso - Diario de viajes y turismo",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYkpHd1NNU2hVQjdqbFFWNTU2alNyRGxWR25FWFRabnVRRWljbG9zaDRqUnJNcVVnQUZ5cW1ZeGdyV25VZDNLLWFKOXpyeHR0TldpMVlNZlFJYjlpQ0FhNGlwNEYtcHN6ZHNIYVJydkZKcEduNnkxZjZaalp6NVprYTlJWHZYcUdsaHZWdWFxQXMydkR4U0lhMGtwUVNhMzJnNE1Ud2psd09HckNaSmJ2OE5mbjk3VXBRb3I4ZkRn?oc=5",
-   "fecha": "2026-12-24T17:01+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Comercio exterior",
-   "relacionados": []
-  },
   {
    "id": "ff91d56fa6c7",
    "titulo": "Avavit: Para poder seguir creciendo de manera orgánica, es necesario tener el aeropuerto permanente y operativo",
@@ -1585,28 +1576,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-24",
-  "llamadas": 26,
-  "notas": 67
+  "llamadas": 27,
+  "notas": 72
  },
  "ultima": {
-  "hora": "2026-12-24T17:57+00:00",
-  "titulares": 282,
-  "nuevos": 38,
+  "hora": "2026-12-24T18:42+00:00",
+  "titulares": 280,
+  "nuevos": 22,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "17:57:47 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "17:57:47 282 titulares recientes; 38 nuevos a evaluar; 1 pendientes",
-   "17:57:47 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "17:57:47 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "17:57:58 Titular (10): Análisis: Estiman en US$41.700 millones la capacidad de pago de Venezuela para reestructur",
-   "17:57:58 Titular (8): Comercio formal crece a dos dígitos mientras el informal se estanca",
-   "17:57:58 Titular (8): De $35 en efectivo a $50 por cuotas: denuncian cobro de precios diferentes según el método",
-   "17:57:58 Titular (7): Excarcelan en Anzoátegui a 24 vinculados al caso PDVSA Obrero",
-   "17:57:58 Titular (7): De 20 a 208 dólares por noche: el repunte hotelero que refleja la reapertura económica de "
+   "18:42:36 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "18:42:36 280 titulares recientes; 22 nuevos a evaluar; 3 pendientes",
+   "18:42:37 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "18:42:44 Titular (9): Trump prioriza acuerdos petroleros y respalda la continuidad de Delcy Rodríguez, según The",
+   "18:42:44 Titular (8): Reportan aumento de límites en tarjetas de crédito del Banco de Venezuela: cómo consultar ",
+   "18:42:45 Titular (8): No tiene apuro en unas elecciones: The New York Times cuestiona estrategia de Trump en Ven",
+   "18:42:45 Titular (7): Caso PDVSA Cripto: seis vinculados a la red de corrupción de Tareck El Aissami recibieron ",
+   "18:42:45 Titular (6): Antigua y Barbuda apuesta por el mercado emisor venezolano tras la FITVEN 2026"
   ]
  }
 }
