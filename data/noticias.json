@@ -1,6 +1,34 @@
 {
- "generado": "2026-12-24T11:43+00:00",
+ "generado": "2026-12-24T12:28+00:00",
  "notas": [
+  {
+   "id": "94da23e862b1",
+   "tipo": "titular",
+   "titular": "Exportaciones petroleras venezolanas a EEUU dan otro giro en su reciente vaivén y suben 151%",
+   "original": "Exportaciones petroleras venezolanas a EEUU dan otro giro en su reciente vaivén y suben 151%",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Banca y Negocios",
+   "url": "https://www.bancaynegocios.com/exportaciones-petroleras-venezolanas-a-eeuu-dan-otro-giro-en-su-reciente-vaiven-y-suben-151-porciento/",
+   "publicado": "2026-12-24T12:17+00:00",
+   "generado": "2026-12-24T12:28+00:00",
+   "otros": []
+  },
+  {
+   "id": "09c1232c0e8a",
+   "tipo": "titular",
+   "titular": "Venezuela otorga licencia a Shell para explorar gas y firma acuerdo con la brasileña Eneva",
+   "original": "Venezuela otorga licencia a Shell para explorar gas y firma acuerdo con la brasileña Eneva",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "ElOriente.com",
+   "url": "https://www.eloriente.com/articulo/venezuela-otorga-licencia-a-shell-para-explorar-gas-y-firma-acuerdo-con-la-brasilena-eneva/60898",
+   "publicado": "2026-12-24T12:01+00:00",
+   "generado": "2026-12-24T12:28+00:00",
+   "otros": []
+  },
   {
    "id": "f4d23aa0f491",
    "tipo": "titular",
@@ -4253,34 +4281,6 @@
    "fuente": "AlbertoNews",
    "url": "https://albertonews.com/nacionales/el-60-de-los-venezolanos-utiliza-cashea-para-realizar-compras-principalmente-de-alimentos-y-medicamentos-segun-consultores-21/",
    "publicado": "2026-12-21T10:20+00:00",
-   "generado": "2026-12-21T10:25+00:00",
-   "otros": []
-  },
-  {
-   "id": "45f5a9e28f6d",
-   "tipo": "titular",
-   "titular": "AP | El Callao: entre la búsqueda de oro y las expectativas de inversión extranjera en Venezuela",
-   "original": "AP | El Callao: entre la búsqueda de oro y las expectativas de inversión extranjera en Venezuela",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 6,
-   "fuente": "AlbertoNews",
-   "url": "https://albertonews.com/nacionales/ap-el-callao-entre-la-busqueda-de-oro-y-las-expectativas-de-inversion-extranjera-en-venezuela/",
-   "publicado": "2026-12-21T10:10+00:00",
-   "generado": "2026-12-21T10:25+00:00",
-   "otros": []
-  },
-  {
-   "id": "a5b6e88102fd",
-   "tipo": "titular",
-   "titular": "El ingreso de 85.000 toneladas de azúcar importada golpea la zafra venezolana",
-   "original": "El ingreso de 85.000 toneladas de azúcar importada golpea la zafra venezolana",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 7,
-   "fuente": "AgroLatam",
-   "url": "https://www.agrolatam.com/agricultura-latam/el-ingreso-de-85-000-toneladas-de-azucar-importada-golpea-la-zafra-venezolana/",
-   "publicado": "2026-12-21T09:55+00:00",
    "generado": "2026-12-21T10:25+00:00",
    "otros": []
   }

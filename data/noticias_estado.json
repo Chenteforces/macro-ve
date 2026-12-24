@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "431df72e562d": "2026-12-20T12:14+00:00",
-  "bd06e8ccbce1": "2026-12-20T12:14+00:00",
-  "66807743a2b0": "2026-12-20T12:14+00:00",
-  "cae598fa21b8": "2026-12-20T12:14+00:00",
-  "8dd6995772ff": "2026-12-20T12:14+00:00",
   "76ca426fac1b": "2026-12-20T13:11+00:00",
   "9cee7c8d512b": "2026-12-20T13:11+00:00",
   "c5762e2aced0": "2026-12-20T13:11+00:00",
@@ -1516,31 +1511,38 @@
   "d7b0dcbcb53c": "2026-12-24T11:43+00:00",
   "ee8c23321fa3": "2026-12-24T11:43+00:00",
   "7f2e1a3e1f8a": "2026-12-24T11:43+00:00",
-  "98ebac9f057d": "2026-12-24T11:43+00:00"
+  "98ebac9f057d": "2026-12-24T11:43+00:00",
+  "94da23e862b1": "2026-12-24T12:28+00:00",
+  "1e4158384b97": "2026-12-24T12:28+00:00",
+  "09c1232c0e8a": "2026-12-24T12:28+00:00",
+  "5848e42081c3": "2026-12-24T12:28+00:00",
+  "a72eb0892432": "2026-12-24T12:28+00:00",
+  "c5a9e5b62253": "2026-12-24T12:28+00:00",
+  "250bdae62544": "2026-12-24T12:28+00:00",
+  "dbe6d947e577": "2026-12-24T12:28+00:00",
+  "5c0317ac5a7a": "2026-12-24T12:28+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-24",
-  "llamadas": 17,
-  "notas": 43
+  "llamadas": 18,
+  "notas": 45
  },
  "ultima": {
-  "hora": "2026-12-24T11:43+00:00",
+  "hora": "2026-12-24T12:28+00:00",
   "titulares": 286,
-  "nuevos": 7,
-  "redactadas": 4,
+  "nuevos": 9,
+  "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "11:43:39 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "11:43:39 286 titulares recientes; 7 nuevos a evaluar; 3 pendientes",
-   "11:43:39 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "11:43:46 Titular (8): Otorgan casa por cárcel para expresidente de Pdvsa",
-   "11:43:46 Titular (7): Dólar Binance cae 7.1 % en Venezuela y se ubica en 1014 bolívares",
-   "11:43:46 Titular (6): Dólar BCV hoy 24 de diciembre: la tasa de Navidad y la del lunes",
-   "11:43:46 Titular (6): Julio Tocuyo: CPI y desmilitarización empresarial, claves para destrabar Venezuela en 2027"
+   "12:28:27 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "12:28:27 286 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
+   "12:28:27 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "12:28:33 Titular (9): Exportaciones petroleras venezolanas a EEUU dan otro giro en su reciente vaivén y suben 15",
+   "12:28:34 Titular (9): Venezuela otorga licencia a Shell para explorar gas y firma acuerdo con la brasileña Eneva"
   ]
  }
 }
