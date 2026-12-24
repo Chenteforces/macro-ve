@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T22:22+00:00",
+ "generado": "2026-12-24T23:14+00:00",
  "notas": [
   {
    "id": "7b5c3cf311cf",
@@ -13,6 +13,20 @@
    "url": "https://t.co/jEvn0y17Bq",
    "publicado": "2026-12-24T22:08+00:00",
    "generado": "2026-12-24T22:22+00:00",
+   "otros": []
+  },
+  {
+   "id": "f77d39c85448",
+   "tipo": "titular",
+   "titular": "Venezuela respalda la alianza petrolera basada en soberanía, inversión y paz",
+   "original": "Venezuela respalda la alianza petrolera basada en soberanía, inversión y paz",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 6,
+   "fuente": "Extra News Mundo",
+   "url": "https://extranewsmundo.com/venezuela-respalda-la-alianza-petrolera-y-paz/",
+   "publicado": "2026-12-24T22:01+00:00",
+   "generado": "2026-12-24T23:14+00:00",
    "otros": []
   },
   {
@@ -4262,20 +4276,6 @@
    "url": "https://radiomundial.com.ve/luigi-pisella-afirma-que-la-reforma-tributaria-fortalecera-la-confianza-de-inversionistas-internacionales/",
    "publicado": "2026-12-21T17:11+00:00",
    "generado": "2026-12-21T17:58+00:00",
-   "otros": []
-  },
-  {
-   "id": "f7210985e1bd",
-   "tipo": "titular",
-   "titular": "TSJ ordena embargo por más de 3,4 millones de dólares contra Inversiones Dahmo tras demanda de empresa mixta de PDVSA y Chevron",
-   "original": "TSJ ordena embargo por más de 3,4 millones de dólares contra Inversiones Dahmo tras demanda de empresa mixta de PDVSA y Chevron",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 8,
-   "fuente": "AlbertoNews",
-   "url": "https://albertonews.com/nacionales/tsj-ordena-embargo-por-mas-de-34-millones-de-dolares-contra-inversiones-dahmo-tras-demanda-de-empresa-mixta-de-pdvsa-y-chevron/",
-   "publicado": "2026-12-21T17:05+00:00",
-   "generado": "2026-12-21T17:15+00:00",
    "otros": []
   }
  ]
