@@ -1,6 +1,48 @@
 {
- "generado": "2026-12-24T16:18+00:00",
+ "generado": "2026-12-24T17:57+00:00",
  "notas": [
+  {
+   "id": "b9789b546c23",
+   "tipo": "titular",
+   "titular": "Comercio formal crece a dos dígitos mientras el informal se estanca",
+   "original": "Comercio formal crece a dos dígitos mientras el informal se estanca",
+   "resumen": "Comercio formal crece a dos dígitos mientras el informal se estanca en noviembre y diciembre según Summa Consulting.",
+   "categoria": "Comercio exterior",
+   "puntaje": 8,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/comercio-formal-crece-a-dos-digitos-mientras-el-informal-se-estanca/",
+   "publicado": "2026-12-24T17:24+00:00",
+   "generado": "2026-12-24T17:57+00:00",
+   "otros": []
+  },
+  {
+   "id": "720a3f9c649f",
+   "tipo": "titular",
+   "titular": "Excarcelan en Anzoátegui a 24 vinculados al caso PDVSA Obrero",
+   "original": "Excarcelan en Anzoátegui a 24 vinculados al caso PDVSA Obrero",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 7,
+   "fuente": "Prensa Oriente",
+   "url": "https://prensaoriente.com.ve/2026/12/24/excarcelan-en-anzoategui-a-24-vinculados-al-caso-pdvsa-obrero",
+   "publicado": "2026-12-24T16:44+00:00",
+   "generado": "2026-12-24T17:57+00:00",
+   "otros": []
+  },
+  {
+   "id": "c9a5fe551d45",
+   "tipo": "titular",
+   "titular": "De $35 en efectivo a $50 por cuotas: denuncian cobro de precios diferentes según el método de pago en tiendas de Caracas",
+   "original": "De $35 en efectivo a $50 por cuotas: denuncian cobro de precios diferentes según el método de pago en tiendas de Caracas",
+   "resumen": "La periodista especializada en economía y editora del portal Descifrado, Ginette González, denunció públicamente a través de su cuenta en la red social X la aplicación de distintos precios para un mismo producto dependie",
+   "categoria": "Precios",
+   "puntaje": 8,
+   "fuente": "Descifrado",
+   "url": "https://www.descifrado.com/2026/12/24/de-35-en-efectivo-a-50-por-cuotas-denuncian-cobro-de-precios-diferentes-segun-el-metodo-de-pago-en-tiendas-de-caracas/",
+   "publicado": "2026-12-24T16:42+00:00",
+   "generado": "2026-12-24T17:57+00:00",
+   "otros": []
+  },
   {
    "id": "f2900dd1777d",
    "tipo": "titular",
@@ -13,6 +55,20 @@
    "url": "https://www.eluniversal.com/economia/247950/intercambio-comercial-entre-venezuela-y-colombia-alcanza-1160-millones-hasta-octubre",
    "publicado": "2026-12-24T16:06+00:00",
    "generado": "2026-12-24T16:18+00:00",
+   "otros": []
+  },
+  {
+   "id": "70d4d96949e3",
+   "tipo": "titular",
+   "titular": "De 20 a 208 dólares por noche: el repunte hotelero que refleja la reapertura económica de Venezuela",
+   "original": "De 20 a 208 dólares por noche: el repunte hotelero que refleja la reapertura económica de Venezuela",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "El Informador Venezuela",
+   "url": "https://elinformadorve.com/24/12/2026/actualidad/de-20-a-208-dolares-por-noche-el-repunte-hotelero-que-refleja-la-reapertura-economica-de-venezuela/",
+   "publicado": "2026-12-24T16:04+00:00",
+   "generado": "2026-12-24T17:57+00:00",
    "otros": []
   },
   {
@@ -798,6 +854,20 @@
    "url": "https://www.elnacional.com/2026/12/fedenaga-asegura-abastecimiento-de-carne-y-leche-ante-el-nino-y-exige-combustible-seguridad-y-financiamiento/",
    "publicado": "2026-12-23T20:06+00:00",
    "generado": "2026-12-23T20:37+00:00",
+   "otros": []
+  },
+  {
+   "id": "c0bf101529eb",
+   "tipo": "titular",
+   "titular": "Análisis: Estiman en US$41.700 millones la capacidad de pago de Venezuela para reestructurar su deuda externa",
+   "original": "Análisis: Estiman en US$41.700 millones la capacidad de pago de Venezuela para reestructurar su deuda externa",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 10,
+   "fuente": "Banca y Negocios",
+   "url": "https://www.bancaynegocios.com/analisis-estiman-en-us41700-millones-la-capacidad-de-pago-de-venezuela-para-reestructurar-su-deuda-externa/",
+   "publicado": "2026-12-23T19:46+00:00",
+   "generado": "2026-12-24T17:57+00:00",
    "otros": []
   },
   {
@@ -4211,76 +4281,6 @@
    "fuente": "Yvke Mundial",
    "url": "https://radiomundial.com.ve/mesa-tecnica-entre-bcv-y-tesoreros-bancarios-busca-optimizar-la-gestion-financiera/",
    "publicado": "2026-12-21T13:38+00:00",
-   "generado": "2026-12-21T14:24+00:00",
-   "otros": []
-  },
-  {
-   "id": "b78a85b0ca4c",
-   "tipo": "titular",
-   "titular": "Barclays duda de que las cuentas de Venezuela justifiquen el precio de sus bonos",
-   "original": "Barclays duda de que las cuentas de Venezuela justifiquen el precio de sus bonos",
-   "resumen": "Barclays duda de que las cuentas de venezuela justifiquen el precio de sus bonos, recomienda infraponderarlos prevé alivio deuda profundo.",
-   "categoria": "Internacional",
-   "puntaje": 8,
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/barclays-duda-de-que-las-cuentas-de-venezuela-justifiquen-el-precio-de-sus-bonos/",
-   "publicado": "2026-12-21T13:21+00:00",
-   "generado": "2026-12-21T13:28+00:00",
-   "otros": []
-  },
-  {
-   "id": "a8e53397517d",
-   "tipo": "titular",
-   "titular": "Si no se rapará la infraestructura en Venezuela no podrá aumentarse la producción petrolera",
-   "original": "Si no se rapará la infraestructura en Venezuela no podrá aumentarse la producción petrolera",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 7,
-   "fuente": "Emisora Costa del Sol 93.1 FM",
-   "url": "https://www.costadelsolfm.org/2026/12/si-no-se-rapara-la-infraestructura-en-venezuela-no-podra-aumentarse-la-produccion-petrolera/",
-   "publicado": "2026-12-21T13:08+00:00",
-   "generado": "2026-12-21T13:28+00:00",
-   "otros": []
-  },
-  {
-   "id": "8db46534f9e6",
-   "tipo": "titular",
-   "titular": "Asdrúbal Oliveros asegura que el BCV evaluaría reducir gradualmente el encaje legal en 2027",
-   "original": "Asdrúbal Oliveros asegura que el BCV evaluaría reducir gradualmente el encaje legal en 2027",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 10,
-   "fuente": "El Aragueño",
-   "url": "https://elaragueno.com.ve/asdrubal-oliveros-asegura-que-el-bcv-evaluaria-reducir-gradualmente-el-encaje-legal-en-2027/",
-   "publicado": "2026-12-21T13:00+00:00",
-   "generado": "2026-12-21T16:18+00:00",
-   "otros": []
-  },
-  {
-   "id": "3fb876a5b2fd",
-   "tipo": "titular",
-   "titular": "Petroleros venezolanos deberán reparar infraestructura deteriorada en 2027",
-   "original": "Petroleros venezolanos deberán reparar infraestructura deteriorada en 2027",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "LaRepublica.co",
-   "url": "https://www.larepublica.co/globoeconomia/petroleros-venezolanos-deberan-reparar-infraestructura-deteriorada-en-2027-4551291",
-   "publicado": "2026-12-21T12:58+00:00",
-   "generado": "2026-12-22T12:14+00:00",
-   "otros": []
-  },
-  {
-   "id": "cea2a4498e84",
-   "tipo": "titular",
-   "titular": "Bloomberg | De US$20 a US$208 por noche: el renacer de los hoteles de lujo en Venezuela",
-   "original": "Bloomberg | De US$20 a US$208 por noche: el renacer de los hoteles de lujo en Venezuela",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "AlbertoNews",
-   "url": "https://albertonews.com/principales/bloomberg-de-us20-a-us208-por-noche-el-renacer-de-los-hoteles-de-lujo-en-venezuela/",
-   "publicado": "2026-12-21T12:50+00:00",
    "generado": "2026-12-21T14:24+00:00",
    "otros": []
   }
