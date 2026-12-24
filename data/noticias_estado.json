@@ -1,21 +1,5 @@
 {
  "vistos": {
-  "802ba7489acd": "2026-12-20T20:00+00:00",
-  "0706a362dae1": "2026-12-20T20:00+00:00",
-  "07b13592aa53": "2026-12-20T20:00+00:00",
-  "cf5d92d27f62": "2026-12-20T20:00+00:00",
-  "6379d0523609": "2026-12-20T20:00+00:00",
-  "0c81861d00f2": "2026-12-20T20:00+00:00",
-  "391682653640": "2026-12-20T20:00+00:00",
-  "b4c5cd0251d5": "2026-12-20T20:00+00:00",
-  "d9eff5c05195": "2026-12-20T20:00+00:00",
-  "1083077bd651": "2026-12-20T20:00+00:00",
-  "9fe36be03f4b": "2026-12-20T20:00+00:00",
-  "d4f4a3cdfc00": "2026-12-20T20:00+00:00",
-  "675473365b57": "2026-12-20T20:00+00:00",
-  "67143449b57e": "2026-12-20T20:00+00:00",
-  "81226e1c8ee5": "2026-12-20T20:00+00:00",
-  "3a560c2ac1fc": "2026-12-20T20:00+00:00",
   "a4b7bf231750": "2026-12-20T21:44+00:00",
   "52ef0a88f4a2": "2026-12-20T21:44+00:00",
   "f1b1c58f11ff": "2026-12-20T21:44+00:00",
@@ -1540,78 +1524,42 @@
   "25548f717afe": "2026-12-24T19:28+00:00",
   "5c5683c5efbe": "2026-12-24T19:28+00:00",
   "d563f73745d2": "2026-12-24T19:28+00:00",
-  "a3623674b1b2": "2026-12-24T19:28+00:00"
+  "a3623674b1b2": "2026-12-24T19:28+00:00",
+  "59c8c3f132e2": "2026-12-24T20:10+00:00",
+  "9bd80dda36a3": "2026-12-24T20:10+00:00",
+  "b067bd8856b8": "2026-12-24T20:10+00:00",
+  "4e7f377c045b": "2026-12-24T20:10+00:00",
+  "b3d6da5eba12": "2026-12-24T20:10+00:00",
+  "2ec4072aa143": "2026-12-24T20:10+00:00",
+  "2b882bd6d0e3": "2026-12-24T20:10+00:00",
+  "65fb25aef1eb": "2026-12-24T20:10+00:00",
+  "f2542df94c5e": "2026-12-24T20:10+00:00"
  },
- "pendientes": [
-  {
-   "id": "ff91d56fa6c7",
-   "titulo": "Avavit: Para poder seguir creciendo de manera orgánica, es necesario tener el aeropuerto permanente y operativo",
-   "fuente": "Banca y Negocios",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQ1VWSl9kUVl1aVpXWkcwbHBXSkctSHJTVl9WQ2g5d1ZPYXRRSjRLRmNLLV8wVUhvWWdiUHlGMFdaUnpmdlJIRW90RUk0VXpMT1lLTXhHZ1FNUmxmTUYzdjE0TWZkY0NVbVNrVHM4UU1MVjlWWlRyRjNtTGlkOE9ZTVg4eUEyRkRTenlBRmxQemZ5eW9mMjB4Y0EydTluTFpHb05jWWMwY2dfQjltZEg3RjE5NWlYQ09PejVYX19LYzRWVDhIdE8zcnl0SHBsbzNsUjZiXzl4eUo?oc=5",
-   "fecha": "2026-12-24T16:46+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Empresas e inversión",
-   "relacionados": []
-  },
-  {
-   "id": "25548f717afe",
-   "titulo": "Lo que casi nadie nota en su perfil de Cashea: así desbloqueas el nuevo cupón de $10",
-   "fuente": "2001 Online",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUmE2ekNlN2RRaG9OU3VhbDZXUlY5aXNoc2hNbDA0Mkw1TjU3OTgyV2U1aFJjNVdDOXI3NnBob0xQTTRVNnlNSW5kQUFzVjE3UG9xcUEyYWk3S05DYlJNSXV6RUFTcEQxbi1mUXgzcHZ3XzJIb1U0SzZ3OTB1anlpOUZPS2VmYUtEdGNxLS15MDUzV0hhU2x6aWltUjJkS1lIRnJ5NlJVRVJGNnJMV3pDcGRBUHRwUlRXUzFxNVp6akY2RTJhWTRON1J3?oc=5",
-   "fecha": "2026-12-24T16:02+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Empresas e inversión",
-   "relacionados": []
-  },
-  {
-   "id": "42d74c164436",
-   "titulo": "Venezuela y Francia revisan acuerdos de conectividad aérea y cooperación estratégica en Caracas",
-   "fuente": "Extra News Mundo",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XSnpVN0N5UXRNenFlVzkwLTVSWUZxMTAyVU43c2dlT1U0NlJoT1lYd01fTFFISTU3dnlRNWFvRmNHMFdqZ2U1U09UMmExUXRubVF6SUxsTU93cUZabHpOMXFZa2dGTFhJOGt5eWd3VXRrLUtRTlJvNVVQdHc0ZDg?oc=5",
-   "fecha": "2026-12-24T15:42+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Comercio exterior",
-   "relacionados": [
-    "Venezuela y Francia revisan acuerdos aéreos y fijan directrices técnicas con participación del INAC (EL UNIVERSAL)"
-   ],
-   "alternas": [
-    {
-     "titulo": "Venezuela y Francia revisan acuerdos aéreos y fijan directrices técnicas con participación del INAC",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZzdDSFlLYVZfaTM0dXRKaWswZ0pDRm4wZktNUERETGxPb3ZkOTk4VzFjV011X1l6X1oyYkN5SmtjQnF3Y1NJd2FaTl9kYV9pb1hoZ0hCaUFmNVlfNm1kYWlzT2JXTDFOU2FwTWRVX2NDZ2FKLS1RZWx6TEczRGZHRW5ld29jX1dEWE82ZTlZc2gtUmdUNUR1TVF0blgyODdsNjRScVNHZlpmV01IckNnSWRUZGVzSEZydFZqLTY4ZENpWjlqWFZocnRFRktXcm5QOFF4M1I2blktUm5N?oc=5",
-     "fuente": "EL UNIVERSAL"
-    }
-   ]
-  }
- ],
+ "pendientes": [],
  "cuota": {
   "fecha": "2026-12-24",
-  "llamadas": 28,
-  "notas": 77
+  "llamadas": 29,
+  "notas": 81
  },
  "ultima": {
-  "hora": "2026-12-24T19:28+00:00",
-  "titulares": 281,
-  "nuevos": 19,
-  "redactadas": 5,
+  "hora": "2026-12-24T20:10+00:00",
+  "titulares": 246,
+  "nuevos": 9,
+  "redactadas": 4,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'PDVSA OR petróleo Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "19:28:40 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "19:28:40 281 titulares recientes; 19 nuevos a evaluar; 2 pendientes",
-   "19:28:40 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "19:28:47 Titular (9): Dólar BCV hoy, jueves 24 de diciembre: revisa aquí la cotización en Venezuela",
-   "19:28:47 Titular (8): Trump y Cuba, dos escenarios muy distintos: por qué el petróleo marcó la diferencia con Ve",
-   "19:28:47 Titular (7): Un año después de la captura de Maduro, Venezuela opera bajo la tutela de facto de Washing",
-   "19:28:48 Titular (7): Supermercados venezolanos alcanzan 99 % de abastecimiento en 2026 Los supermercados venezo",
-   "19:28:48 Titular (6): Análisis: América Latina enfrenta un menor crecimiento en 2026 por choques externos, infla"
+   "20:11:02 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "20:11:02 Fuente con problema: GN 'PDVSA OR petróleo Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "20:11:02 246 titulares recientes; 9 nuevos a evaluar; 3 pendientes",
+   "20:11:02 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "20:11:12 Titular (7): Un megaproyecto de GNL de US$26.400 millones y varias trabas marcarán el 2027 en América L",
+   "20:11:12 Titular (6): Avavit: Para poder seguir creciendo de manera orgánica, es necesario tener el aeropuerto p",
+   "20:11:12 Titular (6): Lo que casi nadie nota en su perfil de Cashea: así desbloqueas el nuevo cupón de $10",
+   "20:11:12 Titular (6): Venezuela y Francia revisan acuerdos de conectividad aérea y cooperación estratégica en Ca"
   ]
  }
 }

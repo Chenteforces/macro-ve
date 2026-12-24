@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T19:28+00:00",
+ "generado": "2026-12-24T20:10+00:00",
  "notas": [
   {
    "id": "0689ffd7dd2c",
@@ -128,6 +128,20 @@
    "otros": []
   },
   {
+   "id": "ff91d56fa6c7",
+   "tipo": "titular",
+   "titular": "Avavit: Para poder seguir creciendo de manera orgánica, es necesario tener el aeropuerto permanente y operativo",
+   "original": "Avavit: Para poder seguir creciendo de manera orgánica, es necesario tener el aeropuerto permanente y operativo",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 6,
+   "fuente": "Banca y Negocios",
+   "url": "https://www.bancaynegocios.com/avavit-para-poder-seguir-creciendo-de-manera-organica-es-necesario-tener-el-aeropuerto-permanente-y-operativo/",
+   "publicado": "2026-12-24T16:46+00:00",
+   "generado": "2026-12-24T20:10+00:00",
+   "otros": []
+  },
+  {
    "id": "720a3f9c649f",
    "tipo": "titular",
    "titular": "Excarcelan en Anzoátegui a 24 vinculados al caso PDVSA Obrero",
@@ -184,6 +198,20 @@
    "otros": []
   },
   {
+   "id": "25548f717afe",
+   "tipo": "titular",
+   "titular": "Lo que casi nadie nota en su perfil de Cashea: así desbloqueas el nuevo cupón de $10",
+   "original": "Lo que casi nadie nota en su perfil de Cashea: así desbloqueas el nuevo cupón de $10",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 6,
+   "fuente": "2001 Online",
+   "url": "https://2001online.com/servicios/lo-que-casi-nadie-nota-en-su-perfil-de-cashea-asi-desbloqueas-el-nuevo-cupon-de-10-20261224120000",
+   "publicado": "2026-12-24T16:02+00:00",
+   "generado": "2026-12-24T20:10+00:00",
+   "otros": []
+  },
+  {
    "id": "6308d224b9bc",
    "tipo": "titular",
    "titular": "Advierten que escasez de diésel y fallas eléctricas golpean al sector agropecuario",
@@ -196,6 +224,22 @@
    "publicado": "2026-12-24T15:45+00:00",
    "generado": "2026-12-24T16:18+00:00",
    "otros": []
+  },
+  {
+   "id": "42d74c164436",
+   "tipo": "titular",
+   "titular": "Venezuela y Francia revisan acuerdos de conectividad aérea y cooperación estratégica en Caracas",
+   "original": "Venezuela y Francia revisan acuerdos de conectividad aérea y cooperación estratégica en Caracas",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 6,
+   "fuente": "Extra News Mundo",
+   "url": "https://extranewsmundo.com/venezuela-francia-acuerdos-conectividad-aerea9/",
+   "publicado": "2026-12-24T15:42+00:00",
+   "generado": "2026-12-24T20:10+00:00",
+   "otros": [
+    "Venezuela y Francia revisan acuerdos aéreos y fijan directrices técnicas con participación del INAC (EL UNIVERSAL)"
+   ]
   },
   {
    "id": "4540a20f3fb9",
@@ -337,6 +381,20 @@
    "url": "https://www.mundiario.com/economia/inflacion-golpea-mesa-nochebuena-alimentos-que-mas-han-subido-2026/20261224140234460431.html",
    "publicado": "2026-12-24T13:02+00:00",
    "generado": "2026-12-24T13:35+00:00",
+   "otros": []
+  },
+  {
+   "id": "65fb25aef1eb",
+   "tipo": "titular",
+   "titular": "Un megaproyecto de GNL de US$26.400 millones y varias trabas marcarán el 2027 en América Latina",
+   "original": "Un megaproyecto de GNL de US$26.400 millones y varias trabas marcarán el 2027 en América Latina",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 7,
+   "fuente": "BNamericas",
+   "url": "https://www.bnamericas.com/es/noticias/un-megaproyecto-de-gnl-de-us26400-millones-y-varias-trabas-marcaran-el-2027-en-america-latina",
+   "publicado": "2026-12-24T13:01+00:00",
+   "generado": "2026-12-24T20:10+00:00",
    "otros": []
   },
   {
@@ -4222,64 +4280,6 @@
    "url": "https://eldiario.com/2026/12/21/sector-restaurantero-venezuela-2027/",
    "publicado": "2026-12-21T16:18+00:00",
    "generado": "2026-12-21T19:30+00:00",
-   "otros": []
-  },
-  {
-   "id": "ef32389062ae",
-   "tipo": "titular",
-   "titular": "Informe Privado: Claves estratégicas, reforma fiscal y el pulso político que definirán el 2027",
-   "original": "Informe Privado: Claves estratégicas, reforma fiscal y el pulso político que definirán el 2027",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 8,
-   "fuente": "Banca y Negocios",
-   "url": "https://www.bancaynegocios.com/informe-privado-claves-estrategicas-reforma-fiscal-y-el-pulso-politico-que-definiran-el-2027/",
-   "publicado": "2026-12-21T16:18+00:00",
-   "generado": "2026-12-21T17:58+00:00",
-   "otros": []
-  },
-  {
-   "id": "63a18a9bde3a",
-   "tipo": "titular",
-   "titular": "72% de los venezolanos apoya una dolarización oficial",
-   "original": "72% de los venezolanos apoya una dolarización oficial",
-   "resumen": "",
-   "categoria": "Cambiario",
-   "puntaje": 7,
-   "fuente": "El Nacional",
-   "url": "https://www.elnacional.com/2026/12/72-de-los-venezolanos-apoya-una-dolarizacion-oficial/",
-   "publicado": "2026-12-21T16:17+00:00",
-   "generado": "2026-12-21T16:18+00:00",
-   "otros": [
-    "Oikos Research alerta que la reestructuración de la deuda venezolana puede ser \"la más desastrosa de la historia\" (LaPatilla.com)"
-   ]
-  },
-  {
-   "id": "5a909f4aed67",
-   "tipo": "titular",
-   "titular": "Luis Oliveros anticipó crecimiento de la banca venezolana en 2027",
-   "original": "Luis Oliveros anticipó crecimiento de la banca venezolana en 2027",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 7,
-   "fuente": "LaPatilla.com",
-   "url": "https://lapatilla.com/2026/12/21/luis-oliveros-anticipo-crecimiento-de-la-banca-venezolana-en-2027/",
-   "publicado": "2026-12-21T16:16+00:00",
-   "generado": "2026-12-21T20:13+00:00",
-   "otros": []
-  },
-  {
-   "id": "bdb1462303c8",
-   "tipo": "titular",
-   "titular": "Arranca pago del Ingreso Integral a los pensionados",
-   "original": "Arranca pago del Ingreso Integral a los pensionados",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 6,
-   "fuente": "El Periódico de Monagas",
-   "url": "https://elperiodicodemonagas.com.ve/economia/arranca-pago-del-ingreso-integral-a-los-pensionados/",
-   "publicado": "2026-12-21T16:08+00:00",
-   "generado": "2026-12-21T16:18+00:00",
    "otros": []
   }
  ]
