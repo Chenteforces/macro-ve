@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "80115d175886": "2026-12-20T14:58+00:00",
-  "0d0bd92deb88": "2026-12-20T14:58+00:00",
-  "1fd7cb8f3af0": "2026-12-20T14:58+00:00",
-  "5765475ca77d": "2026-12-20T14:58+00:00",
-  "30d630075067": "2026-12-20T14:58+00:00",
-  "caf0b0e0d580": "2026-12-20T14:58+00:00",
-  "62abf501614e": "2026-12-20T14:58+00:00",
-  "4542b870325a": "2026-12-20T14:58+00:00",
-  "c4d3c6a460eb": "2026-12-20T14:58+00:00",
-  "66772100e23d": "2026-12-20T14:58+00:00",
-  "e3b3c87b7108": "2026-12-20T14:58+00:00",
-  "33f311aefe36": "2026-12-20T14:58+00:00",
-  "964c3042abaf": "2026-12-20T14:58+00:00",
-  "e63bd92a1da9": "2026-12-20T14:58+00:00",
-  "d0a09bbdd2b8": "2026-12-20T14:58+00:00",
   "f73851c1f66d": "2026-12-20T15:35+00:00",
   "704440e46d02": "2026-12-20T15:35+00:00",
   "2c84879e8085": "2026-12-20T15:35+00:00",
@@ -1506,30 +1491,50 @@
   "026a390692e8": "2026-12-24T14:30+00:00",
   "c71b7bc5b06c": "2026-12-24T14:30+00:00",
   "e5eb5dcb4883": "2026-12-24T14:30+00:00",
-  "f8206c215636": "2026-12-24T14:30+00:00"
+  "f8206c215636": "2026-12-24T14:30+00:00",
+  "85694b4102f3": "2026-12-24T15:22+00:00",
+  "31932e9ddae3": "2026-12-24T15:22+00:00",
+  "246eae525d72": "2026-12-24T15:22+00:00",
+  "37f4d2020bfc": "2026-12-24T15:22+00:00",
+  "b5bce2eb78af": "2026-12-24T15:22+00:00",
+  "97b65d8fc25c": "2026-12-24T15:22+00:00",
+  "3dd8f7f8fadb": "2026-12-24T15:22+00:00",
+  "e2671dc6d0e4": "2026-12-24T15:22+00:00",
+  "67b72cf85afc": "2026-12-24T15:22+00:00",
+  "32b981cec70a": "2026-12-24T15:22+00:00",
+  "eee1e019d7e1": "2026-12-24T15:22+00:00",
+  "58aaf1393b3b": "2026-12-24T15:22+00:00",
+  "a087f06b92a7": "2026-12-24T15:22+00:00",
+  "147d302d54bd": "2026-12-24T15:22+00:00",
+  "d13741f74e91": "2026-12-24T15:22+00:00",
+  "684ea325355c": "2026-12-24T15:22+00:00",
+  "8202c50ca104": "2026-12-24T15:22+00:00",
+  "8d09d85956f2": "2026-12-24T15:22+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-24",
-  "llamadas": 20,
-  "notas": 53
+  "llamadas": 22,
+  "notas": 57
  },
  "ultima": {
-  "hora": "2026-12-24T14:30+00:00",
-  "titulares": 283,
-  "nuevos": 11,
-  "redactadas": 3,
+  "hora": "2026-12-24T15:22+00:00",
+  "titulares": 277,
+  "nuevos": 18,
+  "redactadas": 4,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "14:30:40 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "14:30:40 283 titulares recientes; 11 nuevos a evaluar; 1 pendientes",
-   "14:30:40 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "14:30:47 Titular (8): La Unión Europea prevé rebajar o eliminar aranceles al cacao, el café y el camarón de Vene",
-   "14:30:47 Titular (7): Venezuela exportará seis contenedores de alga Eucheuma a España desde Nueva Esparta",
-   "14:30:47 Titular (6): Venezuela define líneas de base en el Archipiélago Los Testigos para delimitación marítima"
+   "15:22:51 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "15:22:51 277 titulares recientes; 18 nuevos a evaluar; 0 pendientes",
+   "15:22:51 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "15:22:52 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "15:23:00 Titular (9): Chevron, Eni, GeoPark y Ecopetrol mueven sus fichas en Venezuela para reactivar el negocio",
+   "15:23:00 Titular (8): Disputa legal y decisiones de EEUU definen el futuro de la mina de oro Siembra Minera en V",
+   "15:23:00 Titular (8): Comercio entre Colombia y Venezuela incrementó en un 21% con respecto a 2025",
+   "15:23:00 Titular (6): Sector juguetero venezolano estima un 20 por ciento de crecimiento para el año 2027"
   ]
  }
 }

@@ -1,6 +1,48 @@
 {
- "generado": "2026-12-24T14:30+00:00",
+ "generado": "2026-12-24T15:22+00:00",
  "notas": [
+  {
+   "id": "85694b4102f3",
+   "tipo": "titular",
+   "titular": "Sector juguetero venezolano estima un 20 por ciento de crecimiento para el año 2027",
+   "original": "Sector juguetero venezolano estima un 20 por ciento de crecimiento para el año 2027",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 6,
+   "fuente": "La iguana TV",
+   "url": "https://www.laiguana.tv/articulos/1674663-sector-juguetero-crecimiento/",
+   "publicado": "2026-12-24T15:08+00:00",
+   "generado": "2026-12-24T15:22+00:00",
+   "otros": []
+  },
+  {
+   "id": "37f4d2020bfc",
+   "tipo": "titular",
+   "titular": "Disputa legal y decisiones de EEUU definen el futuro de la mina de oro Siembra Minera en Venezuela",
+   "original": "Disputa legal y decisiones de EEUU definen el futuro de la mina de oro Siembra Minera en Venezuela",
+   "resumen": "El destino de Siembra Minera, uno de los mayores yacimientos auríferos sin explotar en Venezuela, quedó sujeto a dos resoluciones clave en Estados Unidos: el fallo de un tribunal en Texas sobre la demanda presentada por ",
+   "categoria": "Empresas e inversión",
+   "puntaje": 8,
+   "fuente": "Descifrado",
+   "url": "https://www.descifrado.com/2026/12/24/disputa-legal-y-decisiones-de-eeuu-definen-el-futuro-de-la-mina-de-oro-siembra-minera-en-venezuela/",
+   "publicado": "2026-12-24T15:05+00:00",
+   "generado": "2026-12-24T15:22+00:00",
+   "otros": []
+  },
+  {
+   "id": "32b981cec70a",
+   "tipo": "titular",
+   "titular": "Comercio entre Colombia y Venezuela incrementó en un 21% con respecto a 2025",
+   "original": "Comercio entre Colombia y Venezuela incrementó en un 21% con respecto a 2025",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 8,
+   "fuente": "Unionradio.net",
+   "url": "https://unionradio.net/comercio-entre-colombia-y-venezuela-incremento-en-un-21-con-respecto-a-2025/",
+   "publicado": "2026-12-24T14:24+00:00",
+   "generado": "2026-12-24T15:22+00:00",
+   "otros": []
+  },
   {
    "id": "3e70c78315b1",
    "tipo": "titular",
@@ -13,6 +55,20 @@
    "url": "https://elsoldemargarita.com.ve/posts/post/id:259559/Eucheuma-a-Espa%C3%B1a",
    "publicado": "2026-12-24T13:51+00:00",
    "generado": "2026-12-24T14:30+00:00",
+   "otros": []
+  },
+  {
+   "id": "147d302d54bd",
+   "tipo": "titular",
+   "titular": "Chevron, Eni, GeoPark y Ecopetrol mueven sus fichas en Venezuela para reactivar el negocio petrolero y gasífero",
+   "original": "Chevron, Eni, GeoPark y Ecopetrol mueven sus fichas en Venezuela para reactivar el negocio petrolero y gasífero",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Portafolio.co",
+   "url": "https://www.portafolio.co/energia/chevron-eni-geopark-y-ecopetrol-mueven-sus-fichas-en-venezuela-para-reactivar-el-negocio-petrolero-y-gasifero-508963",
+   "publicado": "2026-12-24T13:21+00:00",
+   "generado": "2026-12-24T15:22+00:00",
    "otros": []
   },
   {
@@ -4224,64 +4280,6 @@
    "url": "https://elaragueno.com.ve/federacion-de-caficultores-proyecta-cerrar-2026-con-38-millones-de-plantas-sembradas-en-venezuela/",
    "publicado": "2026-12-21T12:36+00:00",
    "generado": "2026-12-21T23:48+00:00",
-   "otros": []
-  },
-  {
-   "id": "14057e8531c7",
-   "tipo": "titular",
-   "titular": "¡DHL SATISFECHO CON REPUNTE EN VENEZUELA! «Nuestro flujo de negocios ha aumentado significativamente, especialmente en transporte carretero»",
-   "original": "¡DHL SATISFECHO CON REPUNTE EN VENEZUELA! «Nuestro flujo de negocios ha aumentado significativamente, especialmente en transporte carretero»",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 7,
-   "fuente": "Howl.link",
-   "url": "https://t.co/S6SpiVfu9u",
-   "publicado": "2026-12-21T12:33+00:00",
-   "generado": "2026-12-21T21:37+00:00",
-   "otros": []
-  },
-  {
-   "id": "d623829e7875",
-   "tipo": "titular",
-   "titular": "Transparencia Venezuela denunció opacidad en el presupuesto 2027",
-   "original": "Transparencia Venezuela denunció opacidad en el presupuesto 2027",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 8,
-   "fuente": "Informe21",
-   "url": "https://www.informe21.com/post/transparencia-venezuela-denunci%C3%B3-opacidad-en-el-presupuesto-2027",
-   "publicado": "2026-12-21T12:33+00:00",
-   "generado": "2026-12-21T13:28+00:00",
-   "otros": []
-  },
-  {
-   "id": "a4d3dde5684c",
-   "tipo": "titular",
-   "titular": "Petroleros en Venezuela enfrentan la gigantesca tarea de reparar la infraestructura para elevar la producción en 2027",
-   "original": "Petroleros en Venezuela enfrentan la gigantesca tarea de reparar la infraestructura para elevar la producción en 2027",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "Tenemos Noticias",
-   "url": "https://tenemosnoticias.com/economia-y-finanzas/lapatilla-com/petroleros-en-venezuela-enfrentan-la-gigantesca-tarea-de-reparar-la-infraestructura-para-elevar-la-produccion-en-2027/",
-   "publicado": "2026-12-21T12:18+00:00",
-   "generado": "2026-12-22T03:47+00:00",
-   "otros": [
-    "Los productores de petróleo de Venezuela se enfrentan en 2027 a la gigantesca tarea de reparar la infraestructura para impulsar la producción (TradingView)"
-   ]
-  },
-  {
-   "id": "4939d589cc24",
-   "tipo": "titular",
-   "titular": "Produtoras de petróleo na Venezuela terão enorme desafio para recuperar infraestrutura em 2027",
-   "original": "Produtoras de petróleo na Venezuela terão enorme desafio para recuperar infraestrutura em 2027",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "TradingView",
-   "url": "https://es.tradingview.com/news/reuters.com,2026:newsml_L6N47W0MN:0/",
-   "publicado": "2026-12-21T12:06+00:00",
-   "generado": "2026-12-22T04:47+00:00",
    "otros": []
   }
  ]
