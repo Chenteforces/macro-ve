@@ -1,8 +1,5 @@
 {
  "vistos": {
-  "b2f8ab44770f": "2026-12-20T01:13+00:00",
-  "28229e103ed0": "2026-12-20T01:13+00:00",
-  "9961bb9d906b": "2026-12-20T01:13+00:00",
   "eab76d8889f3": "2026-12-20T01:56+00:00",
   "2924f008af3f": "2026-12-20T01:56+00:00",
   "5c8cf0832bac": "2026-12-20T01:56+00:00",
@@ -1493,7 +1490,24 @@
   "837c48f7eed1": "2026-12-24T00:18+00:00",
   "f57dfbd2ab8c": "2026-12-24T00:18+00:00",
   "c2071cacc4a6": "2026-12-24T00:18+00:00",
-  "78f9bbca284f": "2026-12-24T00:18+00:00"
+  "78f9bbca284f": "2026-12-24T00:18+00:00",
+  "39f60bfbfdc5": "2026-12-24T01:41+00:00",
+  "e3c45e6557f8": "2026-12-24T01:41+00:00",
+  "c9b58831f49d": "2026-12-24T01:41+00:00",
+  "c024893413b2": "2026-12-24T01:41+00:00",
+  "e1843a3fefd5": "2026-12-24T01:41+00:00",
+  "e6510417c2ec": "2026-12-24T01:41+00:00",
+  "92bb8f34b31a": "2026-12-24T01:41+00:00",
+  "dda0c805ab11": "2026-12-24T01:41+00:00",
+  "953bfbe14769": "2026-12-24T01:41+00:00",
+  "962ed5c16744": "2026-12-24T01:41+00:00",
+  "64a46a075224": "2026-12-24T01:41+00:00",
+  "00b93664861d": "2026-12-24T01:41+00:00",
+  "16bd2e38b06e": "2026-12-24T01:41+00:00",
+  "fc35ca3f4bb4": "2026-12-24T01:41+00:00",
+  "fc581e53cef0": "2026-12-24T01:41+00:00",
+  "f0d947e66cb0": "2026-12-24T01:41+00:00",
+  "c381124a9743": "2026-12-24T01:41+00:00"
  },
  "pendientes": [
   {
@@ -1619,27 +1633,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-24",
-  "llamadas": 1,
-  "notas": 5
+  "llamadas": 2,
+  "notas": 10
  },
  "ultima": {
-  "hora": "2026-12-24T00:18+00:00",
+  "hora": "2026-12-24T01:41+00:00",
   "titulares": 292,
-  "nuevos": 13,
+  "nuevos": 17,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "00:18:59 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "00:18:59 292 titulares recientes; 13 nuevos a evaluar; 11 pendientes",
-   "00:18:59 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "00:19:06 Titular (9): (VIDEO) Delcy RodrÃ­guez destaca alcance de 92 contratos energÃ©ticos tras acuerdos con Sh",
-   "00:19:06 Titular (7): BID Invest financia con 20 millones de dólares la modernización de planta farmacéutica en ",
-   "00:19:06 Titular (7): Resequedad de suelos podría afectar la oferta ganadera a inicios del próximo año",
-   "00:19:06 Titular (7): Más de 131 supermercados abrieron, remodelaron o cambiaron de modelo en Venezuela durante ",
-   "00:19:06 Titular (6): España revisa al alza su PIB trimestral en 0,7%"
+   "01:41:40 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "01:41:40 292 titulares recientes; 17 nuevos a evaluar; 10 pendientes",
+   "01:41:40 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "01:41:48 Titular (7): Cámara de juguetes proyecta culminar 2026 con 10 % de crecimiento",
+   "01:41:48 Titular (7): Consecomercio llama a respetar la tasa oficial del BCV y advierte riesgos legales – Notici",
+   "01:41:48 Titular (6): Otorgan casa por cárcel con grillete electrónico a Pedro Tellechea y otros dos implicados ",
+   "01:41:48 Titular (6): Fedenaga plantea reactivar estaciones de servicio rurales",
+   "01:41:48 Titular (6): Tasa de Cambio BCV 28 de diciembre de 2026: 949,2226 Bs/USD (+0,027%)"
   ]
  }
 }
