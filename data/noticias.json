@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-24T05:34+00:00",
+ "generado": "2026-12-24T06:35+00:00",
  "notas": [
+  {
+   "id": "da6e53619f31",
+   "tipo": "titular",
+   "titular": "SLB inició un contrato de tres años con Shell en los campos Carito y Pirital de Venezuela",
+   "original": "SLB inició un contrato de tres años con Shell en los campos Carito y Pirital de Venezuela",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "eolomedia",
+   "url": "https://eolomedia.com.ar/slb-inicio-un-contrato-de-tres-anos-con-shell-en-los-campos-carito-y-pirital-de-venezuela/",
+   "publicado": "2026-12-24T05:59+00:00",
+   "generado": "2026-12-24T06:35+00:00",
+   "otros": []
+  },
   {
    "id": "0712427f2563",
    "tipo": "titular",
@@ -302,6 +316,20 @@
    "url": "https://www.bnamericas.com/es/analisis/venezuela-gold-reserve-e-irh-disputan-proyecto-aurifero-con-potencial-capex-inicial-de-us2600-millones",
    "publicado": "2026-12-23T20:34+00:00",
    "generado": "2026-12-24T05:34+00:00",
+   "otros": []
+  },
+  {
+   "id": "1c703b4546d9",
+   "tipo": "titular",
+   "titular": "Mercado de valores venezolano cierra 2026 con balance altamente positivo y suma más de 16 mil nuevos inversionistas #23Dic",
+   "original": "Mercado de valores venezolano cierra 2026 con balance altamente positivo y suma más de 16 mil nuevos inversionistas #23Dic",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 8,
+   "fuente": "El Impulso",
+   "url": "https://www.elimpulso.com/2026/12/23/mercado-de-valores-venezolano-cierra-2026-con-balance-altamente-positivo-y-suma-mas-de-16-mil-nuevos-inversionistas-23dic/",
+   "publicado": "2026-12-23T20:31+00:00",
+   "generado": "2026-12-24T06:35+00:00",
    "otros": []
   },
   {
@@ -1093,6 +1121,20 @@
    "url": "https://www.noticialdia.com/al-dia/alcalde-di-martino-el-presupuesto-2027-estara-dirigido-a-revertir-desinversion-de-los-servicios-publicos-en-maracaibo/",
    "publicado": "2026-12-23T10:24+00:00",
    "generado": "2026-12-23T18:12+00:00",
+   "otros": []
+  },
+  {
+   "id": "bc68ca288715",
+   "tipo": "titular",
+   "titular": "Venezuela firma acuerdos con Shell y Eneva para impulsar proyectos de hidrocarburos",
+   "original": "Venezuela firma acuerdos con Shell y Eneva para impulsar proyectos de hidrocarburos",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "El Informador Venezuela",
+   "url": "https://elinformadorve.com/23/12/2026/actualidad/venezuela-firma-acuerdos-con-shell-y-eneva-para-impulsar-proyectos-de-hidrocarburos/",
+   "publicado": "2026-12-23T10:16+00:00",
+   "generado": "2026-12-24T06:35+00:00",
    "otros": []
   },
   {
@@ -4242,48 +4284,6 @@
    "url": "https://www.eldia.com/politica-y-economia/el-negocio-petrolero-de-trump-en-venezuela-que-podria-no-sobrevivirlo-politica-y-economia_1797804954",
    "publicado": "2026-12-20T22:15+00:00",
    "generado": "2026-12-20T22:24+00:00",
-   "otros": []
-  },
-  {
-   "id": "a4b7bf231750",
-   "tipo": "titular",
-   "titular": "Los números de Cashea en 2026: la app de crédito al desnudo",
-   "original": "Los números de Cashea en 2026: la app de crédito al desnudo",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 8,
-   "fuente": "Curadas.com",
-   "url": "https://curadas.com/2026/12/20/los-numeros-de-cashea-en-2026/",
-   "publicado": "2026-12-20T21:38+00:00",
-   "generado": "2026-12-20T21:44+00:00",
-   "otros": []
-  },
-  {
-   "id": "78c3e836e41c",
-   "tipo": "titular",
-   "titular": "Nabep abrirá sede en Houston para potenciar sus operaciones en Venezuela",
-   "original": "Nabep abrirá sede en Houston para potenciar sus operaciones en Venezuela",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "El Regional del Zulia",
-   "url": "https://diarioelregionaldelzulia.com/nabep-abrira-sede-en-houston-para-potenciar-sus-operaciones-en-venezuela/",
-   "publicado": "2026-12-20T21:04+00:00",
-   "generado": "2026-12-20T23:13+00:00",
-   "otros": []
-  },
-  {
-   "id": "91c9f47e8fed",
-   "tipo": "titular",
-   "titular": "Pensionados recibirán 65.730 bolívares por el Ingreso Integral de diciembre: ¿para qué alcanza?",
-   "original": "Pensionados recibirán 65.730 bolívares por el Ingreso Integral de diciembre: ¿para qué alcanza?",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 7,
-   "fuente": "El Diario Venezuela",
-   "url": "https://eldiario.com/2026/12/20/pensionados-ingreso-integral-diciembre/",
-   "publicado": "2026-12-20T20:48+00:00",
-   "generado": "2026-12-20T21:44+00:00",
    "otros": []
   }
  ]

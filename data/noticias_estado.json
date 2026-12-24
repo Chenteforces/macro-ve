@@ -1,9 +1,5 @@
 {
  "vistos": {
-  "9ae2aa36f76a": "2026-12-20T06:08+00:00",
-  "84f8e1250719": "2026-12-20T06:08+00:00",
-  "968cbb77071a": "2026-12-20T06:08+00:00",
-  "af16397252b2": "2026-12-20T06:08+00:00",
   "f200b20de93c": "2026-12-20T07:10+00:00",
   "58bd678e10d7": "2026-12-20T07:10+00:00",
   "39d27c88a4d7": "2026-12-20T07:10+00:00",
@@ -1510,32 +1506,37 @@
   "e931f6263dca": "2026-12-24T05:34+00:00",
   "4d39cb1716f4": "2026-12-24T05:34+00:00",
   "14dc6de6c562": "2026-12-24T05:34+00:00",
-  "fd1b538bd1aa": "2026-12-24T05:34+00:00"
+  "fd1b538bd1aa": "2026-12-24T05:34+00:00",
+  "da6e53619f31": "2026-12-24T06:35+00:00",
+  "756e02bb3bc7": "2026-12-24T06:35+00:00",
+  "55832cba1b55": "2026-12-24T06:35+00:00",
+  "1c703b4546d9": "2026-12-24T06:35+00:00",
+  "25b5eec3152b": "2026-12-24T06:35+00:00",
+  "0a9de9e62533": "2026-12-24T06:35+00:00",
+  "bc68ca288715": "2026-12-24T06:35+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-24",
-  "llamadas": 7,
-  "notas": 27
+  "llamadas": 8,
+  "notas": 30
  },
  "ultima": {
-  "hora": "2026-12-24T05:34+00:00",
-  "titulares": 251,
-  "nuevos": 12,
+  "hora": "2026-12-24T06:35+00:00",
+  "titulares": 290,
+  "nuevos": 7,
   "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'economía Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "05:35:02 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "05:35:02 Fuente con problema: GN 'economía Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "05:35:02 251 titulares recientes; 12 nuevos a evaluar; 0 pendientes",
-   "05:35:02 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "05:35:09 Titular (10): Venezuela otorgó licencia de gas a británica Shell y firma contrato con la brasileña Eneva",
-   "05:35:10 Titular (9): Venezuela: Gold Reserve e IRH disputan proyecto aurífero con potencial capex inicial de US",
-   "05:35:10 Titular (6): Venezuela: Entre los anuncios de inversión y la administración de las expectativas"
+   "06:35:06 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "06:35:06 290 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
+   "06:35:06 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "06:35:14 Titular (9): Venezuela firma acuerdos con Shell y Eneva para impulsar proyectos de hidrocarburos",
+   "06:35:14 Titular (8): SLB inició un contrato de tres años con Shell en los campos Carito y Pirital de Venezuela",
+   "06:35:14 Titular (8): Mercado de valores venezolano cierra 2026 con balance altamente positivo y suma más de 16 "
   ]
  }
 }
