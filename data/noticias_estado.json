@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "977a6d103275": "2026-12-20T07:58+00:00",
-  "3baaee49fd3e": "2026-12-20T07:58+00:00",
-  "5ced6919a738": "2026-12-20T07:58+00:00",
-  "89edd890c3ee": "2026-12-20T07:58+00:00",
-  "b8ee6980a729": "2026-12-20T07:58+00:00",
-  "d942226f5841": "2026-12-20T08:41+00:00",
-  "7d2bb4c50b8d": "2026-12-20T08:41+00:00",
-  "14c11e499f2a": "2026-12-20T08:41+00:00",
   "25aeabe5e7c9": "2026-12-20T09:16+00:00",
   "e8799c0d7b55": "2026-12-20T09:16+00:00",
   "58ae156191fe": "2026-12-20T09:16+00:00",
@@ -1518,29 +1510,34 @@
   "0ca39b670626": "2026-12-24T07:52+00:00",
   "a56b6930cd64": "2026-12-24T07:52+00:00",
   "731822fcef31": "2026-12-24T07:52+00:00",
-  "ec8ee5ba1482": "2026-12-24T07:52+00:00"
+  "ec8ee5ba1482": "2026-12-24T07:52+00:00",
+  "fdf96425349c": "2026-12-24T08:52+00:00",
+  "096c3f34c2f2": "2026-12-24T08:52+00:00",
+  "479f2091f257": "2026-12-24T08:52+00:00",
+  "2e597f9362a5": "2026-12-24T08:52+00:00",
+  "e8a199b658ca": "2026-12-24T08:52+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-24",
-  "llamadas": 9,
-  "notas": 32
+  "llamadas": 10,
+  "notas": 34
  },
  "ultima": {
-  "hora": "2026-12-24T07:52+00:00",
-  "titulares": 293,
-  "nuevos": 10,
+  "hora": "2026-12-24T08:52+00:00",
+  "titulares": 292,
+  "nuevos": 5,
   "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "07:52:19 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "07:52:19 293 titulares recientes; 10 nuevos a evaluar; 0 pendientes",
-   "07:52:19 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "07:52:28 Titular (8): ¿Cuánto de su deuda puede pagar Venezuela?",
-   "07:52:28 Titular (7): NEO VALORES SOCIEDAD DE INVERSIÓN, S.A. | Aumento de capital a Bs. 750 millones"
+   "08:53:00 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "08:53:00 292 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
+   "08:53:00 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "08:53:09 Titular (7): Ecuador, Venezuela y Uruguay actualizan sus normas tributarias",
+   "08:53:09 Titular (7): \"Esperamos empezar a rentar vehículos en Venezuela y El Salvador el próximo año\""
   ]
  }
 }

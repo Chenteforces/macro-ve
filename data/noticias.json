@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-24T07:52+00:00",
+ "generado": "2026-12-24T08:52+00:00",
  "notas": [
+  {
+   "id": "2e597f9362a5",
+   "tipo": "titular",
+   "titular": "Ecuador, Venezuela y Uruguay actualizan sus normas tributarias",
+   "original": "Ecuador, Venezuela y Uruguay actualizan sus normas tributarias",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 7,
+   "fuente": "BeritaJejaring.co.id",
+   "url": "https://beritajejaring.co.id/es/reformas-fiscales-ecuador-venezuela-uruguay",
+   "publicado": "2026-12-24T08:08+00:00",
+   "generado": "2026-12-24T08:52+00:00",
+   "otros": []
+  },
   {
    "id": "da6e53619f31",
    "tipo": "titular",
@@ -27,6 +41,20 @@
    "url": "https://www.elnacional.com/columnas/2026/12/venezuela-entre-los-anuncios-de-inversion-y-la-administracion-de-las-expectativas/",
    "publicado": "2026-12-24T05:14+00:00",
    "generado": "2026-12-24T05:34+00:00",
+   "otros": []
+  },
+  {
+   "id": "e8a199b658ca",
+   "tipo": "titular",
+   "titular": "\"Esperamos empezar a rentar vehículos en Venezuela y El Salvador el próximo año\"",
+   "original": "\"Esperamos empezar a rentar vehículos en Venezuela y El Salvador el próximo año\"",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "LaRepublica.co",
+   "url": "https://www.larepublica.co/empresas/entrevista-con-aldemar-rodriguez-ceo-de-reizen-sobre-su-expansion-4553259",
+   "publicado": "2026-12-24T05:01+00:00",
+   "generado": "2026-12-24T08:52+00:00",
    "otros": []
   },
   {
@@ -4256,34 +4284,6 @@
    "url": "https://www.dw.com/es/vuelven-las-protestas-a-venezuela-manifestaciones-contra-salarios-de-miseria-y-bajas-pensiones/g-80069274",
    "publicado": "2026-12-20T23:18+00:00",
    "generado": "2026-12-21T04:29+00:00",
-   "otros": []
-  },
-  {
-   "id": "5099330abb13",
-   "tipo": "titular",
-   "titular": "Barragán: Exxon Mobil oficializa anuncio que corresponde a Pdvsa y régimen no reacciona",
-   "original": "Barragán: Exxon Mobil oficializa anuncio que corresponde a Pdvsa y régimen no reacciona",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "www.ventevenezuela.org",
-   "url": "https://www.ventevenezuela.org/en/barragan-exxon-mobil-oficializa-anuncio-corresponde-pdvsa-regimen-no-reacciona/",
-   "publicado": "2026-12-20T23:09+00:00",
-   "generado": "2026-12-21T03:21+00:00",
-   "otros": []
-  },
-  {
-   "id": "727991c04953",
-   "tipo": "titular",
-   "titular": "Deuda de Venezuela: claves para reestructurar US$237.000 millones",
-   "original": "Deuda de Venezuela: claves para reestructurar US$237.000 millones",
-   "resumen": "La deuda de Venezuela, estimada en US$237.000 millones, exige auditoría, negociación con acreedores y un acuerdo sostenible para recuperar el financiamiento.",
-   "categoria": "Internacional",
-   "puntaje": 9,
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/deuda-venezuela-reestructuracion/",
-   "publicado": "2026-12-20T22:39+00:00",
-   "generado": "2026-12-20T23:13+00:00",
    "otros": []
   }
  ]
