@@ -1,6 +1,62 @@
 {
- "generado": "2026-12-24T12:28+00:00",
+ "generado": "2026-12-24T13:35+00:00",
  "notas": [
+  {
+   "id": "5eb8f5dafdce",
+   "tipo": "titular",
+   "titular": "Aumentó más de 6% en bolívares: Pagan \"Bono de Corresponsabilidad y Formación\" de diciembre a docentes (+detalles)",
+   "original": "Aumentó más de 6% en bolívares: Pagan \"Bono de Corresponsabilidad y Formación\" de diciembre a docentes (+detalles)",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 7,
+   "fuente": "Banca y Negocios",
+   "url": "https://www.bancaynegocios.com/aumento-mas-de-6-porciento-en-bolivares-pagan-bono-de-corresponsabilidad-y-formacion-de-diciembre-a-docentes-detalles/",
+   "publicado": "2026-12-24T13:16+00:00",
+   "generado": "2026-12-24T13:35+00:00",
+   "otros": []
+  },
+  {
+   "id": "a7779dcaa33d",
+   "tipo": "titular",
+   "titular": "Asdrúbal Oliveros pidió modernizar la regulación para impulsar el ecosistema fintech en Venezuela",
+   "original": "Asdrúbal Oliveros pidió modernizar la regulación para impulsar el ecosistema fintech en Venezuela",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "LaPatilla.com",
+   "url": "https://lapatilla.com/2026/12/24/asdrubal-oliveros-pidio-modernizar-la-regulacion-para-impulsar-el-ecosistema-fintech-en-venezuela/",
+   "publicado": "2026-12-24T13:08+00:00",
+   "generado": "2026-12-24T13:35+00:00",
+   "otros": []
+  },
+  {
+   "id": "c32ae9da7b7e",
+   "tipo": "titular",
+   "titular": "La inflación golpea la mesa de Nochebuena: los alimentos que más han subido en 2026",
+   "original": "La inflación golpea la mesa de Nochebuena: los alimentos que más han subido en 2026",
+   "resumen": "",
+   "categoria": "Precios",
+   "puntaje": 6,
+   "fuente": "MUNDIARIO",
+   "url": "https://www.mundiario.com/economia/inflacion-golpea-mesa-nochebuena-alimentos-que-mas-han-subido-2026/20261224140234460431.html",
+   "publicado": "2026-12-24T13:02+00:00",
+   "generado": "2026-12-24T13:35+00:00",
+   "otros": []
+  },
+  {
+   "id": "523bc26b7b3b",
+   "tipo": "titular",
+   "titular": "Sistema Patria aprobó nuevos pagos de diciembre: quiénes reciben el cestaticket navideño",
+   "original": "Sistema Patria aprobó nuevos pagos de diciembre: quiénes reciben el cestaticket navideño",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 7,
+   "fuente": "Minuto60",
+   "url": "https://www.minuto60.com/economia/pagos-cestaticket-navideno-venezuela-monto-confirmado-subsidio/21579",
+   "publicado": "2026-12-24T12:52+00:00",
+   "generado": "2026-12-24T13:35+00:00",
+   "otros": []
+  },
   {
    "id": "94da23e862b1",
    "tipo": "titular",
@@ -359,6 +415,22 @@
    "publicado": "2026-12-23T22:05+00:00",
    "generado": "2026-12-23T22:12+00:00",
    "otros": []
+  },
+  {
+   "id": "dd5ae179b3c5",
+   "tipo": "titular",
+   "titular": "Venezuela celebra alcance de inversiones nacionales e internacionales en sector hidrocarburo",
+   "original": "Venezuela celebra alcance de inversiones nacionales e internacionales en sector hidrocarburo",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Ciudad Valencia",
+   "url": "https://www.ciudadvalencia.com.ve/celebran-inversiones-venezuela/",
+   "publicado": "2026-12-23T21:58+00:00",
+   "generado": "2026-12-24T13:35+00:00",
+   "otros": [
+    "\"Cerramos el año con nuevas inversiones para Venezuela\": Delcy Rodríguez celebra alcance de contratos en el sector hidrocarburos (Notitarde)"
+   ]
   },
   {
    "id": "64a46a075224",
@@ -4213,76 +4285,6 @@
    "otros": [
     "Diferencial cambiario es la mayor preocupación de empresarios de Maracaibo (Finanzas Digital)"
    ]
-  },
-  {
-   "id": "082a425268f7",
-   "tipo": "titular",
-   "titular": "Bloomberg: El renacer de los hoteles de lujo en Venezuela",
-   "original": "Bloomberg: El renacer de los hoteles de lujo en Venezuela",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "Tenemos Noticias",
-   "url": "https://tenemosnoticias.com/economia-y-finanzas/lapatilla-com/bloomberg-el-renacer-de-los-hoteles-de-lujo-en-venezuela/",
-   "publicado": "2026-12-21T11:35+00:00",
-   "generado": "2026-12-22T09:47+00:00",
-   "otros": []
-  },
-  {
-   "id": "c5a5e184684a",
-   "tipo": "titular",
-   "titular": "Falla en el Sistema de Control Fiscal y opacidad en KPMG: por quÃ© Venezuela necesita una auditorÃ­a independiente de su renta petrolera",
-   "original": "Falla en el Sistema de Control Fiscal y opacidad en KPMG: por quÃ© Venezuela necesita una auditorÃ­a independiente de su renta petrolera",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 7,
-   "fuente": "Aporrea",
-   "url": "https://www.aporrea.org/energia/a359819.html",
-   "publicado": "2026-12-21T11:32+00:00",
-   "generado": "2026-12-21T15:18+00:00",
-   "otros": []
-  },
-  {
-   "id": "7675c181cab1",
-   "tipo": "titular",
-   "titular": "Productores petroleros en Venezuela enfrentan gran tarea de reparar deteriorada infraestructura en 2027",
-   "original": "Productores petroleros en Venezuela enfrentan gran tarea de reparar deteriorada infraestructura en 2027",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "MarketScreener España",
-   "url": "https://es.marketscreener.com/noticias/productores-petroleros-en-venezuela-enfrentan-gran-tarea-de-reparar-deteriorada-infraestructura-en-2-ce7850d3d98bfe2d",
-   "publicado": "2026-12-21T11:08+00:00",
-   "generado": "2026-12-21T11:20+00:00",
-   "otros": []
-  },
-  {
-   "id": "a55f518dfa8d",
-   "tipo": "titular",
-   "titular": "Dólar Binance hoy: 1100 Bs y brecha de 16.11% con el BCV",
-   "original": "Dólar Binance hoy: 1100 Bs y brecha de 16.11% con el BCV",
-   "resumen": "",
-   "categoria": "Cambiario",
-   "puntaje": 7,
-   "fuente": "Criptotendencias",
-   "url": "https://www.criptotendencias.com/stablecoins/dolar-binance-hoy-venezuela-21-diciembre-2026/",
-   "publicado": "2026-12-21T10:31+00:00",
-   "generado": "2026-12-21T11:20+00:00",
-   "otros": []
-  },
-  {
-   "id": "4ce11b950497",
-   "tipo": "titular",
-   "titular": "El 60% de los venezolanos utiliza Cashea para realizar compras, principalmente de alimentos y medicamentos, según Consultores 21",
-   "original": "El 60% de los venezolanos utiliza Cashea para realizar compras, principalmente de alimentos y medicamentos, según Consultores 21",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "AlbertoNews",
-   "url": "https://albertonews.com/nacionales/el-60-de-los-venezolanos-utiliza-cashea-para-realizar-compras-principalmente-de-alimentos-y-medicamentos-segun-consultores-21/",
-   "publicado": "2026-12-21T10:20+00:00",
-   "generado": "2026-12-21T10:25+00:00",
-   "otros": []
   }
  ]
 }

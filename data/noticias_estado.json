@@ -1,27 +1,5 @@
 {
  "vistos": {
-  "76ca426fac1b": "2026-12-20T13:11+00:00",
-  "9cee7c8d512b": "2026-12-20T13:11+00:00",
-  "c5762e2aced0": "2026-12-20T13:11+00:00",
-  "d3474fb53285": "2026-12-20T13:11+00:00",
-  "0475e27cd289": "2026-12-20T13:11+00:00",
-  "879d29796274": "2026-12-20T13:11+00:00",
-  "fb52c25968b2": "2026-12-20T13:11+00:00",
-  "e80269c77298": "2026-12-20T13:11+00:00",
-  "a991851fe1d4": "2026-12-20T13:11+00:00",
-  "0be5ff8ef933": "2026-12-20T13:11+00:00",
-  "58af7dae5281": "2026-12-20T13:11+00:00",
-  "5642d44cf862": "2026-12-20T13:11+00:00",
-  "29775d16613c": "2026-12-20T13:11+00:00",
-  "e673b1357214": "2026-12-20T13:11+00:00",
-  "25211032ac68": "2026-12-20T13:11+00:00",
-  "456897c249ab": "2026-12-20T13:11+00:00",
-  "f76016d0659d": "2026-12-20T13:11+00:00",
-  "b47620f85247": "2026-12-20T13:11+00:00",
-  "5d606fde049c": "2026-12-20T13:11+00:00",
-  "e2cbc0573224": "2026-12-20T13:11+00:00",
-  "af818514a70a": "2026-12-20T13:11+00:00",
-  "2271f4d9325f": "2026-12-20T13:11+00:00",
   "7e4fb48c1407": "2026-12-20T14:02+00:00",
   "3fcee62c5a0c": "2026-12-20T14:02+00:00",
   "14ae16b99a40": "2026-12-20T14:02+00:00",
@@ -1520,29 +1498,59 @@
   "c5a9e5b62253": "2026-12-24T12:28+00:00",
   "250bdae62544": "2026-12-24T12:28+00:00",
   "dbe6d947e577": "2026-12-24T12:28+00:00",
-  "5c0317ac5a7a": "2026-12-24T12:28+00:00"
+  "5c0317ac5a7a": "2026-12-24T12:28+00:00",
+  "21687e8059ad": "2026-12-24T13:35+00:00",
+  "5eb8f5dafdce": "2026-12-24T13:35+00:00",
+  "a7be3c092dd9": "2026-12-24T13:35+00:00",
+  "a7779dcaa33d": "2026-12-24T13:35+00:00",
+  "c84025f5329b": "2026-12-24T13:35+00:00",
+  "62f46be07125": "2026-12-24T13:35+00:00",
+  "c32ae9da7b7e": "2026-12-24T13:35+00:00",
+  "bc515a085832": "2026-12-24T13:35+00:00",
+  "523bc26b7b3b": "2026-12-24T13:35+00:00",
+  "6bcfc8cf1272": "2026-12-24T13:35+00:00",
+  "72d5c66322f4": "2026-12-24T13:35+00:00",
+  "70820c1105ba": "2026-12-24T13:35+00:00",
+  "dd5ae179b3c5": "2026-12-24T13:35+00:00",
+  "a5a03f892b00": "2026-12-24T13:35+00:00"
  },
- "pendientes": [],
+ "pendientes": [
+  {
+   "id": "70820c1105ba",
+   "titulo": "Venezuela define líneas de base en el Archipiélago Los Testigos para delimitación marítima con Grenada",
+   "fuente": "2001 Online",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQa0ltWHZBTjFTYXVEZi1KdzVycUY4MDdFQ05fTUFZWURVZVZzVEdNdUg4Z2d6ZzVQSkVEd0hvRHNMQVZKZjlEbGlWeXpfNDJwajhYSDItbHpWZ2pPRnNkdFVqNFlQRzY5RGNXYVFpX2dKWlpPT0FwelY5YnRLcUlTWkhSbWtOdlo4eFNIODN4VHZyTEo3SmdvcURjQ0loemNzZ2FubmVfZDVKbmppR185ZlNWUWcyRFFlWWVoeU4wOUl6YzVhZ3hDeTI1WW9VWUE2X1ZuOF9yNnRHcEJrS0xBanFDRjVqdw?oc=5",
+   "fecha": "2026-12-23T22:52+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Política económica",
+   "relacionados": []
+  }
+ ],
  "cuota": {
   "fecha": "2026-12-24",
-  "llamadas": 18,
-  "notas": 45
+  "llamadas": 19,
+  "notas": 50
  },
  "ultima": {
-  "hora": "2026-12-24T12:28+00:00",
-  "titulares": 286,
-  "nuevos": 9,
-  "redactadas": 2,
+  "hora": "2026-12-24T13:35+00:00",
+  "titulares": 283,
+  "nuevos": 14,
+  "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "12:28:27 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "12:28:27 286 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
-   "12:28:27 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "12:28:33 Titular (9): Exportaciones petroleras venezolanas a EEUU dan otro giro en su reciente vaivén y suben 15",
-   "12:28:34 Titular (9): Venezuela otorga licencia a Shell para explorar gas y firma acuerdo con la brasileña Eneva"
+   "13:35:09 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "13:35:09 283 titulares recientes; 14 nuevos a evaluar; 0 pendientes",
+   "13:35:10 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "13:35:17 Titular (9): Venezuela celebra alcance de inversiones nacionales e internacionales en sector hidrocarbu",
+   "13:35:17 Titular (7): Aumentó más de 6% en bolívares: Pagan \"Bono de Corresponsabilidad y Formación\" de diciembr",
+   "13:35:17 Titular (7): Asdrúbal Oliveros pidió modernizar la regulación para impulsar el ecosistema fintech en Ve",
+   "13:35:18 Titular (7): Sistema Patria aprobó nuevos pagos de diciembre: quiénes reciben el cestaticket navideño",
+   "13:35:18 Titular (6): La inflación golpea la mesa de Nochebuena: los alimentos que más han subido en 2026"
   ]
  }
 }
