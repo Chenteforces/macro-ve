@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "f200b20de93c": "2026-12-20T07:10+00:00",
-  "58bd678e10d7": "2026-12-20T07:10+00:00",
-  "39d27c88a4d7": "2026-12-20T07:10+00:00",
-  "571ca8d51c85": "2026-12-20T07:10+00:00",
-  "1276139b6ffb": "2026-12-20T07:10+00:00",
   "977a6d103275": "2026-12-20T07:58+00:00",
   "3baaee49fd3e": "2026-12-20T07:58+00:00",
   "5ced6919a738": "2026-12-20T07:58+00:00",
@@ -1513,30 +1508,39 @@
   "1c703b4546d9": "2026-12-24T06:35+00:00",
   "25b5eec3152b": "2026-12-24T06:35+00:00",
   "0a9de9e62533": "2026-12-24T06:35+00:00",
-  "bc68ca288715": "2026-12-24T06:35+00:00"
+  "bc68ca288715": "2026-12-24T06:35+00:00",
+  "2fbf5d150402": "2026-12-24T07:52+00:00",
+  "52c8ff472c69": "2026-12-24T07:52+00:00",
+  "24ebccdd2032": "2026-12-24T07:52+00:00",
+  "a2d92a9f2216": "2026-12-24T07:52+00:00",
+  "9a3b02368a27": "2026-12-24T07:52+00:00",
+  "97f7c8d70f5b": "2026-12-24T07:52+00:00",
+  "0ca39b670626": "2026-12-24T07:52+00:00",
+  "a56b6930cd64": "2026-12-24T07:52+00:00",
+  "731822fcef31": "2026-12-24T07:52+00:00",
+  "ec8ee5ba1482": "2026-12-24T07:52+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-24",
-  "llamadas": 8,
-  "notas": 30
+  "llamadas": 9,
+  "notas": 32
  },
  "ultima": {
-  "hora": "2026-12-24T06:35+00:00",
-  "titulares": 290,
-  "nuevos": 7,
-  "redactadas": 3,
+  "hora": "2026-12-24T07:52+00:00",
+  "titulares": 293,
+  "nuevos": 10,
+  "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "06:35:06 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "06:35:06 290 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
-   "06:35:06 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "06:35:14 Titular (9): Venezuela firma acuerdos con Shell y Eneva para impulsar proyectos de hidrocarburos",
-   "06:35:14 Titular (8): SLB inició un contrato de tres años con Shell en los campos Carito y Pirital de Venezuela",
-   "06:35:14 Titular (8): Mercado de valores venezolano cierra 2026 con balance altamente positivo y suma más de 16 "
+   "07:52:19 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "07:52:19 293 titulares recientes; 10 nuevos a evaluar; 0 pendientes",
+   "07:52:19 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "07:52:28 Titular (8): ¿Cuánto de su deuda puede pagar Venezuela?",
+   "07:52:28 Titular (7): NEO VALORES SOCIEDAD DE INVERSIÓN, S.A. | Aumento de capital a Bs. 750 millones"
   ]
  }
 }

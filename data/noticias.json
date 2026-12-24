@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T06:35+00:00",
+ "generado": "2026-12-24T07:52+00:00",
  "notas": [
   {
    "id": "da6e53619f31",
@@ -430,6 +430,20 @@
    "url": "https://www.nytimes.com/es/2026/12/23/espanol/estados-unidos/venezuela-trump-rodriguez-machado.html",
    "publicado": "2026-12-23T19:36+00:00",
    "generado": "2026-12-23T19:57+00:00",
+   "otros": []
+  },
+  {
+   "id": "731822fcef31",
+   "tipo": "titular",
+   "titular": "NEO VALORES SOCIEDAD DE INVERSIÓN, S.A. | Aumento de capital a Bs. 750 millones",
+   "original": "NEO VALORES SOCIEDAD DE INVERSIÓN, S.A. | Aumento de capital a Bs. 750 millones",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/clasificado/neo-valores-aumento-capital-2026/",
+   "publicado": "2026-12-23T19:17+00:00",
+   "generado": "2026-12-24T07:52+00:00",
    "otros": []
   },
   {
@@ -1023,6 +1037,20 @@
    "url": "https://www.aporrea.org/actualidad/n427768.html",
    "publicado": "2026-12-23T12:18+00:00",
    "generado": "2026-12-24T00:18+00:00",
+   "otros": []
+  },
+  {
+   "id": "ec8ee5ba1482",
+   "tipo": "titular",
+   "titular": "¿Cuánto de su deuda puede pagar Venezuela?",
+   "original": "¿Cuánto de su deuda puede pagar Venezuela?",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 8,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/cuanto-de-su-deuda-puede-pagar-venezuela/",
+   "publicado": "2026-12-23T12:04+00:00",
+   "generado": "2026-12-24T07:52+00:00",
    "otros": []
   },
   {
@@ -4256,34 +4284,6 @@
    "url": "https://finanzasdigital.com/deuda-venezuela-reestructuracion/",
    "publicado": "2026-12-20T22:39+00:00",
    "generado": "2026-12-20T23:13+00:00",
-   "otros": []
-  },
-  {
-   "id": "0d4b9f6936f5",
-   "tipo": "titular",
-   "titular": "La burla de la bonificación y la asfixia salarial de los docentes venezolanos",
-   "original": "La burla de la bonificación y la asfixia salarial de los docentes venezolanos",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 7,
-   "fuente": "El Regional del Zulia",
-   "url": "https://diarioelregionaldelzulia.com/la-burla-de-la-bonificacion-y-la-asfixia-salarial-de-los-docentes-venezolanos/",
-   "publicado": "2026-12-20T22:21+00:00",
-   "generado": "2026-12-20T23:13+00:00",
-   "otros": []
-  },
-  {
-   "id": "6bb3d5992271",
-   "tipo": "titular",
-   "titular": "El negocio petrolero de Trump en Venezuela que podría no sobrevivirlo",
-   "original": "El negocio petrolero de Trump en Venezuela que podría no sobrevivirlo",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "Diario El Día de La Plata",
-   "url": "https://www.eldia.com/politica-y-economia/el-negocio-petrolero-de-trump-en-venezuela-que-podria-no-sobrevivirlo-politica-y-economia_1797804954",
-   "publicado": "2026-12-20T22:15+00:00",
-   "generado": "2026-12-20T22:24+00:00",
    "otros": []
   }
  ]
