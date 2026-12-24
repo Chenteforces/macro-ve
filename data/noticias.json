@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-24T13:35+00:00",
+ "generado": "2026-12-24T14:30+00:00",
  "notas": [
+  {
+   "id": "3e70c78315b1",
+   "tipo": "titular",
+   "titular": "Venezuela exportará seis contenedores de alga Eucheuma a España desde Nueva Esparta",
+   "original": "Venezuela exportará seis contenedores de alga Eucheuma a España desde Nueva Esparta",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": ".: El Sol de Margarita :.",
+   "url": "https://elsoldemargarita.com.ve/posts/post/id:259559/Eucheuma-a-Espa%C3%B1a",
+   "publicado": "2026-12-24T13:51+00:00",
+   "generado": "2026-12-24T14:30+00:00",
+   "otros": []
+  },
   {
    "id": "5eb8f5dafdce",
    "tipo": "titular",
@@ -370,6 +384,20 @@
    "url": "https://cactus24.com.ve/eduardo-pinate-asegura-que-los-aumentos-salariales-aplicaran-por-igual-a-trabajadores-publicos-y-privados/",
    "publicado": "2026-12-23T23:00+00:00",
    "generado": "2026-12-23T23:35+00:00",
+   "otros": []
+  },
+  {
+   "id": "70820c1105ba",
+   "tipo": "titular",
+   "titular": "Venezuela define líneas de base en el Archipiélago Los Testigos para delimitación marítima con Grenada",
+   "original": "Venezuela define líneas de base en el Archipiélago Los Testigos para delimitación marítima con Grenada",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 6,
+   "fuente": "2001 Online",
+   "url": "https://2001online.com/nacionales/venezuela-define-lineas-de-base-en-el-archipielago-los-testigos-para-delimitacion-maritima-con-grenada-20261223164700",
+   "publicado": "2026-12-23T22:52+00:00",
+   "generado": "2026-12-24T14:30+00:00",
    "otros": []
   },
   {
@@ -1104,6 +1132,20 @@
    "url": "https://www.nvinoticias.com/mundo/con-votacion-unanime-deroga-venezuela-la-ley-simon-bolivar/198012",
    "publicado": "2026-12-23T15:09+00:00",
    "generado": "2026-12-23T21:20+00:00",
+   "otros": []
+  },
+  {
+   "id": "f8206c215636",
+   "tipo": "titular",
+   "titular": "La Unión Europea prevé rebajar o eliminar aranceles al cacao, el café y el camarón de Venezuela desde enero",
+   "original": "La Unión Europea prevé rebajar o eliminar aranceles al cacao, el café y el camarón de Venezuela desde enero",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 8,
+   "fuente": "Yahoo",
+   "url": "https://es-us.noticias.yahoo.com/uni%C3%B3n-europea-prev%C3%A9-rebajar-eliminar-140310930.html",
+   "publicado": "2026-12-23T15:01+00:00",
+   "generado": "2026-12-24T14:30+00:00",
    "otros": []
   },
   {
@@ -4241,50 +4283,6 @@
    "publicado": "2026-12-21T12:06+00:00",
    "generado": "2026-12-22T04:47+00:00",
    "otros": []
-  },
-  {
-   "id": "4d1194c35e4a",
-   "tipo": "titular",
-   "titular": "Pensionados del IVSS recibirán en total 260 bolívares por enero y el segundo mes de aguinaldo",
-   "original": "Pensionados del IVSS recibirán en total 260 bolívares por enero y el segundo mes de aguinaldo",
-   "resumen": "El IVSS informó que este lunes 21 de diciembre depositará las dos asignaciones, calculadas sobre el salario mínimo vigente, congelado desde marzo de 2022. The post Pensionados del IVSS recibirán en total 260 bolívares po",
-   "categoria": "Fiscal",
-   "puntaje": 7,
-   "fuente": "El Nacional",
-   "url": "https://www.elnacional.com/2026/12/pensionados-recibiran-pension-de-enero-y-mes-de-aguinaldo/",
-   "publicado": "2026-12-21T12:01+00:00",
-   "generado": "2026-12-22T04:47+00:00",
-   "otros": []
-  },
-  {
-   "id": "7bbbff174348",
-   "tipo": "titular",
-   "titular": "Pensionados recibirán 260 bolívares por el pago de enero y el segundo mes de aguinaldo",
-   "original": "Pensionados recibirán 260 bolívares por el pago de enero y el segundo mes de aguinaldo",
-   "resumen": "El IVSS informó que este lunes 21 de diciembre depositará las dos asignaciones, calculadas sobre el salario mínimo vigente, congelado desde marzo de 2022. The post Pensionados recibirán 260 bolívares por el pago de enero",
-   "categoria": "Fiscal",
-   "puntaje": 6,
-   "fuente": "El Nacional",
-   "url": "https://www.elnacional.com/2026/12/pensionados-recibiran-pension-de-enero-y-mes-de-aguinaldo/",
-   "publicado": "2026-12-21T12:01+00:00",
-   "generado": "2026-12-21T12:16+00:00",
-   "otros": []
-  },
-  {
-   "id": "e52f82e5c2d6",
-   "tipo": "titular",
-   "titular": "Diferencial cambiario es la mayor preocupación de los empresarios de Maracaibo",
-   "original": "Diferencial cambiario es la mayor preocupación de los empresarios de Maracaibo",
-   "resumen": "Diferencial cambiario es la mayor preocupacion de empresarios de maracaibo (67%), seguido de la carga tributaria (62%).",
-   "categoria": "Finanzas y banca",
-   "puntaje": 7,
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/diferencial-cambiario-es-la-mayor-preocupacion-de-empresarios-de-maracaibo/",
-   "publicado": "2026-12-21T11:56+00:00",
-   "generado": "2026-12-21T12:16+00:00",
-   "otros": [
-    "Diferencial cambiario es la mayor preocupación de empresarios de Maracaibo (Finanzas Digital)"
-   ]
   }
  ]
 }

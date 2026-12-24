@@ -1,22 +1,5 @@
 {
  "vistos": {
-  "7e4fb48c1407": "2026-12-20T14:02+00:00",
-  "3fcee62c5a0c": "2026-12-20T14:02+00:00",
-  "14ae16b99a40": "2026-12-20T14:02+00:00",
-  "e617439c244f": "2026-12-20T14:02+00:00",
-  "60258d85b16e": "2026-12-20T14:02+00:00",
-  "3939bba46cba": "2026-12-20T14:02+00:00",
-  "b17d8f58fd37": "2026-12-20T14:02+00:00",
-  "b1a282866933": "2026-12-20T14:02+00:00",
-  "bc6e665f3550": "2026-12-20T14:02+00:00",
-  "545e2ce38497": "2026-12-20T14:02+00:00",
-  "76f9a1f8c789": "2026-12-20T14:02+00:00",
-  "b1814a6284dc": "2026-12-20T14:02+00:00",
-  "ed21da50b4cd": "2026-12-20T14:02+00:00",
-  "4411f6208dfc": "2026-12-20T14:02+00:00",
-  "145454d15b2f": "2026-12-20T14:02+00:00",
-  "96456ac688cb": "2026-12-20T14:02+00:00",
-  "758bb07f00b9": "2026-12-20T14:02+00:00",
   "80115d175886": "2026-12-20T14:58+00:00",
   "0d0bd92deb88": "2026-12-20T14:58+00:00",
   "1fd7cb8f3af0": "2026-12-20T14:58+00:00",
@@ -1512,45 +1495,41 @@
   "72d5c66322f4": "2026-12-24T13:35+00:00",
   "70820c1105ba": "2026-12-24T13:35+00:00",
   "dd5ae179b3c5": "2026-12-24T13:35+00:00",
-  "a5a03f892b00": "2026-12-24T13:35+00:00"
+  "a5a03f892b00": "2026-12-24T13:35+00:00",
+  "a76eb8d57412": "2026-12-24T14:30+00:00",
+  "dd9a2fa53919": "2026-12-24T14:30+00:00",
+  "bdfd8a588d12": "2026-12-24T14:30+00:00",
+  "1e5850275fe7": "2026-12-24T14:30+00:00",
+  "af5d81566417": "2026-12-24T14:30+00:00",
+  "3e70c78315b1": "2026-12-24T14:30+00:00",
+  "ce5e35d60609": "2026-12-24T14:30+00:00",
+  "026a390692e8": "2026-12-24T14:30+00:00",
+  "c71b7bc5b06c": "2026-12-24T14:30+00:00",
+  "e5eb5dcb4883": "2026-12-24T14:30+00:00",
+  "f8206c215636": "2026-12-24T14:30+00:00"
  },
- "pendientes": [
-  {
-   "id": "70820c1105ba",
-   "titulo": "Venezuela define líneas de base en el Archipiélago Los Testigos para delimitación marítima con Grenada",
-   "fuente": "2001 Online",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQa0ltWHZBTjFTYXVEZi1KdzVycUY4MDdFQ05fTUFZWURVZVZzVEdNdUg4Z2d6ZzVQSkVEd0hvRHNMQVZKZjlEbGlWeXpfNDJwajhYSDItbHpWZ2pPRnNkdFVqNFlQRzY5RGNXYVFpX2dKWlpPT0FwelY5YnRLcUlTWkhSbWtOdlo4eFNIODN4VHZyTEo3SmdvcURjQ0loemNzZ2FubmVfZDVKbmppR185ZlNWUWcyRFFlWWVoeU4wOUl6YzVhZ3hDeTI1WW9VWUE2X1ZuOF9yNnRHcEJrS0xBanFDRjVqdw?oc=5",
-   "fecha": "2026-12-23T22:52+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Política económica",
-   "relacionados": []
-  }
- ],
+ "pendientes": [],
  "cuota": {
   "fecha": "2026-12-24",
-  "llamadas": 19,
-  "notas": 50
+  "llamadas": 20,
+  "notas": 53
  },
  "ultima": {
-  "hora": "2026-12-24T13:35+00:00",
+  "hora": "2026-12-24T14:30+00:00",
   "titulares": 283,
-  "nuevos": 14,
-  "redactadas": 5,
+  "nuevos": 11,
+  "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "13:35:09 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "13:35:09 283 titulares recientes; 14 nuevos a evaluar; 0 pendientes",
-   "13:35:10 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "13:35:17 Titular (9): Venezuela celebra alcance de inversiones nacionales e internacionales en sector hidrocarbu",
-   "13:35:17 Titular (7): Aumentó más de 6% en bolívares: Pagan \"Bono de Corresponsabilidad y Formación\" de diciembr",
-   "13:35:17 Titular (7): Asdrúbal Oliveros pidió modernizar la regulación para impulsar el ecosistema fintech en Ve",
-   "13:35:18 Titular (7): Sistema Patria aprobó nuevos pagos de diciembre: quiénes reciben el cestaticket navideño",
-   "13:35:18 Titular (6): La inflación golpea la mesa de Nochebuena: los alimentos que más han subido en 2026"
+   "14:30:40 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "14:30:40 283 titulares recientes; 11 nuevos a evaluar; 1 pendientes",
+   "14:30:40 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "14:30:47 Titular (8): La Unión Europea prevé rebajar o eliminar aranceles al cacao, el café y el camarón de Vene",
+   "14:30:47 Titular (7): Venezuela exportará seis contenedores de alga Eucheuma a España desde Nueva Esparta",
+   "14:30:47 Titular (6): Venezuela define líneas de base en el Archipiélago Los Testigos para delimitación marítima"
   ]
  }
 }
