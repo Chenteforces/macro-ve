@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "eab76d8889f3": "2026-12-20T01:56+00:00",
-  "2924f008af3f": "2026-12-20T01:56+00:00",
-  "5c8cf0832bac": "2026-12-20T01:56+00:00",
-  "0b467d5ec76e": "2026-12-20T01:56+00:00",
-  "e39b828688c6": "2026-12-20T01:56+00:00",
   "0a1b26f2794d": "2026-12-20T02:37+00:00",
   "e7b45d6056da": "2026-12-20T02:37+00:00",
   "08590b9c5a1b": "2026-12-20T02:37+00:00",
@@ -1507,57 +1502,17 @@
   "fc35ca3f4bb4": "2026-12-24T01:41+00:00",
   "fc581e53cef0": "2026-12-24T01:41+00:00",
   "f0d947e66cb0": "2026-12-24T01:41+00:00",
-  "c381124a9743": "2026-12-24T01:41+00:00"
+  "c381124a9743": "2026-12-24T01:41+00:00",
+  "cae3e2b3170d": "2026-12-24T02:32+00:00",
+  "93f16995f673": "2026-12-24T02:32+00:00",
+  "ed92be9c3a8d": "2026-12-24T02:32+00:00",
+  "4fbdf16856e2": "2026-12-24T02:32+00:00",
+  "384d98e3033e": "2026-12-24T02:32+00:00",
+  "5956a2b28d94": "2026-12-24T02:32+00:00",
+  "a7cf96a4ad81": "2026-12-24T02:32+00:00",
+  "133d5987268f": "2026-12-24T02:32+00:00"
  },
  "pendientes": [
-  {
-   "id": "26f882bd4cc5",
-   "titulo": "Los dólares digitales ya son \"moneda corriente\" en Venezuela: ¿Pueden serlo otras criptomonedas?",
-   "fuente": "El Impulso",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS2hUdmlyRF9CLTF0Rmpva281R2YtdkdvaGN6ZjBkU3k5VjcwdWFBWmFrWUpwbDN3ODhTSHVOMjBYUTZ6UzBXYzlIRHlTSFdzUWk4c3VNUEhkRGtFaFNtNHNQN2hMci1VV2F4UlEyYk40cmtMMDN4MkZaLVRMN1ZKQ0FCeE9YSjVPV3dPdThlZlUyWjlpTVNSTG5xVGlvVUI5NlRWQk9kTDFJeDFXR3M1UEVrbFBqTDdINzRiRGU5ckhLVnh2dFI5cw?oc=5",
-   "fecha": "2026-12-23T19:10+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Finanzas y banca",
-   "relacionados": []
-  },
-  {
-   "id": "302c8b7f16a3",
-   "titulo": "Tras golpe del terremoto en Maiquetía, sector aéreo proyecta repunte para 2027",
-   "fuente": "Correo del Caroní",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON0llVnQwbTFqQWJKTG5OQ2lPY3hMQnE2MEp0cDE0enR4N0JkUllPLVFSTk05aVNaUkxVbVM5SDV6WWt6QmVaMllqV1Q1OGZ3eHRLaWZLRjdiRjBxSlJFTU1CLWF1RXlvU2pIeHloUENzSzJ6WHRld29QWURoaVNyWW8zYWhzWHNzMWJjeTVIakItQnI5ZWY3N28tUEtBSlh0enhORWZDdW9LVXY2ZFQ0S1d4ZTZHbTNQdDhPSTVxaXQ?oc=5",
-   "fecha": "2026-12-23T18:50+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Empresas e inversión",
-   "relacionados": []
-  },
-  {
-   "id": "8d4a22708d90",
-   "titulo": "Tiendas Maiso se posiciona como la juguetería líder de Venezuela con la distribución de marcas americanas",
-   "fuente": "Radio America",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRjQ4WnMxQVk1QmpRSVhrNzhyVjBMdTR0N3BMSjFNUmh2d1FLM3lCMW1OV1pqZktESkRvOVNsWmhMenVBTmxtQ2l0Uk0wcGpGV3dnVnJ2Q1h2UGZXRndPYlBmZVJtLU9yUDh3Q0YwczR6QjhhVXV5eXVVQnpDcjEtaUFFMDBRSnk1cjRPUW9fTnl2dEF5MTBTOUtOUm1IOU9PWUxNTkZfTFJHUmR3ZUcyUVNqZmtVYUlLM0g4b2hyYUhLWE5ubnhSWDdRX0tCams?oc=5",
-   "fecha": "2026-12-23T18:33+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Empresas e inversión",
-   "relacionados": []
-  },
-  {
-   "id": "082fca1fa9cf",
-   "titulo": "Patria aprueba cestaticket navideño y otros beneficios para trabajadores universitarios",
-   "fuente": "TalCual Digital",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTmdnWnR2VHBXWG9JT19ZdTdDcU5NYjE5MjV6aFR6SW9qTVRNa2lUZlZUUlJwWGFHdzdvY2tqdEU1VUx4d1N3VW1sUmtDQWdXLTNnZW9hbEZlMjlzWlBvNXdhTGRFUkZ5Y2VNUzhJRF84ek1faElpcWZkLWRCVERHR1I3OGJVblE1UExIWFh3U1hSME9EWXo5TWdjN3hoTmV0YUg2SGhxN20xeW5tMmk1QndxWWNyUFNYaGZGZmdsWmplZw?oc=5",
-   "fecha": "2026-12-23T18:23+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Fiscal",
-   "relacionados": []
-  },
   {
    "id": "38eb007a5460",
    "titulo": "Venezuela proyecta mejoras en su economía en los próximos...",
@@ -1633,27 +1588,28 @@
  ],
  "cuota": {
   "fecha": "2026-12-24",
-  "llamadas": 2,
-  "notas": 10
+  "llamadas": 4,
+  "notas": 15
  },
  "ultima": {
-  "hora": "2026-12-24T01:41+00:00",
-  "titulares": 292,
-  "nuevos": 17,
+  "hora": "2026-12-24T02:32+00:00",
+  "titulares": 287,
+  "nuevos": 8,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "01:41:40 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "01:41:40 292 titulares recientes; 17 nuevos a evaluar; 10 pendientes",
-   "01:41:40 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "01:41:48 Titular (7): Cámara de juguetes proyecta culminar 2026 con 10 % de crecimiento",
-   "01:41:48 Titular (7): Consecomercio llama a respetar la tasa oficial del BCV y advierte riesgos legales – Notici",
-   "01:41:48 Titular (6): Otorgan casa por cárcel con grillete electrónico a Pedro Tellechea y otros dos implicados ",
-   "01:41:48 Titular (6): Fedenaga plantea reactivar estaciones de servicio rurales",
-   "01:41:48 Titular (6): Tasa de Cambio BCV 28 de diciembre de 2026: 949,2226 Bs/USD (+0,027%)"
+   "02:32:35 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "02:32:35 287 titulares recientes; 8 nuevos a evaluar; 10 pendientes",
+   "02:32:35 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "02:32:36 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "02:32:42 Titular (6): Hechos 2026 | Venezuela y Colombia post 3E: una compleja relación",
+   "02:32:43 Titular (6): Los dólares digitales ya son \"moneda corriente\" en Venezuela: ¿Pueden serlo otras criptomo",
+   "02:32:43 Titular (6): Tras golpe del terremoto en Maiquetía, sector aéreo proyecta repunte para 2027",
+   "02:32:44 Titular (6): Tiendas Maiso se posiciona como la juguetería líder de Venezuela con la distribución de ma",
+   "02:32:44 Titular (6): Patria aprueba cestaticket navideño y otros beneficios para trabajadores universitarios"
   ]
  }
 }
