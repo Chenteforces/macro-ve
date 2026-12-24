@@ -1,6 +1,64 @@
 {
- "generado": "2026-12-24T15:22+00:00",
+ "generado": "2026-12-24T16:18+00:00",
  "notas": [
+  {
+   "id": "f2900dd1777d",
+   "tipo": "titular",
+   "titular": "Intercambio comercial entre Venezuela y Colombia alcanza $1.160 millones hasta octubre",
+   "original": "Intercambio comercial entre Venezuela y Colombia alcanza $1.160 millones hasta octubre",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 8,
+   "fuente": "EL UNIVERSAL",
+   "url": "https://www.eluniversal.com/economia/247950/intercambio-comercial-entre-venezuela-y-colombia-alcanza-1160-millones-hasta-octubre",
+   "publicado": "2026-12-24T16:06+00:00",
+   "generado": "2026-12-24T16:18+00:00",
+   "otros": []
+  },
+  {
+   "id": "6308d224b9bc",
+   "tipo": "titular",
+   "titular": "Advierten que escasez de diésel y fallas eléctricas golpean al sector agropecuario",
+   "original": "Advierten que escasez de diésel y fallas eléctricas golpean al sector agropecuario",
+   "resumen": "La Federación Nacional de Ganaderos (Fedenaga) hizo un llamado al Ejecutivo Nacional para normalizar el despacho de carburantes en las estaciones de servicio situadas en zonas rurales, advirtiendo que el sector agropecua",
+   "categoria": "Petróleo y energía",
+   "puntaje": 7,
+   "fuente": "Descifrado",
+   "url": "https://www.descifrado.com/2026/12/24/advierten-que-escasez-de-diesel-y-fallas-electricas-golpean-al-sector-agropecuario/",
+   "publicado": "2026-12-24T15:45+00:00",
+   "generado": "2026-12-24T16:18+00:00",
+   "otros": []
+  },
+  {
+   "id": "4540a20f3fb9",
+   "tipo": "titular",
+   "titular": "Yván Gil: El Niño reducirá lluvias en Venezuela hasta abril y eleva la demanda eléctrica en 10,23 %",
+   "original": "Yván Gil: El Niño reducirá lluvias en Venezuela hasta abril y eleva la demanda eléctrica en 10,23 %",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 7,
+   "fuente": "EL UNIVERSAL",
+   "url": "https://www.eluniversal.com/venezuela/247946/yvan-gil-el-nino-reducira-lluvias-en-venezuela-hasta-abril-y-eleva-la-demanda-electrica-en-1023",
+   "publicado": "2026-12-24T15:32+00:00",
+   "generado": "2026-12-24T16:18+00:00",
+   "otros": [
+    "Magnate naviero venezolano asegura que su detención se produjo por intentar recuperar monto adeudado por PDVSA (PortalPortuario)"
+   ]
+  },
+  {
+   "id": "5fe5d6bce475",
+   "tipo": "titular",
+   "titular": "De 6.500 a 9.000 por minuto: pago móvil cierra 2026 con 390 millones de operaciones mensuales",
+   "original": "De 6.500 a 9.000 por minuto: pago móvil cierra 2026 con 390 millones de operaciones mensuales",
+   "resumen": "Venezuela cierra el año con una expansión en el sector digital que supera la media de América Latina, apalancada en las opciones de crédito al consumo, las transferencias inmediatas y las monedas digitales. Así lo dio a ",
+   "categoria": "Finanzas y banca",
+   "puntaje": 8,
+   "fuente": "Descifrado",
+   "url": "https://www.descifrado.com/2026/12/24/de-6-500-a-9-000-por-minuto-pago-movil-cierra-2026-con-390-millones-de-operaciones-mensuales/",
+   "publicado": "2026-12-24T15:23+00:00",
+   "generado": "2026-12-24T16:18+00:00",
+   "otros": []
+  },
   {
    "id": "85694b4102f3",
    "tipo": "titular",
@@ -167,6 +225,20 @@
    "url": "https://t.co/lJldOlR9PE",
    "publicado": "2026-12-24T11:32+00:00",
    "generado": "2026-12-24T11:43+00:00",
+   "otros": []
+  },
+  {
+   "id": "38255e4c6844",
+   "tipo": "titular",
+   "titular": "Reino Unido descarta intervenir en devolución de oro venezolano retenido en el Banco de Inglaterra",
+   "original": "Reino Unido descarta intervenir en devolución de oro venezolano retenido en el Banco de Inglaterra",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 7,
+   "fuente": "Promar TV",
+   "url": "https://www.promar.tv/2026/12/09/reino-unido-descarta-intervenir-en-devolucion-de-oro-venezolano-retenido-en-el-banco-de-inglaterra/",
+   "publicado": "2026-12-24T11:08+00:00",
+   "generado": "2026-12-24T16:18+00:00",
    "otros": []
   },
   {
@@ -4210,76 +4282,6 @@
    "url": "https://albertonews.com/principales/bloomberg-de-us20-a-us208-por-noche-el-renacer-de-los-hoteles-de-lujo-en-venezuela/",
    "publicado": "2026-12-21T12:50+00:00",
    "generado": "2026-12-21T14:24+00:00",
-   "otros": []
-  },
-  {
-   "id": "b03534535e89",
-   "tipo": "titular",
-   "titular": "BCV y ABV abordan agenda 2027 en ciberseguridad, crédito, estabilidad macroeconómica y salida de la lista gris del GAFI",
-   "original": "BCV y ABV abordan agenda 2027 en ciberseguridad, crédito, estabilidad macroeconómica y salida de la lista gris del GAFI",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 9,
-   "fuente": "Banca y Negocios",
-   "url": "https://www.bancaynegocios.com/bcv-y-abv-abordan-agenda-2027-en-ciberseguridad-credito-estabilidad-macroeconomica-y-salida-de-la-lista-gris-del-gafi/",
-   "publicado": "2026-12-21T12:48+00:00",
-   "generado": "2026-12-21T13:28+00:00",
-   "otros": []
-  },
-  {
-   "id": "6b27a21d62b0",
-   "tipo": "titular",
-   "titular": "Tasa de Cambio BCV 21 de diciembre de 2026: 947,4028 Bs/USD",
-   "original": "Tasa de Cambio BCV 21 de diciembre de 2026: 947,4028 Bs/USD",
-   "resumen": "",
-   "categoria": "Cambiario",
-   "puntaje": 9,
-   "fuente": "El Diario de Guayana",
-   "url": "https://eldiariodeguayana.com.ve/tasa-de-cambio-bcv-21-de-diciembre-de-2026-9474028-bs-usd/",
-   "publicado": "2026-12-21T12:45+00:00",
-   "generado": "2026-12-21T14:24+00:00",
-   "otros": []
-  },
-  {
-   "id": "cf1f4799bac6",
-   "tipo": "titular",
-   "titular": "Delcy Rodríguez acuerda con firma italiana GKSD modernizar tres hospitales en Venezuela",
-   "original": "Delcy Rodríguez acuerda con firma italiana GKSD modernizar tres hospitales en Venezuela",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 6,
-   "fuente": "El Aragueño",
-   "url": "https://elaragueno.com.ve/delcy-rodriguez-acuerda-con-firma-italiana-gksd-modernizar-tres-hospitales-en-venezuela/",
-   "publicado": "2026-12-21T12:40+00:00",
-   "generado": "2026-12-22T01:57+00:00",
-   "otros": []
-  },
-  {
-   "id": "0776627bdbee",
-   "tipo": "titular",
-   "titular": "¿Cuántos emprendedores podrían pasar a la formalidad tras las reformas fiscales según Cavecom-E?",
-   "original": "¿Cuántos emprendedores podrían pasar a la formalidad tras las reformas fiscales según Cavecom-E?",
-   "resumen": "El presidente de la Cámara Venezolana de Comercio Electrónico (Cavecom-E), Richard Ujueta, afirmó que la simplificación de trámites administrativos y las recientes reformas fiscales abrirán el camino para integrar a la e",
-   "categoria": "Fiscal",
-   "puntaje": 7,
-   "fuente": "Descifrado",
-   "url": "https://www.descifrado.com/2026/12/21/cuantos-emprendedores-podrian-pasar-a-la-formalidad-tras-las-reformas-fiscales-segun-cavecom-e/",
-   "publicado": "2026-12-21T12:38+00:00",
-   "generado": "2026-12-21T14:24+00:00",
-   "otros": []
-  },
-  {
-   "id": "29a3c5a97736",
-   "tipo": "titular",
-   "titular": "Federación de Caficultores proyecta cerrar 2026 con 3,8 millones de plantas sembradas en Venezuela",
-   "original": "Federación de Caficultores proyecta cerrar 2026 con 3,8 millones de plantas sembradas en Venezuela",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "El Aragueño",
-   "url": "https://elaragueno.com.ve/federacion-de-caficultores-proyecta-cerrar-2026-con-38-millones-de-plantas-sembradas-en-venezuela/",
-   "publicado": "2026-12-21T12:36+00:00",
-   "generado": "2026-12-21T23:48+00:00",
    "otros": []
   }
  ]

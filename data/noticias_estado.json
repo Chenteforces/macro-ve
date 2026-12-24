@@ -1,8 +1,5 @@
 {
  "vistos": {
-  "f73851c1f66d": "2026-12-20T15:35+00:00",
-  "704440e46d02": "2026-12-20T15:35+00:00",
-  "2c84879e8085": "2026-12-20T15:35+00:00",
   "18ebb0a96644": "2026-12-20T16:37+00:00",
   "91742ce7d6a9": "2026-12-20T16:37+00:00",
   "7351bf56cc4d": "2026-12-20T16:37+00:00",
@@ -1509,32 +1506,81 @@
   "d13741f74e91": "2026-12-24T15:22+00:00",
   "684ea325355c": "2026-12-24T15:22+00:00",
   "8202c50ca104": "2026-12-24T15:22+00:00",
-  "8d09d85956f2": "2026-12-24T15:22+00:00"
+  "8d09d85956f2": "2026-12-24T15:22+00:00",
+  "b599e1c5dd24": "2026-12-24T16:18+00:00",
+  "f2900dd1777d": "2026-12-24T16:18+00:00",
+  "a7078137fa63": "2026-12-24T16:18+00:00",
+  "5dbbe39fa27c": "2026-12-24T16:18+00:00",
+  "bc88dffcb155": "2026-12-24T16:18+00:00",
+  "cbc445c6bb7d": "2026-12-24T16:18+00:00",
+  "94b7b4061f9a": "2026-12-24T16:18+00:00",
+  "0d835e7bf75e": "2026-12-24T16:18+00:00",
+  "6308d224b9bc": "2026-12-24T16:18+00:00",
+  "42d74c164436": "2026-12-24T16:18+00:00",
+  "19fe67a53c2c": "2026-12-24T16:18+00:00",
+  "2e6d2c20aafb": "2026-12-24T16:18+00:00",
+  "44d173dcbbdb": "2026-12-24T16:18+00:00",
+  "4540a20f3fb9": "2026-12-24T16:18+00:00",
+  "436879d47033": "2026-12-24T16:18+00:00",
+  "dcfe094cb87f": "2026-12-24T16:18+00:00",
+  "5fe5d6bce475": "2026-12-24T16:18+00:00",
+  "77c1fdeb1214": "2026-12-24T16:18+00:00",
+  "51d4a36f85ea": "2026-12-24T16:18+00:00",
+  "b23d82943262": "2026-12-24T16:18+00:00",
+  "e3855e8ce99f": "2026-12-24T16:18+00:00",
+  "3205cf6a94c3": "2026-12-24T16:18+00:00",
+  "56bb9c29cfed": "2026-12-24T16:18+00:00",
+  "38255e4c6844": "2026-12-24T16:18+00:00",
+  "5623e2bed852": "2026-12-24T16:18+00:00",
+  "cbff0c7d3a6a": "2026-12-24T16:18+00:00"
  },
- "pendientes": [],
+ "pendientes": [
+  {
+   "id": "42d74c164436",
+   "titulo": "Venezuela y Francia revisan acuerdos de conectividad aérea y cooperación estratégica en Caracas",
+   "fuente": "Extra News Mundo",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XSnpVN0N5UXRNenFlVzkwLTVSWUZxMTAyVU43c2dlT1U0NlJoT1lYd01fTFFISTU3dnlRNWFvRmNHMFdqZ2U1U09UMmExUXRubVF6SUxsTU93cUZabHpOMXFZa2dGTFhJOGt5eWd3VXRrLUtRTlJvNVVQdHc0ZDg?oc=5",
+   "fecha": "2026-12-24T15:42+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Comercio exterior",
+   "relacionados": [
+    "Venezuela y Francia revisan acuerdos aéreos y fijan directrices técnicas con participación del INAC (EL UNIVERSAL)"
+   ],
+   "alternas": [
+    {
+     "titulo": "Venezuela y Francia revisan acuerdos aéreos y fijan directrices técnicas con participación del INAC",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZzdDSFlLYVZfaTM0dXRKaWswZ0pDRm4wZktNUERETGxPb3ZkOTk4VzFjV011X1l6X1oyYkN5SmtjQnF3Y1NJd2FaTl9kYV9pb1hoZ0hCaUFmNVlfNm1kYWlzT2JXTDFOU2FwTWRVX2NDZ2FKLS1RZWx6TEczRGZHRW5ld29jX1dEWE82ZTlZc2gtUmdUNUR1TVF0blgyODdsNjRScVNHZlpmV01IckNnSWRUZGVzSEZydFZqLTY4ZENpWjlqWFZocnRFRktXcm5QOFF4M1I2blktUm5N?oc=5",
+     "fuente": "EL UNIVERSAL"
+    }
+   ]
+  }
+ ],
  "cuota": {
   "fecha": "2026-12-24",
-  "llamadas": 22,
-  "notas": 57
+  "llamadas": 24,
+  "notas": 62
  },
  "ultima": {
-  "hora": "2026-12-24T15:22+00:00",
-  "titulares": 277,
-  "nuevos": 18,
-  "redactadas": 4,
+  "hora": "2026-12-24T16:18+00:00",
+  "titulares": 278,
+  "nuevos": 26,
+  "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "15:22:51 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "15:22:51 277 titulares recientes; 18 nuevos a evaluar; 0 pendientes",
-   "15:22:51 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "15:22:52 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "15:23:00 Titular (9): Chevron, Eni, GeoPark y Ecopetrol mueven sus fichas en Venezuela para reactivar el negocio",
-   "15:23:00 Titular (8): Disputa legal y decisiones de EEUU definen el futuro de la mina de oro Siembra Minera en V",
-   "15:23:00 Titular (8): Comercio entre Colombia y Venezuela incrementó en un 21% con respecto a 2025",
-   "15:23:00 Titular (6): Sector juguetero venezolano estima un 20 por ciento de crecimiento para el año 2027"
+   "16:18:42 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "16:18:42 278 titulares recientes; 26 nuevos a evaluar; 0 pendientes",
+   "16:18:42 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "16:18:43 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "16:18:51 Titular (8): Intercambio comercial entre Venezuela y Colombia alcanza $1.160 millones hasta octubre",
+   "16:18:51 Titular (8): De 6.500 a 9.000 por minuto: pago móvil cierra 2026 con 390 millones de operaciones mensua",
+   "16:18:51 Titular (7): Advierten que escasez de diésel y fallas eléctricas golpean al sector agropecuario",
+   "16:18:52 Titular (7): Yván Gil: El Niño reducirá lluvias en Venezuela hasta abril y eleva la demanda eléctrica e",
+   "16:18:52 Titular (7): Reino Unido descarta intervenir en devolución de oro venezolano retenido en el Banco de In"
   ]
  }
 }
