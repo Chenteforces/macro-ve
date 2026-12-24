@@ -1,19 +1,5 @@
 {
  "vistos": {
-  "0a1b26f2794d": "2026-12-20T02:37+00:00",
-  "e7b45d6056da": "2026-12-20T02:37+00:00",
-  "08590b9c5a1b": "2026-12-20T02:37+00:00",
-  "00a6479b4a26": "2026-12-20T02:37+00:00",
-  "2ba492fdf41e": "2026-12-20T02:37+00:00",
-  "af7dceeaa845": "2026-12-20T02:37+00:00",
-  "a6a855e7d649": "2026-12-20T02:37+00:00",
-  "2769f8c08ddc": "2026-12-20T02:37+00:00",
-  "43ef2720ce26": "2026-12-20T03:20+00:00",
-  "7c587a888b1c": "2026-12-20T03:20+00:00",
-  "d1e4f6983ef1": "2026-12-20T03:20+00:00",
-  "834812eb6bb2": "2026-12-20T03:20+00:00",
-  "9706276795bf": "2026-12-20T03:20+00:00",
-  "e6ff98c3db4c": "2026-12-20T03:20+00:00",
   "7067a4040eb2": "2026-12-20T04:14+00:00",
   "78ad88c3acad": "2026-12-20T04:14+00:00",
   "6ea51c47366a": "2026-12-20T04:14+00:00",
@@ -1510,55 +1496,32 @@
   "384d98e3033e": "2026-12-24T02:32+00:00",
   "5956a2b28d94": "2026-12-24T02:32+00:00",
   "a7cf96a4ad81": "2026-12-24T02:32+00:00",
-  "133d5987268f": "2026-12-24T02:32+00:00"
+  "133d5987268f": "2026-12-24T02:32+00:00",
+  "99edb775b0b6": "2026-12-24T03:33+00:00",
+  "6371e1352a07": "2026-12-24T03:33+00:00",
+  "2e17f4c03356": "2026-12-24T03:33+00:00",
+  "97c159aa96d9": "2026-12-24T03:33+00:00",
+  "08c1eac67992": "2026-12-24T03:33+00:00",
+  "9afb5f5abc13": "2026-12-24T03:33+00:00",
+  "4561a4349703": "2026-12-24T03:33+00:00",
+  "ab3bfae40fb1": "2026-12-24T03:33+00:00",
+  "73f067b298bb": "2026-12-24T03:33+00:00",
+  "43ec7e1c5b65": "2026-12-24T03:33+00:00",
+  "0298cd27f2c6": "2026-12-24T03:33+00:00",
+  "a415b35edf73": "2026-12-24T03:33+00:00",
+  "1b0bf4135d68": "2026-12-24T03:33+00:00"
  },
  "pendientes": [
   {
-   "id": "38eb007a5460",
-   "titulo": "Venezuela proyecta mejoras en su economía en los próximos...",
-   "fuente": "La iguana TV",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZHRfbTBrLUlsYUxzRmtCWmt0QlA0LW9QeFdFVTRKY1hEaXE0SWJ1a2JGMlB2QzMtdE83ZGtZcmlLRDEwUVMxQ3ZlQlVjamVldm5OZ2kydWRSbkhMMjdGT2c2MGNaVWhOcTNldTRKLTl4c3IzRmhQWmdYcDBncC0wQUt1bGY?oc=5",
-   "fecha": "2026-12-23T18:13+00:00",
+   "id": "1b0bf4135d68",
+   "titulo": "La Habana rechaza cualquier tutela de EEUU, pero ya Washington controla su economía",
+   "fuente": "DIARIO DE CUBA",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGWmg2N0Rkd0tFVmJ5d1hnTFlrUFZnTi1xTjBNS0Zmb053SWxsSjN5a0dGNW5hTHh4MGpaeHdkcEtUX0RrRkZZTDNvOXRnTHZvYjhwSmpVdWhNSWxhbVh6X0pGSWVtQQ?oc=5",
+   "fecha": "2026-12-23T11:49+00:00",
    "resumen": "",
    "gn": true,
    "puntaje": 6,
-   "categoria": "Política económica",
-   "relacionados": []
-  },
-  {
-   "id": "97051cbe7a99",
-   "titulo": "Binance reportó un inconveniente temporal en su plataforma P2P",
-   "fuente": "El Diario Venezuela",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTzlMTjNVU0VSd09yWTdkdXNQR0Q3LUlkYVVPWGJWRXVLTGxsVFN4Z203aXFxcFppU0RYS29FYkJPek04VUdoRXBlakM2bkYyX1ktV29QdnNCTkF5cEVlbFN2OGFhQ2FYOUQ4ZXp6TzhOUTZ2OFdaUUliYXhGQlFBbUhNSllvWjliUGFDYjZnQQ?oc=5",
-   "fecha": "2026-12-23T16:45+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Finanzas y banca",
-   "relacionados": []
-  },
-  {
-   "id": "1fd828abd9aa",
-   "titulo": "Margarita se consolida como principal destino turístico de Venezuela: Flujo aéreo y marítimo supera registros de 2025",
-   "fuente": "La iguana TV",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNGpnS3FwVENIZ2lfQmsxcEhkNGNMcmRlSlNzZ0xLN1RUZlZLS1BvVFZGZ2Y3b05Db3VGMzBsWlhjOTBsVE1VNERHNkVQUFZrZzFGNGxodmVCX2hwazZUaF9HanhyUXFrZG52ZmlsRzhQNm54TEo5NU9sZmREN0I1eXAtWmFLWGc?oc=5",
-   "fecha": "2026-12-23T12:31+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Empresas e inversión",
-   "relacionados": []
-  },
-  {
-   "id": "74c54438515a",
-   "titulo": "El dilema de los 3 millones: búfalos para Colombia, carne a pasto para el mundo y Venezuela en la puerta",
-   "fuente": "CONtexto ganadero",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kdjFrWG5oaERHc2N1RkF6bV95N3JMd0VoWnk5TDVTS3dmQ241SzZja1FCTVJ0REhZOTFSazR3U1VLN3c4eVBBVHNsaWxaX2N3dEMwV3F1dXNsb24wV3BSMFZjTVMycHcyck9JV1pEVmpxNG9OZ21N?oc=5",
-   "fecha": "2026-12-23T12:00+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Comercio exterior",
+   "categoria": "Internacional",
    "relacionados": []
   },
   {
@@ -1588,28 +1551,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-24",
-  "llamadas": 4,
-  "notas": 15
+  "llamadas": 5,
+  "notas": 20
  },
  "ultima": {
-  "hora": "2026-12-24T02:32+00:00",
-  "titulares": 287,
-  "nuevos": 8,
+  "hora": "2026-12-24T03:33+00:00",
+  "titulares": 292,
+  "nuevos": 13,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "02:32:35 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "02:32:35 287 titulares recientes; 8 nuevos a evaluar; 10 pendientes",
-   "02:32:35 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "02:32:36 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "02:32:42 Titular (6): Hechos 2026 | Venezuela y Colombia post 3E: una compleja relación",
-   "02:32:43 Titular (6): Los dólares digitales ya son \"moneda corriente\" en Venezuela: ¿Pueden serlo otras criptomo",
-   "02:32:43 Titular (6): Tras golpe del terremoto en Maiquetía, sector aéreo proyecta repunte para 2027",
-   "02:32:44 Titular (6): Tiendas Maiso se posiciona como la juguetería líder de Venezuela con la distribución de ma",
-   "02:32:44 Titular (6): Patria aprueba cestaticket navideño y otros beneficios para trabajadores universitarios"
+   "03:33:41 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "03:33:41 292 titulares recientes; 13 nuevos a evaluar; 6 pendientes",
+   "03:33:41 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "03:33:48 Titular (7): EE.UU. y China posponen hasta julio de 2027 el choque arancelario",
+   "03:33:48 Titular (6): Venezuela proyecta mejoras en su economía en los próximos...",
+   "03:33:48 Titular (6): Binance reportó un inconveniente temporal en su plataforma P2P",
+   "03:33:49 Titular (6): Margarita se consolida como principal destino turístico de Venezuela: Flujo aéreo y maríti",
+   "03:33:49 Titular (6): El dilema de los 3 millones: búfalos para Colombia, carne a pasto para el mundo y Venezuel"
   ]
  }
 }

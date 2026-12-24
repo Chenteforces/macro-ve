@@ -1,6 +1,22 @@
 {
- "generado": "2026-12-24T02:32+00:00",
+ "generado": "2026-12-24T03:33+00:00",
  "notas": [
+  {
+   "id": "97c159aa96d9",
+   "tipo": "titular",
+   "titular": "EE.UU. y China posponen hasta julio de 2027 el choque arancelario",
+   "original": "EE.UU. y China posponen hasta julio de 2027 el choque arancelario",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 7,
+   "fuente": "Periodista Digital",
+   "url": "https://www.periodistadigital.com/mundo/20261224/ee-uu-china-posponen-julio-2027-choque-arancelario-noticia-689405279908/",
+   "publicado": "2026-12-24T01:17+00:00",
+   "generado": "2026-12-24T03:33+00:00",
+   "otros": [
+    "BID Invest otorga $20 millones a Megalabs para modernizar su planta de medicamentos en Caracas (El Cooperante)"
+   ]
+  },
   {
    "id": "39f60bfbfdc5",
    "tipo": "titular",
@@ -487,6 +503,20 @@
    "otros": []
   },
   {
+   "id": "38eb007a5460",
+   "tipo": "titular",
+   "titular": "Venezuela proyecta mejoras en su economía en los próximos...",
+   "original": "Venezuela proyecta mejoras en su economía en los próximos...",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 6,
+   "fuente": "La iguana TV",
+   "url": "https://www.laiguana.tv/articulos/1673888-venezuela-proyecta-mejoras-rawayana/",
+   "publicado": "2026-12-23T18:13+00:00",
+   "generado": "2026-12-24T03:33+00:00",
+   "otros": []
+  },
+  {
    "id": "81b9f4c5018b",
    "tipo": "titular",
    "titular": "PDVSA alcanza exportación mensual de 22 millones de barriles y fortalece la refinación nacional",
@@ -582,6 +612,20 @@
    "url": "https://lapatilla.com/2026/12/23/comercio-formal-gana-terreno-frente-al-informal-en-venezuela-segun-summa-consulting/",
    "publicado": "2026-12-23T16:51+00:00",
    "generado": "2026-12-23T17:24+00:00",
+   "otros": []
+  },
+  {
+   "id": "97051cbe7a99",
+   "tipo": "titular",
+   "titular": "Binance reportó un inconveniente temporal en su plataforma P2P",
+   "original": "Binance reportó un inconveniente temporal en su plataforma P2P",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 6,
+   "fuente": "El Diario Venezuela",
+   "url": "https://eldiario.com/2026/12/23/binance-reporto-inconveniente-temporal-plataforma-p2p/",
+   "publicado": "2026-12-23T16:45+00:00",
+   "generado": "2026-12-24T03:33+00:00",
    "otros": []
   },
   {
@@ -853,6 +897,20 @@
    "otros": []
   },
   {
+   "id": "1fd828abd9aa",
+   "tipo": "titular",
+   "titular": "Margarita se consolida como principal destino turístico de Venezuela: Flujo aéreo y marítimo supera registros de 2025",
+   "original": "Margarita se consolida como principal destino turístico de Venezuela: Flujo aéreo y marítimo supera registros de 2025",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 6,
+   "fuente": "La iguana TV",
+   "url": "https://www.laiguana.tv/articulos/1673542-margarita-principal-destino-turistico/",
+   "publicado": "2026-12-23T12:31+00:00",
+   "generado": "2026-12-24T03:33+00:00",
+   "otros": []
+  },
+  {
    "id": "719906984eed",
    "tipo": "titular",
    "titular": "Venezuela proyecta alza en exportaciones no petroleras",
@@ -878,6 +936,20 @@
    "url": "https://www.aporrea.org/actualidad/n427768.html",
    "publicado": "2026-12-23T12:18+00:00",
    "generado": "2026-12-24T00:18+00:00",
+   "otros": []
+  },
+  {
+   "id": "74c54438515a",
+   "tipo": "titular",
+   "titular": "El dilema de los 3 millones: búfalos para Colombia, carne a pasto para el mundo y Venezuela en la puerta",
+   "original": "El dilema de los 3 millones: búfalos para Colombia, carne a pasto para el mundo y Venezuela en la puerta",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 6,
+   "fuente": "CONtexto ganadero",
+   "url": "https://www.contextoganadero.com/columna/el-dilema-de-los-3-millones",
+   "publicado": "2026-12-23T12:00+00:00",
+   "generado": "2026-12-24T03:33+00:00",
    "otros": []
   },
   {
@@ -4211,76 +4283,6 @@
    "url": "https://lapatilla.com/2026/12/20/twp-trump-quiere-una-fiebre-del-oro-en-venezuela-pero-los-grupos-armados-controlan-las-minas/",
    "publicado": "2026-12-20T18:51+00:00",
    "generado": "2026-12-21T18:45+00:00",
-   "otros": []
-  },
-  {
-   "id": "d491aa2dce33",
-   "tipo": "titular",
-   "titular": "\"Frontera entre Colombia y Venezuela debe ser la esquina dorada de América Latina\", dice embajador",
-   "original": "\"Frontera entre Colombia y Venezuela debe ser la esquina dorada de América Latina\", dice embajador",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 6,
-   "fuente": "Diario Las Américas",
-   "url": "https://www.diariolasamericas.com/america-latina/frontera-colombia-y-venezuela-debe-ser-la-esquina-dorada-america-latina-dice-embajador-n5407068",
-   "publicado": "2026-12-20T18:40+00:00",
-   "generado": "2026-12-20T19:18+00:00",
-   "otros": []
-  },
-  {
-   "id": "7732fde4bd92",
-   "tipo": "titular",
-   "titular": "El 60% de los venezolanos declara comprar y usar Cashea, según estudio",
-   "original": "El 60% de los venezolanos declara comprar y usar Cashea, según estudio",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "AlbertoNews",
-   "url": "https://albertonews.com/economia/el-60-de-los-venezolanos-declara-comprar-y-usar-cashea-segun-estudio/",
-   "publicado": "2026-12-20T18:34+00:00",
-   "generado": "2026-12-20T19:18+00:00",
-   "otros": []
-  },
-  {
-   "id": "f7d5011fa9a6",
-   "tipo": "titular",
-   "titular": "Por quÃ© Venezuela tiene respaldo para salarizar y reactivar el crÃ©dito sin disparar la inflaciÃ³n",
-   "original": "Por quÃ© Venezuela tiene respaldo para salarizar y reactivar el crÃ©dito sin disparar la inflaciÃ³n",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 8,
-   "fuente": "Aporrea",
-   "url": "https://www.aporrea.org/actualidad/a359800.html",
-   "publicado": "2026-12-20T18:29+00:00",
-   "generado": "2026-12-20T21:44+00:00",
-   "otros": []
-  },
-  {
-   "id": "d0c6c09548e1",
-   "tipo": "titular",
-   "titular": "Más de tres millones de emprendedores podrían formalizarse en Venezuela tras reformas fiscales",
-   "original": "Más de tres millones de emprendedores podrían formalizarse en Venezuela tras reformas fiscales",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 9,
-   "fuente": "Prensa Oriente",
-   "url": "https://prensaoriente.com.ve/2026/12/20/mas-de-tres-millones-de-emprendedores-podrian-formalizarse-en-venezuela-tras-reformas-fiscales",
-   "publicado": "2026-12-20T18:18+00:00",
-   "generado": "2026-12-20T18:29+00:00",
-   "otros": []
-  },
-  {
-   "id": "064e491c330d",
-   "tipo": "titular",
-   "titular": "Pensionados cobrarán mañana el Bono de Ingreso Integral",
-   "original": "Pensionados cobrarán mañana el Bono de Ingreso Integral",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 7,
-   "fuente": "El Periódico de Monagas",
-   "url": "https://elperiodicodemonagas.com.ve/economia/pensionados-cobraran-manana-el-bono-de-ingreso-integral/",
-   "publicado": "2026-12-20T18:03+00:00",
-   "generado": "2026-12-20T18:29+00:00",
    "otros": []
   }
  ]
