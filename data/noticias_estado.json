@@ -1,24 +1,5 @@
 {
  "vistos": {
-  "a4b7bf231750": "2026-12-20T21:44+00:00",
-  "52ef0a88f4a2": "2026-12-20T21:44+00:00",
-  "f1b1c58f11ff": "2026-12-20T21:44+00:00",
-  "345f73d87643": "2026-12-20T21:44+00:00",
-  "f3d1c7973ff3": "2026-12-20T21:44+00:00",
-  "4f4dedb15a1b": "2026-12-20T21:44+00:00",
-  "364eecabf079": "2026-12-20T21:44+00:00",
-  "91c9f47e8fed": "2026-12-20T21:44+00:00",
-  "1406f3e48ed1": "2026-12-20T21:44+00:00",
-  "79f98fb260c6": "2026-12-20T21:44+00:00",
-  "5ada3493fb09": "2026-12-20T21:44+00:00",
-  "d22ec0480ba6": "2026-12-20T21:44+00:00",
-  "40980002a6be": "2026-12-20T21:44+00:00",
-  "26a8a9895d84": "2026-12-20T21:44+00:00",
-  "66314ea65f84": "2026-12-20T21:44+00:00",
-  "f7d5011fa9a6": "2026-12-20T21:44+00:00",
-  "ed64a8c98b23": "2026-12-20T21:44+00:00",
-  "d3bece1e6b5a": "2026-12-20T21:44+00:00",
-  "3526f9f594cb": "2026-12-20T21:44+00:00",
   "6bb3d5992271": "2026-12-20T22:24+00:00",
   "176594be4d44": "2026-12-20T22:24+00:00",
   "8da35d3b637c": "2026-12-20T22:24+00:00",
@@ -1561,29 +1542,50 @@
   "3bd45b439e0f": "2026-12-24T21:33+00:00",
   "49b8f999df18": "2026-12-24T21:33+00:00",
   "4d917fb301e8": "2026-12-24T21:33+00:00",
-  "ad142b69d93a": "2026-12-24T21:33+00:00"
+  "ad142b69d93a": "2026-12-24T21:33+00:00",
+  "473e955e9123": "2026-12-24T22:22+00:00",
+  "7b5c3cf311cf": "2026-12-24T22:22+00:00",
+  "aa11842d63d1": "2026-12-24T22:22+00:00",
+  "1af8ea0b7a90": "2026-12-24T22:22+00:00",
+  "f0d0a7efd1b9": "2026-12-24T22:22+00:00",
+  "6dcd569efa4b": "2026-12-24T22:22+00:00",
+  "3d8a6706093d": "2026-12-24T22:22+00:00",
+  "4838ccb2b917": "2026-12-24T22:22+00:00",
+  "b26cff33d660": "2026-12-24T22:22+00:00",
+  "a20725de592b": "2026-12-24T22:22+00:00",
+  "7f35afa0bb66": "2026-12-24T22:22+00:00",
+  "3e561f596437": "2026-12-24T22:22+00:00",
+  "9c6f9a0d7ba8": "2026-12-24T22:22+00:00",
+  "ee772e727b0f": "2026-12-24T22:22+00:00",
+  "92bf83dbfafc": "2026-12-24T22:22+00:00",
+  "ca4cdbc8b3f9": "2026-12-24T22:22+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-24",
-  "llamadas": 31,
-  "notas": 86
+  "llamadas": 32,
+  "notas": 91
  },
  "ultima": {
-  "hora": "2026-12-24T21:33+00:00",
-  "titulares": 281,
-  "nuevos": 9,
-  "redactadas": 2,
+  "hora": "2026-12-24T22:22+00:00",
+  "titulares": 283,
+  "nuevos": 16,
+  "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "El Nacional: HTTPSConnectionPool(host='www.elnacional.com', port=443): Read timed out. (read "
   ],
   "log": [
-   "21:33:26 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "21:33:26 281 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
-   "21:33:26 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "21:33:34 Titular (7): Gobierno activó el pago de un bono de 48,99 dólares por la Plataforma Patria: ¿quiénes lo ",
-   "21:33:34 Titular (6): Resumen cripto 23 de diciembre: bitcoin, PCE y Binance P2P"
+   "22:23:04 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "22:23:04 Fuente con problema: El Nacional: HTTPSConnectionPool(host='www.elnacional.com', port=443): Read timed out. (read ",
+   "22:23:04 283 titulares recientes; 16 nuevos a evaluar; 0 pendientes",
+   "22:23:04 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "22:23:13 Titular (7): Fedenaga gestiona encuentros con Pdvsa para garantizar combustible en el campo",
+   "22:23:13 Titular (6): Venezuela y Francia evalúan agenda bilateral de cooperación en sector aéreo",
+   "22:23:14 Titular (6): Trabajo no remunerado: el peso histórico y económico que reposa sobre las mujeres en Venez",
+   "22:23:14 Titular (6): 'En 2027 esperamos abrir El Salvador y Venezuela': Aldemar Rodríguez, CEO de la app de alq",
+   "22:23:14 Titular (6): Cómo se adaptan los hogares venezolanos ante el costo de la tradicional cena navideña"
   ]
  }
 }
