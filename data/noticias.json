@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T20:55+00:00",
+ "generado": "2026-12-24T21:33+00:00",
  "notas": [
   {
    "id": "c0e95abf0fc0",
@@ -342,6 +342,20 @@
    "otros": []
   },
   {
+   "id": "49b8f999df18",
+   "tipo": "titular",
+   "titular": "Gobierno activó el pago de un bono de 48,99 dólares por la Plataforma Patria: ¿quiénes lo reciben?",
+   "original": "Gobierno activó el pago de un bono de 48,99 dólares por la Plataforma Patria: ¿quiénes lo reciben?",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 7,
+   "fuente": "El Cooperante",
+   "url": "https://elcooperante.com/gobierno-activo-el-pago-de-un-bono-de-4899-dolares-por-la-plataforma-patria-quienes-lo-reciben/",
+   "publicado": "2026-12-24T15:03+00:00",
+   "generado": "2026-12-24T21:33+00:00",
+   "otros": []
+  },
+  {
    "id": "32b981cec70a",
    "tipo": "titular",
    "titular": "Comercio entre Colombia y Venezuela incrementó en un 21% con respecto a 2025",
@@ -675,6 +689,20 @@
    "url": "https://www.instagram.com/p/DhSyfOVRftj/",
    "publicado": "2026-12-24T01:49+00:00",
    "generado": "2026-12-24T19:28+00:00",
+   "otros": []
+  },
+  {
+   "id": "ad142b69d93a",
+   "tipo": "titular",
+   "titular": "Resumen cripto 23 de diciembre: bitcoin, PCE y Binance P2P",
+   "original": "Resumen cripto 23 de diciembre: bitcoin, PCE y Binance P2P",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 6,
+   "fuente": "Criptoinforme",
+   "url": "https://criptoinforme.com/mercado/resumen-cripto-23-diciembre-bitcoin-pce-binance-p2p/",
+   "publicado": "2026-12-24T01:30+00:00",
+   "generado": "2026-12-24T21:33+00:00",
    "otros": []
   },
   {
@@ -4252,34 +4280,6 @@
    "url": "https://2001online.com/servicios/reconocido-banco-en-venezuela-activa-tarjetas-de-credito-indexadas-por-telefono-sepa-los-pasos-20261221123000",
    "publicado": "2026-12-21T16:35+00:00",
    "generado": "2026-12-21T19:30+00:00",
-   "otros": []
-  },
-  {
-   "id": "2290cfd6fad4",
-   "tipo": "titular",
-   "titular": "Venezuela: se necesitan más de 5.300 salarios mínimos para cubrir la canasta alimentaria familiar",
-   "original": "Venezuela: se necesitan más de 5.300 salarios mínimos para cubrir la canasta alimentaria familiar",
-   "resumen": "",
-   "categoria": "Precios",
-   "puntaje": 8,
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/venezuela/2026/12/21/venezuela-se-necesitan-mas-de-5300-salarios-minimos-para-cubrir-la-canasta-alimentaria-familiar/",
-   "publicado": "2026-12-21T16:31+00:00",
-   "generado": "2026-12-21T17:15+00:00",
-   "otros": []
-  },
-  {
-   "id": "feac5d277275",
-   "tipo": "titular",
-   "titular": "Luis Pernía explica los derechos y deberes de los inversionistas en el mercado de valores venezolano",
-   "original": "Luis Pernía explica los derechos y deberes de los inversionistas en el mercado de valores venezolano",
-   "resumen": "Luis Pernía explica los derechos y deberes de los inversionistas en Venezuela, sus obligaciones legales y las claves para invertir en el mercado de valores.",
-   "categoria": "Finanzas y banca",
-   "puntaje": 7,
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/derechos-deberes-inversionistas-venezuela/",
-   "publicado": "2026-12-21T16:27+00:00",
-   "generado": "2026-12-21T17:58+00:00",
    "otros": []
   }
  ]

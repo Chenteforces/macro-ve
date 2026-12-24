@@ -1552,30 +1552,38 @@
   "a318b7e8a87f": "2026-12-24T20:55+00:00",
   "a339543d14d6": "2026-12-24T20:55+00:00",
   "86f8d6361b9c": "2026-12-24T20:55+00:00",
-  "b80e9cc2dbfd": "2026-12-24T20:55+00:00"
+  "b80e9cc2dbfd": "2026-12-24T20:55+00:00",
+  "28b81a43c143": "2026-12-24T21:33+00:00",
+  "46f9fb9cb64e": "2026-12-24T21:33+00:00",
+  "9229da395b60": "2026-12-24T21:33+00:00",
+  "531b97b901a1": "2026-12-24T21:33+00:00",
+  "e5597c230c43": "2026-12-24T21:33+00:00",
+  "3bd45b439e0f": "2026-12-24T21:33+00:00",
+  "49b8f999df18": "2026-12-24T21:33+00:00",
+  "4d917fb301e8": "2026-12-24T21:33+00:00",
+  "ad142b69d93a": "2026-12-24T21:33+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-24",
-  "llamadas": 30,
-  "notas": 84
+  "llamadas": 31,
+  "notas": 86
  },
  "ultima": {
-  "hora": "2026-12-24T20:55+00:00",
-  "titulares": 284,
-  "nuevos": 19,
-  "redactadas": 3,
+  "hora": "2026-12-24T21:33+00:00",
+  "titulares": 281,
+  "nuevos": 9,
+  "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "20:55:06 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "20:55:06 284 titulares recientes; 19 nuevos a evaluar; 0 pendientes",
-   "20:55:06 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "20:55:13 Titular (7): Pese a sanciones y doblete sísmico, Venezuela cierra 2026 con indicadores de recuperación ",
-   "20:55:13 Titular (7): Banco de la República consideró subir tasa a 12,75% tras incremento mínimo",
-   "20:55:13 Titular (6): Venezuela Tierra de Gracia: a gran apuesta de inversión en las Américas, por Sary Levy Car"
+   "21:33:26 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "21:33:26 281 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
+   "21:33:26 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "21:33:34 Titular (7): Gobierno activó el pago de un bono de 48,99 dólares por la Plataforma Patria: ¿quiénes lo ",
+   "21:33:34 Titular (6): Resumen cripto 23 de diciembre: bitcoin, PCE y Binance P2P"
   ]
  }
 }
