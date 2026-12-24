@@ -1,18 +1,5 @@
 {
  "vistos": {
-  "3c212b20739c": "2026-12-20T04:56+00:00",
-  "1b66a68c22d5": "2026-12-20T04:56+00:00",
-  "d9eed4d79668": "2026-12-20T04:56+00:00",
-  "33704ff6be2e": "2026-12-20T04:56+00:00",
-  "be4a4abbe5c1": "2026-12-20T04:56+00:00",
-  "4c2599470a8d": "2026-12-20T05:32+00:00",
-  "e18e85c689a6": "2026-12-20T05:32+00:00",
-  "e1b183c93a4c": "2026-12-20T05:32+00:00",
-  "309593c1671f": "2026-12-20T05:32+00:00",
-  "503b8ccbff32": "2026-12-20T05:32+00:00",
-  "1085a6a05d8d": "2026-12-20T05:32+00:00",
-  "c2f840ab032a": "2026-12-20T05:32+00:00",
-  "2414b518d8cf": "2026-12-20T05:32+00:00",
   "9ae2aa36f76a": "2026-12-20T06:08+00:00",
   "84f8e1250719": "2026-12-20T06:08+00:00",
   "968cbb77071a": "2026-12-20T06:08+00:00",
@@ -1511,33 +1498,44 @@
   "347b2e38cd6c": "2026-12-24T04:36+00:00",
   "74a770c41da1": "2026-12-24T04:36+00:00",
   "9241b59e0940": "2026-12-24T04:36+00:00",
-  "8e4616d8089f": "2026-12-24T04:36+00:00"
+  "8e4616d8089f": "2026-12-24T04:36+00:00",
+  "c68ff4da5b07": "2026-12-24T05:34+00:00",
+  "0712427f2563": "2026-12-24T05:34+00:00",
+  "228d8ac146eb": "2026-12-24T05:34+00:00",
+  "20e5970cdcdf": "2026-12-24T05:34+00:00",
+  "c5421980f78c": "2026-12-24T05:34+00:00",
+  "201bb883fe3f": "2026-12-24T05:34+00:00",
+  "acccdcdfac9a": "2026-12-24T05:34+00:00",
+  "d1a5d2e457d0": "2026-12-24T05:34+00:00",
+  "e931f6263dca": "2026-12-24T05:34+00:00",
+  "4d39cb1716f4": "2026-12-24T05:34+00:00",
+  "14dc6de6c562": "2026-12-24T05:34+00:00",
+  "fd1b538bd1aa": "2026-12-24T05:34+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-24",
-  "llamadas": 6,
-  "notas": 24
+  "llamadas": 7,
+  "notas": 27
  },
  "ultima": {
-  "hora": "2026-12-24T04:36+00:00",
-  "titulares": 261,
-  "nuevos": 8,
-  "redactadas": 4,
+  "hora": "2026-12-24T05:34+00:00",
+  "titulares": 251,
+  "nuevos": 12,
+  "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "GN 'economía Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "04:37:00 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "04:37:00 Fuente con problema: GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "04:37:00 261 titulares recientes; 8 nuevos a evaluar; 3 pendientes",
-   "04:37:00 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "04:37:08 Titular (7): El mapa del petróleo y el gas en Galicia: EE UU consolida liderazgo, pero Rusia y Venezuel",
-   "04:37:08 Titular (6): La Habana rechaza cualquier tutela de EEUU, pero ya Washington controla su economía",
-   "04:37:09 Titular (6): Baños, revistas y comida animal: las rarezas del Presupuesto 2027",
-   "04:37:09 Titular (6): Por falta de pagos, PBA puso bajo reserva total un contrato millonario con Venezuela"
+   "05:35:02 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "05:35:02 Fuente con problema: GN 'economía Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "05:35:02 251 titulares recientes; 12 nuevos a evaluar; 0 pendientes",
+   "05:35:02 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "05:35:09 Titular (10): Venezuela otorgó licencia de gas a británica Shell y firma contrato con la brasileña Eneva",
+   "05:35:10 Titular (9): Venezuela: Gold Reserve e IRH disputan proyecto aurífero con potencial capex inicial de US",
+   "05:35:10 Titular (6): Venezuela: Entre los anuncios de inversión y la administración de las expectativas"
   ]
  }
 }

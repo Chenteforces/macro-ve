@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-24T04:36+00:00",
+ "generado": "2026-12-24T05:34+00:00",
  "notas": [
+  {
+   "id": "0712427f2563",
+   "tipo": "titular",
+   "titular": "Venezuela: Entre los anuncios de inversión y la administración de las expectativas",
+   "original": "Venezuela: Entre los anuncios de inversión y la administración de las expectativas",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 6,
+   "fuente": "El Nacional",
+   "url": "https://www.elnacional.com/columnas/2026/12/venezuela-entre-los-anuncios-de-inversion-y-la-administracion-de-las-expectativas/",
+   "publicado": "2026-12-24T05:14+00:00",
+   "generado": "2026-12-24T05:34+00:00",
+   "otros": []
+  },
   {
    "id": "7c19ee8c0633",
    "tipo": "titular",
@@ -274,6 +288,20 @@
    "url": "https://www.elimpulso.com/2026/12/23/resumen-semanal-del-mercado-bursatil-23dic/",
    "publicado": "2026-12-23T20:36+00:00",
    "generado": "2026-12-23T20:37+00:00",
+   "otros": []
+  },
+  {
+   "id": "d1a5d2e457d0",
+   "tipo": "titular",
+   "titular": "Venezuela: Gold Reserve e IRH disputan proyecto aurífero con potencial capex inicial de US$2.600 millones",
+   "original": "Venezuela: Gold Reserve e IRH disputan proyecto aurífero con potencial capex inicial de US$2.600 millones",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 9,
+   "fuente": "BNamericas",
+   "url": "https://www.bnamericas.com/es/analisis/venezuela-gold-reserve-e-irh-disputan-proyecto-aurifero-con-potencial-capex-inicial-de-us2600-millones",
+   "publicado": "2026-12-23T20:34+00:00",
+   "generado": "2026-12-24T05:34+00:00",
    "otros": []
   },
   {
@@ -881,6 +909,23 @@
    "publicado": "2026-12-23T13:42+00:00",
    "generado": "2026-12-23T13:56+00:00",
    "otros": []
+  },
+  {
+   "id": "e931f6263dca",
+   "tipo": "titular",
+   "titular": "Venezuela otorgó licencia de gas a británica Shell y firma contrato con la brasileña Eneva",
+   "original": "Venezuela otorgó licencia de gas a británica Shell y firma contrato con la brasileña Eneva",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 10,
+   "fuente": "El Carabobeño",
+   "url": "https://www.el-carabobeno.com/venezuela-otorgo-licencia-de-gas-a-britanica-shell-y-firma-contrato-con-la-brasilena-eneva/",
+   "publicado": "2026-12-23T13:37+00:00",
+   "generado": "2026-12-24T05:34+00:00",
+   "otros": [
+    "Venezuela otorga licencia de gas a Shell y firma contrato con la brasileña Eneva (Promar TV)",
+    "Venezuela otorga dos licencias de hidrocarburos a Shell y Eneva (energynews.pro)"
+   ]
   },
   {
    "id": "64443fe8f4f0",
@@ -4239,50 +4284,6 @@
    "url": "https://eldiario.com/2026/12/20/pensionados-ingreso-integral-diciembre/",
    "publicado": "2026-12-20T20:48+00:00",
    "generado": "2026-12-20T21:44+00:00",
-   "otros": []
-  },
-  {
-   "id": "09b9fd1207b4",
-   "tipo": "titular",
-   "titular": "Fedeagro: Importaciones y exoneración de aranceles comprometen siembra nacional",
-   "original": "Fedeagro: Importaciones y exoneración de aranceles comprometen siembra nacional",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 8,
-   "fuente": "El Regional del Zulia",
-   "url": "https://diarioelregionaldelzulia.com/fedeagro-importaciones-y-exoneracion-de-aranceles-comprometen-siembra-nacional/",
-   "publicado": "2026-12-20T20:45+00:00",
-   "generado": "2026-12-20T23:13+00:00",
-   "otros": []
-  },
-  {
-   "id": "d2ebe6644743",
-   "tipo": "titular",
-   "titular": "Asamblea Nacional avanza en reforma tributaria",
-   "original": "Asamblea Nacional avanza en reforma tributaria",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 9,
-   "fuente": "MIPPCI",
-   "url": "https://mippci.gob.ve/asamblea-nacional-avanza-en-reforma-tributaria/",
-   "publicado": "2026-12-20T20:07+00:00",
-   "generado": "2026-12-20T22:24+00:00",
-   "otros": [
-    "Seniat presenta detalles de la Reforma Tributaria 2027 ante el sector económico nacional (Yvke Mundial)"
-   ]
-  },
-  {
-   "id": "07b13592aa53",
-   "tipo": "titular",
-   "titular": "Balance económico de Latinoamérica 2026: Venezuela lidera la expansión regional",
-   "original": "Balance económico de Latinoamérica 2026: Venezuela lidera la expansión regional",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 8,
-   "fuente": "Ciudad Valencia",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1c1ZENjFHNWJaQ3A0b3VCVjd3c0pKN2R3SVVtSmJFaXNhQmh4bnZ0SmhueU9EbDVTSkl5ekxLZDAyT2NUT093a0hYdnVLVUF4Q3h3QXlSa3RZeG1UV0FsMm5RQW9HeHBvRUJ4YVNXT0tJVTlE?oc=5",
-   "publicado": "2026-12-20T19:45+00:00",
-   "generado": "2026-12-20T20:00+00:00",
    "otros": []
   }
  ]
