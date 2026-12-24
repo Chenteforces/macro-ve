@@ -1552,28 +1552,40 @@
   "7c8cf2361ca2": "2026-12-24T23:14+00:00",
   "5aeebc78a378": "2026-12-24T23:14+00:00",
   "67803d7c5e3b": "2026-12-24T23:14+00:00",
-  "bb53f13af002": "2026-12-24T23:14+00:00"
+  "bb53f13af002": "2026-12-24T23:14+00:00",
+  "7a7fc24663e1": "2026-12-24T23:51+00:00",
+  "75242b2e6740": "2026-12-24T23:51+00:00",
+  "db5e5de74c43": "2026-12-24T23:51+00:00",
+  "dab5eb3cface": "2026-12-24T23:51+00:00",
+  "5b803c9c19a1": "2026-12-24T23:51+00:00",
+  "0331ea9e6096": "2026-12-24T23:51+00:00",
+  "e76a6ce068f4": "2026-12-24T23:51+00:00",
+  "2946093daec6": "2026-12-24T23:51+00:00",
+  "97408a73b256": "2026-12-24T23:51+00:00",
+  "56ed245956fe": "2026-12-24T23:51+00:00",
+  "aa478e5edbac": "2026-12-24T23:51+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-24",
-  "llamadas": 33,
-  "notas": 92
+  "llamadas": 34,
+  "notas": 94
  },
  "ultima": {
-  "hora": "2026-12-24T23:14+00:00",
-  "titulares": 291,
-  "nuevos": 15,
-  "redactadas": 1,
+  "hora": "2026-12-24T23:51+00:00",
+  "titulares": 289,
+  "nuevos": 11,
+  "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "23:14:07 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "23:14:07 291 titulares recientes; 15 nuevos a evaluar; 0 pendientes",
-   "23:14:07 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "23:14:14 Titular (6): Venezuela respalda la alianza petrolera basada en soberanía, inversión y paz"
+   "23:51:52 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "23:51:52 289 titulares recientes; 11 nuevos a evaluar; 0 pendientes",
+   "23:51:52 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "23:51:59 Titular (9): Trump lanza nueva advertencia a Venezuela e Irán a días del aniversario del 3 de enero",
+   "23:52:00 Titular (7): Comercio electrónico en Venezuela cierra 2026 con cifras récord"
   ]
  }
 }

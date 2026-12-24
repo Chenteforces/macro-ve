@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-24T23:14+00:00",
+ "generado": "2026-12-24T23:51+00:00",
  "notas": [
+  {
+   "id": "7a7fc24663e1",
+   "tipo": "titular",
+   "titular": "Comercio electrónico en Venezuela cierra 2026 con cifras récord",
+   "original": "Comercio electrónico en Venezuela cierra 2026 con cifras récord",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "Diario Primicia",
+   "url": "https://primicia.com.ve/economia/comercio-electronico-en-venezuela-cierra-2026-con-cifras-record/",
+   "publicado": "2026-12-24T23:49+00:00",
+   "generado": "2026-12-24T23:51+00:00",
+   "otros": []
+  },
   {
    "id": "7b5c3cf311cf",
    "tipo": "titular",
@@ -335,6 +349,20 @@
    "url": "https://2001online.com/servicios/lo-que-casi-nadie-nota-en-su-perfil-de-cashea-asi-desbloqueas-el-nuevo-cupon-de-10-20261224120000",
    "publicado": "2026-12-24T16:02+00:00",
    "generado": "2026-12-24T20:10+00:00",
+   "otros": []
+  },
+  {
+   "id": "97408a73b256",
+   "tipo": "titular",
+   "titular": "Trump lanza nueva advertencia a Venezuela e Irán a días del aniversario del 3 de enero",
+   "original": "Trump lanza nueva advertencia a Venezuela e Irán a días del aniversario del 3 de enero",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 9,
+   "fuente": "TalCual Digital",
+   "url": "https://talcualdigital.com/noticias/trump-lanza-nueva-advertencia-a-venezuela-e-iran-a-dias-del-aniversario-del-3-de-enero/",
+   "publicado": "2026-12-24T15:55+00:00",
+   "generado": "2026-12-24T23:51+00:00",
    "otros": []
   },
   {
@@ -4246,36 +4274,6 @@
    "url": "https://www.elimpulso.com/2026/12/21/bcv-y-abv-abordan-agenda-2027-en-ciberseguridad-credito-estabilidad-macroeconomica-en-el-pais-21dic/",
    "publicado": "2026-12-21T17:16+00:00",
    "generado": "2026-12-22T09:47+00:00",
-   "otros": []
-  },
-  {
-   "id": "5b0358985e03",
-   "tipo": "titular",
-   "titular": "Este es el monto que recibirán los pensionados por el Ingreso Integral de diciembre",
-   "original": "Este es el monto que recibirán los pensionados por el Ingreso Integral de diciembre",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 7,
-   "fuente": "El Cooperante",
-   "url": "https://elcooperante.com/este-es-el-monto-que-recibiran-los-pensionados-por-el-ingreso-integral-de-diciembre/",
-   "publicado": "2026-12-21T17:13+00:00",
-   "generado": "2026-12-21T23:48+00:00",
-   "otros": [
-    "Pagan el \"Ingreso Integral\" de diciembre a pensionados: aumentó 4,33% en bolívares (Banca y Negocios)"
-   ]
-  },
-  {
-   "id": "3a8084e4c6da",
-   "tipo": "titular",
-   "titular": "Luigi Pisella afirma que la reforma tributaria fortalecerá la confianza de inversionistas internacionales",
-   "original": "Luigi Pisella afirma que la reforma tributaria fortalecerá la confianza de inversionistas internacionales",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 7,
-   "fuente": "Yvke Mundial",
-   "url": "https://radiomundial.com.ve/luigi-pisella-afirma-que-la-reforma-tributaria-fortalecera-la-confianza-de-inversionistas-internacionales/",
-   "publicado": "2026-12-21T17:11+00:00",
-   "generado": "2026-12-21T17:58+00:00",
    "otros": []
   }
  ]
