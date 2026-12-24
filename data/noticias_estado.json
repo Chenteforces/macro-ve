@@ -1,17 +1,5 @@
 {
  "vistos": {
-  "fbde20b38ec3": "2026-12-19T23:42+00:00",
-  "af41d1b1589d": "2026-12-19T23:42+00:00",
-  "c381124a9743": "2026-12-19T23:42+00:00",
-  "207018b5bca2": "2026-12-20T00:05+00:00",
-  "5f2eadcefd3e": "2026-12-20T00:05+00:00",
-  "c277f1ccc7e8": "2026-12-20T00:05+00:00",
-  "7333f03b25cc": "2026-12-20T00:05+00:00",
-  "7d122bc2bd44": "2026-12-20T00:05+00:00",
-  "cd6dff3a2dff": "2026-12-20T00:05+00:00",
-  "bb720541d9a5": "2026-12-20T00:05+00:00",
-  "a4aa2f5e8ce4": "2026-12-20T00:05+00:00",
-  "6e49f76fe30a": "2026-12-20T00:05+00:00",
   "b2f8ab44770f": "2026-12-20T01:13+00:00",
   "28229e103ed0": "2026-12-20T01:13+00:00",
   "9961bb9d906b": "2026-12-20T01:13+00:00",
@@ -1492,21 +1480,22 @@
   "f2bf4303b23c": "2026-12-23T23:35+00:00",
   "2dc5acca9fc5": "2026-12-23T23:35+00:00",
   "6ee4fa24b314": "2026-12-23T23:35+00:00",
-  "2c32d0b69cbe": "2026-12-23T23:35+00:00"
+  "2c32d0b69cbe": "2026-12-23T23:35+00:00",
+  "8ae6d5c188c5": "2026-12-24T00:18+00:00",
+  "422ecab6fe0c": "2026-12-24T00:18+00:00",
+  "525f33136490": "2026-12-24T00:18+00:00",
+  "ab25d16cba6b": "2026-12-24T00:18+00:00",
+  "032ac4639df8": "2026-12-24T00:18+00:00",
+  "a9de356da208": "2026-12-24T00:18+00:00",
+  "a3b423467f19": "2026-12-24T00:18+00:00",
+  "bcad93c2519a": "2026-12-24T00:18+00:00",
+  "9281b4fae11f": "2026-12-24T00:18+00:00",
+  "837c48f7eed1": "2026-12-24T00:18+00:00",
+  "f57dfbd2ab8c": "2026-12-24T00:18+00:00",
+  "c2071cacc4a6": "2026-12-24T00:18+00:00",
+  "78f9bbca284f": "2026-12-24T00:18+00:00"
  },
  "pendientes": [
-  {
-   "id": "5815e8a01354",
-   "titulo": "España revisa al alza su PIB trimestral en 0,7%",
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/espana-revisa-al-alza-su-pib-trimestral/",
-   "fecha": "2026-12-23T20:16+00:00",
-   "resumen": "Españaa revisa al alza su PIB trimestral en 0,7 para el tercer trimestre de 2026 según el INE, con máximo histórico de €449.396 millones.",
-   "gn": false,
-   "puntaje": 6,
-   "categoria": "Internacional",
-   "relacionados": []
-  },
   {
    "id": "26f882bd4cc5",
    "titulo": "Los dólares digitales ya son \"moneda corriente\" en Venezuela: ¿Pueden serlo otras criptomonedas?",
@@ -1629,28 +1618,28 @@
   }
  ],
  "cuota": {
-  "fecha": "2026-12-23",
-  "llamadas": 32,
-  "notas": 85
+  "fecha": "2026-12-24",
+  "llamadas": 1,
+  "notas": 5
  },
  "ultima": {
-  "hora": "2026-12-23T23:35+00:00",
+  "hora": "2026-12-24T00:18+00:00",
   "titulares": 292,
-  "nuevos": 11,
+  "nuevos": 13,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "23:35:08 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "23:35:08 292 titulares recientes; 11 nuevos a evaluar; 13 pendientes",
-   "23:35:08 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "23:35:17 Titular (9): Dólar BCV retomó tendencia alcista para recibir la Navidad al límite de romper otro récord",
-   "23:35:17 Titular (7): Eduardo Piñate asegura que los aumentos salariales aplicarán por igual a trabajadores públ",
-   "23:35:17 Titular (7): Petróleo cae luego que Trump descartara planes inmediatos de reanudar ataques contra Irán",
-   "23:35:18 Titular (7): Venezuela ha incorporado más de 1.100 MW termoeléctricos al SEN",
-   "23:35:18 Titular (6): Estados Unidos y China definieron si sigue la tregua comercial tras la reunión entre Trump"
+   "00:18:59 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "00:18:59 292 titulares recientes; 13 nuevos a evaluar; 11 pendientes",
+   "00:18:59 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "00:19:06 Titular (9): (VIDEO) Delcy RodrÃ­guez destaca alcance de 92 contratos energÃ©ticos tras acuerdos con Sh",
+   "00:19:06 Titular (7): BID Invest financia con 20 millones de dólares la modernización de planta farmacéutica en ",
+   "00:19:06 Titular (7): Resequedad de suelos podría afectar la oferta ganadera a inicios del próximo año",
+   "00:19:06 Titular (7): Más de 131 supermercados abrieron, remodelaron o cambiaron de modelo en Venezuela durante ",
+   "00:19:06 Titular (6): España revisa al alza su PIB trimestral en 0,7%"
   ]
  }
 }

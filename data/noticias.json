@@ -1,6 +1,34 @@
 {
- "generado": "2026-12-23T23:35+00:00",
+ "generado": "2026-12-24T00:18+00:00",
  "notas": [
+  {
+   "id": "422ecab6fe0c",
+   "tipo": "titular",
+   "titular": "BID Invest financia con 20 millones de dólares la modernización de planta farmacéutica en Caracas",
+   "original": "BID Invest financia con 20 millones de dólares la modernización de planta farmacéutica en Caracas",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "Últimas Noticias",
+   "url": "https://ultimasnoticias.com.ve/economia/bid-invest-financia-con-20-millones-de-dolares-la-modernizacion-de-planta-farmaceutica-en-caracas/",
+   "publicado": "2026-12-24T00:01+00:00",
+   "generado": "2026-12-24T00:18+00:00",
+   "otros": []
+  },
+  {
+   "id": "a9de356da208",
+   "tipo": "titular",
+   "titular": "Resequedad de suelos podría afectar la oferta ganadera a inicios del próximo año",
+   "original": "Resequedad de suelos podría afectar la oferta ganadera a inicios del próximo año",
+   "resumen": "Resequedad de suelos podría afectar la oferta ganadera en los primeros cuatro meses de 2027 por menor forraje y sequía de El Niño.",
+   "categoria": "Precios",
+   "puntaje": 7,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/resequedad-de-suelos-podria-afectar-la-oferta-ganadera/",
+   "publicado": "2026-12-23T23:43+00:00",
+   "generado": "2026-12-24T00:18+00:00",
+   "otros": []
+  },
   {
    "id": "5430a1932f8c",
    "tipo": "titular",
@@ -173,6 +201,20 @@
    "url": "https://www.laiguana.tv/articulos/1674034-demanda-electrica-incremento/",
    "publicado": "2026-12-23T20:21+00:00",
    "generado": "2026-12-23T20:37+00:00",
+   "otros": []
+  },
+  {
+   "id": "5815e8a01354",
+   "tipo": "titular",
+   "titular": "España revisa al alza su PIB trimestral en 0,7%",
+   "original": "España revisa al alza su PIB trimestral en 0,7%",
+   "resumen": "Españaa revisa al alza su PIB trimestral en 0,7 para el tercer trimestre de 2026 según el INE, con máximo histórico de €449.396 millones.",
+   "categoria": "Internacional",
+   "puntaje": 6,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/espana-revisa-al-alza-su-pib-trimestral/",
+   "publicado": "2026-12-23T20:16+00:00",
+   "generado": "2026-12-24T00:18+00:00",
    "otros": []
   },
   {
@@ -355,6 +397,20 @@
    "url": "https://www.bancaynegocios.com/bcv-oferta-de-divisas-totalizo-us19-87970-millones-hasta-el-18dic-y-acumula-alza-de-casi-175/",
    "publicado": "2026-12-23T18:01+00:00",
    "generado": "2026-12-23T18:12+00:00",
+   "otros": []
+  },
+  {
+   "id": "f57dfbd2ab8c",
+   "tipo": "titular",
+   "titular": "Más de 131 supermercados abrieron, remodelaron o cambiaron de modelo en Venezuela durante 2026",
+   "original": "Más de 131 supermercados abrieron, remodelaron o cambiaron de modelo en Venezuela durante 2026",
+   "resumen": "El sector de supermercados y autoservicios en Venezuela registró un crecimiento notable en infraestructura durante 2026, año en el que más de 131 establecimientos abrieron sus puertas, fueron remodelados o ajustaron su m",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "Descifrado",
+   "url": "https://www.descifrado.com/2026/12/23/mas-de-131-supermercados-abrieron-remodelaron-o-cambiaron-de-modelo-en-venezuela-durante-2026/",
+   "publicado": "2026-12-23T17:40+00:00",
+   "generado": "2026-12-24T00:18+00:00",
    "otros": []
   },
   {
@@ -679,6 +735,20 @@
    "url": "https://www.sundde.gob.ve/?p=48292",
    "publicado": "2026-12-23T12:24+00:00",
    "generado": "2026-12-23T19:57+00:00",
+   "otros": []
+  },
+  {
+   "id": "c2071cacc4a6",
+   "tipo": "titular",
+   "titular": "(VIDEO) Delcy RodrÃ­guez destaca alcance de 92 contratos energÃ©ticos tras acuerdos con Shell y Eneva",
+   "original": "(VIDEO) Delcy RodrÃ­guez destaca alcance de 92 contratos energÃ©ticos tras acuerdos con Shell y Eneva",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Aporrea",
+   "url": "https://www.aporrea.org/actualidad/n427768.html",
+   "publicado": "2026-12-23T12:18+00:00",
+   "generado": "2026-12-24T00:18+00:00",
    "otros": []
   },
   {
@@ -4207,84 +4277,6 @@
    "fuente": "Dosya Haber",
    "url": "https://dosyahaber.com/post/el-plan-petrolero-de-trump-en-venezuela-suma-trabas-legales-17537384615976",
    "publicado": "2026-12-20T15:15+00:00",
-   "generado": "2026-12-20T22:24+00:00",
-   "otros": []
-  },
-  {
-   "id": "f73851c1f66d",
-   "tipo": "titular",
-   "titular": "Asobanca bautiza su primera revista dedicada a la ciberseguridad",
-   "original": "Asobanca bautiza su primera revista dedicada a la ciberseguridad",
-   "resumen": "La Asociación Bancaria de Venezuela realizó este miércoles 16 de diciembre el bautizo oficial de su primera revista institucional especializada en ciberseguridad, una publicación concebida para recopilar y proyectar los ",
-   "categoria": "Finanzas y banca",
-   "puntaje": 7,
-   "fuente": "Descifrado",
-   "url": "https://www.descifrado.com/2026/12/20/asobanca-bautiza-su-primera-revista-dedicada-a-la-ciberseguridad/",
-   "publicado": "2026-12-20T15:11+00:00",
-   "generado": "2026-12-20T15:35+00:00",
-   "otros": []
-  },
-  {
-   "id": "5765475ca77d",
-   "tipo": "titular",
-   "titular": "Atentos: IVSS pagará este #21Dic pensión correspondiente a enero de 2027 y el segundo mes de aguinaldo",
-   "original": "Atentos: IVSS pagará este #21Dic pensión correspondiente a enero de 2027 y el segundo mes de aguinaldo",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 7,
-   "fuente": "Banca y Negocios",
-   "url": "https://www.bancaynegocios.com/atentos-ivss-pagara-este-21dic-pension-correspondiente-a-enero-de-2027-y-el-segundo-mes-de-aguinaldo/",
-   "publicado": "2026-12-20T14:18+00:00",
-   "generado": "2026-12-20T14:58+00:00",
-   "otros": [
-    "Últimos pagos de 2026 para pensionados: los depósitos que llegan en las próximas horas en Venezuela (2001 Online)"
-   ]
-  },
-  {
-   "id": "c292c4020ccb",
-   "tipo": "titular",
-   "titular": "La apuesta de Cantv: el servicio tecnológico que ofrece a las empresas privadas",
-   "original": "La apuesta de Cantv: el servicio tecnológico que ofrece a las empresas privadas",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 6,
-   "fuente": "2001 Online",
-   "url": "https://2001online.com/servicios/la-apuesta-de-cantv-el-servicio-tecnologico-que-ofrece-a-las-empresas-privadas-20261220101200",
-   "publicado": "2026-12-20T14:16+00:00",
-   "generado": "2026-12-20T19:18+00:00",
-   "otros": [
-    "Una familia venezolana necesita 766 dólares solo para la alimentación del mes – Efecto Cocuyo (Tenemos Noticias)"
-   ]
-  },
-  {
-   "id": "79e7b127945f",
-   "tipo": "titular",
-   "titular": "Venezuela proyecta cerrar 2026 con 3,8 millones de plantas de café sembradas",
-   "original": "Venezuela proyecta cerrar 2026 con 3,8 millones de plantas de café sembradas",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 6,
-   "fuente": "EL UNIVERSAL",
-   "url": "https://www.eluniversal.com/economia/247780/venezuela-proyecta-cerrar-2026-con-38-millones-de-plantas-de-cafe-sembradas",
-   "publicado": "2026-12-20T14:02+00:00",
-   "generado": "2026-12-20T19:18+00:00",
-   "otros": [
-    "Federación Nacional de Caficultores proyecta cerrar 2026 con 3 millones 800.000 plantas de café sembradas en Venezuela (Noticias24hrs.com.ve)",
-    "Federación de Caficultores proyecta cerrar 2026 con 3,8 millones de plantas sembradas (Globovisión)",
-    "El 2026 cerrará con 3,8 millones de plantas de café en Venezuela (Diario Primicia)"
-   ]
-  },
-  {
-   "id": "c30dab7dc772",
-   "tipo": "titular",
-   "titular": "EE.UU. reconoce inmunidad judicial de Delcy Rodríguez mientras ejerza como presidenta encargada de Venezuela",
-   "original": "EE.UU. reconoce inmunidad judicial de Delcy Rodríguez mientras ejerza como presidenta encargada de Venezuela",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 6,
-   "fuente": "UCV radio",
-   "url": "https://ucvradio.cl/news/ee-uu-reconoce-inmunidad-judicial-de-delcy-rodriguez-mientras-ejerza-como-presidenta-encargada-de-venezuela/",
-   "publicado": "2026-12-20T14:01+00:00",
    "generado": "2026-12-20T22:24+00:00",
    "otros": []
   }
