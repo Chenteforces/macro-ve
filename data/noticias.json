@@ -1,6 +1,34 @@
 {
- "generado": "2026-12-24T20:10+00:00",
+ "generado": "2026-12-24T20:55+00:00",
  "notas": [
+  {
+   "id": "c0e95abf0fc0",
+   "tipo": "titular",
+   "titular": "Venezuela Tierra de Gracia: a gran apuesta de inversión en las Américas, por Sary Levy Carciente",
+   "original": "Venezuela Tierra de Gracia: a gran apuesta de inversión en las Américas, por Sary Levy Carciente",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 6,
+   "fuente": "LaPatilla.com",
+   "url": "https://lapatilla.com/2026/12/24/venezuela-tierra-de-gracia-a-gran-apuesta-de-inversion-en-las-americas-por-sary-levy-carciente/",
+   "publicado": "2026-12-24T20:16+00:00",
+   "generado": "2026-12-24T20:55+00:00",
+   "otros": []
+  },
+  {
+   "id": "83a19990310d",
+   "tipo": "titular",
+   "titular": "Pese a sanciones y doblete sísmico, Venezuela cierra 2026 con indicadores de recuperación económica",
+   "original": "Pese a sanciones y doblete sísmico, Venezuela cierra 2026 con indicadores de recuperación económica",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 7,
+   "fuente": "Extra News Mundo",
+   "url": "https://extranewsmundo.com/venezuela-cierra-2026-recuperacion-economica/",
+   "publicado": "2026-12-24T20:14+00:00",
+   "generado": "2026-12-24T20:55+00:00",
+   "otros": []
+  },
   {
    "id": "0689ffd7dd2c",
    "tipo": "titular",
@@ -55,6 +83,20 @@
    "url": "https://prensaoriente.com.ve/2026/12/24/trump-prioriza-acuerdos-petroleros-y-respalda-la-continuidad-de-delcy-rodriguez-segun-the-new-york-times",
    "publicado": "2026-12-24T18:17+00:00",
    "generado": "2026-12-24T18:42+00:00",
+   "otros": []
+  },
+  {
+   "id": "59ed8e1a4f81",
+   "tipo": "titular",
+   "titular": "Banco de la República consideró subir tasa a 12,75% tras incremento mínimo",
+   "original": "Banco de la República consideró subir tasa a 12,75% tras incremento mínimo",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 7,
+   "fuente": "Uruguay Al Día",
+   "url": "https://uruguayaldia.com.uy/banco-de-la-republica-considero-subir-tasa-a-1275-tras-incremento-minimo/",
+   "publicado": "2026-12-24T18:15+00:00",
+   "generado": "2026-12-24T20:55+00:00",
    "otros": []
   },
   {
@@ -4238,48 +4280,6 @@
    "url": "https://finanzasdigital.com/derechos-deberes-inversionistas-venezuela/",
    "publicado": "2026-12-21T16:27+00:00",
    "generado": "2026-12-21T17:58+00:00",
-   "otros": []
-  },
-  {
-   "id": "6d7eba724392",
-   "tipo": "titular",
-   "titular": "Valero y Citgo concentraron el 57% de las exportaciones petroleras de Venezuela a EE.UU. en el tercer trimestre de 2026",
-   "original": "Valero y Citgo concentraron el 57% de las exportaciones petroleras de Venezuela a EE.UU. en el tercer trimestre de 2026",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "AlbertoNews",
-   "url": "https://albertonews.com/economia/valero-y-citgo-concentraron-el-57-de-las-exportaciones-petroleras-de-venezuela-a-ee-uu-en-el-tercer-trimestre-de-2026/",
-   "publicado": "2026-12-21T16:20+00:00",
-   "generado": "2026-12-21T17:15+00:00",
-   "otros": []
-  },
-  {
-   "id": "41a697dcefee",
-   "tipo": "titular",
-   "titular": "ExxonMobil negocia su vuelta a Venezuela con el laudo de 2007 como telón de fondo",
-   "original": "ExxonMobil negocia su vuelta a Venezuela con el laudo de 2007 como telón de fondo",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "Bloomberg Línea",
-   "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/exxonmobil-negocia-su-vuelta-a-venezuela-con-el-laudo-de-2007-como-telon-de-fondo/",
-   "publicado": "2026-12-21T16:19+00:00",
-   "generado": "2026-12-21T17:15+00:00",
-   "otros": []
-  },
-  {
-   "id": "ece8f931069a",
-   "tipo": "titular",
-   "titular": "Cámara Nacional de Restaurantes: “2025 y 2026 fueron años de supervivencia en Venezuela”",
-   "original": "Cámara Nacional de Restaurantes: “2025 y 2026 fueron años de supervivencia en Venezuela”",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "El Diario Venezuela",
-   "url": "https://eldiario.com/2026/12/21/sector-restaurantero-venezuela-2027/",
-   "publicado": "2026-12-21T16:18+00:00",
-   "generado": "2026-12-21T19:30+00:00",
    "otros": []
   }
  ]

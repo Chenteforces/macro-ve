@@ -1533,33 +1533,49 @@
   "2ec4072aa143": "2026-12-24T20:10+00:00",
   "2b882bd6d0e3": "2026-12-24T20:10+00:00",
   "65fb25aef1eb": "2026-12-24T20:10+00:00",
-  "f2542df94c5e": "2026-12-24T20:10+00:00"
+  "f2542df94c5e": "2026-12-24T20:10+00:00",
+  "f3bca4d46680": "2026-12-24T20:55+00:00",
+  "1e8276468d03": "2026-12-24T20:55+00:00",
+  "8192911bdadb": "2026-12-24T20:55+00:00",
+  "c0e95abf0fc0": "2026-12-24T20:55+00:00",
+  "83a19990310d": "2026-12-24T20:55+00:00",
+  "4dc22b9c176a": "2026-12-24T20:55+00:00",
+  "62e7d8f2c3f8": "2026-12-24T20:55+00:00",
+  "cdf27c869f3b": "2026-12-24T20:55+00:00",
+  "e60a004c5822": "2026-12-24T20:55+00:00",
+  "c2eb7e00a9a3": "2026-12-24T20:55+00:00",
+  "84b9cded4b6d": "2026-12-24T20:55+00:00",
+  "59ed8e1a4f81": "2026-12-24T20:55+00:00",
+  "9d7d46beff96": "2026-12-24T20:55+00:00",
+  "587e3299faea": "2026-12-24T20:55+00:00",
+  "4f721874c1f6": "2026-12-24T20:55+00:00",
+  "a318b7e8a87f": "2026-12-24T20:55+00:00",
+  "a339543d14d6": "2026-12-24T20:55+00:00",
+  "86f8d6361b9c": "2026-12-24T20:55+00:00",
+  "b80e9cc2dbfd": "2026-12-24T20:55+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-24",
-  "llamadas": 29,
-  "notas": 81
+  "llamadas": 30,
+  "notas": 84
  },
  "ultima": {
-  "hora": "2026-12-24T20:10+00:00",
-  "titulares": 246,
-  "nuevos": 9,
-  "redactadas": 4,
+  "hora": "2026-12-24T20:55+00:00",
+  "titulares": 284,
+  "nuevos": 19,
+  "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'PDVSA OR petróleo Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "20:11:02 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "20:11:02 Fuente con problema: GN 'PDVSA OR petróleo Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "20:11:02 246 titulares recientes; 9 nuevos a evaluar; 3 pendientes",
-   "20:11:02 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "20:11:12 Titular (7): Un megaproyecto de GNL de US$26.400 millones y varias trabas marcarán el 2027 en América L",
-   "20:11:12 Titular (6): Avavit: Para poder seguir creciendo de manera orgánica, es necesario tener el aeropuerto p",
-   "20:11:12 Titular (6): Lo que casi nadie nota en su perfil de Cashea: así desbloqueas el nuevo cupón de $10",
-   "20:11:12 Titular (6): Venezuela y Francia revisan acuerdos de conectividad aérea y cooperación estratégica en Ca"
+   "20:55:06 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "20:55:06 284 titulares recientes; 19 nuevos a evaluar; 0 pendientes",
+   "20:55:06 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "20:55:13 Titular (7): Pese a sanciones y doblete sísmico, Venezuela cierra 2026 con indicadores de recuperación ",
+   "20:55:13 Titular (7): Banco de la República consideró subir tasa a 12,75% tras incremento mínimo",
+   "20:55:13 Titular (6): Venezuela Tierra de Gracia: a gran apuesta de inversión en las Américas, por Sary Levy Car"
   ]
  }
 }
