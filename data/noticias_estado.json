@@ -1,12 +1,5 @@
 {
  "vistos": {
-  "bd29a838c791": "2026-12-21T05:33+00:00",
-  "b8a7ab4f7aa4": "2026-12-21T05:33+00:00",
-  "75fd3d191fc3": "2026-12-21T05:33+00:00",
-  "4b470a9e90c7": "2026-12-21T05:33+00:00",
-  "f60c799f28dc": "2026-12-21T05:33+00:00",
-  "65ba9ef3807d": "2026-12-21T05:33+00:00",
-  "c9bcddd56be8": "2026-12-21T05:33+00:00",
   "8d1467cb51dd": "2026-12-21T06:42+00:00",
   "5e5a05c44f3f": "2026-12-21T06:42+00:00",
   "0b770660ba7a": "2026-12-21T06:42+00:00",
@@ -1585,28 +1578,33 @@
   "7740e8f772c9": "2026-12-25T04:52+00:00",
   "e13d56643163": "2026-12-25T04:52+00:00",
   "9cefdc09f051": "2026-12-25T04:52+00:00",
-  "0311fe01db23": "2026-12-25T04:52+00:00"
+  "0311fe01db23": "2026-12-25T04:52+00:00",
+  "7b711fcb3211": "2026-12-25T05:50+00:00",
+  "78ff88817c08": "2026-12-25T05:50+00:00",
+  "7a94819a3aa9": "2026-12-25T05:50+00:00",
+  "f3ef5b213862": "2026-12-25T05:50+00:00",
+  "af41a1becec7": "2026-12-25T05:50+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-25",
-  "llamadas": 6,
-  "notas": 19
+  "llamadas": 7,
+  "notas": 20
  },
  "ultima": {
-  "hora": "2026-12-25T04:52+00:00",
-  "titulares": 282,
-  "nuevos": 9,
+  "hora": "2026-12-25T05:50+00:00",
+  "titulares": 277,
+  "nuevos": 5,
   "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "04:52:06 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "04:52:06 282 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
-   "04:52:06 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "04:52:12 Titular (7): El apagón financiero que debilita día a día al comercio en la zona norte de Anzoátegui"
+   "05:50:28 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "05:50:28 277 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
+   "05:50:28 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "05:50:35 Titular (8): Donald Trump rebaja la amenaza de intervención militar en Cuba y señala que no tiene petró"
   ]
  }
 }

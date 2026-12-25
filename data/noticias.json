@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T04:52+00:00",
+ "generado": "2026-12-25T05:50+00:00",
  "notas": [
   {
    "id": "5a3c0b9e118b",
@@ -383,6 +383,20 @@
    "url": "https://www.noticiasrcn.com/internacional/caso-pdvsa-cripto-seis-vinculados-a-la-red-de-corrupcion-de-tareck-el-aissami-recibieron-casa-por-carcel-1094857",
    "publicado": "2026-12-24T17:58+00:00",
    "generado": "2026-12-24T18:42+00:00",
+   "otros": []
+  },
+  {
+   "id": "af41a1becec7",
+   "tipo": "titular",
+   "titular": "Donald Trump rebaja la amenaza de intervención militar en Cuba y señala que no tiene petróleo",
+   "original": "Donald Trump rebaja la amenaza de intervención militar en Cuba y señala que no tiene petróleo",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "Panorama Ecuador",
+   "url": "https://panoramaecuador.com/internacional/donald-trump-rebaja-amenaza-intervencion-militar-cuba-petroleo.html",
+   "publicado": "2026-12-24T17:56+00:00",
+   "generado": "2026-12-25T05:50+00:00",
    "otros": []
   },
   {
@@ -4264,20 +4278,6 @@
    "url": "https://tenemosnoticias.com/economia-y-finanzas/lapatilla-com/oikos-research-reestructuracion-de-la-deuda-venezolana-sin-fmi/",
    "publicado": "2026-12-21T19:44+00:00",
    "generado": "2026-12-21T20:57+00:00",
-   "otros": []
-  },
-  {
-   "id": "0e630ac2305f",
-   "tipo": "titular",
-   "titular": "Seis de cada diez venezolanos utilizan Cashea para cubrir sus compras de alimentos y medicinas",
-   "original": "Seis de cada diez venezolanos utilizan Cashea para cubrir sus compras de alimentos y medicinas",
-   "resumen": "El 60 % de los venezolanos afirma utilizar la aplicación Cashea para realizar sus compras, destinando ese mecanismo principalmente a la adquisición de alimentos y medicamentos. Así lo informó Elizabeth Martín, directora ",
-   "categoria": "Finanzas y banca",
-   "puntaje": 7,
-   "fuente": "Descifrado",
-   "url": "https://www.descifrado.com/2026/12/21/seis-de-cada-diez-venezolanos-utilizan-cashea-para-cubrir-sus-compras-de-alimentos-y-medicinas/",
-   "publicado": "2026-12-21T19:37+00:00",
-   "generado": "2026-12-21T20:13+00:00",
    "otros": []
   }
  ]
