@@ -1,6 +1,34 @@
 {
- "generado": "2026-12-24T23:51+00:00",
+ "generado": "2026-12-25T00:52+00:00",
  "notas": [
+  {
+   "id": "1b7e1737b35e",
+   "tipo": "titular",
+   "titular": "EEUU quiere estrechar sus relaciones con Venezuela en 2027 con el petróleo en el centro de las negociaciones",
+   "original": "EEUU quiere estrechar sus relaciones con Venezuela en 2027 con el petróleo en el centro de las negociaciones",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "América Económica",
+   "url": "https://americaeconomica.com/noticia/venezuela/eeuu-quiere-estrechar-sus-relaciones-con-venezuela-en-2027-con-el-petroleo-en-el-centro-de-las-negociaciones.html",
+   "publicado": "2026-12-25T00:41+00:00",
+   "generado": "2026-12-25T00:52+00:00",
+   "otros": []
+  },
+  {
+   "id": "881bc734ae02",
+   "tipo": "titular",
+   "titular": "Presidenta (E) Delcy Rodríguez afirma que la economía venezolana está en expansión y proyecta duplicar su tamaño en cinco años",
+   "original": "Presidenta (E) Delcy Rodríguez afirma que la economía venezolana está en expansión y proyecta duplicar su tamaño en cinco años",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 8,
+   "fuente": "Noticias Venevisión",
+   "url": "https://noticiasvenevision.com/noticias/politica/presidenta-e-delcy-rodriguez-afirma-que-la-economia-venezolana-esta-en-expansion-y-proyecta-duplicar-su-tamano-en-cinco-anos",
+   "publicado": "2026-12-25T00:09+00:00",
+   "generado": "2026-12-25T00:52+00:00",
+   "otros": []
+  },
   {
    "id": "7a7fc24663e1",
    "tipo": "titular",
@@ -13,6 +41,20 @@
    "url": "https://primicia.com.ve/economia/comercio-electronico-en-venezuela-cierra-2026-con-cifras-record/",
    "publicado": "2026-12-24T23:49+00:00",
    "generado": "2026-12-24T23:51+00:00",
+   "otros": []
+  },
+  {
+   "id": "7f01c749f297",
+   "tipo": "titular",
+   "titular": "UE plantea reintegrar a Venezuela a sistema preferencial arancelario",
+   "original": "UE plantea reintegrar a Venezuela a sistema preferencial arancelario",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 9,
+   "fuente": "CiudadCCS",
+   "url": "http://ciudadccs.info/publicacion/55537-ue-plantea-reintegrar-a-venezuela-a-sistema-preferencial-arancelario",
+   "publicado": "2026-12-24T23:22+00:00",
+   "generado": "2026-12-25T00:52+00:00",
    "otros": []
   },
   {
@@ -55,6 +97,20 @@
    "url": "https://eltiempove.com/trabajo-no-remunerado-el-peso-historico-y-economico-que-reposa-sobre-las-mujeres-en-venezuela/",
    "publicado": "2026-12-24T21:59+00:00",
    "generado": "2026-12-24T22:22+00:00",
+   "otros": []
+  },
+  {
+   "id": "97f4867d58bb",
+   "tipo": "titular",
+   "titular": "ESPECIAL| 2026: del 3 de enero a la mayor reforma económica en décadas",
+   "original": "ESPECIAL| 2026: del 3 de enero a la mayor reforma económica en décadas",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 7,
+   "fuente": "CiudadCCS",
+   "url": "http://ciudadccs.info/publicacion/55536",
+   "publicado": "2026-12-24T21:53+00:00",
+   "generado": "2026-12-25T00:52+00:00",
    "otros": []
   },
   {
@@ -4219,62 +4275,6 @@
    "otros": [
     "Volumen de negociación de la Bolsa de Valores de Caracas se duplicó en 2026 hasta alcanzar cerca de US$1.700 millones (Banca y Negocios)"
    ]
-  },
-  {
-   "id": "e53799af96df",
-   "tipo": "titular",
-   "titular": "Estudio reporta que el 60 % de los venezolanos utilizan Cashea",
-   "original": "Estudio reporta que el 60 % de los venezolanos utilizan Cashea",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 7,
-   "fuente": "Radio America",
-   "url": "https://radioamerica.com.ve/estudios-reportan-que-el-60-de-los-venezolanos-utilizan-cashea/",
-   "publicado": "2026-12-21T17:39+00:00",
-   "generado": "2026-12-22T15:19+00:00",
-   "otros": []
-  },
-  {
-   "id": "a839a86fbc9d",
-   "tipo": "titular",
-   "titular": "Objuve propone reformar la normativa laboral para dar oportunidades de empleo a los jóvenes en Venezuela",
-   "original": "Objuve propone reformar la normativa laboral para dar oportunidades de empleo a los jóvenes en Venezuela",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 6,
-   "fuente": "La Prensa de Lara",
-   "url": "https://laprensadelara.com/nacionales/objuve-normativa-laboral-jovenes/",
-   "publicado": "2026-12-21T17:29+00:00",
-   "generado": "2026-12-21T23:48+00:00",
-   "otros": []
-  },
-  {
-   "id": "4baef69e072b",
-   "tipo": "titular",
-   "titular": "Airtm activa pagos en bolívares para Venezuela: conozca los límites y cómo realizarlos",
-   "original": "Airtm activa pagos en bolívares para Venezuela: conozca los límites y cómo realizarlos",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 6,
-   "fuente": "2001 Online",
-   "url": "https://2001online.com/servicios/airtm-activa-pagos-en-bolivares-para-venezuela-conozca-los-limites-y-como-realizarlos-20261221131500",
-   "publicado": "2026-12-21T17:21+00:00",
-   "generado": "2026-12-22T00:53+00:00",
-   "otros": []
-  },
-  {
-   "id": "dc7bc994c4d2",
-   "tipo": "titular",
-   "titular": "BCV y ABV abordan agenda 2027 en ciberseguridad, crédito, estabilidad macroeconómica en el país #21Dic",
-   "original": "BCV y ABV abordan agenda 2027 en ciberseguridad, crédito, estabilidad macroeconómica en el país #21Dic",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 8,
-   "fuente": "El Impulso",
-   "url": "https://www.elimpulso.com/2026/12/21/bcv-y-abv-abordan-agenda-2027-en-ciberseguridad-credito-estabilidad-macroeconomica-en-el-pais-21dic/",
-   "publicado": "2026-12-21T17:16+00:00",
-   "generado": "2026-12-22T09:47+00:00",
-   "otros": []
   }
  ]
 }
