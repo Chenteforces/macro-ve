@@ -1,19 +1,5 @@
 {
  "vistos": {
-  "f6faf45dc48a": "2026-12-21T15:18+00:00",
-  "7cdde44805a1": "2026-12-21T15:18+00:00",
-  "2e6c31aa0c0c": "2026-12-21T15:18+00:00",
-  "0f3ab2d44a83": "2026-12-21T15:18+00:00",
-  "a9922b518469": "2026-12-21T15:18+00:00",
-  "608e5ba40150": "2026-12-21T15:18+00:00",
-  "d96f271fd069": "2026-12-21T15:18+00:00",
-  "56dd3613e451": "2026-12-21T15:18+00:00",
-  "95a81017f03e": "2026-12-21T15:18+00:00",
-  "910aeae8ec0e": "2026-12-21T15:18+00:00",
-  "eade7908381b": "2026-12-21T15:18+00:00",
-  "d329bfdc2810": "2026-12-21T15:18+00:00",
-  "54593a418518": "2026-12-21T15:18+00:00",
-  "5423f068bc58": "2026-12-21T15:18+00:00",
   "63a18a9bde3a": "2026-12-21T16:18+00:00",
   "bdb1462303c8": "2026-12-21T16:18+00:00",
   "65a13dba1a64": "2026-12-21T16:18+00:00",
@@ -1569,31 +1555,46 @@
   "875ad8f31890": "2026-12-25T14:48+00:00",
   "ebf2797c2ac1": "2026-12-25T14:48+00:00",
   "77d6110e8aea": "2026-12-25T14:48+00:00",
-  "4cb65fdb3002": "2026-12-25T14:48+00:00"
+  "4cb65fdb3002": "2026-12-25T14:48+00:00",
+  "8802b00f7015": "2026-12-25T15:39+00:00",
+  "30f136663689": "2026-12-25T15:39+00:00",
+  "e81c3fdfaa51": "2026-12-25T15:39+00:00",
+  "803ffb7271c4": "2026-12-25T15:39+00:00",
+  "1b7fbcc69666": "2026-12-25T15:39+00:00",
+  "a086b82559bb": "2026-12-25T15:39+00:00",
+  "f0c76e814014": "2026-12-25T15:39+00:00",
+  "72b24d5d4f20": "2026-12-25T15:39+00:00",
+  "81ddf2727b4d": "2026-12-25T15:39+00:00",
+  "756ddea8ebba": "2026-12-25T15:39+00:00",
+  "44953cd8b554": "2026-12-25T15:39+00:00",
+  "5542957b3805": "2026-12-25T15:39+00:00",
+  "87efd90870a8": "2026-12-25T15:39+00:00",
+  "9589c1c2fc33": "2026-12-25T15:39+00:00",
+  "125acfc8ed30": "2026-12-25T15:39+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-25",
-  "llamadas": 19,
-  "notas": 31
+  "llamadas": 20,
+  "notas": 35
  },
  "ultima": {
-  "hora": "2026-12-25T14:48+00:00",
-  "titulares": 237,
-  "nuevos": 11,
-  "redactadas": 1,
+  "hora": "2026-12-25T15:39+00:00",
+  "titulares": 263,
+  "nuevos": 15,
+  "redactadas": 4,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'Venezuela inversión OR empresas OR SENIAT': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "14:48:13 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "14:48:13 Fuente con problema: GN 'Venezuela inversión OR empresas OR SENIAT': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "14:48:13 237 titulares recientes; 11 nuevos a evaluar; 0 pendientes",
-   "14:48:13 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "14:48:14 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "14:48:24 Titular (7): Proyectan aumento de las operaciones aéreas en el país al cierre de 2026"
+   "15:39:41 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "15:39:41 263 titulares recientes; 15 nuevos a evaluar; 0 pendientes",
+   "15:39:41 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "15:39:47 Titular (7): Cavenju proyecta alza superior al 20% en 2027 y activará comisión de alianzas internaciona",
+   "15:39:48 Titular (7): Pensionados cierran el año con 260 bolívares y un bono",
+   "15:39:48 Titular (6): (VIDEO) Â¿Es posible RECUPERAR EL BOLÃVAR o crear nueva moneda? | Cero Absoluto con Ana M",
+   "15:39:48 Titular (6): Hasta $78 cuesta comprar un pernil de 10 kilos en Venezuela durante esta Navidad"
   ]
  }
 }
