@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-25T14:02+00:00",
+ "generado": "2026-12-25T14:48+00:00",
  "notas": [
+  {
+   "id": "7ed88d949380",
+   "tipo": "titular",
+   "titular": "Proyectan aumento de las operaciones aéreas en el país al cierre de 2026",
+   "original": "Proyectan aumento de las operaciones aéreas en el país al cierre de 2026",
+   "resumen": "El sector aeronáutico en Venezuela estima cerrar el mes de diciembre con un alto repunte en comparación con el mismo lapso de 2025. Así lo informó Vicky Herrera, presidenta del Consejo Superior de Turismo (Conseturismo) ",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "Descifrado",
+   "url": "https://www.descifrado.com/2026/12/25/proyectan-aumento-de-las-operaciones-aereas-en-el-pais-al-cierre-de-2026/",
+   "publicado": "2026-12-25T14:17+00:00",
+   "generado": "2026-12-25T14:48+00:00",
+   "otros": []
+  },
   {
    "id": "289ddae89eb0",
    "tipo": "titular",
@@ -4266,20 +4280,6 @@
    "url": "https://extranewsmundo.com/venezuela-proyecta-elevar-sus-exportacione/",
    "publicado": "2026-12-21T21:04+00:00",
    "generado": "2026-12-21T22:23+00:00",
-   "otros": []
-  },
-  {
-   "id": "60a36d2a8b41",
-   "tipo": "titular",
-   "titular": "Cabello destaca reactivación petrolera, garantías para la inversión y el retorno de más de 36.000 venezolanos",
-   "original": "Cabello destaca reactivación petrolera, garantías para la inversión y el retorno de más de 36.000 venezolanos",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 6,
-   "fuente": "Yvke Mundial",
-   "url": "https://radiomundial.com.ve/cabello-destaca-reactivacion-petrolera-garantias-para-la-inversion-y-el-retorno-de-mas-de-36-000-venezolanos/",
-   "publicado": "2026-12-21T20:51+00:00",
-   "generado": "2026-12-21T21:37+00:00",
    "otros": []
   }
  ]

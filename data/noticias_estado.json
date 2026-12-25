@@ -1,26 +1,5 @@
 {
  "vistos": {
-  "71c84e3e1789": "2026-12-21T14:24+00:00",
-  "0d4e84f270c9": "2026-12-21T14:24+00:00",
-  "d7917ed02590": "2026-12-21T14:24+00:00",
-  "8c5c1d692c2c": "2026-12-21T14:24+00:00",
-  "6e595b7ca576": "2026-12-21T14:24+00:00",
-  "c196cb0bda81": "2026-12-21T14:24+00:00",
-  "0f850cde17eb": "2026-12-21T14:24+00:00",
-  "3dd7eb7328ce": "2026-12-21T14:24+00:00",
-  "c174a11f7140": "2026-12-21T14:24+00:00",
-  "6cc15df9de36": "2026-12-21T14:24+00:00",
-  "040335bc9d86": "2026-12-21T14:24+00:00",
-  "d30a3289d538": "2026-12-21T14:24+00:00",
-  "1bbb3c6a139a": "2026-12-21T14:24+00:00",
-  "8fa121a7b846": "2026-12-21T14:24+00:00",
-  "722f58bba66b": "2026-12-21T14:24+00:00",
-  "5c0e5d8fe7f4": "2026-12-21T14:24+00:00",
-  "6b27a21d62b0": "2026-12-21T14:24+00:00",
-  "503d2cba1fd0": "2026-12-21T14:24+00:00",
-  "c5a5e184684a": "2026-12-21T14:24+00:00",
-  "d5d09a6d74fe": "2026-12-21T14:24+00:00",
-  "eb3ab950368a": "2026-12-21T14:24+00:00",
   "f6faf45dc48a": "2026-12-21T15:18+00:00",
   "7cdde44805a1": "2026-12-21T15:18+00:00",
   "2e6c31aa0c0c": "2026-12-21T15:18+00:00",
@@ -1579,33 +1558,42 @@
   "85d5518aa381": "2026-12-25T14:02+00:00",
   "d7359500c0b2": "2026-12-25T14:02+00:00",
   "2114e2f62c0d": "2026-12-25T14:02+00:00",
-  "6622043edab2": "2026-12-25T14:02+00:00"
+  "6622043edab2": "2026-12-25T14:02+00:00",
+  "bbcc55ad283f": "2026-12-25T14:48+00:00",
+  "9a71730f796d": "2026-12-25T14:48+00:00",
+  "7ed88d949380": "2026-12-25T14:48+00:00",
+  "05ea36fcf667": "2026-12-25T14:48+00:00",
+  "69c74cd51260": "2026-12-25T14:48+00:00",
+  "2238bec7ed8b": "2026-12-25T14:48+00:00",
+  "233579538f69": "2026-12-25T14:48+00:00",
+  "875ad8f31890": "2026-12-25T14:48+00:00",
+  "ebf2797c2ac1": "2026-12-25T14:48+00:00",
+  "77d6110e8aea": "2026-12-25T14:48+00:00",
+  "4cb65fdb3002": "2026-12-25T14:48+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-25",
-  "llamadas": 17,
-  "notas": 30
+  "llamadas": 19,
+  "notas": 31
  },
  "ultima": {
-  "hora": "2026-12-25T14:02+00:00",
-  "titulares": 239,
-  "nuevos": 8,
-  "redactadas": 2,
+  "hora": "2026-12-25T14:48+00:00",
+  "titulares": 237,
+  "nuevos": 11,
+  "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "GN 'Venezuela inversión OR empresas OR SENIAT': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "14:02:09 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "14:02:09 Fuente con problema: GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "14:02:09 Fuente con problema: GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "14:02:09 239 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
-   "14:02:09 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "14:02:16 Titular (8): Intercambio comercial entre Venezuela y Colombia creciÃ³ en un 21 % entre enero y octubre ",
-   "14:02:17 Titular (6): Están pagando bono Corresponsabilidad y Formación"
+   "14:48:13 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "14:48:13 Fuente con problema: GN 'Venezuela inversión OR empresas OR SENIAT': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "14:48:13 237 titulares recientes; 11 nuevos a evaluar; 0 pendientes",
+   "14:48:13 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "14:48:14 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "14:48:24 Titular (7): Proyectan aumento de las operaciones aéreas en el país al cierre de 2026"
   ]
  }
 }
