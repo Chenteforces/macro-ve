@@ -1560,17 +1560,37 @@
   "c53040f64b9a": "2026-12-25T16:25+00:00",
   "75e6b44c8508": "2026-12-25T16:25+00:00",
   "8cdef3dea5c5": "2026-12-25T16:25+00:00",
-  "ee7e83a78fb9": "2026-12-25T16:25+00:00"
+  "ee7e83a78fb9": "2026-12-25T16:25+00:00",
+  "d94f559a6ce7": "2026-12-25T17:11+00:00",
+  "413a19d94081": "2026-12-25T17:11+00:00",
+  "2e6c3c2b9d10": "2026-12-25T17:11+00:00",
+  "593817e7f528": "2026-12-25T17:11+00:00",
+  "c772222e6067": "2026-12-25T17:11+00:00",
+  "8ef94ac36dc5": "2026-12-25T17:11+00:00",
+  "72573fda7c37": "2026-12-25T17:11+00:00",
+  "3bfa9d6fcdd1": "2026-12-25T17:11+00:00",
+  "ff5b9372ea17": "2026-12-25T17:11+00:00",
+  "a5cc83889fce": "2026-12-25T17:11+00:00",
+  "724a56dfa9b0": "2026-12-25T17:11+00:00",
+  "9db36793004f": "2026-12-25T17:11+00:00",
+  "ee9fad79ec36": "2026-12-25T17:11+00:00",
+  "df3b8f3e4ed2": "2026-12-25T17:11+00:00",
+  "1ac2e44a7073": "2026-12-25T17:11+00:00",
+  "75ee993b1be1": "2026-12-25T17:11+00:00",
+  "9f7737b37d23": "2026-12-25T17:11+00:00",
+  "a353bff96b53": "2026-12-25T17:11+00:00",
+  "aaac8f170460": "2026-12-25T17:11+00:00",
+  "ff1287e2fdc6": "2026-12-25T17:11+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-25",
-  "llamadas": 21,
-  "notas": 38
+  "llamadas": 22,
+  "notas": 41
  },
  "ultima": {
-  "hora": "2026-12-25T16:25+00:00",
-  "titulares": 261,
+  "hora": "2026-12-25T17:11+00:00",
+  "titulares": 258,
   "nuevos": 20,
   "redactadas": 3,
   "avisos": 1,
@@ -1578,12 +1598,12 @@
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "16:25:27 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "16:25:27 261 titulares recientes; 20 nuevos a evaluar; 0 pendientes",
-   "16:25:27 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "16:25:34 Titular (7): ANSA reporta 99% de abastecimiento en supermercados de Venezuela",
-   "16:25:34 Titular (6): Apagón de varias horas dejó sin luz a Maracaibo en vísperas de Navidad",
-   "16:25:34 Titular (6): Juguetes didácticos y monopatines lideran las ventas navideñas en Venezuela"
+   "17:11:39 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "17:11:39 258 titulares recientes; 20 nuevos a evaluar; 0 pendientes",
+   "17:11:39 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "17:11:46 Titular (8): Mercado de valores del país cierra con balance altamente positivo",
+   "17:11:47 Titular (7): Dólar Binance en Venezuela hoy: 1106.9 bolívares y brecha de 16.64%",
+   "17:11:47 Titular (7): Venezuela incorporará más de mil megavatios termoeléctricos para enfrentar la sequía"
   ]
  }
 }

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T16:25+00:00",
+ "generado": "2026-12-25T17:11+00:00",
  "notas": [
   {
    "id": "797f0283426e",
@@ -186,6 +186,20 @@
    "otros": []
   },
   {
+   "id": "9f7737b37d23",
+   "tipo": "titular",
+   "titular": "Dólar Binance en Venezuela hoy: 1106.9 bolívares y brecha de 16.64%",
+   "original": "Dólar Binance en Venezuela hoy: 1106.9 bolívares y brecha de 16.64%",
+   "resumen": "",
+   "categoria": "Cambiario",
+   "puntaje": 7,
+   "fuente": "Criptotendencias",
+   "url": "https://www.criptotendencias.com/stablecoins/dolar-binance-hoy-venezuela-25-diciembre-2026/",
+   "publicado": "2026-12-25T10:31+00:00",
+   "generado": "2026-12-25T17:11+00:00",
+   "otros": []
+  },
+  {
    "id": "6c84ed41c3c5",
    "tipo": "titular",
    "titular": "VENEZUELA firma 92 acuerdos para reactivar el PETRÓLEO VENEZOLANO | Gestión Mundo",
@@ -360,6 +374,20 @@
    "otros": []
   },
   {
+   "id": "a353bff96b53",
+   "tipo": "titular",
+   "titular": "Mercado de valores del país cierra con balance altamente positivo",
+   "original": "Mercado de valores del país cierra con balance altamente positivo",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 8,
+   "fuente": "CiudadCCS",
+   "url": "http://ciudadccs.info/publicacion/55540",
+   "publicado": "2026-12-25T00:00+00:00",
+   "generado": "2026-12-25T17:11+00:00",
+   "otros": []
+  },
+  {
    "id": "7a7fc24663e1",
    "tipo": "titular",
    "titular": "Comercio electrónico en Venezuela cierra 2026 con cifras récord",
@@ -483,6 +511,20 @@
    "url": "https://elinformadorve.com/24/12/2026/actualidad/como-se-adaptan-los-hogares-venezolanos-ante-el-costo-de-la-tradicional-cena-navidena/",
    "publicado": "2026-12-24T21:31+00:00",
    "generado": "2026-12-24T22:22+00:00",
+   "otros": []
+  },
+  {
+   "id": "aaac8f170460",
+   "tipo": "titular",
+   "titular": "Venezuela incorporará más de mil megavatios termoeléctricos para enfrentar la sequía",
+   "original": "Venezuela incorporará más de mil megavatios termoeléctricos para enfrentar la sequía",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 7,
+   "fuente": "Soy Nueva Prensa Digital",
+   "url": "https://soynuevaprensadigital.com/npd/venezuela-incorporara-mas-de-mil-megavatios-termoelectricos-para-enfrentar-la-sequia/",
+   "publicado": "2026-12-24T20:24+00:00",
+   "generado": "2026-12-25T17:11+00:00",
    "otros": []
   },
   {
@@ -4236,48 +4278,6 @@
    "url": "https://www.laiguana.tv/articulos/1672357-gilles-bertrand/",
    "publicado": "2026-12-22T00:12+00:00",
    "generado": "2026-12-22T04:47+00:00",
-   "otros": []
-  },
-  {
-   "id": "bdbfbc4f3807",
-   "tipo": "titular",
-   "titular": "El comercio entre Venezuela y la Unión Europea supera en diez meses el doble de todo 2025",
-   "original": "El comercio entre Venezuela y la Unión Europea supera en diez meses el doble de todo 2025",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 8,
-   "fuente": "América Económica",
-   "url": "https://americaeconomica.com/noticia/venezuela/el-comercio-entre-venezuela-y-la-union-europea-supera-en-diez-meses-el-doble-de-todo-2025.html",
-   "publicado": "2026-12-21T23:45+00:00",
-   "generado": "2026-12-22T00:53+00:00",
-   "otros": []
-  },
-  {
-   "id": "d6312c8f0365",
-   "tipo": "titular",
-   "titular": "Delcy Rodríguez recibe en Caracas a directivos de firmas internacionales de ingeniería y arquitectura",
-   "original": "Delcy Rodríguez recibe en Caracas a directivos de firmas internacionales de ingeniería y arquitectura",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "La Radio del Sur",
-   "url": "https://www.laradiodelsur.com.ve/delcy-rodriguez-recibe-en-caracas-a-directivos-de-firmas-internacionales-de-ingenieria-y-arquitectura/",
-   "publicado": "2026-12-21T23:30+00:00",
-   "generado": "2026-12-22T06:34+00:00",
-   "otros": []
-  },
-  {
-   "id": "a9da84fb90d6",
-   "tipo": "titular",
-   "titular": "Cámara de Caracas pide profundizar la reforma tributaria",
-   "original": "Cámara de Caracas pide profundizar la reforma tributaria",
-   "resumen": "Cámara de Caracas pide profundizar la reforma tributaria, revisar sanciones, parafiscales y tributos municipales.",
-   "categoria": "Fiscal",
-   "puntaje": 8,
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/camara-de-caracas-pide-profundizar-la-reforma-tributaria/",
-   "publicado": "2026-12-21T22:34+00:00",
-   "generado": "2026-12-21T23:09+00:00",
    "otros": []
   }
  ]
