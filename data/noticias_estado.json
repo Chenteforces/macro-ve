@@ -1,24 +1,5 @@
 {
  "vistos": {
-  "b78a85b0ca4c": "2026-12-21T13:28+00:00",
-  "a8e53397517d": "2026-12-21T13:28+00:00",
-  "7ba349a897a0": "2026-12-21T13:28+00:00",
-  "41201aba17ad": "2026-12-21T13:28+00:00",
-  "cea2a4498e84": "2026-12-21T13:28+00:00",
-  "b03534535e89": "2026-12-21T13:28+00:00",
-  "6c526dfe0d00": "2026-12-21T13:28+00:00",
-  "0776627bdbee": "2026-12-21T13:28+00:00",
-  "d623829e7875": "2026-12-21T13:28+00:00",
-  "6397f0f5ff72": "2026-12-21T13:28+00:00",
-  "e69d9d1c6edd": "2026-12-21T13:28+00:00",
-  "bc881f0d54df": "2026-12-21T13:28+00:00",
-  "136c362026d1": "2026-12-21T13:28+00:00",
-  "f0ff6d56c144": "2026-12-21T13:28+00:00",
-  "7fa34a2b6f3b": "2026-12-21T13:28+00:00",
-  "3a3ba64e2e98": "2026-12-21T13:28+00:00",
-  "424e14e6ea7a": "2026-12-21T13:28+00:00",
-  "3eb35f7dca2d": "2026-12-21T13:28+00:00",
-  "cb24ce7a4a84": "2026-12-21T13:28+00:00",
   "71c84e3e1789": "2026-12-21T14:24+00:00",
   "0d4e84f270c9": "2026-12-21T14:24+00:00",
   "d7917ed02590": "2026-12-21T14:24+00:00",
@@ -1590,28 +1571,41 @@
   "5585ddc2679c": "2026-12-25T13:07+00:00",
   "b30f66b686c6": "2026-12-25T13:07+00:00",
   "91b02e0e1c1a": "2026-12-25T13:07+00:00",
-  "bed031d4b9ea": "2026-12-25T13:07+00:00"
+  "bed031d4b9ea": "2026-12-25T13:07+00:00",
+  "471ee47f8ef6": "2026-12-25T14:02+00:00",
+  "b413dcf923a4": "2026-12-25T14:02+00:00",
+  "1214e1b7f63a": "2026-12-25T14:02+00:00",
+  "289ddae89eb0": "2026-12-25T14:02+00:00",
+  "85d5518aa381": "2026-12-25T14:02+00:00",
+  "d7359500c0b2": "2026-12-25T14:02+00:00",
+  "2114e2f62c0d": "2026-12-25T14:02+00:00",
+  "6622043edab2": "2026-12-25T14:02+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-25",
-  "llamadas": 16,
-  "notas": 28
+  "llamadas": 17,
+  "notas": 30
  },
  "ultima": {
-  "hora": "2026-12-25T13:07+00:00",
-  "titulares": 270,
-  "nuevos": 10,
-  "redactadas": 1,
+  "hora": "2026-12-25T14:02+00:00",
+  "titulares": 239,
+  "nuevos": 8,
+  "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "13:07:49 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "13:07:49 270 titulares recientes; 10 nuevos a evaluar; 0 pendientes",
-   "13:07:50 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "13:07:56 Titular (9): Crudo venezolano sube 151% en EEUU y recupera el segundo lugar"
+   "14:02:09 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "14:02:09 Fuente con problema: GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "14:02:09 Fuente con problema: GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "14:02:09 239 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
+   "14:02:09 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "14:02:16 Titular (8): Intercambio comercial entre Venezuela y Colombia creciÃ³ en un 21 % entre enero y octubre ",
+   "14:02:17 Titular (6): Están pagando bono Corresponsabilidad y Formación"
   ]
  }
 }
