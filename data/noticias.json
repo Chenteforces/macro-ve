@@ -1,6 +1,50 @@
 {
- "generado": "2026-12-25T17:49+00:00",
+ "generado": "2026-12-25T18:42+00:00",
  "notas": [
+  {
+   "id": "e129877c4b84",
+   "tipo": "titular",
+   "titular": "Shell obtiene licencia de exploración de gas en Venezuela",
+   "original": "Shell obtiene licencia de exploración de gas en Venezuela",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Inspenet",
+   "url": "https://inspenet.com/noticias/shell-obtiene-licencia-de-exploracion-de-gas/",
+   "publicado": "2026-12-25T18:36+00:00",
+   "generado": "2026-12-25T18:42+00:00",
+   "otros": []
+  },
+  {
+   "id": "6ab118fda6fa",
+   "tipo": "titular",
+   "titular": "Sector aeronáutico venezolano proyecta cerrar diciembre de 2026 con un crecimiento significativo",
+   "original": "Sector aeronáutico venezolano proyecta cerrar diciembre de 2026 con un crecimiento significativo",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 6,
+   "fuente": "Noticias24hrs.com.ve",
+   "url": "https://www.noticias24hrs.com.ve/sector-aeronautico-venezolano-proyecta-cerrar-diciembre-de-2026-con-un-crecimiento-significativo/",
+   "publicado": "2026-12-25T18:05+00:00",
+   "generado": "2026-12-25T18:42+00:00",
+   "otros": [
+    "Avavit destaca el crecimiento del sector aéreo en diciembre de 2026 comparado con 2025 (Globovisión)"
+   ]
+  },
+  {
+   "id": "2390bc883c54",
+   "tipo": "titular",
+   "titular": "Exportaciones petroleras de Venezuela a EE.UU. crecieron 151% y alcanzaron los 588.000 bpd",
+   "original": "Exportaciones petroleras de Venezuela a EE.UU. crecieron 151% y alcanzaron los 588.000 bpd",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "El Informador Venezuela",
+   "url": "https://elinformadorve.com/25/12/2026/actualidad/exportaciones-petroleras-de-venezuela-a-ee-uu-crecieron-151-y-alcanzaron-los-588-000-bpd/",
+   "publicado": "2026-12-25T17:49+00:00",
+   "generado": "2026-12-25T18:42+00:00",
+   "otros": []
+  },
   {
    "id": "a0d87b99592b",
    "tipo": "titular",
@@ -114,6 +158,22 @@
    "otros": []
   },
   {
+   "id": "30d0a1c4beb5",
+   "tipo": "titular",
+   "titular": "Ex ministro de Petróleos y ex presidente de PDVSA, Pedro Tellechea, con casa por cárcel, pero con grillete electrónico",
+   "original": "Ex ministro de Petróleos y ex presidente de PDVSA, Pedro Tellechea, con casa por cárcel, pero con grillete electrónico",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 8,
+   "fuente": "El Informador Venezuela",
+   "url": "https://elinformadorve.com/25/12/2026/destacada/ex-ministro-de-petroleos-y-ex-presidente-de-pdvsa-pedro-tellechea-con-casa-por-carcel-pero-con-grillete-electronico/",
+   "publicado": "2026-12-25T13:41+00:00",
+   "generado": "2026-12-25T18:42+00:00",
+   "otros": [
+    "Pedro Tellechea sale de El Rodeo I bajo arresto domiciliario (Runrun.es)"
+   ]
+  },
+  {
    "id": "289ddae89eb0",
    "tipo": "titular",
    "titular": "Intercambio comercial entre Venezuela y Colombia creciÃ³ en un 21 % entre enero y octubre de 2026",
@@ -139,6 +199,20 @@
    "url": "https://sandyaveledo.net/estan-pagando-bono-corresponsabilidad-y-formacion/",
    "publicado": "2026-12-25T13:13+00:00",
    "generado": "2026-12-25T14:02+00:00",
+   "otros": []
+  },
+  {
+   "id": "53df10c9c91a",
+   "tipo": "titular",
+   "titular": "Las proyecciones de crecimiento económico de la Cepal para América Latina y el Caribe en el 2027",
+   "original": "Las proyecciones de crecimiento económico de la Cepal para América Latina y el Caribe en el 2027",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 7,
+   "fuente": "Emisora Costa del Sol 93.1 FM",
+   "url": "https://www.costadelsolfm.org/2026/12/las-proyecciones-de-crecimiento-economico-de-la-cepal-para-america-latina-y-el-caribe-en-el-2027/",
+   "publicado": "2026-12-25T13:04+00:00",
+   "generado": "2026-12-25T18:42+00:00",
    "otros": []
   },
   {
@@ -4209,76 +4283,6 @@
    "otros": [
     "#EnVideo📹l La Bolsa de Valores de Caracas registra una expansión relevante entre 2020 y 2026, reflejada en el aumento del interés por la inversión y en el mayor dinamismo del financiamiento empresarial. Según lo expuesto por el Superintendente Nacion (Instagram)"
    ]
-  },
-  {
-   "id": "e1b8dc3b4df8",
-   "tipo": "titular",
-   "titular": "Después de 16 años apagado, el histórico letrero de Polar volvió a iluminar Plaza Venezuela (VIDEO)",
-   "original": "Después de 16 años apagado, el histórico letrero de Polar volvió a iluminar Plaza Venezuela (VIDEO)",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 6,
-   "fuente": "LaPatilla.com",
-   "url": "https://lapatilla.com/2026/12/21/despues-de-16-anos-apagado-el-historico-letrero-de-polar-volvio-a-iluminar-plaza-venezuela-video/",
-   "publicado": "2026-12-22T01:10+00:00",
-   "generado": "2026-12-22T01:57+00:00",
-   "otros": []
-  },
-  {
-   "id": "3ba83a00e22c",
-   "tipo": "titular",
-   "titular": "Ministro Carlos Alvarado se reúne con representantes de la empresa GKSD Investment Holding El ministro del Poder Popular para la Salud, Carlos Alvarado, sostuvo una reunión estratégica con representantes de la empresa italiana GKSD Investment Holdi",
-   "original": "Ministro Carlos Alvarado se reúne con representantes de la empresa GKSD Investment Holding El ministro del Poder Popular para la Salud, Carlos Alvarado, sostuvo una reunión estratégica con representantes de la empresa italiana GKSD Investment Holdi",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "Instagram",
-   "url": "https://www.instagram.com/p/DhO0NIlMSfU/",
-   "publicado": "2026-12-22T00:56+00:00",
-   "generado": "2026-12-22T01:57+00:00",
-   "otros": []
-  },
-  {
-   "id": "c3da46ae54e6",
-   "tipo": "titular",
-   "titular": "AN sanciona por unanimidad ley de Remisión de Deudas Tributarias y Amnistía Fiscal",
-   "original": "AN sanciona por unanimidad ley de Remisión de Deudas Tributarias y Amnistía Fiscal",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 9,
-   "fuente": "2001 Online",
-   "url": "https://2001online.com/nacionales/an-sanciona-por-unanimidad-ley-de-remision-de-deudas-tributarias-y-amnistia-fiscal-20261221203000",
-   "publicado": "2026-12-22T00:42+00:00",
-   "generado": "2026-12-22T03:47+00:00",
-   "otros": []
-  },
-  {
-   "id": "386ef106540e",
-   "tipo": "titular",
-   "titular": "Cendas Canasta Alimentaria Noviembre 2026 – Infografía",
-   "original": "Cendas Canasta Alimentaria Noviembre 2026 – Infografía",
-   "resumen": "",
-   "categoria": "Precios",
-   "puntaje": 7,
-   "fuente": "Curadas.com",
-   "url": "https://curadas.com/2026/12/21/cendas-canasta-alimentaria-noviembre-2026-infografia/",
-   "publicado": "2026-12-22T00:36+00:00",
-   "generado": "2026-12-22T00:53+00:00",
-   "otros": []
-  },
-  {
-   "id": "1ae5954641e3",
-   "tipo": "titular",
-   "titular": "Venezuela establece alianzas con firmas internacionales para reconstruir La Guaira",
-   "original": "Venezuela establece alianzas con firmas internacionales para reconstruir La Guaira",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "Diario Primicia",
-   "url": "https://primicia.com.ve/economia/venezuela-establece-alianzas-con-firmas-internacionales-para-reconstruccion-de-la-guaira/",
-   "publicado": "2026-12-22T00:33+00:00",
-   "generado": "2026-12-22T00:53+00:00",
-   "otros": []
   }
  ]
 }
