@@ -1,9 +1,5 @@
 {
  "vistos": {
-  "1ea11f41abe6": "2026-12-21T08:05+00:00",
-  "0d19c11938a7": "2026-12-21T08:05+00:00",
-  "e5c664816ea9": "2026-12-21T08:05+00:00",
-  "0bbaa953f5a7": "2026-12-21T08:05+00:00",
   "1171ad4b444e": "2026-12-21T09:17+00:00",
   "0feb87238b6a": "2026-12-21T09:17+00:00",
   "3759fb94a0fb": "2026-12-21T09:17+00:00",
@@ -1579,28 +1575,39 @@
   "9176393a03d0": "2026-12-25T06:58+00:00",
   "863656aaa986": "2026-12-25T06:58+00:00",
   "e788116018a7": "2026-12-25T06:58+00:00",
-  "a1e6acb9efb8": "2026-12-25T06:58+00:00"
+  "a1e6acb9efb8": "2026-12-25T06:58+00:00",
+  "d85a65732980": "2026-12-25T08:06+00:00",
+  "f597dfe71484": "2026-12-25T08:06+00:00",
+  "e9ed48416683": "2026-12-25T08:06+00:00",
+  "58aba7883477": "2026-12-25T08:06+00:00",
+  "e4cfff0036d3": "2026-12-25T08:06+00:00",
+  "94145766b37e": "2026-12-25T08:06+00:00",
+  "c1cc8f1e861e": "2026-12-25T08:06+00:00",
+  "628e7102f9ea": "2026-12-25T08:06+00:00",
+  "b32f4dbcf2f3": "2026-12-25T08:06+00:00",
+  "3df51ace3f3d": "2026-12-25T08:06+00:00",
+  "e2eec502eb43": "2026-12-25T08:06+00:00",
+  "89087ff6f504": "2026-12-25T08:06+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-25",
-  "llamadas": 8,
+  "llamadas": 9,
   "notas": 21
  },
  "ultima": {
-  "hora": "2026-12-25T06:58+00:00",
-  "titulares": 273,
-  "nuevos": 4,
-  "redactadas": 1,
-  "avisos": 1,
+  "hora": "2026-12-25T08:06+00:00",
+  "titulares": 272,
+  "nuevos": 12,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "06:58:35 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "06:58:35 273 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
-   "06:58:36 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "06:58:42 Titular (6): Venezuela presenta ante la FAO el Plan Venezuela Alimenta para erradicar el hambre"
+   "08:06:42 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "08:06:42 272 titulares recientes; 12 nuevos a evaluar; 0 pendientes",
+   "08:06:42 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
