@@ -1,14 +1,5 @@
 {
  "vistos": {
-  "4ce11b950497": "2026-12-21T10:25+00:00",
-  "45f5a9e28f6d": "2026-12-21T10:25+00:00",
-  "ec22e662c390": "2026-12-21T10:25+00:00",
-  "a5b6e88102fd": "2026-12-21T10:25+00:00",
-  "5a66874438e8": "2026-12-21T10:25+00:00",
-  "cc3ea8888882": "2026-12-21T10:25+00:00",
-  "be197e69296e": "2026-12-21T10:25+00:00",
-  "cfe7f82378bd": "2026-12-21T10:25+00:00",
-  "3f10754916cd": "2026-12-21T10:25+00:00",
   "4baf235ba99d": "2026-12-21T11:20+00:00",
   "138062df061d": "2026-12-21T11:20+00:00",
   "722b11e987d5": "2026-12-21T11:20+00:00",
@@ -1587,28 +1578,31 @@
   "238f856487aa": "2026-12-25T09:48+00:00",
   "58e4be6e4d94": "2026-12-25T09:48+00:00",
   "951e681b6d81": "2026-12-25T09:48+00:00",
-  "3c454903ecb6": "2026-12-25T09:48+00:00"
+  "3c454903ecb6": "2026-12-25T09:48+00:00",
+  "daeb5ed99bcc": "2026-12-25T10:42+00:00",
+  "234c3dd214d9": "2026-12-25T10:42+00:00",
+  "4044cf0d93bd": "2026-12-25T10:42+00:00",
+  "017adaa34a40": "2026-12-25T10:42+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-25",
-  "llamadas": 12,
+  "llamadas": 13,
   "notas": 23
  },
  "ultima": {
-  "hora": "2026-12-25T09:48+00:00",
-  "titulares": 267,
+  "hora": "2026-12-25T10:42+00:00",
+  "titulares": 265,
   "nuevos": 4,
-  "redactadas": 1,
-  "avisos": 1,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "09:48:08 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "09:48:08 267 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
-   "09:48:08 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "09:48:14 Titular (7): Presidenta detalla crecimiento económico sin paquetazos"
+   "10:42:28 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "10:42:28 265 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
+   "10:42:29 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
