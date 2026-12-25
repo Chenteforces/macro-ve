@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T09:00+00:00",
+ "generado": "2026-12-25T09:48+00:00",
  "notas": [
   {
    "id": "6c84ed41c3c5",
@@ -13,6 +13,20 @@
    "url": "https://www.apnoticias.pe/video/venezuela-firma-92-acuerdos-para-reactivar-el-petroleo-venezolano-gestion-mundo-656988",
    "publicado": "2026-12-25T07:29+00:00",
    "generado": "2026-12-25T09:00+00:00",
+   "otros": []
+  },
+  {
+   "id": "951e681b6d81",
+   "tipo": "titular",
+   "titular": "Presidenta detalla crecimiento económico sin paquetazos",
+   "original": "Presidenta detalla crecimiento económico sin paquetazos",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 7,
+   "fuente": "Yvke Mundial",
+   "url": "https://radiomundial.com.ve/jefa-de-estado-detalla-crecimiento-economico-sin-paquetazos-en-plan-venezuela-renace/",
+   "publicado": "2026-12-25T04:46+00:00",
+   "generado": "2026-12-25T09:48+00:00",
    "otros": []
   },
   {
@@ -4264,20 +4278,6 @@
    "url": "https://uruguayaldia.com.uy/la-union-europea-reducira-los-aranceles-a-productos-venezolanos-como-cafe-cacao-quimicos-y-cemento/",
    "publicado": "2026-12-21T20:03+00:00",
    "generado": "2026-12-21T23:09+00:00",
-   "otros": []
-  },
-  {
-   "id": "6fd760a4858f",
-   "tipo": "titular",
-   "titular": "Canciller considera que reducción de aranceles de la UE incentivará exportaciones petroleras",
-   "original": "Canciller considera que reducción de aranceles de la UE incentivará exportaciones petroleras",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 7,
-   "fuente": "Unionradio.net",
-   "url": "https://unionradio.net/canciller-considera-que-reduccion-de-aranceles-de-la-ue-incentivara-exportaciones-petroleras/",
-   "publicado": "2026-12-21T19:53+00:00",
-   "generado": "2026-12-21T20:13+00:00",
    "otros": []
   }
  ]
