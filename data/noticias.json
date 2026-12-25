@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-25T22:21+00:00",
+ "generado": "2026-12-25T23:04+00:00",
  "notas": [
+  {
+   "id": "a5a0fe4e020c",
+   "tipo": "titular",
+   "titular": "74 % de los venezolanos proyecta un mejor panorama económico para el próximo año, según Hinterlaces",
+   "original": "74 % de los venezolanos proyecta un mejor panorama económico para el próximo año, según Hinterlaces",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 6,
+   "fuente": "Radio Nacional de Venezuela - RNV",
+   "url": "https://rnv.gob.ve/74-de-venezolanos-proyecta-un-mejor-2027-hinterlaces/",
+   "publicado": "2026-12-25T22:19+00:00",
+   "generado": "2026-12-25T23:04+00:00",
+   "otros": []
+  },
   {
    "id": "725b5e385be7",
    "tipo": "titular",
@@ -388,6 +402,20 @@
    "otros": []
   },
   {
+   "id": "1c7c96af7a36",
+   "tipo": "titular",
+   "titular": "Julio César Gil defendió el precio del petróleo venezolano en tres continentes",
+   "original": "Julio César Gil defendió el precio del petróleo venezolano en tres continentes",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 6,
+   "fuente": "Analitica.com",
+   "url": "https://www.analitica.com/opinion/julio-cesar-gil-defendio-el-precio-del-petroleo-venezolano-en-tres-continentes/",
+   "publicado": "2026-12-25T05:49+00:00",
+   "generado": "2026-12-25T23:04+00:00",
+   "otros": []
+  },
+  {
    "id": "a71db4dbe5bf",
    "tipo": "titular",
    "titular": "Dólar BCV hoy: Bs. 948,97 · tasa del lunes 28: 949,22",
@@ -413,6 +441,20 @@
    "url": "https://radiomundial.com.ve/jefa-de-estado-detalla-crecimiento-economico-sin-paquetazos-en-plan-venezuela-renace/",
    "publicado": "2026-12-25T04:46+00:00",
    "generado": "2026-12-25T09:48+00:00",
+   "otros": []
+  },
+  {
+   "id": "7c8d3bfe59a9",
+   "tipo": "titular",
+   "titular": "Sector juguetero venezolano crecerá 20 % en 2027",
+   "original": "Sector juguetero venezolano crecerá 20 % en 2027",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "Radio Miraflores",
+   "url": "https://radiomiraflores.net.ve/sector-juguetero-venezolano-crecera-20-en-2027/",
+   "publicado": "2026-12-25T03:09+00:00",
+   "generado": "2026-12-25T23:04+00:00",
    "otros": []
   },
   {
@@ -4239,50 +4281,6 @@
    "publicado": "2026-12-22T03:13+00:00",
    "generado": "2026-12-22T03:47+00:00",
    "otros": []
-  },
-  {
-   "id": "e208e206a6f8",
-   "tipo": "titular",
-   "titular": "Venezuela: Parlamento da paso a derogación de ley que castiga pedido de sanciones",
-   "original": "Venezuela: Parlamento da paso a derogación de ley que castiga pedido de sanciones",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 7,
-   "fuente": "Diario Las Américas",
-   "url": "https://www.diariolasamericas.com/america-latina/venezuela-parlamento-da-paso-derogacion-ley-que-castiga-pedido-sanciones-n5407142",
-   "publicado": "2026-12-22T02:38+00:00",
-   "generado": "2026-12-22T12:14+00:00",
-   "otros": []
-  },
-  {
-   "id": "fba3e9fb5f78",
-   "tipo": "titular",
-   "titular": "ENTÉRESE | Bolsa de Valores de Caracas cierra 2026 con más de 1.400 millones de dólares transados",
-   "original": "ENTÉRESE | Bolsa de Valores de Caracas cierra 2026 con más de 1.400 millones de dólares transados",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 7,
-   "fuente": "La iguana TV",
-   "url": "https://www.laiguana.tv/articulos/1672634-bolsa-caracas-cierre-2026/",
-   "publicado": "2026-12-22T02:21+00:00",
-   "generado": "2026-12-22T02:50+00:00",
-   "otros": []
-  },
-  {
-   "id": "ad150f3c5c38",
-   "tipo": "titular",
-   "titular": "Venezuela retorna al SGP de la Unión Europea y proyecta diversificar exportaciones",
-   "original": "Venezuela retorna al SGP de la Unión Europea y proyecta diversificar exportaciones",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 8,
-   "fuente": "Radio Miraflores",
-   "url": "https://radiomiraflores.net.ve/venezuela-retorna-al-sgp-de-la-union-europea-y-proyecta-diversificar-exportaciones/",
-   "publicado": "2026-12-22T02:20+00:00",
-   "generado": "2026-12-22T02:50+00:00",
-   "otros": [
-    "Venezuela regresará al Sistema de Preferencias de la UE en 2027 (CiudadCCS)"
-   ]
   }
  ]
 }

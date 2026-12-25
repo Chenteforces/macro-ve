@@ -1,28 +1,5 @@
 {
  "vistos": {
-  "0624ab7e7a2f": "2026-12-21T22:23+00:00",
-  "7ebabad0cc4c": "2026-12-21T22:23+00:00",
-  "12cc7ec64a29": "2026-12-21T22:23+00:00",
-  "fb8b46b807fb": "2026-12-21T22:23+00:00",
-  "13cffcc2c31c": "2026-12-21T22:23+00:00",
-  "e1ca156e6935": "2026-12-21T22:23+00:00",
-  "88aae7135f75": "2026-12-21T22:23+00:00",
-  "e8399a962fe2": "2026-12-21T22:23+00:00",
-  "a022ee9ce8c2": "2026-12-21T22:23+00:00",
-  "df3b790e2d7b": "2026-12-21T22:23+00:00",
-  "95f9a66e8f6b": "2026-12-21T22:23+00:00",
-  "9aa114832fb2": "2026-12-21T22:23+00:00",
-  "c8fb41cef92c": "2026-12-21T22:23+00:00",
-  "6c3259c59462": "2026-12-21T22:23+00:00",
-  "af72081f2cf9": "2026-12-21T22:23+00:00",
-  "0e7f709b9c66": "2026-12-21T22:23+00:00",
-  "42af1619be8b": "2026-12-21T22:23+00:00",
-  "c98d3952bdc1": "2026-12-21T22:23+00:00",
-  "610d08124d91": "2026-12-21T22:23+00:00",
-  "29a3c5a97736": "2026-12-21T22:23+00:00",
-  "c9464b28f206": "2026-12-21T22:23+00:00",
-  "467eed2ee836": "2026-12-21T22:23+00:00",
-  "b15814f4ef07": "2026-12-21T22:23+00:00",
   "59ba19651e1c": "2026-12-21T23:09+00:00",
   "0f408231fa8a": "2026-12-21T23:09+00:00",
   "c0cb35fede96": "2026-12-21T23:09+00:00",
@@ -1478,28 +1455,42 @@
   "041c6e133c51": "2026-12-25T22:21+00:00",
   "e4428071a731": "2026-12-25T22:21+00:00",
   "e1040ee29c16": "2026-12-25T22:21+00:00",
-  "7fe6bab8ea0a": "2026-12-25T22:21+00:00"
+  "7fe6bab8ea0a": "2026-12-25T22:21+00:00",
+  "5d19bf4d79b8": "2026-12-25T23:04+00:00",
+  "df42db2106c7": "2026-12-25T23:04+00:00",
+  "6d86fcacbd73": "2026-12-25T23:04+00:00",
+  "a5a0fe4e020c": "2026-12-25T23:04+00:00",
+  "05cfa7a77fb7": "2026-12-25T23:04+00:00",
+  "0076742e33a2": "2026-12-25T23:04+00:00",
+  "d8846449cfc3": "2026-12-25T23:04+00:00",
+  "2e392591dcfa": "2026-12-25T23:04+00:00",
+  "738efc47caf1": "2026-12-25T23:04+00:00",
+  "1c7c96af7a36": "2026-12-25T23:04+00:00",
+  "7c8d3bfe59a9": "2026-12-25T23:04+00:00",
+  "d6d073e21178": "2026-12-25T23:04+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-25",
-  "llamadas": 29,
-  "notas": 53
+  "llamadas": 30,
+  "notas": 56
  },
  "ultima": {
-  "hora": "2026-12-25T22:21+00:00",
-  "titulares": 249,
-  "nuevos": 9,
-  "redactadas": 1,
+  "hora": "2026-12-25T23:04+00:00",
+  "titulares": 245,
+  "nuevos": 12,
+  "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "22:21:54 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "22:21:54 249 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
-   "22:21:54 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "22:22:04 Titular (8): Irán amenaza con paralizar la producción regional de petróleo y gas si es atacado de nuevo"
+   "23:04:46 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "23:04:46 245 titulares recientes; 12 nuevos a evaluar; 0 pendientes",
+   "23:04:47 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "23:04:53 Titular (7): Sector juguetero venezolano crecerá 20 % en 2027",
+   "23:04:53 Titular (6): 74 % de los venezolanos proyecta un mejor panorama económico para el próximo año, según Hi",
+   "23:04:54 Titular (6): Julio César Gil defendió el precio del petróleo venezolano en tres continentes"
   ]
  }
 }
