@@ -1,6 +1,22 @@
 {
- "generado": "2026-12-25T18:42+00:00",
+ "generado": "2026-12-25T19:28+00:00",
  "notas": [
+  {
+   "id": "310862ec1e72",
+   "tipo": "titular",
+   "titular": "LO NUEVO | Esta aplicación colombiana de alquiler de vehículos proyecta operar en Venezuela en 2027",
+   "original": "LO NUEVO | Esta aplicación colombiana de alquiler de vehículos proyecta operar en Venezuela en 2027",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "La iguana TV",
+   "url": "https://www.laiguana.tv/articulos/1675413-aplicacion-colombiana-de-alquiler-vehiculos/",
+   "publicado": "2026-12-25T19:16+00:00",
+   "generado": "2026-12-25T19:28+00:00",
+   "otros": [
+    "Alquilar carro online y sin tarjeta de crédito: el nuevo servicio que proyecta llegar a Venezuela en 2027 (2001 Online)"
+   ]
+  },
   {
    "id": "e129877c4b84",
    "tipo": "titular",
@@ -174,6 +190,20 @@
    ]
   },
   {
+   "id": "195b17a3459c",
+   "tipo": "titular",
+   "titular": "Asdrúbal Oliveros propone modernizar regulación de fintech en Venezuela",
+   "original": "Asdrúbal Oliveros propone modernizar regulación de fintech en Venezuela",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "Diario Versión Final",
+   "url": "https://diarioversionfinal.com/politica-dinero/asdrubal-oliveros-propone-modernizar-regulacion-de-fintech-en-venezuela/",
+   "publicado": "2026-12-25T13:32+00:00",
+   "generado": "2026-12-25T19:28+00:00",
+   "otros": []
+  },
+  {
    "id": "289ddae89eb0",
    "tipo": "titular",
    "titular": "Intercambio comercial entre Venezuela y Colombia creciÃ³ en un 21 % entre enero y octubre de 2026",
@@ -213,6 +243,20 @@
    "url": "https://www.costadelsolfm.org/2026/12/las-proyecciones-de-crecimiento-economico-de-la-cepal-para-america-latina-y-el-caribe-en-el-2027/",
    "publicado": "2026-12-25T13:04+00:00",
    "generado": "2026-12-25T18:42+00:00",
+   "otros": []
+  },
+  {
+   "id": "c3761b1ac359",
+   "tipo": "titular",
+   "titular": "Docentes reciben Bono de Corresponsabilidad y Formación de diciembre con alza de más de 6%",
+   "original": "Docentes reciben Bono de Corresponsabilidad y Formación de diciembre con alza de más de 6%",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 7,
+   "fuente": "Noticias Barquisimeto",
+   "url": "https://www.noticiasbarquisimeto.com/docentes-reciben-bono-de-corresponsabilidad-y-formacion-de-diciembre-con-alza-de-mas-de-6/",
+   "publicado": "2026-12-25T12:50+00:00",
+   "generado": "2026-12-25T19:28+00:00",
    "otros": []
   },
   {
@@ -285,6 +329,20 @@
    "url": "https://www.criptotendencias.com/stablecoins/dolar-binance-hoy-venezuela-25-diciembre-2026/",
    "publicado": "2026-12-25T10:31+00:00",
    "generado": "2026-12-25T17:11+00:00",
+   "otros": []
+  },
+  {
+   "id": "f297177a2eec",
+   "tipo": "titular",
+   "titular": "Comisión de Habitabilidad aclara rol ante el plan de créditos",
+   "original": "Comisión de Habitabilidad aclara rol ante el plan de créditos",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 6,
+   "fuente": "Yvke Mundial",
+   "url": "https://radiomundial.com.ve/comision-de-habitabilidad-aclara-sus-competencias-sobre-creditos-del-plan-venezuela-renace/",
+   "publicado": "2026-12-25T08:39+00:00",
+   "generado": "2026-12-25T19:28+00:00",
    "otros": []
   },
   {
@@ -4225,64 +4283,6 @@
    "publicado": "2026-12-22T01:46+00:00",
    "generado": "2026-12-22T21:20+00:00",
    "otros": []
-  },
-  {
-   "id": "6d9b8cb6e4b8",
-   "tipo": "titular",
-   "titular": "(VENEZUELA) AN SANCIONA REFORMA DEL CÓDIGO ORGÁNICO TRIBUTARIO",
-   "original": "(VENEZUELA) AN SANCIONA REFORMA DEL CÓDIGO ORGÁNICO TRIBUTARIO",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 9,
-   "fuente": "Venezolana de Información",
-   "url": "https://venezolanadeinformacion.com/2026/12/venezuela-an-sanciona-reforma-del-codigo-organico-tributario/",
-   "publicado": "2026-12-22T01:43+00:00",
-   "generado": "2026-12-22T22:50+00:00",
-   "otros": []
-  },
-  {
-   "id": "03208f9ceff2",
-   "tipo": "titular",
-   "titular": "Reforma del Código Orgánico Tributario: bajan multas y eliminan aportes, pero la UT salta a más de Bs 1.000",
-   "original": "Reforma del Código Orgánico Tributario: bajan multas y eliminan aportes, pero la UT salta a más de Bs 1.000",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 10,
-   "fuente": "El Informador Venezuela",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOTJ4Q1V5N3ZadTU5emRVYUNIeGF5OGJ5QWRVa3lOVVdJcTdRX2hkcVpQaGlzbDJpeTBoZXg5T1FPMkhudFh4bzZuZDBQLVNvS3pjUXBrTzZhUnpMLUlXLUp3UVYybUpSSmhtaDZYS3lsSDNFSE5GU1BfMVZpcmNkSFBaSTkzMjkxYzZIZ0JOcGZXMm45dDJhbVZFUmRENTZUMUphbExZNnhqVTdObFdXOWE3RDBYVGhSY1VkTmYwZ0h0R1FFYkhjNEREMGg4bmNmVGc?oc=5",
-   "publicado": "2026-12-22T01:29+00:00",
-   "generado": "2026-12-22T14:23+00:00",
-   "otros": []
-  },
-  {
-   "id": "93f08894e266",
-   "tipo": "titular",
-   "titular": "TSJ dicta embargo preventivo por más de $3,4 millones contra contratista demandada por Petroboscán",
-   "original": "TSJ dicta embargo preventivo por más de $3,4 millones contra contratista demandada por Petroboscán",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "2001 Online",
-   "url": "https://2001online.com/nacionales/tsj-dicta-embargo-preventivo-por-mas-de-3-4-millones-contra-contratista-demandada-por-petroboscan-20261221210500",
-   "publicado": "2026-12-22T01:17+00:00",
-   "generado": "2026-12-22T22:10+00:00",
-   "otros": []
-  },
-  {
-   "id": "c83edf4511bc",
-   "tipo": "titular",
-   "titular": "Gerardo Lucas: El Presupuesto Chucuto 2027 y más inflación",
-   "original": "Gerardo Lucas: El Presupuesto Chucuto 2027 y más inflación",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 7,
-   "fuente": "LaPatilla.com",
-   "url": "https://lapatilla.com/2026/12/21/gerardo-lucas-el-presupuesto-chucuto-2027-y-mas-inflacion/",
-   "publicado": "2026-12-22T01:11+00:00",
-   "generado": "2026-12-22T07:50+00:00",
-   "otros": [
-    "#EnVideo📹l La Bolsa de Valores de Caracas registra una expansión relevante entre 2020 y 2026, reflejada en el aumento del interés por la inversión y en el mayor dinamismo del financiamiento empresarial. Según lo expuesto por el Superintendente Nacion (Instagram)"
-   ]
   }
  ]
 }
