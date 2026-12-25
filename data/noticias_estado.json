@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "5810df4c535f": "2026-12-21T02:21+00:00",
-  "784bfd25fe77": "2026-12-21T02:21+00:00",
-  "ccd7a154b9a1": "2026-12-21T02:21+00:00",
-  "23e8d622a1b6": "2026-12-21T02:21+00:00",
-  "3428d6913d58": "2026-12-21T02:21+00:00",
-  "2934a211f8da": "2026-12-21T02:21+00:00",
-  "d653d243c8a8": "2026-12-21T02:21+00:00",
-  "01a5e662efed": "2026-12-21T02:21+00:00",
   "32d5ea59a7ab": "2026-12-21T03:21+00:00",
   "a2b9b825246d": "2026-12-21T03:21+00:00",
   "5ef33d3aadb2": "2026-12-21T03:21+00:00",
@@ -1574,54 +1566,40 @@
   "c2b623e7dca7": "2026-12-25T01:57+00:00",
   "5163163847c4": "2026-12-25T01:57+00:00",
   "6ef1af9f7efe": "2026-12-25T01:57+00:00",
-  "3a11b67f3ffc": "2026-12-25T01:57+00:00"
+  "3a11b67f3ffc": "2026-12-25T01:57+00:00",
+  "5a3c0b9e118b": "2026-12-25T02:47+00:00",
+  "224df50140bd": "2026-12-25T02:47+00:00",
+  "657bea43e760": "2026-12-25T02:47+00:00",
+  "124adf47be99": "2026-12-25T02:47+00:00",
+  "dc08bbc8ff5b": "2026-12-25T02:47+00:00",
+  "c0bf2b7a2f75": "2026-12-25T02:47+00:00",
+  "488827e043e3": "2026-12-25T02:47+00:00",
+  "95b3ba925525": "2026-12-25T02:47+00:00",
+  "15a3e6eb5094": "2026-12-25T02:47+00:00"
  },
- "pendientes": [
-  {
-   "id": "3709af87e75d",
-   "titulo": "Delcy Rodríguez envía mensaje de Navidad centrado en crecimiento económico y bienestar de Venezuela",
-   "fuente": "La Radio del Sur",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdEswN2U2Rkhxeng5MlpjRlEwQURfQlhxNUp1bm1PU2FiZU5ROG15N0FIWUV6aHM1VmtDd0wyUVkzZHNHaUZvX1UzRmxSXzNocFZrcmtydW1rYTFPVFZQc1BQektFeVVXZ3AyYTYzM0lPM2xUNm1VN2VWU1BNeW1ib0dZcndNSEJXYWJnaTZkaUNZcHNvUEhHRlA0TlFnN28xdGNZM00xdGlWblQ4VW9NVXhhYzhNVTQ1Vm5iTzhjU1ZMVURoMGpzS19tZTh4QQ?oc=5",
-   "fecha": "2026-12-25T01:08+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Política económica",
-   "relacionados": [
-    "Presidenta Delcy Rodríguez dirige mensaje navideño de esperanza, reencuentro y crecimiento para Venezuela (MPPS)"
-   ],
-   "alternas": [
-    {
-     "titulo": "Presidenta Delcy Rodríguez dirige mensaje navideño de esperanza, reencuentro y crecimiento para Venezuela",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX3RVV0tOdGRzQ1gwUlZmcEFfVTRQZlBpb3pHa0x3ZEZlZE9pV29Rb2dYZnBoeXY4LVplQ2prS25vdUx6Y2dEQWVaVXNwSExtTV9lQ1pjQk9ST2tRcGpiSmQ4blJUOWdiUFg2TnQtOW5KWE1GcGg0NVlIU1RNR0RGbkNtUE4wd3ZHRUNjOGF6VTlmWVR2UXA1RGVXVFhJc1ByNTc3a1VLcDJTeFp5V1lxZTRxWW9pdw?oc=5",
-     "fuente": "MPPS"
-    }
-   ]
-  }
- ],
+ "pendientes": [],
  "cuota": {
   "fecha": "2026-12-25",
-  "llamadas": 3,
-  "notas": 9
+  "llamadas": 4,
+  "notas": 13
  },
  "ultima": {
-  "hora": "2026-12-25T01:57+00:00",
-  "titulares": 277,
-  "nuevos": 12,
-  "redactadas": 5,
+  "hora": "2026-12-25T02:47+00:00",
+  "titulares": 274,
+  "nuevos": 9,
+  "redactadas": 4,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "01:57:05 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "01:57:05 277 titulares recientes; 12 nuevos a evaluar; 0 pendientes",
-   "01:57:06 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "01:57:12 Titular (9): Trump afirmó que Estados Unidos gana miles de millones con el petróleo venezolano",
-   "01:57:12 Titular (9): Gold Reserve e IRH se disputan un proyecto aurífero en Venezuela con una inversión inicial",
-   "01:57:12 Titular (8): Pedro Tellechea, expresidente de PDVSA y exministro de Maduro, recibe arresto domiciliario",
-   "01:57:13 Titular (8): Pago de atrasos de Venezuela al BID es positivo multilaterales",
-   "01:57:13 Titular (7): Excarcelan a 25 detenidos por el caso Pdvsa Obrero en vísperas de Navidad"
+   "02:47:23 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "02:47:23 274 titulares recientes; 9 nuevos a evaluar; 1 pendientes",
+   "02:47:23 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "02:47:30 Titular (8): Trump endurece su discurso en Navidad: habla de petróleo en Irán, ingresos por Venezuela y",
+   "02:47:31 Titular (8): Trump comparó a Cuba con Venezuela y destacó la falta de petróleo",
+   "02:47:31 Titular (6): Delcy Rodríguez envía mensaje de Navidad centrado en crecimiento económico y bienestar de ",
+   "02:47:32 Titular (6): Venezuela despliega patrullaje fluvial para resguardar sus principales hidroelectricas ant"
   ]
  }
 }

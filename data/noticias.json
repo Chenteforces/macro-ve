@@ -1,6 +1,36 @@
 {
- "generado": "2026-12-25T01:57+00:00",
+ "generado": "2026-12-25T02:47+00:00",
  "notas": [
+  {
+   "id": "5a3c0b9e118b",
+   "tipo": "titular",
+   "titular": "Trump endurece su discurso en Navidad: habla de petróleo en Irán, ingresos por Venezuela y contactos",
+   "original": "Trump endurece su discurso en Navidad: habla de petróleo en Irán, ingresos por Venezuela y contactos",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 8,
+   "fuente": "Caracol Radio",
+   "url": "https://caracol.com.co/2026/12/25/trump-endurece-su-discurso-en-navidad-habla-de-petroleo-en-iran-ingresos-por-venezuela-y-contactos/",
+   "publicado": "2026-12-25T02:36+00:00",
+   "generado": "2026-12-25T02:47+00:00",
+   "otros": []
+  },
+  {
+   "id": "dc08bbc8ff5b",
+   "tipo": "titular",
+   "titular": "Trump comparó a Cuba con Venezuela y destacó la falta de petróleo",
+   "original": "Trump comparó a Cuba con Venezuela y destacó la falta de petróleo",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "Impacto Castex",
+   "url": "https://impactocastex.com.ar/internacionales/23423/trump-comparo-a-cuba-con-venezuela-y-destaco-la-falta-de-petroleo",
+   "publicado": "2026-12-25T02:00+00:00",
+   "generado": "2026-12-25T02:47+00:00",
+   "otros": [
+    "Trump rebaja expectativas sobre una intervención en Cuba: «No tiene petróleo» (Soy Nueva Prensa Digital)"
+   ]
+  },
   {
    "id": "e89f036fd4ef",
    "tipo": "titular",
@@ -14,6 +44,22 @@
    "publicado": "2026-12-25T01:17+00:00",
    "generado": "2026-12-25T01:57+00:00",
    "otros": []
+  },
+  {
+   "id": "3709af87e75d",
+   "tipo": "titular",
+   "titular": "Delcy Rodríguez envía mensaje de Navidad centrado en crecimiento económico y bienestar de Venezuela",
+   "original": "Delcy Rodríguez envía mensaje de Navidad centrado en crecimiento económico y bienestar de Venezuela",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 6,
+   "fuente": "La Radio del Sur",
+   "url": "https://www.laradiodelsur.com.ve/delcy-rodriguez-envia-mensaje-de-navidad-centrado-en-crecimiento-economico-y-bienestar-de-venezuela/",
+   "publicado": "2026-12-25T01:08+00:00",
+   "generado": "2026-12-25T02:47+00:00",
+   "otros": [
+    "Presidenta Delcy Rodríguez dirige mensaje navideño de esperanza, reencuentro y crecimiento para Venezuela (MPPS)"
+   ]
   },
   {
    "id": "1b7e1737b35e",
@@ -237,6 +283,20 @@
    "url": "https://www.mundiario.com/internacional/trump-cuba-dos-escenarios-muy-distintos-que-petroleo-marco-diferencia-venezuela/20261224200702460502.html",
    "publicado": "2026-12-24T19:07+00:00",
    "generado": "2026-12-24T19:28+00:00",
+   "otros": []
+  },
+  {
+   "id": "15a3e6eb5094",
+   "tipo": "titular",
+   "titular": "Venezuela despliega patrullaje fluvial para resguardar sus principales hidroelectricas ante la sequía y la minería ilegal",
+   "original": "Venezuela despliega patrullaje fluvial para resguardar sus principales hidroelectricas ante la sequía y la minería ilegal",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 6,
+   "fuente": "Extra News Mundo",
+   "url": "https://extranewsmundo.com/venezuela-despliega-patrullaje-fluvial-sequia2/",
+   "publicado": "2026-12-24T18:56+00:00",
+   "generado": "2026-12-25T02:47+00:00",
    "otros": []
   },
   {
@@ -4211,62 +4271,6 @@
    "fuente": "La iguana TV",
    "url": "https://www.laiguana.tv/articulos/1672048-semana-presidencial-indulto/",
    "publicado": "2026-12-21T18:10+00:00",
-   "generado": "2026-12-21T18:45+00:00",
-   "otros": []
-  },
-  {
-   "id": "51315941174f",
-   "tipo": "titular",
-   "titular": "Embajador de Colombia sueña con mejorar la frontera a Venezuela",
-   "original": "Embajador de Colombia sueña con mejorar la frontera a Venezuela",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 7,
-   "fuente": "El Nacional",
-   "url": "https://www.elnacional.com/2026/12/embajador-de-colombia-suena-con-mejorar-la-frontera-a-venezuela/",
-   "publicado": "2026-12-21T18:06+00:00",
-   "generado": "2026-12-21T18:45+00:00",
-   "otros": []
-  },
-  {
-   "id": "7ba6df8ac616",
-   "tipo": "titular",
-   "titular": "Estados Unidos retira las sanciones a Daniella Cabello, ministra de Turismo de Venezuela",
-   "original": "Estados Unidos retira las sanciones a Daniella Cabello, ministra de Turismo de Venezuela",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 9,
-   "fuente": "Tourinews",
-   "url": "https://www.tourinews.es/economia-y-politica-turismo/venezuela-ministra-turismo-daniella-cabello-estados-unidos-retira-sanciones_4496249_102.html",
-   "publicado": "2026-12-21T18:05+00:00",
-   "generado": "2026-12-22T17:18+00:00",
-   "otros": []
-  },
-  {
-   "id": "9a09b21f4e16",
-   "tipo": "titular",
-   "titular": "La Sundde cayó de sorpresa al Terminal de La Bandera: supervisan tarifas",
-   "original": "La Sundde cayó de sorpresa al Terminal de La Bandera: supervisan tarifas",
-   "resumen": "",
-   "categoria": "Precios",
-   "puntaje": 6,
-   "fuente": "Venezuela Informa Hoy",
-   "url": "https://venezuelainformahoy.com/sundde-sorpresa-terminal-la-bandera/",
-   "publicado": "2026-12-21T18:02+00:00",
-   "generado": "2026-12-21T23:48+00:00",
-   "otros": []
-  },
-  {
-   "id": "d6899a253167",
-   "tipo": "titular",
-   "titular": "Repsol y dos petroleras indias operarán bloque de crudo en Venezuela",
-   "original": "Repsol y dos petroleras indias operarán bloque de crudo en Venezuela",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "ElOriente.com",
-   "url": "https://www.eloriente.com/articulo/repsol-y-dos-petroleras-indias-operaran-bloque-de-crudo-en-venezuela/60819",
-   "publicado": "2026-12-21T18:01+00:00",
    "generado": "2026-12-21T18:45+00:00",
    "otros": []
   }
