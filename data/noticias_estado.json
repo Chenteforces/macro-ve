@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "8d1467cb51dd": "2026-12-21T06:42+00:00",
-  "5e5a05c44f3f": "2026-12-21T06:42+00:00",
-  "0b770660ba7a": "2026-12-21T06:42+00:00",
-  "8eec01600d9d": "2026-12-21T06:42+00:00",
-  "dda8c8c6f9b6": "2026-12-21T06:42+00:00",
-  "d55fa128dc60": "2026-12-21T06:42+00:00",
-  "9f2ff115286c": "2026-12-21T06:42+00:00",
-  "03c18dbf23b2": "2026-12-21T06:42+00:00",
   "1ea11f41abe6": "2026-12-21T08:05+00:00",
   "0d19c11938a7": "2026-12-21T08:05+00:00",
   "e5c664816ea9": "2026-12-21T08:05+00:00",
@@ -1583,28 +1575,32 @@
   "78ff88817c08": "2026-12-25T05:50+00:00",
   "7a94819a3aa9": "2026-12-25T05:50+00:00",
   "f3ef5b213862": "2026-12-25T05:50+00:00",
-  "af41a1becec7": "2026-12-25T05:50+00:00"
+  "af41a1becec7": "2026-12-25T05:50+00:00",
+  "9176393a03d0": "2026-12-25T06:58+00:00",
+  "863656aaa986": "2026-12-25T06:58+00:00",
+  "e788116018a7": "2026-12-25T06:58+00:00",
+  "a1e6acb9efb8": "2026-12-25T06:58+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-25",
-  "llamadas": 7,
-  "notas": 20
+  "llamadas": 8,
+  "notas": 21
  },
  "ultima": {
-  "hora": "2026-12-25T05:50+00:00",
-  "titulares": 277,
-  "nuevos": 5,
+  "hora": "2026-12-25T06:58+00:00",
+  "titulares": 273,
+  "nuevos": 4,
   "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "05:50:28 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "05:50:28 277 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
-   "05:50:28 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "05:50:35 Titular (8): Donald Trump rebaja la amenaza de intervención militar en Cuba y señala que no tiene petró"
+   "06:58:35 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "06:58:35 273 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
+   "06:58:36 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "06:58:42 Titular (6): Venezuela presenta ante la FAO el Plan Venezuela Alimenta para erradicar el hambre"
   ]
  }
 }

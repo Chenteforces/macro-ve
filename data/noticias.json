@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T05:50+00:00",
+ "generado": "2026-12-25T06:58+00:00",
  "notas": [
   {
    "id": "5a3c0b9e118b",
@@ -30,6 +30,20 @@
    "otros": [
     "Trump rebaja expectativas sobre una intervención en Cuba: «No tiene petróleo» (Soy Nueva Prensa Digital)"
    ]
+  },
+  {
+   "id": "e788116018a7",
+   "tipo": "titular",
+   "titular": "Venezuela presenta ante la FAO el Plan Venezuela Alimenta para erradicar el hambre",
+   "original": "Venezuela presenta ante la FAO el Plan Venezuela Alimenta para erradicar el hambre",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 6,
+   "fuente": "Yvke Mundial",
+   "url": "https://radiomundial.com.ve/venezuela-presenta-ante-la-fao-plan-venezuela-alimenta/",
+   "publicado": "2026-12-25T01:33+00:00",
+   "generado": "2026-12-25T06:58+00:00",
+   "otros": []
   },
   {
    "id": "e89f036fd4ef",
@@ -4264,20 +4278,6 @@
    "url": "https://columnadigital.com/union-europea-baja-aranceles-cacao-cafe-camaron-venezolanos-2027/",
    "publicado": "2026-12-21T19:47+00:00",
    "generado": "2026-12-21T23:09+00:00",
-   "otros": []
-  },
-  {
-   "id": "2eb81f864f3d",
-   "tipo": "titular",
-   "titular": "Oikos Research: reestructuración de la deuda venezolana sin FMI",
-   "original": "Oikos Research: reestructuración de la deuda venezolana sin FMI",
-   "resumen": "",
-   "categoria": "Internacional",
-   "puntaje": 7,
-   "fuente": "Tenemos Noticias",
-   "url": "https://tenemosnoticias.com/economia-y-finanzas/lapatilla-com/oikos-research-reestructuracion-de-la-deuda-venezolana-sin-fmi/",
-   "publicado": "2026-12-21T19:44+00:00",
-   "generado": "2026-12-21T20:57+00:00",
    "otros": []
   }
  ]
