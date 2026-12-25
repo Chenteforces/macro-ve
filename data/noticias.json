@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-25T00:52+00:00",
+ "generado": "2026-12-25T01:57+00:00",
  "notas": [
+  {
+   "id": "e89f036fd4ef",
+   "tipo": "titular",
+   "titular": "Trump afirmó que Estados Unidos gana miles de millones con el petróleo venezolano",
+   "original": "Trump afirmó que Estados Unidos gana miles de millones con el petróleo venezolano",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "LaRepublica.co",
+   "url": "https://www.larepublica.co/globoeconomia/trump-afirmo-que-estados-unidos-gana-miles-de-millones-con-el-petroleo-venezolano-4554486",
+   "publicado": "2026-12-25T01:17+00:00",
+   "generado": "2026-12-25T01:57+00:00",
+   "otros": []
+  },
   {
    "id": "1b7e1737b35e",
    "tipo": "titular",
@@ -13,6 +27,20 @@
    "url": "https://americaeconomica.com/noticia/venezuela/eeuu-quiere-estrechar-sus-relaciones-con-venezuela-en-2027-con-el-petroleo-en-el-centro-de-las-negociaciones.html",
    "publicado": "2026-12-25T00:41+00:00",
    "generado": "2026-12-25T00:52+00:00",
+   "otros": []
+  },
+  {
+   "id": "a1df7e036bb2",
+   "tipo": "titular",
+   "titular": "Pedro Tellechea, expresidente de PDVSA y exministro de Maduro, recibe arresto domiciliario",
+   "original": "Pedro Tellechea, expresidente de PDVSA y exministro de Maduro, recibe arresto domiciliario",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 8,
+   "fuente": "El Espectador",
+   "url": "https://www.elespectador.com/mundo/venezuela/pedro-tellechea-expresidente-de-pdvsa-y-exministro-de-maduro-recibe-arresto-domiciliario/",
+   "publicado": "2026-12-25T00:30+00:00",
+   "generado": "2026-12-25T01:57+00:00",
    "otros": []
   },
   {
@@ -293,6 +321,34 @@
    "url": "https://elcomercio.pe/respuestas/venezuela/dolar-bcv-hoy-revisa-la-cotizacion-de-la-tasa-oficial-en-venezuela-segun-el-banco-central-tdpe-noticia/",
    "publicado": "2026-12-24T17:21+00:00",
    "generado": "2026-12-24T19:28+00:00",
+   "otros": []
+  },
+  {
+   "id": "c2b623e7dca7",
+   "tipo": "titular",
+   "titular": "Pago de atrasos de Venezuela al BID es positivo multilaterales",
+   "original": "Pago de atrasos de Venezuela al BID es positivo multilaterales",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 8,
+   "fuente": "Tenemos Noticias",
+   "url": "https://tenemosnoticias.com/nacionales/clasificadas-tenemosnoticias-com/pago-de-atrasos-de-venezuela-al-bid-es-positivo-multilaterales/",
+   "publicado": "2026-12-24T17:20+00:00",
+   "generado": "2026-12-25T01:57+00:00",
+   "otros": []
+  },
+  {
+   "id": "5163163847c4",
+   "tipo": "titular",
+   "titular": "Excarcelan a 25 detenidos por el caso Pdvsa Obrero en vísperas de Navidad",
+   "original": "Excarcelan a 25 detenidos por el caso Pdvsa Obrero en vísperas de Navidad",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "TalCual Digital",
+   "url": "https://talcualdigital.com/noticias/excarcelan-a-25-detenidos-por-el-caso-pdvsa-obrero-en-visperas-de-navidad/",
+   "publicado": "2026-12-24T17:03+00:00",
+   "generado": "2026-12-25T01:57+00:00",
    "otros": []
   },
   {
@@ -661,6 +717,20 @@
    "url": "https://www.eloriente.com/articulo/venezuela-otorga-licencia-a-shell-para-explorar-gas-y-firma-acuerdo-con-la-brasilena-eneva/60898",
    "publicado": "2026-12-24T12:01+00:00",
    "generado": "2026-12-24T12:28+00:00",
+   "otros": []
+  },
+  {
+   "id": "6ef1af9f7efe",
+   "tipo": "titular",
+   "titular": "Gold Reserve e IRH se disputan un proyecto aurífero en Venezuela con una inversión inicial de 2.600 millones de dólares",
+   "original": "Gold Reserve e IRH se disputan un proyecto aurífero en Venezuela con una inversión inicial de 2.600 millones de dólares",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 9,
+   "fuente": "Emisora Costa del Sol 93.1 FM",
+   "url": "https://www.costadelsolfm.org/2026/12/gold-reserve-e-irh-se-disputan-un-proyecto-aurifero-en-venezuela-con-una-inversion-inicial-de-2-600-millones-de-dolares/",
+   "publicado": "2026-12-24T11:33+00:00",
+   "generado": "2026-12-25T01:57+00:00",
    "otros": []
   },
   {
@@ -4199,82 +4269,6 @@
    "publicado": "2026-12-21T18:01+00:00",
    "generado": "2026-12-21T18:45+00:00",
    "otros": []
-  },
-  {
-   "id": "b59a31dd64e3",
-   "tipo": "titular",
-   "titular": "Cuentas pendientes y crudo extrapesado: las razones detrás del giro de ExxonMobil hacia Venezuela",
-   "original": "Cuentas pendientes y crudo extrapesado: las razones detrás del giro de ExxonMobil hacia Venezuela",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "Banca y Negocios",
-   "url": "https://www.bancaynegocios.com/cuentas-pendientes-y-crudo-extrapesado-las-razones-detras-del-giro-de-exxonmobil-hacia-venezuela/",
-   "publicado": "2026-12-21T18:00+00:00",
-   "generado": "2026-12-21T18:45+00:00",
-   "otros": []
-  },
-  {
-   "id": "ef2c13f11708",
-   "tipo": "titular",
-   "titular": "Embajador de Colombia propone crear una zona franca binacional en la frontera con Venezuela para atraer inversión extranjera",
-   "original": "Embajador de Colombia propone crear una zona franca binacional en la frontera con Venezuela para atraer inversión extranjera",
-   "resumen": "Jorge Jaller propuso convertir los 2.200 kilómetros fronterizos en una zona de integración económica y comercial en la que se priorice la seguridad para facilitar el intercambio de productos y propiciar el capital extran",
-   "categoria": "Comercio exterior",
-   "puntaje": 7,
-   "fuente": "El Nacional",
-   "url": "https://www.elnacional.com/2026/12/embajador-de-colombia-suena-con-mejorar-la-frontera-a-venezuela/",
-   "publicado": "2026-12-21T17:59+00:00",
-   "generado": "2026-12-21T19:30+00:00",
-   "otros": []
-  },
-  {
-   "id": "0e7f709b9c66",
-   "tipo": "titular",
-   "titular": "Trabajadores de Corpoelec exigen que el bono de fin de año se ajuste a $1.600",
-   "original": "Trabajadores de Corpoelec exigen que el bono de fin de año se ajuste a $1.600",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 7,
-   "fuente": "El Pitazo",
-   "url": "https://elpitazo.net/economia/trabajadores-de-corpoelec-exigen-que-el-bono-de-fin-de-ano-se-ajuste-a-1-600/",
-   "publicado": "2026-12-21T17:56+00:00",
-   "generado": "2026-12-21T23:09+00:00",
-   "otros": []
-  },
-  {
-   "id": "3c5388952511",
-   "tipo": "titular",
-   "titular": "Oliver Blanco destaca el reingreso de Venezuela al SGP de la Unión Europea: «Permitirá exportar productos venezolanos al mercado europeo con aranceles reducidos o nulos»",
-   "original": "Oliver Blanco destaca el reingreso de Venezuela al SGP de la Unión Europea: «Permitirá exportar productos venezolanos al mercado europeo con aranceles reducidos o nulos»",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 9,
-   "fuente": "AlbertoNews",
-   "url": "https://albertonews.com/nacionales/oliver-blanco-destaca-el-reingreso-de-venezuela-al-sgp-de-la-union-europea-permitira-exportar-productos-venezolanos-al-mercado-europeo-con-aranceles-reducidos-o-nulos/",
-   "publicado": "2026-12-21T17:50+00:00",
-   "generado": "2026-12-21T17:58+00:00",
-   "otros": [
-    "Venezuela logra una rebaja de los aranceles de la UE para el cacao, el café y otros productos (América Económica)",
-    "Se prevén reducciones de aranceles para una mayoría de exportaciones venezolanas hacia la Unión Europea en 2027 (EEAS)",
-    "Venezuela retorna al SPG de la Unión Europea con rebaja arancelaria desde el 1 de enero (Finanzas Digital)"
-   ]
-  },
-  {
-   "id": "87c249072dd6",
-   "tipo": "titular",
-   "titular": "Bolsa de Valores de Caracas prevé cerrar 2026 con US$1.700 millones negociados y proyecta mayor crecimiento en 2027",
-   "original": "Bolsa de Valores de Caracas prevé cerrar 2026 con US$1.700 millones negociados y proyecta mayor crecimiento en 2027",
-   "resumen": "Bolsa de Valores de Caracas prevé negociar US$1.700 millones en 2026 y anticipa mayor inversión extranjera y crecimiento bursátil en 2027.",
-   "categoria": "Finanzas y banca",
-   "puntaje": 8,
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/bolsa-valores-caracas-crecimiento-2027/",
-   "publicado": "2026-12-21T17:42+00:00",
-   "generado": "2026-12-21T17:58+00:00",
-   "otros": [
-    "Volumen de negociación de la Bolsa de Valores de Caracas se duplicó en 2026 hasta alcanzar cerca de US$1.700 millones (Banca y Negocios)"
-   ]
   }
  ]
 }
