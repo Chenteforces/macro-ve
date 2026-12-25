@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "4baf235ba99d": "2026-12-21T11:20+00:00",
-  "138062df061d": "2026-12-21T11:20+00:00",
-  "722b11e987d5": "2026-12-21T11:20+00:00",
-  "7675c181cab1": "2026-12-21T11:20+00:00",
-  "bc4d339fed57": "2026-12-21T11:20+00:00",
-  "87813379af13": "2026-12-21T11:20+00:00",
-  "a55f518dfa8d": "2026-12-21T11:20+00:00",
-  "5311c45a71b3": "2026-12-21T11:20+00:00",
-  "f828294f1d98": "2026-12-21T11:20+00:00",
-  "8ce1349cc72d": "2026-12-21T11:20+00:00",
   "b88c2d44dc2c": "2026-12-21T12:16+00:00",
   "7bbbff174348": "2026-12-21T12:16+00:00",
   "e52f82e5c2d6": "2026-12-21T12:16+00:00",
@@ -1582,27 +1572,37 @@
   "daeb5ed99bcc": "2026-12-25T10:42+00:00",
   "234c3dd214d9": "2026-12-25T10:42+00:00",
   "4044cf0d93bd": "2026-12-25T10:42+00:00",
-  "017adaa34a40": "2026-12-25T10:42+00:00"
+  "017adaa34a40": "2026-12-25T10:42+00:00",
+  "3b512cc3b37a": "2026-12-25T11:24+00:00",
+  "d0d359cdd804": "2026-12-25T11:24+00:00",
+  "286952fdbf8d": "2026-12-25T11:24+00:00",
+  "b69461e3e163": "2026-12-25T11:24+00:00",
+  "a689c20bf5fb": "2026-12-25T11:24+00:00",
+  "08a8c2b6372c": "2026-12-25T11:24+00:00",
+  "073aaba01655": "2026-12-25T11:24+00:00",
+  "7ae2a19a28e2": "2026-12-25T11:24+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-25",
-  "llamadas": 13,
-  "notas": 23
+  "llamadas": 14,
+  "notas": 24
  },
  "ultima": {
-  "hora": "2026-12-25T10:42+00:00",
+  "hora": "2026-12-25T11:24+00:00",
   "titulares": 265,
-  "nuevos": 4,
-  "redactadas": 0,
+  "nuevos": 8,
+  "redactadas": 1,
   "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "10:42:28 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "10:42:28 265 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
-   "10:42:29 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "11:24:25 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "11:24:25 265 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
+   "11:24:25 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "11:24:34 Titular (7): Venezuela ante 2027: crecer no es suficiente para recuperar una economía",
+   "11:25:34 Aviso no enviado: HTTPSConnectionPool(host='ntfy.sh', port=443): Max retries exceeded with url: / "
   ]
  }
 }
