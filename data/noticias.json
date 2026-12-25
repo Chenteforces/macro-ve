@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T20:52+00:00",
+ "generado": "2026-12-25T22:21+00:00",
  "notas": [
   {
    "id": "725b5e385be7",
@@ -229,6 +229,20 @@
    "url": "https://www.aporrea.org/actualidad/n427832.html",
    "publicado": "2026-12-25T13:27+00:00",
    "generado": "2026-12-25T14:02+00:00",
+   "otros": []
+  },
+  {
+   "id": "e1040ee29c16",
+   "tipo": "titular",
+   "titular": "Irán amenaza con paralizar la producción regional de petróleo y gas si es atacado de nuevo",
+   "original": "Irán amenaza con paralizar la producción regional de petróleo y gas si es atacado de nuevo",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "El Nacional",
+   "url": "https://www.elnacional.com/2026/12/iran-amenaza-con-paralizar-la-produccion-regional-de-petroleo-y-gas-si-es-atacado-de-nuevo/",
+   "publicado": "2026-12-25T13:23+00:00",
+   "generado": "2026-12-25T22:21+00:00",
    "otros": []
   },
   {
@@ -4269,20 +4283,6 @@
    "otros": [
     "Venezuela regresará al Sistema de Preferencias de la UE en 2027 (CiudadCCS)"
    ]
-  },
-  {
-   "id": "8008e938188e",
-   "tipo": "titular",
-   "titular": "Asamblea Nacional venezolana aprueba por unanimidad la reforma tributaria y remite el texto al Ejecutivo",
-   "original": "Asamblea Nacional venezolana aprueba por unanimidad la reforma tributaria y remite el texto al Ejecutivo",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 9,
-   "fuente": "Valora Analitik",
-   "url": "https://www.valoraanalitik.com/aprobada-reforma-tributaria-en-venezuela-para-bajar-impuestos-atraer-inversion-y-repatriar-recursos/",
-   "publicado": "2026-12-22T02:00+00:00",
-   "generado": "2026-12-22T02:50+00:00",
-   "otros": []
   }
  ]
 }

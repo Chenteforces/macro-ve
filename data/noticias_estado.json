@@ -1,26 +1,5 @@
 {
  "vistos": {
-  "c2aa5a1fcc16": "2026-12-21T21:37+00:00",
-  "bcef5d14b72b": "2026-12-21T21:37+00:00",
-  "ecfc16a32c3a": "2026-12-21T21:37+00:00",
-  "ff968415e55d": "2026-12-21T21:37+00:00",
-  "36ed6eccbc31": "2026-12-21T21:37+00:00",
-  "bd9780cc72f4": "2026-12-21T21:37+00:00",
-  "7c37c1e41d8c": "2026-12-21T21:37+00:00",
-  "8efddedffda6": "2026-12-21T21:37+00:00",
-  "833bd6199cbe": "2026-12-21T21:37+00:00",
-  "6379669c4e1c": "2026-12-21T21:37+00:00",
-  "8bbb008d13ac": "2026-12-21T21:37+00:00",
-  "45f25f685afa": "2026-12-21T21:37+00:00",
-  "49c2a7b5f256": "2026-12-21T21:37+00:00",
-  "f6c4a7fb6bbb": "2026-12-21T21:37+00:00",
-  "edfc335b2f4a": "2026-12-21T21:37+00:00",
-  "4f67ebc822b9": "2026-12-21T21:37+00:00",
-  "a839a86fbc9d": "2026-12-21T21:37+00:00",
-  "4e13ec1d3680": "2026-12-21T21:37+00:00",
-  "f91a3fe59d9b": "2026-12-21T21:37+00:00",
-  "2ae7e8a0bbbd": "2026-12-21T21:37+00:00",
-  "d0d8b4c14136": "2026-12-21T21:37+00:00",
   "0624ab7e7a2f": "2026-12-21T22:23+00:00",
   "7ebabad0cc4c": "2026-12-21T22:23+00:00",
   "12cc7ec64a29": "2026-12-21T22:23+00:00",
@@ -1490,27 +1469,37 @@
   "3552bd4865e0": "2026-12-25T21:34+00:00",
   "53648a011fba": "2026-12-25T21:34+00:00",
   "d777f1929604": "2026-12-25T21:34+00:00",
-  "05f58a88e001": "2026-12-25T21:34+00:00"
+  "05f58a88e001": "2026-12-25T21:34+00:00",
+  "a9bd05ab8b76": "2026-12-25T22:21+00:00",
+  "5f6c77f0bd2e": "2026-12-25T22:21+00:00",
+  "7f3701b4010d": "2026-12-25T22:21+00:00",
+  "d859cf7dc426": "2026-12-25T22:21+00:00",
+  "4d27df707843": "2026-12-25T22:21+00:00",
+  "041c6e133c51": "2026-12-25T22:21+00:00",
+  "e4428071a731": "2026-12-25T22:21+00:00",
+  "e1040ee29c16": "2026-12-25T22:21+00:00",
+  "7fe6bab8ea0a": "2026-12-25T22:21+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-25",
-  "llamadas": 28,
-  "notas": 52
+  "llamadas": 29,
+  "notas": 53
  },
  "ultima": {
-  "hora": "2026-12-25T21:34+00:00",
-  "titulares": 247,
-  "nuevos": 13,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2026-12-25T22:21+00:00",
+  "titulares": 249,
+  "nuevos": 9,
+  "redactadas": 1,
+  "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "21:34:28 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "21:34:28 247 titulares recientes; 13 nuevos a evaluar; 0 pendientes",
-   "21:34:28 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "22:21:54 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "22:21:54 249 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
+   "22:21:54 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "22:22:04 Titular (8): Irán amenaza con paralizar la producción regional de petróleo y gas si es atacado de nuevo"
   ]
  }
 }
