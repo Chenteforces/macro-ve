@@ -1580,29 +1580,45 @@
   "a689c20bf5fb": "2026-12-25T11:24+00:00",
   "08a8c2b6372c": "2026-12-25T11:24+00:00",
   "073aaba01655": "2026-12-25T11:24+00:00",
-  "7ae2a19a28e2": "2026-12-25T11:24+00:00"
+  "7ae2a19a28e2": "2026-12-25T11:24+00:00",
+  "3f6333af6564": "2026-12-25T12:08+00:00",
+  "3bf6ac319e5a": "2026-12-25T12:08+00:00",
+  "5c79496258cc": "2026-12-25T12:08+00:00",
+  "3304a3c4662f": "2026-12-25T12:08+00:00",
+  "6f1e1743903b": "2026-12-25T12:08+00:00",
+  "127d2a75e907": "2026-12-25T12:08+00:00",
+  "f29f4f683184": "2026-12-25T12:08+00:00",
+  "3f9886c3424b": "2026-12-25T12:08+00:00",
+  "72e71318ae50": "2026-12-25T12:08+00:00",
+  "a71db4dbe5bf": "2026-12-25T12:08+00:00",
+  "a2bb9440e7de": "2026-12-25T12:08+00:00",
+  "6e28d0ec0b38": "2026-12-25T12:08+00:00",
+  "d480869ed4a6": "2026-12-25T12:08+00:00",
+  "07398de712db": "2026-12-25T12:08+00:00",
+  "a7e6a457c7cd": "2026-12-25T12:08+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-25",
-  "llamadas": 14,
-  "notas": 24
+  "llamadas": 15,
+  "notas": 27
  },
  "ultima": {
-  "hora": "2026-12-25T11:24+00:00",
-  "titulares": 265,
-  "nuevos": 8,
-  "redactadas": 1,
-  "avisos": 0,
+  "hora": "2026-12-25T12:08+00:00",
+  "titulares": 266,
+  "nuevos": 15,
+  "redactadas": 3,
+  "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "11:24:25 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "11:24:25 265 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
-   "11:24:25 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "11:24:34 Titular (7): Venezuela ante 2027: crecer no es suficiente para recuperar una economía",
-   "11:25:34 Aviso no enviado: HTTPSConnectionPool(host='ntfy.sh', port=443): Max retries exceeded with url: / "
+   "12:08:14 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "12:08:14 266 titulares recientes; 15 nuevos a evaluar; 0 pendientes",
+   "12:08:14 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "12:08:21 Titular (7): âÂ¡Venezuela no se vende ni abandona la OPEP!",
+   "12:08:22 Titular (6): ¿Peor que Venezuela? La comparación que golpea a los bonos argentinos y expone el costo de",
+   "12:08:22 Titular (6): Dólar BCV hoy: Bs. 948,97 · tasa del lunes 28: 949,22"
   ]
  }
 }

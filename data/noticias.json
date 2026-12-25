@@ -1,6 +1,36 @@
 {
- "generado": "2026-12-25T11:24+00:00",
+ "generado": "2026-12-25T12:08+00:00",
  "notas": [
+  {
+   "id": "3bf6ac319e5a",
+   "tipo": "titular",
+   "titular": "âÂ¡Venezuela no se vende ni abandona la OPEP!",
+   "original": "âÂ¡Venezuela no se vende ni abandona la OPEP!",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 7,
+   "fuente": "Aporrea",
+   "url": "https://www.aporrea.org/energia/a359944.html",
+   "publicado": "2026-12-25T11:42+00:00",
+   "generado": "2026-12-25T12:08+00:00",
+   "otros": [
+    "Alejandro Betancourt propuso durante una entrevista al WSJ que Venezuela evalúe su salida de la OPEP (Aporrea)"
+   ]
+  },
+  {
+   "id": "3304a3c4662f",
+   "tipo": "titular",
+   "titular": "¿Peor que Venezuela? La comparación que golpea a los bonos argentinos y expone el costo de la desconfianza",
+   "original": "¿Peor que Venezuela? La comparación que golpea a los bonos argentinos y expone el costo de la desconfianza",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 6,
+   "fuente": "El Cronista",
+   "url": "https://www.cronista.com/finanzas-mercados/peor-que-venezuela-la-comparacion-que-golpea-a-los-bonos-argentinos-y-expone-el-costo-de-la-desconfianza/",
+   "publicado": "2026-12-25T11:32+00:00",
+   "generado": "2026-12-25T12:08+00:00",
+   "otros": []
+  },
   {
    "id": "d0d359cdd804",
    "tipo": "titular",
@@ -27,6 +57,20 @@
    "url": "https://www.apnoticias.pe/video/venezuela-firma-92-acuerdos-para-reactivar-el-petroleo-venezolano-gestion-mundo-656988",
    "publicado": "2026-12-25T07:29+00:00",
    "generado": "2026-12-25T09:00+00:00",
+   "otros": []
+  },
+  {
+   "id": "a71db4dbe5bf",
+   "tipo": "titular",
+   "titular": "Dólar BCV hoy: Bs. 948,97 · tasa del lunes 28: 949,22",
+   "original": "Dólar BCV hoy: Bs. 948,97 · tasa del lunes 28: 949,22",
+   "resumen": "",
+   "categoria": "Cambiario",
+   "puntaje": 6,
+   "fuente": "Criptoinforme",
+   "url": "https://criptoinforme.com/dolar-hoy-venezuela/",
+   "publicado": "2026-12-25T05:32+00:00",
+   "generado": "2026-12-25T12:08+00:00",
    "otros": []
   },
   {
@@ -4236,48 +4280,6 @@
    "url": "https://www.correodelorinoco.gob.ve/financian-152-motores-fuera-de-borda-fortalecer-la-pesca-turismo-en-los-roques/",
    "publicado": "2026-12-21T20:21+00:00",
    "generado": "2026-12-21T21:37+00:00",
-   "otros": []
-  },
-  {
-   "id": "78ef74bbfdaa",
-   "tipo": "titular",
-   "titular": "Reservas Internacionales cerraron la semana del 18/12/2026 en US$ 12.152 millones (+0,88%)",
-   "original": "Reservas Internacionales cerraron la semana del 18/12/2026 en US$ 12.152 millones (+0,88%)",
-   "resumen": "Las Reservas Internacionales de Venezuela cerraron la semana del 18 de diciembre de 2026 en US$ 12.152 millones.",
-   "categoria": "Finanzas y banca",
-   "puntaje": 9,
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/reservas-internacionales-bcv-18-12-2026/",
-   "publicado": "2026-12-21T20:12+00:00",
-   "generado": "2026-12-21T20:57+00:00",
-   "otros": []
-  },
-  {
-   "id": "df3b790e2d7b",
-   "tipo": "titular",
-   "titular": "Unión Europea reducirá aranceles a productos de Venezuela desde 2027: estos serán los beneficiados",
-   "original": "Unión Europea reducirá aranceles a productos de Venezuela desde 2027: estos serán los beneficiados",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 8,
-   "fuente": "Portafolio.co",
-   "url": "https://www.portafolio.co/internacional/union-europea-reducira-aranceles-a-productos-de-venezuela-desde-2027-estos-seran-los-beneficiados-508763",
-   "publicado": "2026-12-21T20:11+00:00",
-   "generado": "2026-12-21T23:09+00:00",
-   "otros": []
-  },
-  {
-   "id": "180a7d554422",
-   "tipo": "titular",
-   "titular": "Betancourt, petróleo venezolano y legado de Rubio",
-   "original": "Betancourt, petróleo venezolano y legado de Rubio",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 6,
-   "fuente": "Fox News",
-   "url": "https://www.foxnews.com/video/6410004020112",
-   "publicado": "2026-12-21T20:05+00:00",
-   "generado": "2026-12-22T11:25+00:00",
    "otros": []
   }
  ]
