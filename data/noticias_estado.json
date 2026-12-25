@@ -1587,27 +1587,33 @@
   "b32f4dbcf2f3": "2026-12-25T08:06+00:00",
   "3df51ace3f3d": "2026-12-25T08:06+00:00",
   "e2eec502eb43": "2026-12-25T08:06+00:00",
-  "89087ff6f504": "2026-12-25T08:06+00:00"
+  "89087ff6f504": "2026-12-25T08:06+00:00",
+  "9c3639ec0974": "2026-12-25T09:00+00:00",
+  "c6fbb0914e2d": "2026-12-25T09:00+00:00",
+  "b01725c94f7f": "2026-12-25T09:00+00:00",
+  "6c84ed41c3c5": "2026-12-25T09:00+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-25",
-  "llamadas": 9,
-  "notas": 21
+  "llamadas": 11,
+  "notas": 22
  },
  "ultima": {
-  "hora": "2026-12-25T08:06+00:00",
+  "hora": "2026-12-25T09:00+00:00",
   "titulares": 272,
-  "nuevos": 12,
-  "redactadas": 0,
-  "avisos": 0,
+  "nuevos": 4,
+  "redactadas": 1,
+  "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "08:06:42 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "08:06:42 272 titulares recientes; 12 nuevos a evaluar; 0 pendientes",
-   "08:06:42 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "09:00:16 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "09:00:16 272 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
+   "09:00:16 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "09:00:17 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "09:00:23 Titular (9): VENEZUELA firma 92 acuerdos para reactivar el PETRÓLEO VENEZOLANO | Gestión Mundo"
   ]
  }
 }

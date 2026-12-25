@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-25T06:58+00:00",
+ "generado": "2026-12-25T09:00+00:00",
  "notas": [
+  {
+   "id": "6c84ed41c3c5",
+   "tipo": "titular",
+   "titular": "VENEZUELA firma 92 acuerdos para reactivar el PETRÓLEO VENEZOLANO | Gestión Mundo",
+   "original": "VENEZUELA firma 92 acuerdos para reactivar el PETRÓLEO VENEZOLANO | Gestión Mundo",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "www.apnoticias.pe",
+   "url": "https://www.apnoticias.pe/video/venezuela-firma-92-acuerdos-para-reactivar-el-petroleo-venezolano-gestion-mundo-656988",
+   "publicado": "2026-12-25T07:29+00:00",
+   "generado": "2026-12-25T09:00+00:00",
+   "otros": []
+  },
   {
    "id": "5a3c0b9e118b",
    "tipo": "titular",
@@ -4264,20 +4278,6 @@
    "url": "https://unionradio.net/canciller-considera-que-reduccion-de-aranceles-de-la-ue-incentivara-exportaciones-petroleras/",
    "publicado": "2026-12-21T19:53+00:00",
    "generado": "2026-12-21T20:13+00:00",
-   "otros": []
-  },
-  {
-   "id": "c8fb41cef92c",
-   "tipo": "titular",
-   "titular": "La Unión Europea baja aranceles a cacao, café y camarón venezolanos desde 2027",
-   "original": "La Unión Europea baja aranceles a cacao, café y camarón venezolanos desde 2027",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 8,
-   "fuente": "Columna Digital",
-   "url": "https://columnadigital.com/union-europea-baja-aranceles-cacao-cafe-camaron-venezolanos-2027/",
-   "publicado": "2026-12-21T19:47+00:00",
-   "generado": "2026-12-21T23:09+00:00",
    "otros": []
   }
  ]
