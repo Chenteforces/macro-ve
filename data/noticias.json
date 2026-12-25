@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-25T12:08+00:00",
+ "generado": "2026-12-25T13:07+00:00",
  "notas": [
+  {
+   "id": "5585ddc2679c",
+   "tipo": "titular",
+   "titular": "Crudo venezolano sube 151% en EEUU y recupera el segundo lugar",
+   "original": "Crudo venezolano sube 151% en EEUU y recupera el segundo lugar",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Curadas.com",
+   "url": "https://curadas.com/2026/12/25/exportaciones-petroleras-venezuela-eeuu-suben-151/",
+   "publicado": "2026-12-25T12:06+00:00",
+   "generado": "2026-12-25T13:07+00:00",
+   "otros": []
+  },
   {
    "id": "3bf6ac319e5a",
    "tipo": "titular",
@@ -4266,20 +4280,6 @@
    "url": "https://www.lavozdegalicia.es/noticia/internacional/2026/12/22/venezuela-ue-aparcan-tensiones-impulsar-comercio-bilateral/0003_202612G22P21995.htm",
    "publicado": "2026-12-21T20:25+00:00",
    "generado": "2026-12-21T22:23+00:00",
-   "otros": []
-  },
-  {
-   "id": "f6c4a7fb6bbb",
-   "tipo": "titular",
-   "titular": "Financian 152 motores fuera de borda para fortalecer la pesca y el turismo en Los Roques",
-   "original": "Financian 152 motores fuera de borda para fortalecer la pesca y el turismo en Los Roques",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 6,
-   "fuente": "Correo del Orinoco",
-   "url": "https://www.correodelorinoco.gob.ve/financian-152-motores-fuera-de-borda-fortalecer-la-pesca-turismo-en-los-roques/",
-   "publicado": "2026-12-21T20:21+00:00",
-   "generado": "2026-12-21T21:37+00:00",
    "otros": []
   }
  ]

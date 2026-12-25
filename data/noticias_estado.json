@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "b88c2d44dc2c": "2026-12-21T12:16+00:00",
-  "7bbbff174348": "2026-12-21T12:16+00:00",
-  "e52f82e5c2d6": "2026-12-21T12:16+00:00",
-  "3eddbf7694f9": "2026-12-21T12:16+00:00",
-  "adbb4c2056ca": "2026-12-21T12:16+00:00",
-  "bc93eb39d8e3": "2026-12-21T12:16+00:00",
-  "ad6c6ab0a313": "2026-12-21T12:16+00:00",
-  "853b32ec63e9": "2026-12-21T12:16+00:00",
-  "b106afe27068": "2026-12-21T12:16+00:00",
-  "ad0e78c6b4a2": "2026-12-21T12:16+00:00",
-  "38d6934bec4c": "2026-12-21T12:16+00:00",
-  "88273ce0180a": "2026-12-21T12:16+00:00",
-  "7c8f77c5297d": "2026-12-21T12:16+00:00",
-  "6de8a4a6e179": "2026-12-21T12:16+00:00",
-  "5d8b729b2100": "2026-12-21T12:16+00:00",
   "b78a85b0ca4c": "2026-12-21T13:28+00:00",
   "a8e53397517d": "2026-12-21T13:28+00:00",
   "7ba349a897a0": "2026-12-21T13:28+00:00",
@@ -1595,30 +1580,38 @@
   "6e28d0ec0b38": "2026-12-25T12:08+00:00",
   "d480869ed4a6": "2026-12-25T12:08+00:00",
   "07398de712db": "2026-12-25T12:08+00:00",
-  "a7e6a457c7cd": "2026-12-25T12:08+00:00"
+  "a7e6a457c7cd": "2026-12-25T12:08+00:00",
+  "4ffa437b083f": "2026-12-25T13:07+00:00",
+  "a419cb600973": "2026-12-25T13:07+00:00",
+  "f49c071fe0a9": "2026-12-25T13:07+00:00",
+  "2065d7e34d79": "2026-12-25T13:07+00:00",
+  "1f13c24d8c64": "2026-12-25T13:07+00:00",
+  "847a7263b350": "2026-12-25T13:07+00:00",
+  "5585ddc2679c": "2026-12-25T13:07+00:00",
+  "b30f66b686c6": "2026-12-25T13:07+00:00",
+  "91b02e0e1c1a": "2026-12-25T13:07+00:00",
+  "bed031d4b9ea": "2026-12-25T13:07+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-25",
-  "llamadas": 15,
-  "notas": 27
+  "llamadas": 16,
+  "notas": 28
  },
  "ultima": {
-  "hora": "2026-12-25T12:08+00:00",
-  "titulares": 266,
-  "nuevos": 15,
-  "redactadas": 3,
+  "hora": "2026-12-25T13:07+00:00",
+  "titulares": 270,
+  "nuevos": 10,
+  "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "12:08:14 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "12:08:14 266 titulares recientes; 15 nuevos a evaluar; 0 pendientes",
-   "12:08:14 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "12:08:21 Titular (7): âÂ¡Venezuela no se vende ni abandona la OPEP!",
-   "12:08:22 Titular (6): ¿Peor que Venezuela? La comparación que golpea a los bonos argentinos y expone el costo de",
-   "12:08:22 Titular (6): Dólar BCV hoy: Bs. 948,97 · tasa del lunes 28: 949,22"
+   "13:07:49 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "13:07:49 270 titulares recientes; 10 nuevos a evaluar; 0 pendientes",
+   "13:07:50 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "13:07:56 Titular (9): Crudo venezolano sube 151% en EEUU y recupera el segundo lugar"
   ]
  }
 }
