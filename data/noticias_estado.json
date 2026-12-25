@@ -1,19 +1,5 @@
 {
  "vistos": {
-  "59ba19651e1c": "2026-12-21T23:09+00:00",
-  "0f408231fa8a": "2026-12-21T23:09+00:00",
-  "c0cb35fede96": "2026-12-21T23:09+00:00",
-  "a9da84fb90d6": "2026-12-21T23:09+00:00",
-  "8fd1df44f85e": "2026-12-21T23:09+00:00",
-  "57f80c9c860e": "2026-12-21T23:09+00:00",
-  "9214f9befa2a": "2026-12-21T23:09+00:00",
-  "fa629d648699": "2026-12-21T23:09+00:00",
-  "5be2c70de5e9": "2026-12-21T23:09+00:00",
-  "76c65f192aaa": "2026-12-21T23:09+00:00",
-  "2c90873b6b61": "2026-12-21T23:09+00:00",
-  "9a09b21f4e16": "2026-12-21T23:09+00:00",
-  "26d5dbb2043f": "2026-12-21T23:09+00:00",
-  "1a229d81e527": "2026-12-21T23:09+00:00",
   "1f51147e6a92": "2026-12-21T23:48+00:00",
   "d99325e75ecd": "2026-12-21T23:48+00:00",
   "10397bb1365b": "2026-12-21T23:48+00:00",
@@ -1467,30 +1453,35 @@
   "738efc47caf1": "2026-12-25T23:04+00:00",
   "1c7c96af7a36": "2026-12-25T23:04+00:00",
   "7c8d3bfe59a9": "2026-12-25T23:04+00:00",
-  "d6d073e21178": "2026-12-25T23:04+00:00"
+  "d6d073e21178": "2026-12-25T23:04+00:00",
+  "7d160741ccc9": "2026-12-25T23:45+00:00",
+  "3006e17b0748": "2026-12-25T23:45+00:00",
+  "397685970377": "2026-12-25T23:45+00:00",
+  "2b302fc74cd1": "2026-12-25T23:45+00:00",
+  "95f72f7a004e": "2026-12-25T23:45+00:00",
+  "32cf6719370e": "2026-12-25T23:45+00:00",
+  "d97d1b268d26": "2026-12-25T23:45+00:00",
+  "e1873bb37a14": "2026-12-25T23:45+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-25",
-  "llamadas": 30,
+  "llamadas": 31,
   "notas": 56
  },
  "ultima": {
-  "hora": "2026-12-25T23:04+00:00",
-  "titulares": 245,
-  "nuevos": 12,
-  "redactadas": 3,
-  "avisos": 1,
+  "hora": "2026-12-25T23:45+00:00",
+  "titulares": 244,
+  "nuevos": 8,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "23:04:46 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "23:04:46 245 titulares recientes; 12 nuevos a evaluar; 0 pendientes",
-   "23:04:47 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "23:04:53 Titular (7): Sector juguetero venezolano crecerá 20 % en 2027",
-   "23:04:53 Titular (6): 74 % de los venezolanos proyecta un mejor panorama económico para el próximo año, según Hi",
-   "23:04:54 Titular (6): Julio César Gil defendió el precio del petróleo venezolano en tres continentes"
+   "23:46:00 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "23:46:00 244 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
+   "23:46:00 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
