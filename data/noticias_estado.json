@@ -1,28 +1,5 @@
 {
  "vistos": {
-  "49b34117c159": "2026-12-21T20:13+00:00",
-  "c9c1c462284d": "2026-12-21T20:13+00:00",
-  "e127d3a85768": "2026-12-21T20:13+00:00",
-  "6fd760a4858f": "2026-12-21T20:13+00:00",
-  "b4bfa0231a71": "2026-12-21T20:13+00:00",
-  "73555c987388": "2026-12-21T20:13+00:00",
-  "659dd036f8cd": "2026-12-21T20:13+00:00",
-  "7991b12d6621": "2026-12-21T20:13+00:00",
-  "697a84a70acd": "2026-12-21T20:13+00:00",
-  "0e630ac2305f": "2026-12-21T20:13+00:00",
-  "1969157ca1d2": "2026-12-21T20:13+00:00",
-  "d2030608fe4a": "2026-12-21T20:13+00:00",
-  "e9be81b5f10e": "2026-12-21T20:13+00:00",
-  "4e011cb36932": "2026-12-21T20:13+00:00",
-  "9d65099496fb": "2026-12-21T20:13+00:00",
-  "14c3c70ab3cb": "2026-12-21T20:13+00:00",
-  "30c610fc1f64": "2026-12-21T20:13+00:00",
-  "f383b7393810": "2026-12-21T20:13+00:00",
-  "6fd55b54af9a": "2026-12-21T20:13+00:00",
-  "9d1e2741ead7": "2026-12-21T20:13+00:00",
-  "a11d2f39233e": "2026-12-21T20:13+00:00",
-  "525664148185": "2026-12-21T20:13+00:00",
-  "3dea3c44f84d": "2026-12-21T20:13+00:00",
   "a576e6b7e1ed": "2026-12-21T20:57+00:00",
   "60a36d2a8b41": "2026-12-21T20:57+00:00",
   "e38690aee087": "2026-12-21T20:57+00:00",
@@ -1507,27 +1484,45 @@
   "fc73baf3a822": "2026-12-25T20:09+00:00",
   "eab9b69f360e": "2026-12-25T20:09+00:00",
   "14861c46bb37": "2026-12-25T20:09+00:00",
-  "fd4140cc8ffd": "2026-12-25T20:09+00:00"
+  "fd4140cc8ffd": "2026-12-25T20:09+00:00",
+  "6a494c9c0194": "2026-12-25T20:52+00:00",
+  "725b5e385be7": "2026-12-25T20:52+00:00",
+  "3b3e79c7b152": "2026-12-25T20:52+00:00",
+  "bc1741623cb5": "2026-12-25T20:52+00:00",
+  "c9740068c9c3": "2026-12-25T20:52+00:00",
+  "de1cd78a2d13": "2026-12-25T20:52+00:00",
+  "2fe7dda0e578": "2026-12-25T20:52+00:00",
+  "8425f6825c83": "2026-12-25T20:52+00:00",
+  "823e23d38373": "2026-12-25T20:52+00:00",
+  "9f37c8c20c80": "2026-12-25T20:52+00:00",
+  "3129bb6f55c2": "2026-12-25T20:52+00:00",
+  "cd6be3815f95": "2026-12-25T20:52+00:00",
+  "7c3fe2ac291f": "2026-12-25T20:52+00:00",
+  "9172b096f20c": "2026-12-25T20:52+00:00",
+  "d34f850d40d9": "2026-12-25T20:52+00:00",
+  "3f50c511d74b": "2026-12-25T20:52+00:00",
+  "ebf89a3bc962": "2026-12-25T20:52+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-25",
-  "llamadas": 26,
-  "notas": 51
+  "llamadas": 27,
+  "notas": 52
  },
  "ultima": {
-  "hora": "2026-12-25T20:09+00:00",
-  "titulares": 243,
-  "nuevos": 16,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2026-12-25T20:52+00:00",
+  "titulares": 249,
+  "nuevos": 17,
+  "redactadas": 1,
+  "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "20:09:11 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "20:09:11 243 titulares recientes; 16 nuevos a evaluar; 0 pendientes",
-   "20:09:11 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "20:52:12 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "20:52:12 249 titulares recientes; 17 nuevos a evaluar; 0 pendientes",
+   "20:52:12 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "20:52:19 Titular (7): Sector juguetero en Venezuela proyecta un crecimiento de 10% en 2026 y más de 20% en 2027"
   ]
  }
 }

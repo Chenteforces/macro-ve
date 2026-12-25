@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-25T19:28+00:00",
+ "generado": "2026-12-25T20:52+00:00",
  "notas": [
+  {
+   "id": "725b5e385be7",
+   "tipo": "titular",
+   "titular": "Sector juguetero en Venezuela proyecta un crecimiento de 10% en 2026 y más de 20% en 2027",
+   "original": "Sector juguetero en Venezuela proyecta un crecimiento de 10% en 2026 y más de 20% en 2027",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "Últimas Noticias",
+   "url": "https://ultimasnoticias.com.ve/economia/sector-juguetero-en-venezuela-proyecta-un-crecimiento-de-10-en-2026-y-mas-de-20-en-2027/",
+   "publicado": "2026-12-25T20:22+00:00",
+   "generado": "2026-12-25T20:52+00:00",
+   "otros": []
+  },
   {
    "id": "310862ec1e72",
    "tipo": "titular",
@@ -4268,20 +4282,6 @@
    "url": "https://www.valoraanalitik.com/aprobada-reforma-tributaria-en-venezuela-para-bajar-impuestos-atraer-inversion-y-repatriar-recursos/",
    "publicado": "2026-12-22T02:00+00:00",
    "generado": "2026-12-22T02:50+00:00",
-   "otros": []
-  },
-  {
-   "id": "68ac934fb3ec",
-   "tipo": "titular",
-   "titular": "De US$20 a US$208 por noche: el auge petrolero impulsa los hoteles de lujo en Venezuela",
-   "original": "De US$20 a US$208 por noche: el auge petrolero impulsa los hoteles de lujo en Venezuela",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "Bloomberg Línea",
-   "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/de-us20-a-us208-por-noche-el-auge-petrolero-impulsa-los-hoteles-de-lujo-en-venezuela/",
-   "publicado": "2026-12-22T01:46+00:00",
-   "generado": "2026-12-22T21:20+00:00",
    "otros": []
   }
  ]
