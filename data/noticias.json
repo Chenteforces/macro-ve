@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T02:47+00:00",
+ "generado": "2026-12-25T03:48+00:00",
  "notas": [
   {
    "id": "5a3c0b9e118b",
@@ -59,6 +59,22 @@
    "generado": "2026-12-25T02:47+00:00",
    "otros": [
     "Presidenta Delcy Rodríguez dirige mensaje navideño de esperanza, reencuentro y crecimiento para Venezuela (MPPS)"
+   ]
+  },
+  {
+   "id": "d8211f32916b",
+   "tipo": "titular",
+   "titular": "Delcy Rodríguez apuesta a duplicar la economía en cinco años y pide ser juzgada por sus hechos",
+   "original": "Delcy Rodríguez apuesta a duplicar la economía en cinco años y pide ser juzgada por sus hechos",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 8,
+   "fuente": "2001 Online",
+   "url": "https://2001online.com/nacionales/delcy-rodriguez-apuesta-a-duplicar-la-economia-en-cinco-anos-y-pide-ser-juzgada-por-sus-hechos-20261224202700",
+   "publicado": "2026-12-25T00:43+00:00",
+   "generado": "2026-12-25T03:48+00:00",
+   "otros": [
+    "Delcy Rodríguez resalta la recuperación económica y llama a la unión en su mensaje navideño (Extra News Mundo)"
    ]
   },
   {
@@ -538,6 +554,24 @@
    "otros": []
   },
   {
+   "id": "6e0826a236ad",
+   "tipo": "titular",
+   "titular": "BID Invest otorga $20 millones a Megalabs Venezuela",
+   "original": "BID Invest otorga $20 millones a Megalabs Venezuela",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 8,
+   "fuente": "Diario Primicia",
+   "url": "https://primicia.com.ve/economia/bid-invest-financiamiento-megalabs-venezuela-20-millones/",
+   "publicado": "2026-12-24T15:49+00:00",
+   "generado": "2026-12-25T03:48+00:00",
+   "otros": [
+    "BID Invest otorgó 20 millones de dólares al grupo Megalabs en Venezuela (Noticias Venevisión)",
+    "BID Invest otorga financiamiento de $20 millones a Megalabs en Venezuela (EL UNIVERSAL)",
+    "#Dato: BID Invest otorga financiación de US$ 20 millones al grupo Megalabs en Venezuela (Banca y Negocios)"
+   ]
+  },
+  {
    "id": "6308d224b9bc",
    "tipo": "titular",
    "titular": "Advierten que escasez de diésel y fallas eléctricas golpean al sector agropecuario",
@@ -595,6 +629,34 @@
    "url": "https://www.descifrado.com/2026/12/24/de-6-500-a-9-000-por-minuto-pago-movil-cierra-2026-con-390-millones-de-operaciones-mensuales/",
    "publicado": "2026-12-24T15:23+00:00",
    "generado": "2026-12-24T16:18+00:00",
+   "otros": []
+  },
+  {
+   "id": "7acf37641550",
+   "tipo": "titular",
+   "titular": "China cierra un 2026 marcado por la falta de demanda y la dependencia de las exportaciones",
+   "original": "China cierra un 2026 marcado por la falta de demanda y la dependencia de las exportaciones",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 6,
+   "fuente": "PanAm Post",
+   "url": "https://panampost.com/efe-panampost/2026/12/24/china-cierra-un-2026-marcado-por-la-falta-de-demanda-y-la-dependencia-de-las-exportaciones/",
+   "publicado": "2026-12-24T15:13+00:00",
+   "generado": "2026-12-25T03:48+00:00",
+   "otros": []
+  },
+  {
+   "id": "6e7a9b5f846c",
+   "tipo": "titular",
+   "titular": "Estados Unidos y China prorrogan su tregua comercial hasta julio",
+   "original": "Estados Unidos y China prorrogan su tregua comercial hasta julio",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "Euronews.com",
+   "url": "https://es.euronews.com/2026/12/24/estados-unidos-china-prorrogan-tregua-comercial-seis-meses-pese-nueva-tension-chips-ia",
+   "publicado": "2026-12-24T15:12+00:00",
+   "generado": "2026-12-25T03:48+00:00",
    "otros": []
   },
   {
@@ -749,6 +811,20 @@
    "url": "https://www.minuto60.com/economia/pagos-cestaticket-navideno-venezuela-monto-confirmado-subsidio/21579",
    "publicado": "2026-12-24T12:52+00:00",
    "generado": "2026-12-24T13:35+00:00",
+   "otros": []
+  },
+  {
+   "id": "9a5c90ad2f72",
+   "tipo": "titular",
+   "titular": "La capacidad de pago de Venezuela para reestructurar su deuda externa la estiman en 41.700 millones de dólares",
+   "original": "La capacidad de pago de Venezuela para reestructurar su deuda externa la estiman en 41.700 millones de dólares",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 8,
+   "fuente": "Emisora Costa del Sol 93.1 FM",
+   "url": "https://www.costadelsolfm.org/2026/12/la-capacidad-de-pago-de-venezuela-para-reestructurar-su-deuda-externa-la-estiman-en-41-700-millones-de-dolares/",
+   "publicado": "2026-12-24T12:24+00:00",
+   "generado": "2026-12-25T03:48+00:00",
    "otros": []
   },
   {
@@ -4202,76 +4278,6 @@
    "url": "https://www.noticiascol.com/2026/12/21/embajador-de-colombia-propone-convertir-la-frontera-con-venezuela-en-zona-de-integracion-economica/",
    "publicado": "2026-12-21T19:33+00:00",
    "generado": "2026-12-21T21:37+00:00",
-   "otros": []
-  },
-  {
-   "id": "de6d648c07db",
-   "tipo": "titular",
-   "titular": "BDT sostiene séptimo lugar crediticio bancario con 3 % de cuota",
-   "original": "BDT sostiene séptimo lugar crediticio bancario con 3 % de cuota",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 7,
-   "fuente": "Radio Miraflores",
-   "url": "https://radiomiraflores.net.ve/bdt-sostiene-septimo-lugar-crediticio-bancario-con-3-de-cuota/",
-   "publicado": "2026-12-21T19:11+00:00",
-   "generado": "2026-12-21T19:30+00:00",
-   "otros": []
-  },
-  {
-   "id": "9fcd59ba49d2",
-   "tipo": "titular",
-   "titular": "Pagos y bonificaciones para el sector educativo en Venezuela: abonos en las próximas horas",
-   "original": "Pagos y bonificaciones para el sector educativo en Venezuela: abonos en las próximas horas",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 7,
-   "fuente": "2001 Online",
-   "url": "https://2001online.com/servicios/pagos-y-bonificaciones-para-el-sector-educativo-en-venezuela-abonos-en-las-proximas-horas-20261221150400",
-   "publicado": "2026-12-21T19:06+00:00",
-   "generado": "2026-12-21T20:57+00:00",
-   "otros": []
-  },
-  {
-   "id": "30c610fc1f64",
-   "tipo": "titular",
-   "titular": "Uzcátegui rechaza Presupuesto Nacional 2027 por falta de aumentos",
-   "original": "Uzcátegui rechaza Presupuesto Nacional 2027 por falta de aumentos",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 7,
-   "fuente": "2001 Online",
-   "url": "https://2001online.com/videos/uzcategui-rechaza-presupuesto-nacional-2027-por-falta-de-aumentos-osbNglqTvVM",
-   "publicado": "2026-12-21T18:55+00:00",
-   "generado": "2026-12-21T20:13+00:00",
-   "otros": []
-  },
-  {
-   "id": "bb03ec99d102",
-   "tipo": "titular",
-   "titular": "¡REVELA INFORME! Oikos Research: La economía de Venezuela se desaceleró pese aumento de ingresos petroleros",
-   "original": "¡REVELA INFORME! Oikos Research: La economía de Venezuela se desaceleró pese aumento de ingresos petroleros",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 8,
-   "fuente": "Howl.link",
-   "url": "https://t.co/L4oBuXcCo8",
-   "publicado": "2026-12-21T18:32+00:00",
-   "generado": "2026-12-22T14:23+00:00",
-   "otros": []
-  },
-  {
-   "id": "d872ae0d99ec",
-   "tipo": "titular",
-   "titular": "SEMANA PRESIDENCIAL | Indulto, convenio petrolero por USD",
-   "original": "SEMANA PRESIDENCIAL | Indulto, convenio petrolero por USD",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "La iguana TV",
-   "url": "https://www.laiguana.tv/articulos/1672048-semana-presidencial-indulto/",
-   "publicado": "2026-12-21T18:10+00:00",
-   "generado": "2026-12-21T18:45+00:00",
    "otros": []
   }
  ]

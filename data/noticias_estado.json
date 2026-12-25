@@ -1,12 +1,5 @@
 {
  "vistos": {
-  "32d5ea59a7ab": "2026-12-21T03:21+00:00",
-  "a2b9b825246d": "2026-12-21T03:21+00:00",
-  "5ef33d3aadb2": "2026-12-21T03:21+00:00",
-  "d05ac43d9f54": "2026-12-21T03:21+00:00",
-  "f1a035fbb9d9": "2026-12-21T03:21+00:00",
-  "5099330abb13": "2026-12-21T03:21+00:00",
-  "67c7b5daef60": "2026-12-21T03:21+00:00",
   "199fa4a401f9": "2026-12-21T04:29+00:00",
   "01166f8e5480": "2026-12-21T04:29+00:00",
   "894b7bdda322": "2026-12-21T04:29+00:00",
@@ -1575,31 +1568,49 @@
   "c0bf2b7a2f75": "2026-12-25T02:47+00:00",
   "488827e043e3": "2026-12-25T02:47+00:00",
   "95b3ba925525": "2026-12-25T02:47+00:00",
-  "15a3e6eb5094": "2026-12-25T02:47+00:00"
+  "15a3e6eb5094": "2026-12-25T02:47+00:00",
+  "7b5066de0a1b": "2026-12-25T03:48+00:00",
+  "b0d3ddd53f7e": "2026-12-25T03:48+00:00",
+  "54f4f1cf5df1": "2026-12-25T03:48+00:00",
+  "d8211f32916b": "2026-12-25T03:48+00:00",
+  "838eedaab26c": "2026-12-25T03:48+00:00",
+  "669892a83e29": "2026-12-25T03:48+00:00",
+  "cc1cd562da16": "2026-12-25T03:48+00:00",
+  "49698ec044a3": "2026-12-25T03:48+00:00",
+  "bf7e573ce073": "2026-12-25T03:48+00:00",
+  "077cdc3305a0": "2026-12-25T03:48+00:00",
+  "6e0826a236ad": "2026-12-25T03:48+00:00",
+  "7acf37641550": "2026-12-25T03:48+00:00",
+  "6e7a9b5f846c": "2026-12-25T03:48+00:00",
+  "bb405d063622": "2026-12-25T03:48+00:00",
+  "bd1455770eee": "2026-12-25T03:48+00:00",
+  "9a5c90ad2f72": "2026-12-25T03:48+00:00",
+  "b936d2572324": "2026-12-25T03:48+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-25",
-  "llamadas": 4,
-  "notas": 13
+  "llamadas": 5,
+  "notas": 18
  },
  "ultima": {
-  "hora": "2026-12-25T02:47+00:00",
-  "titulares": 274,
-  "nuevos": 9,
-  "redactadas": 4,
+  "hora": "2026-12-25T03:48+00:00",
+  "titulares": 281,
+  "nuevos": 17,
+  "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "02:47:23 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "02:47:23 274 titulares recientes; 9 nuevos a evaluar; 1 pendientes",
-   "02:47:23 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "02:47:30 Titular (8): Trump endurece su discurso en Navidad: habla de petróleo en Irán, ingresos por Venezuela y",
-   "02:47:31 Titular (8): Trump comparó a Cuba con Venezuela y destacó la falta de petróleo",
-   "02:47:31 Titular (6): Delcy Rodríguez envía mensaje de Navidad centrado en crecimiento económico y bienestar de ",
-   "02:47:32 Titular (6): Venezuela despliega patrullaje fluvial para resguardar sus principales hidroelectricas ant"
+   "03:48:57 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "03:48:57 281 titulares recientes; 17 nuevos a evaluar; 0 pendientes",
+   "03:48:57 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "03:49:05 Titular (8): Delcy Rodríguez apuesta a duplicar la economía en cinco años y pide ser juzgada por sus he",
+   "03:49:05 Titular (8): BID Invest otorga $20 millones a Megalabs Venezuela",
+   "03:49:05 Titular (8): La capacidad de pago de Venezuela para reestructurar su deuda externa la estiman en 41.700",
+   "03:49:06 Titular (7): Estados Unidos y China prorrogan su tregua comercial hasta julio",
+   "03:49:06 Titular (6): China cierra un 2026 marcado por la falta de demanda y la dependencia de las exportaciones"
   ]
  }
 }
