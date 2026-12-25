@@ -1,14 +1,5 @@
 {
  "vistos": {
-  "199fa4a401f9": "2026-12-21T04:29+00:00",
-  "01166f8e5480": "2026-12-21T04:29+00:00",
-  "894b7bdda322": "2026-12-21T04:29+00:00",
-  "b3203818c064": "2026-12-21T04:29+00:00",
-  "3564e795a29c": "2026-12-21T04:29+00:00",
-  "22ffc31ea6cf": "2026-12-21T04:29+00:00",
-  "c25edb5cf0ce": "2026-12-21T04:29+00:00",
-  "54ebcc4e5b80": "2026-12-21T04:29+00:00",
-  "be736994b6e1": "2026-12-21T04:29+00:00",
   "bd29a838c791": "2026-12-21T05:33+00:00",
   "b8a7ab4f7aa4": "2026-12-21T05:33+00:00",
   "75fd3d191fc3": "2026-12-21T05:33+00:00",
@@ -1585,32 +1576,37 @@
   "bb405d063622": "2026-12-25T03:48+00:00",
   "bd1455770eee": "2026-12-25T03:48+00:00",
   "9a5c90ad2f72": "2026-12-25T03:48+00:00",
-  "b936d2572324": "2026-12-25T03:48+00:00"
+  "b936d2572324": "2026-12-25T03:48+00:00",
+  "9032b5420e7b": "2026-12-25T04:52+00:00",
+  "4f783364f2f8": "2026-12-25T04:52+00:00",
+  "749b3b41d14b": "2026-12-25T04:52+00:00",
+  "64697b7a8c3c": "2026-12-25T04:52+00:00",
+  "9e4a15eb0f37": "2026-12-25T04:52+00:00",
+  "7740e8f772c9": "2026-12-25T04:52+00:00",
+  "e13d56643163": "2026-12-25T04:52+00:00",
+  "9cefdc09f051": "2026-12-25T04:52+00:00",
+  "0311fe01db23": "2026-12-25T04:52+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-25",
-  "llamadas": 5,
-  "notas": 18
+  "llamadas": 6,
+  "notas": 19
  },
  "ultima": {
-  "hora": "2026-12-25T03:48+00:00",
-  "titulares": 281,
-  "nuevos": 17,
-  "redactadas": 5,
+  "hora": "2026-12-25T04:52+00:00",
+  "titulares": 282,
+  "nuevos": 9,
+  "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "03:48:57 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "03:48:57 281 titulares recientes; 17 nuevos a evaluar; 0 pendientes",
-   "03:48:57 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "03:49:05 Titular (8): Delcy Rodríguez apuesta a duplicar la economía en cinco años y pide ser juzgada por sus he",
-   "03:49:05 Titular (8): BID Invest otorga $20 millones a Megalabs Venezuela",
-   "03:49:05 Titular (8): La capacidad de pago de Venezuela para reestructurar su deuda externa la estiman en 41.700",
-   "03:49:06 Titular (7): Estados Unidos y China prorrogan su tregua comercial hasta julio",
-   "03:49:06 Titular (6): China cierra un 2026 marcado por la falta de demanda y la dependencia de las exportaciones"
+   "04:52:06 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "04:52:06 282 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
+   "04:52:06 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "04:52:12 Titular (7): El apagón financiero que debilita día a día al comercio en la zona norte de Anzoátegui"
   ]
  }
 }

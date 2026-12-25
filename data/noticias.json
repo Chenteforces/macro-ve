@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T03:48+00:00",
+ "generado": "2026-12-25T04:52+00:00",
  "notas": [
   {
    "id": "5a3c0b9e118b",
@@ -145,6 +145,20 @@
    "url": "http://ciudadccs.info/publicacion/55537-ue-plantea-reintegrar-a-venezuela-a-sistema-preferencial-arancelario",
    "publicado": "2026-12-24T23:22+00:00",
    "generado": "2026-12-25T00:52+00:00",
+   "otros": []
+  },
+  {
+   "id": "9e4a15eb0f37",
+   "tipo": "titular",
+   "titular": "El apagón financiero que debilita día a día al comercio en la zona norte de Anzoátegui",
+   "original": "El apagón financiero que debilita día a día al comercio en la zona norte de Anzoátegui",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "El Tiempo - Informando al pueblo oriental",
+   "url": "https://eltiempove.com/el-apagon-financiero-que-debilita-dia-a-dia-al-comercio-en-la-zona-norte-de-anzoategui/",
+   "publicado": "2026-12-24T22:43+00:00",
+   "generado": "2026-12-25T04:52+00:00",
    "otros": []
   },
   {
@@ -4264,20 +4278,6 @@
    "url": "https://www.descifrado.com/2026/12/21/seis-de-cada-diez-venezolanos-utilizan-cashea-para-cubrir-sus-compras-de-alimentos-y-medicinas/",
    "publicado": "2026-12-21T19:37+00:00",
    "generado": "2026-12-21T20:13+00:00",
-   "otros": []
-  },
-  {
-   "id": "d2030608fe4a",
-   "tipo": "titular",
-   "titular": "Embajador de Colombia propone convertir la frontera con Venezuela en zona de integración económica",
-   "original": "Embajador de Colombia propone convertir la frontera con Venezuela en zona de integración económica",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 6,
-   "fuente": "Noticiascol.com",
-   "url": "https://www.noticiascol.com/2026/12/21/embajador-de-colombia-propone-convertir-la-frontera-con-venezuela-en-zona-de-integracion-economica/",
-   "publicado": "2026-12-21T19:33+00:00",
-   "generado": "2026-12-21T21:37+00:00",
    "otros": []
   }
  ]
