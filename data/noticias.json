@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-25T17:11+00:00",
+ "generado": "2026-12-25T17:49+00:00",
  "notas": [
+  {
+   "id": "a0d87b99592b",
+   "tipo": "titular",
+   "titular": "Habitar la libertad: de la reforma tributaria al libre albedrío empresarial en Venezuela",
+   "original": "Habitar la libertad: de la reforma tributaria al libre albedrío empresarial en Venezuela",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 8,
+   "fuente": "El Diario Venezuela",
+   "url": "https://eldiario.com/2026/12/25/libertad-empresarial-venezuela/",
+   "publicado": "2026-12-25T17:30+00:00",
+   "generado": "2026-12-25T17:49+00:00",
+   "otros": []
+  },
   {
    "id": "797f0283426e",
    "tipo": "titular",
@@ -4264,20 +4278,6 @@
    "url": "https://primicia.com.ve/economia/venezuela-establece-alianzas-con-firmas-internacionales-para-reconstruccion-de-la-guaira/",
    "publicado": "2026-12-22T00:33+00:00",
    "generado": "2026-12-22T00:53+00:00",
-   "otros": []
-  },
-  {
-   "id": "eb640b6c61a0",
-   "tipo": "titular",
-   "titular": "Gilles Bertrand ofrece cifras alentadoras sobre alianzas",
-   "original": "Gilles Bertrand ofrece cifras alentadoras sobre alianzas",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 6,
-   "fuente": "La iguana TV",
-   "url": "https://www.laiguana.tv/articulos/1672357-gilles-bertrand/",
-   "publicado": "2026-12-22T00:12+00:00",
-   "generado": "2026-12-22T04:47+00:00",
    "otros": []
   }
  ]

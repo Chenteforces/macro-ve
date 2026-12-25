@@ -1,39 +1,5 @@
 {
  "vistos": {
-  "5584ead07dea": "2026-12-21T17:15+00:00",
-  "f7210985e1bd": "2026-12-21T17:15+00:00",
-  "5010aa2bc994": "2026-12-21T17:15+00:00",
-  "5872f90661b7": "2026-12-21T17:15+00:00",
-  "0d90572c6766": "2026-12-21T17:15+00:00",
-  "66629c49fd50": "2026-12-21T17:15+00:00",
-  "0363cfe8c49c": "2026-12-21T17:15+00:00",
-  "f64061c73a19": "2026-12-21T17:15+00:00",
-  "2c67c6bad4a0": "2026-12-21T17:15+00:00",
-  "9281d3806417": "2026-12-21T17:15+00:00",
-  "2290cfd6fad4": "2026-12-21T17:15+00:00",
-  "7c2b1f66d009": "2026-12-21T17:15+00:00",
-  "feac5d277275": "2026-12-21T17:15+00:00",
-  "2a40f9103fa8": "2026-12-21T17:15+00:00",
-  "6d7eba724392": "2026-12-21T17:15+00:00",
-  "b88516ff1aa6": "2026-12-21T17:15+00:00",
-  "41a697dcefee": "2026-12-21T17:15+00:00",
-  "ece8f931069a": "2026-12-21T17:15+00:00",
-  "ef32389062ae": "2026-12-21T17:15+00:00",
-  "5a909f4aed67": "2026-12-21T17:15+00:00",
-  "6dcb9977ce7f": "2026-12-21T17:15+00:00",
-  "0bd3b58bb934": "2026-12-21T17:15+00:00",
-  "0d0de601659f": "2026-12-21T17:15+00:00",
-  "30b712e02a79": "2026-12-21T17:15+00:00",
-  "d046b9a3f86f": "2026-12-21T17:15+00:00",
-  "57515db942de": "2026-12-21T17:15+00:00",
-  "f3859f23b2c5": "2026-12-21T17:15+00:00",
-  "419a5b3d0b0c": "2026-12-21T17:15+00:00",
-  "d2222b7c37e2": "2026-12-21T17:15+00:00",
-  "cf1f4799bac6": "2026-12-21T17:15+00:00",
-  "9fd806c70525": "2026-12-21T17:15+00:00",
-  "d89c8f0c8488": "2026-12-21T17:15+00:00",
-  "4449fd99553a": "2026-12-21T17:15+00:00",
-  "d584a995de05": "2026-12-21T17:15+00:00",
   "b8670e692f10": "2026-12-21T17:58+00:00",
   "3c5388952511": "2026-12-21T17:58+00:00",
   "fd836c0d32e1": "2026-12-21T17:58+00:00",
@@ -1580,30 +1546,35 @@
   "9f7737b37d23": "2026-12-25T17:11+00:00",
   "a353bff96b53": "2026-12-25T17:11+00:00",
   "aaac8f170460": "2026-12-25T17:11+00:00",
-  "ff1287e2fdc6": "2026-12-25T17:11+00:00"
+  "ff1287e2fdc6": "2026-12-25T17:11+00:00",
+  "80a7c729e33a": "2026-12-25T17:49+00:00",
+  "a0d87b99592b": "2026-12-25T17:49+00:00",
+  "957051c63266": "2026-12-25T17:49+00:00",
+  "b307cdf3642f": "2026-12-25T17:49+00:00",
+  "659e51463c67": "2026-12-25T17:49+00:00",
+  "69354a795658": "2026-12-25T17:49+00:00",
+  "feaa0451504c": "2026-12-25T17:49+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-25",
-  "llamadas": 22,
-  "notas": 41
+  "llamadas": 23,
+  "notas": 42
  },
  "ultima": {
-  "hora": "2026-12-25T17:11+00:00",
-  "titulares": 258,
-  "nuevos": 20,
-  "redactadas": 3,
+  "hora": "2026-12-25T17:49+00:00",
+  "titulares": 256,
+  "nuevos": 7,
+  "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "17:11:39 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "17:11:39 258 titulares recientes; 20 nuevos a evaluar; 0 pendientes",
-   "17:11:39 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "17:11:46 Titular (8): Mercado de valores del país cierra con balance altamente positivo",
-   "17:11:47 Titular (7): Dólar Binance en Venezuela hoy: 1106.9 bolívares y brecha de 16.64%",
-   "17:11:47 Titular (7): Venezuela incorporará más de mil megavatios termoeléctricos para enfrentar la sequía"
+   "17:49:47 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "17:49:47 256 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
+   "17:49:47 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "17:49:54 Titular (8): Habitar la libertad: de la reforma tributaria al libre albedrío empresarial en Venezuela"
   ]
  }
 }
