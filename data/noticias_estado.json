@@ -1,21 +1,5 @@
 {
  "vistos": {
-  "939d21efc39e": "2026-12-22T21:20+00:00",
-  "b8e072cabe7a": "2026-12-22T21:20+00:00",
-  "d07f044c447d": "2026-12-22T21:20+00:00",
-  "a7ae1d6ef8fd": "2026-12-22T21:20+00:00",
-  "ca8b1b2fc298": "2026-12-22T21:20+00:00",
-  "9126d1474b12": "2026-12-22T21:20+00:00",
-  "9c68705e94bf": "2026-12-22T21:20+00:00",
-  "73afe70b7d53": "2026-12-22T21:20+00:00",
-  "df3c5c714185": "2026-12-22T21:20+00:00",
-  "d6b30821a876": "2026-12-22T21:20+00:00",
-  "f74a2b61ab02": "2026-12-22T21:20+00:00",
-  "868b91f4cc26": "2026-12-22T21:20+00:00",
-  "d643189a041c": "2026-12-22T21:20+00:00",
-  "6c120c1e5912": "2026-12-22T21:20+00:00",
-  "570538dddd0d": "2026-12-22T21:20+00:00",
-  "2187c02f0198": "2026-12-22T21:20+00:00",
   "da1322599a0d": "2026-12-22T22:10+00:00",
   "d53058eee235": "2026-12-22T22:10+00:00",
   "179e81489ec6": "2026-12-22T22:10+00:00",
@@ -1420,29 +1404,44 @@
   "cd04ebfc7c0e": "2026-12-26T21:14+00:00",
   "c9afa5fc8da6": "2026-12-26T21:14+00:00",
   "b3217ff0c576": "2026-12-26T21:14+00:00",
-  "3e34fe52ac56": "2026-12-26T21:14+00:00"
+  "3e34fe52ac56": "2026-12-26T21:14+00:00",
+  "d5e0519bd7f7": "2026-12-26T21:52+00:00",
+  "889f570fbfd8": "2026-12-26T21:52+00:00",
+  "2ccd901fe5e8": "2026-12-26T21:52+00:00",
+  "4e13b6df8be1": "2026-12-26T21:52+00:00",
+  "c7e53390ff93": "2026-12-26T21:52+00:00",
+  "5239776769c6": "2026-12-26T21:52+00:00",
+  "5b5990ce101f": "2026-12-26T21:52+00:00",
+  "95f7bef24457": "2026-12-26T21:52+00:00",
+  "63df5dbc66e4": "2026-12-26T21:52+00:00",
+  "313bea1a3e4b": "2026-12-26T21:52+00:00",
+  "5bd8b520347b": "2026-12-26T21:52+00:00",
+  "ca4e9f164890": "2026-12-26T21:52+00:00",
+  "c857662a90a8": "2026-12-26T21:52+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-26",
-  "llamadas": 33,
-  "notas": 36
+  "llamadas": 34,
+  "notas": 40
  },
  "ultima": {
-  "hora": "2026-12-26T21:14+00:00",
-  "titulares": 245,
-  "nuevos": 14,
-  "redactadas": 2,
+  "hora": "2026-12-26T21:52+00:00",
+  "titulares": 243,
+  "nuevos": 13,
+  "redactadas": 4,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "21:15:04 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "21:15:04 245 titulares recientes; 14 nuevos a evaluar; 0 pendientes",
-   "21:15:04 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "21:15:11 Titular (6): Salario mínimo 2027 en dólares: tabla de 13 países",
-   "21:15:11 Titular (6): Precio del dólar en 2027: qué esperan los analistas en 8 países y cuánto fallaron en 2026"
+   "21:52:05 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "21:52:05 243 titulares recientes; 13 nuevos a evaluar; 0 pendientes",
+   "21:52:05 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "21:52:13 Titular (8): La remonetizaciÃ³n ya no es herejÃ­a: quÃ© faltÃ³ decir en el giro del BCV",
+   "21:52:13 Titular (7): REPORTAJE | Productores de arroz alertan que la falta de garantías amenaza el crecimiento ",
+   "21:52:13 Titular (7): EEUU arresta a Walid El Hage, empresario vinculado a Alex Saab y a trama de los CLAP",
+   "21:52:13 Titular (6): Sundde revisa precios en comercios y boletos en terminales terrestres"
   ]
  }
 }

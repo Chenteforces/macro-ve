@@ -1,6 +1,36 @@
 {
- "generado": "2026-12-26T21:14+00:00",
+ "generado": "2026-12-26T21:52+00:00",
  "notas": [
+  {
+   "id": "c7e53390ff93",
+   "tipo": "titular",
+   "titular": "Sundde revisa precios en comercios y boletos en terminales terrestres",
+   "original": "Sundde revisa precios en comercios y boletos en terminales terrestres",
+   "resumen": "Sundde revisa precios y boletos en terminales terrestres y comercios de Monagas y Bolívar durante el operativo Navidades Felices 2026.",
+   "categoria": "Precios",
+   "puntaje": 6,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/sundde-revisa-precios-y-boletos-en-terminales-terrestres/",
+   "publicado": "2026-12-26T21:20+00:00",
+   "generado": "2026-12-26T21:52+00:00",
+   "otros": [
+    "Sundde revisa precios y boletos en terminales terrestres (Finanzas Digital)"
+   ]
+  },
+  {
+   "id": "5b5990ce101f",
+   "tipo": "titular",
+   "titular": "REPORTAJE | Productores de arroz alertan que la falta de garantías amenaza el crecimiento registrado desde 2022",
+   "original": "REPORTAJE | Productores de arroz alertan que la falta de garantías amenaza el crecimiento registrado desde 2022",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "Portuguesa Reporta",
+   "url": "https://portuguesareporta.com/agricultura/reportaje-productores-de-arroz-alertan-que-la-falta-de-garantias-amenaza-el-crecimiento-registrado-desde-2022/",
+   "publicado": "2026-12-26T21:18+00:00",
+   "generado": "2026-12-26T21:52+00:00",
+   "otros": []
+  },
   {
    "id": "2b89c13f0dce",
    "tipo": "titular",
@@ -27,6 +57,20 @@
    "url": "https://criptoinforme.com/mercado/precio-del-dolar-2027-proyecciones-america-latina/",
    "publicado": "2026-12-26T19:53+00:00",
    "generado": "2026-12-26T21:14+00:00",
+   "otros": []
+  },
+  {
+   "id": "63df5dbc66e4",
+   "tipo": "titular",
+   "titular": "La remonetizaciÃ³n ya no es herejÃ­a: quÃ© faltÃ³ decir en el giro del BCV",
+   "original": "La remonetizaciÃ³n ya no es herejÃ­a: quÃ© faltÃ³ decir en el giro del BCV",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 8,
+   "fuente": "Aporrea",
+   "url": "https://www.aporrea.org/economia/a359967.html",
+   "publicado": "2026-12-26T19:51+00:00",
+   "generado": "2026-12-26T21:52+00:00",
    "otros": []
   },
   {
@@ -86,6 +130,20 @@
    "url": "https://finanzasdigital.com/aun-se-debate-la-formula-de-los-cuatro-incrementos-laborales-de-2027/",
    "publicado": "2026-12-26T17:10+00:00",
    "generado": "2026-12-26T17:28+00:00",
+   "otros": []
+  },
+  {
+   "id": "313bea1a3e4b",
+   "tipo": "titular",
+   "titular": "EEUU arresta a Walid El Hage, empresario vinculado a Alex Saab y a trama de los CLAP",
+   "original": "EEUU arresta a Walid El Hage, empresario vinculado a Alex Saab y a trama de los CLAP",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 7,
+   "fuente": "TalCual Digital",
+   "url": "https://talcualdigital.com/noticias/eeuu-arresta-a-walid-el-hage-empresario-vinculado-a-alex-saab-y-a-trama-de-los-clap/",
+   "publicado": "2026-12-26T17:01+00:00",
+   "generado": "2026-12-26T21:52+00:00",
    "otros": []
   },
   {
@@ -4221,64 +4279,6 @@
    "publicado": "2026-12-22T16:02+00:00",
    "generado": "2026-12-22T19:09+00:00",
    "otros": []
-  },
-  {
-   "id": "1aec2ad7735e",
-   "tipo": "titular",
-   "titular": "La vicepresidencia sectorial de economía proyecta alza en exportaciones no petroleras",
-   "original": "La vicepresidencia sectorial de economía proyecta alza en exportaciones no petroleras",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 7,
-   "fuente": "Correo del Orinoco",
-   "url": "https://www.correodelorinoco.gob.ve/vicepresidencia-sectorial-de-economia-proyecta-alza-en-exportaciones-no-petroleras/",
-   "publicado": "2026-12-22T15:47+00:00",
-   "generado": "2026-12-22T19:09+00:00",
-   "otros": []
-  },
-  {
-   "id": "6c120c1e5912",
-   "tipo": "titular",
-   "titular": "Embajador de Colombia propone integrar frontera con Venezuela en zona económica",
-   "original": "Embajador de Colombia propone integrar frontera con Venezuela en zona económica",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 7,
-   "fuente": "Soy Nueva Prensa Digital",
-   "url": "https://soynuevaprensadigital.com/npd/embajador-de-colombia-propone-integrar-frontera-con-venezuela-en-zona-economica/",
-   "publicado": "2026-12-22T15:22+00:00",
-   "generado": "2026-12-22T21:20+00:00",
-   "otros": []
-  },
-  {
-   "id": "c1e77c843466",
-   "tipo": "titular",
-   "titular": "Los 3 escenarios que describe el banco británico Barclays en su más reciente informe sobre Venezuela",
-   "original": "Los 3 escenarios que describe el banco británico Barclays en su más reciente informe sobre Venezuela",
-   "resumen": "",
-   "categoria": "Internacional",
-   "puntaje": 8,
-   "fuente": "Banca y Negocios",
-   "url": "https://www.bancaynegocios.com/los-3-escenarios-que-describe-el-banco-britanico-barclays-en-su-mas-reciente-informe-sobre-venezuela/",
-   "publicado": "2026-12-22T15:18+00:00",
-   "generado": "2026-12-22T15:19+00:00",
-   "otros": []
-  },
-  {
-   "id": "c2161ae4f4d7",
-   "tipo": "titular",
-   "titular": "IMPSA proyecta 2.640 MW hidroeléctricos en Venezuela y ve en los campos petroleros otra oportunidad de negocio",
-   "original": "IMPSA proyecta 2.640 MW hidroeléctricos en Venezuela y ve en los campos petroleros otra oportunidad de negocio",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "Shale24",
-   "url": "https://www.shale24.com/electricidad/impsa-proyecta-2640-mw-hidroelectricos-venezuela-ve-campos-petroleros-otra-oportunidad-negocio-n2357",
-   "publicado": "2026-12-22T15:09+00:00",
-   "generado": "2026-12-22T16:22+00:00",
-   "otros": [
-    "Precio del dólar BCV hoy 22 de diciembre: la cotización llega a 948 bolívares (El Estímulo)"
-   ]
   }
  ]
 }
