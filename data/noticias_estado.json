@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "f814d2737dd4": "2026-12-22T05:46+00:00",
-  "19f841a3c960": "2026-12-22T05:46+00:00",
-  "ebde31713df8": "2026-12-22T05:46+00:00",
-  "2c45288c5e72": "2026-12-22T05:46+00:00",
-  "a76a17050662": "2026-12-22T05:46+00:00",
   "fce322b72a6e": "2026-12-22T06:34+00:00",
   "34eed2fff4d7": "2026-12-22T06:34+00:00",
   "3492a7d1a1d8": "2026-12-22T06:34+00:00",
@@ -1465,28 +1460,32 @@
   "d7fd9fd10e1a": "2026-12-26T05:39+00:00",
   "6610242ad965": "2026-12-26T05:39+00:00",
   "14d58e03d058": "2026-12-26T05:39+00:00",
-  "eb5ebde1cb7a": "2026-12-26T05:39+00:00"
+  "eb5ebde1cb7a": "2026-12-26T05:39+00:00",
+  "08d8c4822cef": "2026-12-26T06:20+00:00",
+  "1af90665a063": "2026-12-26T06:20+00:00",
+  "69dcecd6fe6a": "2026-12-26T06:20+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-26",
-  "llamadas": 7,
+  "llamadas": 8,
   "notas": 7
  },
  "ultima": {
-  "hora": "2026-12-26T05:39+00:00",
-  "titulares": 237,
-  "nuevos": 8,
-  "redactadas": 1,
-  "avisos": 1,
+  "hora": "2026-12-26T06:20+00:00",
+  "titulares": 205,
+  "nuevos": 3,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "05:39:46 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "05:39:46 237 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
-   "05:39:46 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "05:39:52 Titular (6): Rusia garantiza suministro energético interno y exportaciones pese a ataques"
+   "06:20:41 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "06:20:41 Fuente con problema: GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "06:20:41 205 titulares recientes; 3 nuevos a evaluar; 0 pendientes",
+   "06:20:41 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
