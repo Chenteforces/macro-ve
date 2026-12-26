@@ -1445,27 +1445,44 @@
   "1b4f297e12f0": "2026-12-26T12:20+00:00",
   "9c5bdc0b5f71": "2026-12-26T12:20+00:00",
   "50468ce98f54": "2026-12-26T12:20+00:00",
-  "5660c87b8633": "2026-12-26T12:20+00:00"
+  "5660c87b8633": "2026-12-26T12:20+00:00",
+  "14cc9cdc1a4e": "2026-12-26T13:21+00:00",
+  "d89561a1946e": "2026-12-26T13:21+00:00",
+  "435f257e3222": "2026-12-26T13:21+00:00",
+  "d6d52ea9578c": "2026-12-26T13:21+00:00",
+  "aa705535806e": "2026-12-26T13:21+00:00",
+  "8d6ff4c339a7": "2026-12-26T13:21+00:00",
+  "e9d3838307f1": "2026-12-26T13:21+00:00",
+  "290b53b4b2e6": "2026-12-26T13:21+00:00",
+  "1e38b4a520ef": "2026-12-26T13:21+00:00",
+  "39c33ebb5498": "2026-12-26T13:21+00:00",
+  "2f628b94f43d": "2026-12-26T13:21+00:00",
+  "91f623de200d": "2026-12-26T13:21+00:00",
+  "84fda52de626": "2026-12-26T13:21+00:00",
+  "17d9b8c9c2bc": "2026-12-26T13:21+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-26",
-  "llamadas": 17,
-  "notas": 11
+  "llamadas": 19,
+  "notas": 13
  },
  "ultima": {
-  "hora": "2026-12-26T12:20+00:00",
-  "titulares": 224,
-  "nuevos": 5,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2026-12-26T13:21+00:00",
+  "titulares": 222,
+  "nuevos": 14,
+  "redactadas": 2,
+  "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "12:20:49 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "12:20:49 224 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
-   "12:20:49 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "13:21:58 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "13:21:58 222 titulares recientes; 14 nuevos a evaluar; 0 pendientes",
+   "13:21:58 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "13:21:59 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "13:22:06 Titular (7): Personal del Metro de Caracas recibió bonos por aproximadamente $400",
+   "13:22:07 Titular (6): Arrestan en EE.UU. a Walid Badih El Hage Hage, socio de Alex Saab vinculado al canje de al"
   ]
  }
 }
