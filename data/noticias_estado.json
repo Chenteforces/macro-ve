@@ -1457,28 +1457,36 @@
   "9ba4d446aed5": "2026-12-26T04:58+00:00",
   "ab4b4159288a": "2026-12-26T04:58+00:00",
   "38c82e6a63f4": "2026-12-26T04:58+00:00",
-  "a2100309e3c0": "2026-12-26T04:58+00:00"
+  "a2100309e3c0": "2026-12-26T04:58+00:00",
+  "042eb3897f9f": "2026-12-26T05:39+00:00",
+  "3d6320c20093": "2026-12-26T05:39+00:00",
+  "367b93a7b8d7": "2026-12-26T05:39+00:00",
+  "6dcad1988c00": "2026-12-26T05:39+00:00",
+  "d7fd9fd10e1a": "2026-12-26T05:39+00:00",
+  "6610242ad965": "2026-12-26T05:39+00:00",
+  "14d58e03d058": "2026-12-26T05:39+00:00",
+  "eb5ebde1cb7a": "2026-12-26T05:39+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-26",
-  "llamadas": 6,
-  "notas": 6
+  "llamadas": 7,
+  "notas": 7
  },
  "ultima": {
-  "hora": "2026-12-26T04:58+00:00",
-  "titulares": 231,
-  "nuevos": 6,
+  "hora": "2026-12-26T05:39+00:00",
+  "titulares": 237,
+  "nuevos": 8,
   "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "04:58:23 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "04:58:23 231 titulares recientes; 6 nuevos a evaluar; 0 pendientes",
-   "04:58:23 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "04:58:30 Titular (8): Presupuesto 2027: así se reparte la caja entre Presidencia y VP"
+   "05:39:46 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "05:39:46 237 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
+   "05:39:46 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "05:39:52 Titular (6): Rusia garantiza suministro energético interno y exportaciones pese a ataques"
   ]
  }
 }

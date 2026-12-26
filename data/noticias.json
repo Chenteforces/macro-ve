@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T04:58+00:00",
+ "generado": "2026-12-26T05:39+00:00",
  "notas": [
   {
    "id": "99b81c4188b5",
@@ -30,6 +30,20 @@
    "url": "https://rnv.gob.ve/74-de-venezolanos-proyecta-un-mejor-2027-hinterlaces/",
    "publicado": "2026-12-25T22:19+00:00",
    "generado": "2026-12-25T23:04+00:00",
+   "otros": []
+  },
+  {
+   "id": "14d58e03d058",
+   "tipo": "titular",
+   "titular": "Rusia garantiza suministro energético interno y exportaciones pese a ataques",
+   "original": "Rusia garantiza suministro energético interno y exportaciones pese a ataques",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 6,
+   "fuente": "La Prensa de Monagas",
+   "url": "https://laprensademonagas.com/rusia-garantiza-suministro-energetico-interno-y-exportaciones-pese-a-ataques/",
+   "publicado": "2026-12-25T22:02+00:00",
+   "generado": "2026-12-26T05:39+00:00",
    "otros": []
   },
   {
@@ -4269,20 +4283,6 @@
    "url": "https://www.ciudadccs.info/publicacion/55457",
    "publicado": "2026-12-22T08:21+00:00",
    "generado": "2026-12-22T21:20+00:00",
-   "otros": []
-  },
-  {
-   "id": "e9be8fd2fb2d",
-   "tipo": "titular",
-   "titular": "Profranquicias prevé llegada de empresas y marcas extranjeras a Venezuela en 2027 – Noticias de Barquisimeto",
-   "original": "Profranquicias prevé llegada de empresas y marcas extranjeras a Venezuela en 2027 – Noticias de Barquisimeto",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "Promar TV",
-   "url": "https://www.promar.tv/2026/12/09/profranquicias-preve-llegada-de-empresas-y-marcas-extranjeras-a-venezuela-en-2027/",
-   "publicado": "2026-12-22T07:41+00:00",
-   "generado": "2026-12-22T08:51+00:00",
    "otros": []
   }
  ]
