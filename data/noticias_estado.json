@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "368c07e9f9e1": "2026-12-22T00:53+00:00",
-  "8a2ab84e46ef": "2026-12-22T00:53+00:00",
-  "386ef106540e": "2026-12-22T00:53+00:00",
-  "1ae5954641e3": "2026-12-22T00:53+00:00",
-  "b9989475da93": "2026-12-22T00:53+00:00",
-  "fb82289e0064": "2026-12-22T00:53+00:00",
-  "d5c0bafaf0e0": "2026-12-22T00:53+00:00",
-  "bdbfbc4f3807": "2026-12-22T00:53+00:00",
-  "397de4ccff1d": "2026-12-22T00:53+00:00",
-  "1b800086bc4a": "2026-12-22T00:53+00:00",
-  "5c6924ebd181": "2026-12-22T00:53+00:00",
-  "eae6a72d879d": "2026-12-22T00:53+00:00",
-  "4f33e129c546": "2026-12-22T00:53+00:00",
-  "fb906fe01dfc": "2026-12-22T00:53+00:00",
-  "f850b10a936d": "2026-12-22T00:53+00:00",
   "62a7d0ece2bd": "2026-12-22T01:57+00:00",
   "b299ce819517": "2026-12-22T01:57+00:00",
   "fcae5df469c5": "2026-12-22T01:57+00:00",
@@ -1457,27 +1442,49 @@
   "d75464237792": "2026-12-26T00:19+00:00",
   "1f838ff9a127": "2026-12-26T00:19+00:00",
   "4fbc5b23b6cd": "2026-12-26T00:19+00:00",
-  "de8b03fb5e04": "2026-12-26T00:19+00:00"
+  "de8b03fb5e04": "2026-12-26T00:19+00:00",
+  "59e81a4104cc": "2026-12-26T01:35+00:00",
+  "f494ebf7dded": "2026-12-26T01:35+00:00",
+  "99b81c4188b5": "2026-12-26T01:35+00:00",
+  "9b27d9c184ac": "2026-12-26T01:35+00:00",
+  "a084a46eaa40": "2026-12-26T01:35+00:00",
+  "b4754132b3cc": "2026-12-26T01:35+00:00",
+  "57dcdace1438": "2026-12-26T01:35+00:00",
+  "aacda5272bcf": "2026-12-26T01:35+00:00",
+  "aee44954f6a6": "2026-12-26T01:35+00:00",
+  "89a49fc14cc7": "2026-12-26T01:35+00:00",
+  "c242e9a0399b": "2026-12-26T01:35+00:00",
+  "f9016b656e01": "2026-12-26T01:35+00:00",
+  "60f09d172fe3": "2026-12-26T01:35+00:00",
+  "d095203545bb": "2026-12-26T01:35+00:00",
+  "b833e2ccd12e": "2026-12-26T01:35+00:00",
+  "0218f2350c1a": "2026-12-26T01:35+00:00",
+  "09c140d03bfe": "2026-12-26T01:35+00:00",
+  "1db0482867f2": "2026-12-26T01:35+00:00",
+  "894e70e529d7": "2026-12-26T01:35+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-26",
-  "llamadas": 1,
-  "notas": 0
+  "llamadas": 2,
+  "notas": 3
  },
  "ultima": {
-  "hora": "2026-12-26T00:19+00:00",
-  "titulares": 242,
-  "nuevos": 4,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2026-12-26T01:35+00:00",
+  "titulares": 245,
+  "nuevos": 19,
+  "redactadas": 3,
+  "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "00:19:21 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "00:19:21 242 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
-   "00:19:21 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "01:35:44 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "01:35:44 245 titulares recientes; 19 nuevos a evaluar; 0 pendientes",
+   "01:35:45 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "01:35:54 Titular (7): Economista Luis Oliveros: La brecha cambiaria en Venezuela debe desaparecer (+Video)",
+   "01:35:54 Titular (7): Delcy Rodríguez afirma que \"todavía falta mucho\" y promete estabilizar precios, pensiones ",
+   "01:35:54 Titular (6): El objetivo es sustituir importación con rubros nacionales. Foto Archivo"
   ]
  }
 }
