@@ -1412,28 +1412,46 @@
   "1984917b4e38": "2026-12-26T20:00+00:00",
   "1fa64e5a6768": "2026-12-26T20:00+00:00",
   "758acfb9d515": "2026-12-26T20:00+00:00",
-  "8e6842ed9a13": "2026-12-26T20:00+00:00"
+  "8e6842ed9a13": "2026-12-26T20:00+00:00",
+  "e40170271f15": "2026-12-26T20:35+00:00",
+  "1f540202a910": "2026-12-26T20:35+00:00",
+  "d2b637bcda97": "2026-12-26T20:35+00:00",
+  "e122483dd966": "2026-12-26T20:35+00:00",
+  "16ef5c5a47ce": "2026-12-26T20:35+00:00",
+  "d3ef76f50c29": "2026-12-26T20:35+00:00",
+  "868670359a3f": "2026-12-26T20:35+00:00",
+  "3eed1c95dbb0": "2026-12-26T20:35+00:00",
+  "b1c231dbadef": "2026-12-26T20:35+00:00",
+  "74c370a38006": "2026-12-26T20:35+00:00",
+  "6dee74301ee2": "2026-12-26T20:35+00:00",
+  "16b3e484083c": "2026-12-26T20:35+00:00",
+  "31e36920ccba": "2026-12-26T20:35+00:00",
+  "9d18a1ba3439": "2026-12-26T20:35+00:00",
+  "79b239942c45": "2026-12-26T20:35+00:00",
+  "212cc40a61d2": "2026-12-26T20:35+00:00",
+  "b38e5ccb9b98": "2026-12-26T20:35+00:00",
+  "f231830315b0": "2026-12-26T20:35+00:00",
+  "3663dcc5d24e": "2026-12-26T20:35+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-26",
-  "llamadas": 31,
+  "llamadas": 32,
   "notas": 34
  },
  "ultima": {
-  "hora": "2026-12-26T20:00+00:00",
-  "titulares": 238,
+  "hora": "2026-12-26T20:35+00:00",
+  "titulares": 245,
   "nuevos": 19,
-  "redactadas": 1,
-  "avisos": 1,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "20:00:15 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "20:00:15 238 titulares recientes; 19 nuevos a evaluar; 0 pendientes",
-   "20:00:15 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "20:00:22 Titular (6): Cashea concentra casi toda la inversión inicial en Venezuela"
+   "20:35:06 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "20:35:06 245 titulares recientes; 19 nuevos a evaluar; 0 pendientes",
+   "20:35:06 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
