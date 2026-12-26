@@ -1,24 +1,5 @@
 {
  "vistos": {
-  "bf0ae89be0cd": "2026-12-22T13:22+00:00",
-  "56151fdf4f65": "2026-12-22T13:22+00:00",
-  "57a470623903": "2026-12-22T13:22+00:00",
-  "4355b17370e2": "2026-12-22T13:22+00:00",
-  "2214004e7dda": "2026-12-22T13:22+00:00",
-  "7e5ff180fc6d": "2026-12-22T13:22+00:00",
-  "4eb6a81b20a6": "2026-12-22T13:22+00:00",
-  "37058901f116": "2026-12-22T13:22+00:00",
-  "3cd18c6026bc": "2026-12-22T13:22+00:00",
-  "ab1b40a69adb": "2026-12-22T13:22+00:00",
-  "c75da29550b3": "2026-12-22T13:22+00:00",
-  "f87b110126a7": "2026-12-22T13:22+00:00",
-  "3902a6aae22f": "2026-12-22T13:22+00:00",
-  "d6c3131ecefd": "2026-12-22T13:22+00:00",
-  "52b6fa7bd343": "2026-12-22T13:22+00:00",
-  "6d1673a7770e": "2026-12-22T13:22+00:00",
-  "74b7b0c1aa5e": "2026-12-22T13:22+00:00",
-  "65c7b51c49f1": "2026-12-22T13:22+00:00",
-  "36a6e6967674": "2026-12-22T13:22+00:00",
   "e8589dac33db": "2026-12-22T14:23+00:00",
   "08f12d6576db": "2026-12-22T14:23+00:00",
   "0541eeba3819": "2026-12-22T14:23+00:00",
@@ -1459,30 +1440,45 @@
   "2f628b94f43d": "2026-12-26T13:21+00:00",
   "91f623de200d": "2026-12-26T13:21+00:00",
   "84fda52de626": "2026-12-26T13:21+00:00",
-  "17d9b8c9c2bc": "2026-12-26T13:21+00:00"
+  "17d9b8c9c2bc": "2026-12-26T13:21+00:00",
+  "5848f8c6879c": "2026-12-26T14:06+00:00",
+  "9449767654d6": "2026-12-26T14:06+00:00",
+  "2a89f4bab8c4": "2026-12-26T14:06+00:00",
+  "1a2403062fab": "2026-12-26T14:06+00:00",
+  "08178dc28171": "2026-12-26T14:06+00:00",
+  "9a582b276e78": "2026-12-26T14:06+00:00",
+  "58e0ec09ea2e": "2026-12-26T14:06+00:00",
+  "0e99afdfc42a": "2026-12-26T14:06+00:00",
+  "73bec345cd48": "2026-12-26T14:06+00:00",
+  "5db77769f793": "2026-12-26T14:06+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-26",
-  "llamadas": 19,
-  "notas": 13
+  "llamadas": 20,
+  "notas": 15
  },
  "ultima": {
-  "hora": "2026-12-26T13:21+00:00",
-  "titulares": 222,
-  "nuevos": 14,
+  "hora": "2026-12-26T14:06+00:00",
+  "titulares": 162,
+  "nuevos": 10,
   "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "13:21:58 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "13:21:58 222 titulares recientes; 14 nuevos a evaluar; 0 pendientes",
-   "13:21:58 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "13:21:59 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "13:22:06 Titular (7): Personal del Metro de Caracas recibió bonos por aproximadamente $400",
-   "13:22:07 Titular (6): Arrestan en EE.UU. a Walid Badih El Hage Hage, socio de Alex Saab vinculado al canje de al"
+   "14:06:07 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "14:06:07 Fuente con problema: GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "14:06:07 Fuente con problema: GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "14:06:07 Fuente con problema: GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "14:06:07 162 titulares recientes; 10 nuevos a evaluar; 0 pendientes",
+   "14:06:07 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "14:06:14 Titular (8): Perspectivas económicas en Venezuela para 2027: expectativas de crecimiento y tareas pendi",
+   "14:06:14 Titular (7): Mercado farmacéutico venezolano supera los 400 millones de unidades vendidas y suma siete "
   ]
  }
 }
