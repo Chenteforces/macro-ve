@@ -1434,30 +1434,38 @@
   "643aab806e4a": "2026-12-26T17:28+00:00",
   "cb5dd77fa1f4": "2026-12-26T17:28+00:00",
   "9d0d40f7a772": "2026-12-26T17:28+00:00",
-  "2498ee1f073c": "2026-12-26T17:28+00:00"
+  "2498ee1f073c": "2026-12-26T17:28+00:00",
+  "4d8dab84bfcc": "2026-12-26T17:59+00:00",
+  "7a2a9aacca48": "2026-12-26T17:59+00:00",
+  "8ccf67d938f9": "2026-12-26T17:59+00:00",
+  "0afe990f868c": "2026-12-26T17:59+00:00",
+  "20b7cd786ea1": "2026-12-26T17:59+00:00",
+  "7be28ec9709f": "2026-12-26T17:59+00:00",
+  "dda89747ae16": "2026-12-26T17:59+00:00",
+  "9bd011ce20e2": "2026-12-26T17:59+00:00",
+  "969130b21234": "2026-12-26T17:59+00:00",
+  "941406abc34d": "2026-12-26T17:59+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-26",
-  "llamadas": 27,
-  "notas": 31
+  "llamadas": 28,
+  "notas": 32
  },
  "ultima": {
-  "hora": "2026-12-26T17:28+00:00",
-  "titulares": 237,
-  "nuevos": 18,
-  "redactadas": 2,
+  "hora": "2026-12-26T17:59+00:00",
+  "titulares": 232,
+  "nuevos": 10,
+  "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "17:28:57 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "17:28:57 237 titulares recientes; 18 nuevos a evaluar; 0 pendientes",
-   "17:28:57 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "17:28:58 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "17:30:03 Titular (8): Aún se debate la fórmula de los cuatro incrementos laborales de 2027",
-   "17:30:03 Titular (6): Expertos advierten que retorno a Venezuela depende de mejoras en empleo y servicios"
+   "17:59:56 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "17:59:56 232 titulares recientes; 10 nuevos a evaluar; 0 pendientes",
+   "17:59:56 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "18:00:04 Titular (8): En Venezuela uso de pago móvil creció un 38% en 2026 y alcanzó las 9.000 operaciones por m"
   ]
  }
 }

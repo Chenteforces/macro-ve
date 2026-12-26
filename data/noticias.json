@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-26T17:28+00:00",
+ "generado": "2026-12-26T17:59+00:00",
  "notas": [
+  {
+   "id": "20b7cd786ea1",
+   "tipo": "titular",
+   "titular": "En Venezuela uso de pago móvil creció un 38% en 2026 y alcanzó las 9.000 operaciones por minuto",
+   "original": "En Venezuela uso de pago móvil creció un 38% en 2026 y alcanzó las 9.000 operaciones por minuto",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 8,
+   "fuente": "Extra News Mundo",
+   "url": "https://extranewsmundo.com/venezuela-uso-de-pago-movil-crecio-un-38/",
+   "publicado": "2026-12-26T17:22+00:00",
+   "generado": "2026-12-26T17:59+00:00",
+   "otros": []
+  },
   {
    "id": "bf31bbc82192",
    "tipo": "titular",
@@ -4260,20 +4274,6 @@
    "fuente": "Descifrado",
    "url": "https://www.descifrado.com/2026/12/22/ingenieria-salarial-como-el-sector-privado-sostiene-al-talento-venezolano-tras-mas-de-una-decada-de-caida-del-poder-adquisitivo/",
    "publicado": "2026-12-22T14:30+00:00",
-   "generado": "2026-12-22T15:19+00:00",
-   "otros": []
-  },
-  {
-   "id": "fa6f6359184e",
-   "tipo": "titular",
-   "titular": "Los datos de la AIE contradicen el repunte petrolero que anuncia el Gobierno",
-   "original": "Los datos de la AIE contradicen el repunte petrolero que anuncia el Gobierno",
-   "resumen": "Los datos de la aie contradicen el repunte petrolero que anuncia el gobierno: estiman 1,11 millones de bpd en noviembre.",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/los-datos-de-la-aie-contradicen-el-repunte-petrolero-que-anuncia-el-gobierno/",
-   "publicado": "2026-12-22T14:27+00:00",
    "generado": "2026-12-22T15:19+00:00",
    "otros": []
   }
