@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T03:16+00:00",
+ "generado": "2026-12-26T04:05+00:00",
  "notas": [
   {
    "id": "99b81c4188b5",
@@ -30,6 +30,20 @@
    "url": "https://rnv.gob.ve/74-de-venezolanos-proyecta-un-mejor-2027-hinterlaces/",
    "publicado": "2026-12-25T22:19+00:00",
    "generado": "2026-12-25T23:04+00:00",
+   "otros": []
+  },
+  {
+   "id": "0f0737534805",
+   "tipo": "titular",
+   "titular": "Cavenju: venta de juguetes en Venezuela creció 10% en 2026 y será el doble para 2027",
+   "original": "Cavenju: venta de juguetes en Venezuela creció 10% en 2026 y será el doble para 2027",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "Ciudad Valencia",
+   "url": "https://www.ciudadvalencia.com.ve/cavenju-venta-juguetes-venezuela/",
+   "publicado": "2026-12-25T21:17+00:00",
+   "generado": "2026-12-26T04:05+00:00",
    "otros": []
   },
   {
@@ -4269,20 +4283,6 @@
    "url": "https://finanzasdigital.com/venezuela-abandonar-opep-riesgos-inversion/",
    "publicado": "2026-12-22T07:10+00:00",
    "generado": "2026-12-22T07:50+00:00",
-   "otros": []
-  },
-  {
-   "id": "f814d2737dd4",
-   "tipo": "titular",
-   "titular": "Un cierre de año en buen camino de mejora fiscal",
-   "original": "Un cierre de año en buen camino de mejora fiscal",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 7,
-   "fuente": "LaRepublica.co",
-   "url": "https://www.larepublica.co/opinion/editorial/un-cierre-de-ano-en-buen-camino-de-mejora-fiscal-4551224",
-   "publicado": "2026-12-22T05:01+00:00",
-   "generado": "2026-12-22T05:46+00:00",
    "otros": []
   }
  ]
