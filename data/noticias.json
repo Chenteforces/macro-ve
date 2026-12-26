@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T01:35+00:00",
+ "generado": "2026-12-26T03:16+00:00",
  "notas": [
   {
    "id": "99b81c4188b5",
@@ -330,6 +330,20 @@
    "url": "https://www.noticiasbarquisimeto.com/docentes-reciben-bono-de-corresponsabilidad-y-formacion-de-diciembre-con-alza-de-mas-de-6/",
    "publicado": "2026-12-25T12:50+00:00",
    "generado": "2026-12-25T19:28+00:00",
+   "otros": []
+  },
+  {
+   "id": "7036d3bd7841",
+   "tipo": "titular",
+   "titular": "Entre el duelo navideño y el repunte petrolero: Delcy Rodríguez afirma que \"la transformación de Venezuela es imparable\"",
+   "original": "Entre el duelo navideño y el repunte petrolero: Delcy Rodríguez afirma que \"la transformación de Venezuela es imparable\"",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 7,
+   "fuente": "Aporrea",
+   "url": "https://www.aporrea.org/energia/n427833.html",
+   "publicado": "2026-12-25T12:25+00:00",
+   "generado": "2026-12-26T03:16+00:00",
    "otros": []
   },
   {
@@ -4269,20 +4283,6 @@
    "url": "https://www.larepublica.co/opinion/editorial/un-cierre-de-ano-en-buen-camino-de-mejora-fiscal-4551224",
    "publicado": "2026-12-22T05:01+00:00",
    "generado": "2026-12-22T05:46+00:00",
-   "otros": []
-  },
-  {
-   "id": "34eed2fff4d7",
-   "tipo": "titular",
-   "titular": "El acuerdo con Nabep da a Trump el control del petróleo venezolano que buscaba desde hace décadas, según ‘The New York Times’",
-   "original": "El acuerdo con Nabep da a Trump el control del petróleo venezolano que buscaba desde hace décadas, según ‘The New York Times’",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "Economía Digital",
-   "url": "https://www.economiadigital.es/economia/acuerdo-nabep-da-trump-control-petroleo-venezolano-buscaba-hace-decadas-the-new-york-times.html",
-   "publicado": "2026-12-22T05:00+00:00",
-   "generado": "2026-12-22T06:34+00:00",
    "otros": []
   }
  ]
