@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-26T21:52+00:00",
+ "generado": "2026-12-26T22:29+00:00",
  "notas": [
+  {
+   "id": "6bef2d289bd2",
+   "tipo": "titular",
+   "titular": "Cavecom-e reportó un crecimiento de 170% de los pagos financiados en Venezuela durante 2026",
+   "original": "Cavecom-e reportó un crecimiento de 170% de los pagos financiados en Venezuela durante 2026",
+   "resumen": "En el balance gremial se detalló que el modelo de financiamiento en cuotas concentra el 90% de las ventas comerciales, mientras el uso de criptoactivos aumentó 107% y la reforma del Código Orgánico Tributario impulsará l",
+   "categoria": "Finanzas y banca",
+   "puntaje": 8,
+   "fuente": "El Nacional",
+   "url": "https://www.elnacional.com/2026/12/cavecom-e-reporto-un-crecimiento-de-170-de-los-pagos-financiados-en-venezuela-durante-2026/",
+   "publicado": "2026-12-26T22:04+00:00",
+   "generado": "2026-12-26T22:29+00:00",
+   "otros": []
+  },
   {
    "id": "c7e53390ff93",
    "tipo": "titular",
@@ -655,6 +669,20 @@
    "url": "https://www.bancaynegocios.com/cavenju-proyecta-alza-superior-al-20-porciento-en-2027-y-activara-comision-de-alianzas-internacionales/",
    "publicado": "2026-12-25T15:21+00:00",
    "generado": "2026-12-25T15:39+00:00",
+   "otros": []
+  },
+  {
+   "id": "70c43971193e",
+   "tipo": "titular",
+   "titular": "Delcy Rodríguez fija como meta duplicar la economía venezolana en cinco años",
+   "original": "Delcy Rodríguez fija como meta duplicar la economía venezolana en cinco años",
+   "resumen": "Delcy Rodríguez fija como meta duplicar la economía venezolana en cinco anos, objetivo que exige crecer 14,9% anual.",
+   "categoria": "Política económica",
+   "puntaje": 9,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/delcy-rodriguez-fija-como-meta-duplicar-la-economia-venezolana-en-cinco-anos/",
+   "publicado": "2026-12-25T14:51+00:00",
+   "generado": "2026-12-26T22:29+00:00",
    "otros": []
   },
   {
@@ -4251,34 +4279,6 @@
     "SLB inició programa de 3 años de apoyo a pozos para Shell en Venezuela (Banca y Negocios)",
     "SLB inició un programa de intervención de pozos de tres años en Venezuela (Tenemos Noticias)"
    ]
-  },
-  {
-   "id": "b8fd5952c649",
-   "tipo": "titular",
-   "titular": "Fedecámaras y AVEX celebraron el regreso de Venezuela al SGP de la UE: clave para bajar aranceles de hasta 21%",
-   "original": "Fedecámaras y AVEX celebraron el regreso de Venezuela al SGP de la UE: clave para bajar aranceles de hasta 21%",
-   "resumen": "La Federación de Cámaras y Asociaciones de Comercio y Producción de Venezuela – Fedecámaras- y la Asociación Venezolana de Exportadores -AVEX-, manifestaron su complacencia por el reingreso de Venezuela al Sistema Genera",
-   "categoria": "Comercio exterior",
-   "puntaje": 8,
-   "fuente": "Descifrado",
-   "url": "https://www.descifrado.com/2026/12/22/fedecamaras-y-avex-celebraron-el-regreso-de-venezuela-al-sgp-de-la-ue-clave-para-bajar-aranceles-de-hasta-21/",
-   "publicado": "2026-12-22T16:08+00:00",
-   "generado": "2026-12-22T16:22+00:00",
-   "otros": []
-  },
-  {
-   "id": "3ce5c1bef64f",
-   "tipo": "titular",
-   "titular": "Revelan qué porcentaje de la población usa Cashea: estudio",
-   "original": "Revelan qué porcentaje de la población usa Cashea: estudio",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "2001 Online",
-   "url": "https://2001online.com/nacionales/revelan-que-porcentaje-de-la-poblacion-usa-cashea-estudio-20261222120000",
-   "publicado": "2026-12-22T16:02+00:00",
-   "generado": "2026-12-22T19:09+00:00",
-   "otros": []
   }
  ]
 }
