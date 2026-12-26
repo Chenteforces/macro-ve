@@ -1446,46 +1446,44 @@
   "c14ce5f9b963": "2026-12-26T15:30+00:00",
   "f9969621bdb8": "2026-12-26T15:30+00:00",
   "8f34eb214ced": "2026-12-26T15:30+00:00",
-  "f64dc1230618": "2026-12-26T15:30+00:00"
+  "f64dc1230618": "2026-12-26T15:30+00:00",
+  "209128641306": "2026-12-26T16:04+00:00",
+  "0a7c94ef586b": "2026-12-26T16:04+00:00",
+  "34de85263cfa": "2026-12-26T16:04+00:00",
+  "1d21e86255d8": "2026-12-26T16:04+00:00",
+  "05e3959ec910": "2026-12-26T16:04+00:00",
+  "d6ea48451b11": "2026-12-26T16:04+00:00",
+  "7c2e3f2bdc25": "2026-12-26T16:04+00:00",
+  "293ae8ba3eb0": "2026-12-26T16:04+00:00",
+  "f746a3d06481": "2026-12-26T16:04+00:00",
+  "16fab06a28eb": "2026-12-26T16:04+00:00",
+  "396a5fadf63f": "2026-12-26T16:04+00:00",
+  "9beef8c78f33": "2026-12-26T16:04+00:00",
+  "401e5eab4b8f": "2026-12-26T16:04+00:00"
  },
- "pendientes": [
-  {
-   "id": "5bf4c5e36e62",
-   "titulo": "PulsoEmpresarial Baifa Power Ltd. recibe el premio \"Mejor OEM 2026\" de STAMFORD | Av y distingue a Baifa Power Venezuela como \"Distributor of the Year 2026\"",
-   "fuente": "El Impulso",
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPUkVzNmdKeGcwbkNmOEtObjREM1NRVWpBM09qRzN6R0tYYXcwb2psN1ZSWE5hR3VfWjBJOEJfM1dnaXgwMmQyRmpYVEF6ZGZ6N1E1ZGgwRWFsM3Y5MEVMOEs4RE4xek54YUxrNzdnZXdqdGhhUVpCMzhJZUxTM2xCVEpfZWpGMkpuTmh4Q3BTWl9LWFVjZGMzTEFjemVmTEtiR0JYRll5SGN0eHo3SEQxcGt5LTlwRzlSb1lVTlltVERfaTVJS0N1djFfZkkxWDdXSmljOEs4b09ub1lscnh0RmRRZEdhTkZfTXoyeGFvZDlNWi1ZcUNtT2F5YnR4QTlLZlV6akFLNm1ZakFFLVZaelNKX2JNQQ?oc=5",
-   "fecha": "2026-12-26T15:24+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Empresas e inversión",
-   "relacionados": []
-  }
- ],
+ "pendientes": [],
  "cuota": {
   "fecha": "2026-12-26",
-  "llamadas": 23,
-  "notas": 23
+  "llamadas": 24,
+  "notas": 27
  },
  "ultima": {
-  "hora": "2026-12-26T15:30+00:00",
-  "titulares": 226,
-  "nuevos": 24,
-  "redactadas": 5,
+  "hora": "2026-12-26T16:04+00:00",
+  "titulares": 236,
+  "nuevos": 13,
+  "redactadas": 4,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "15:30:05 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "15:30:05 226 titulares recientes; 24 nuevos a evaluar; 0 pendientes",
-   "15:30:05 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "15:30:06 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "15:30:13 Titular (9): Congreso de EE. UU. planea cerrar el grifo petrolero al interinato de Delcy Rodríguez",
-   "15:30:13 Titular (8): Morgan Stanley anticipa exceso de oferta e incertidumbre sobre los precios del petróleo en",
-   "15:30:13 Titular (8): Empresario colombo-venezolano vinculado a operaciones de PDVSA fue arrestado en Florida",
-   "15:30:13 Titular (7): Advierten que uso excesivo de plataformas de financiamiento a cuotas podría sobreendeudar ",
-   "15:30:14 Titular (7): Venezuela cierra 2026 como el país más digitalizado financieramente de la región"
+   "16:04:53 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "16:04:53 236 titulares recientes; 13 nuevos a evaluar; 1 pendientes",
+   "16:04:53 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "16:05:00 Titular (7): Fedenaga plantea reactivar estaciones de servicio rurales ante sobrecostos y escasez de di",
+   "16:05:00 Titular (7): Preparan exportación de seis contenedores de alga Eucheuma hacia España",
+   "16:05:00 Titular (6): PulsoEmpresarial Baifa Power Ltd. recibe el premio \"Mejor OEM 2026\" de STAMFORD | Av y dis",
+   "16:05:00 Titular (6): Cuba, entre la asfixia económica y la amenaza militar de Trump"
   ]
  }
 }
