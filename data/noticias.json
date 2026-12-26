@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T19:23+00:00",
+ "generado": "2026-12-26T20:00+00:00",
  "notas": [
   {
    "id": "5c222f8f703d",
@@ -17,6 +17,20 @@
     "Venezuela prevé sumar vuelos a Italia, México y Estados Unidos en 2027 (DiarioVea)",
     "Nuevas conexiones aéreas durante el primer trimestre de 2027 (La iguana TV)"
    ]
+  },
+  {
+   "id": "3528a7b0cb5a",
+   "tipo": "titular",
+   "titular": "Cashea concentra casi toda la inversión inicial en Venezuela",
+   "original": "Cashea concentra casi toda la inversión inicial en Venezuela",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 6,
+   "fuente": "enter.co",
+   "url": "https://www.enter.co/startups/cashea-inversion-startups-venezuela-2026/",
+   "publicado": "2026-12-26T18:50+00:00",
+   "generado": "2026-12-26T20:00+00:00",
+   "otros": []
   },
   {
    "id": "20b7cd786ea1",
@@ -4264,20 +4278,6 @@
    "url": "https://elinformadorve.com/22/12/2026/actualidad/cifras-oficiales-de-produccion-petrolera-superan-en-140-000-barriles-el-calculo-de-la-aie/",
    "publicado": "2026-12-22T14:46+00:00",
    "generado": "2026-12-22T17:18+00:00",
-   "otros": []
-  },
-  {
-   "id": "73f276120165",
-   "tipo": "titular",
-   "titular": "Baños y revistas millonarias, junto a comida para animales: rarezas del Presupuesto 2027",
-   "original": "Baños y revistas millonarias, junto a comida para animales: rarezas del Presupuesto 2027",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 7,
-   "fuente": "El Carabobeño",
-   "url": "https://www.el-carabobeno.com/banos-y-revistas-millonarias-junto-a-comida-para-animales-rarezas-del-presupuesto-2027/",
-   "publicado": "2026-12-22T14:33+00:00",
-   "generado": "2026-12-22T19:59+00:00",
    "otros": []
   }
  ]

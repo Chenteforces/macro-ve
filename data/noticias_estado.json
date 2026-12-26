@@ -1,22 +1,5 @@
 {
  "vistos": {
-  "2a5baa4455c2": "2026-12-22T19:59+00:00",
-  "17a8351f8556": "2026-12-22T19:59+00:00",
-  "5092d6b89e85": "2026-12-22T19:59+00:00",
-  "98b409f5f1e2": "2026-12-22T19:59+00:00",
-  "f1eaae3963ad": "2026-12-22T19:59+00:00",
-  "26b2574863e5": "2026-12-22T19:59+00:00",
-  "3fa17f29c904": "2026-12-22T19:59+00:00",
-  "085df5e941b8": "2026-12-22T19:59+00:00",
-  "4d430118a961": "2026-12-22T19:59+00:00",
-  "a899cdd2909a": "2026-12-22T19:59+00:00",
-  "1b7e4bb17e68": "2026-12-22T19:59+00:00",
-  "ca81232fdc7f": "2026-12-22T19:59+00:00",
-  "b8f7e6cd281a": "2026-12-22T19:59+00:00",
-  "87ba238909d9": "2026-12-22T19:59+00:00",
-  "cd7b7eb66f9a": "2026-12-22T19:59+00:00",
-  "2e3a43bb3384": "2026-12-22T19:59+00:00",
-  "8851192aca5d": "2026-12-22T19:59+00:00",
   "2a6f193fb482": "2026-12-22T20:43+00:00",
   "b8b33ecff7a3": "2026-12-22T20:43+00:00",
   "0790914cccbd": "2026-12-22T20:43+00:00",
@@ -1410,28 +1393,47 @@
   "0ea300e5c225": "2026-12-26T19:23+00:00",
   "bfc27efbc026": "2026-12-26T19:23+00:00",
   "e88a6b29c21b": "2026-12-26T19:23+00:00",
-  "7b95623cc33b": "2026-12-26T19:23+00:00"
+  "7b95623cc33b": "2026-12-26T19:23+00:00",
+  "5f7b3b0256f4": "2026-12-26T20:00+00:00",
+  "c4c275b90d52": "2026-12-26T20:00+00:00",
+  "03a41675d6d0": "2026-12-26T20:00+00:00",
+  "1321d1ad564a": "2026-12-26T20:00+00:00",
+  "372d20ee2328": "2026-12-26T20:00+00:00",
+  "255a26d37a3e": "2026-12-26T20:00+00:00",
+  "c27adff45b5a": "2026-12-26T20:00+00:00",
+  "4943cc941dae": "2026-12-26T20:00+00:00",
+  "3528a7b0cb5a": "2026-12-26T20:00+00:00",
+  "6c9d38997e9d": "2026-12-26T20:00+00:00",
+  "633c041e48a1": "2026-12-26T20:00+00:00",
+  "8fc75cbee8ab": "2026-12-26T20:00+00:00",
+  "819f5a4721b3": "2026-12-26T20:00+00:00",
+  "854531d31e01": "2026-12-26T20:00+00:00",
+  "a7b51120f3cd": "2026-12-26T20:00+00:00",
+  "1984917b4e38": "2026-12-26T20:00+00:00",
+  "1fa64e5a6768": "2026-12-26T20:00+00:00",
+  "758acfb9d515": "2026-12-26T20:00+00:00",
+  "8e6842ed9a13": "2026-12-26T20:00+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-26",
-  "llamadas": 30,
-  "notas": 33
+  "llamadas": 31,
+  "notas": 34
  },
  "ultima": {
-  "hora": "2026-12-26T19:23+00:00",
-  "titulares": 240,
-  "nuevos": 15,
+  "hora": "2026-12-26T20:00+00:00",
+  "titulares": 238,
+  "nuevos": 19,
   "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "19:23:30 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "19:23:30 240 titulares recientes; 15 nuevos a evaluar; 0 pendientes",
-   "19:23:30 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "19:23:36 Titular (6): Venezuela prevé abrir nuevas rutas aéreas con Italia, México y Estados Unidos en 2027"
+   "20:00:15 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "20:00:15 238 titulares recientes; 19 nuevos a evaluar; 0 pendientes",
+   "20:00:15 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "20:00:22 Titular (6): Cashea concentra casi toda la inversión inicial en Venezuela"
   ]
  }
 }
