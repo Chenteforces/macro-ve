@@ -1,25 +1,5 @@
 {
  "vistos": {
-  "e8589dac33db": "2026-12-22T14:23+00:00",
-  "08f12d6576db": "2026-12-22T14:23+00:00",
-  "0541eeba3819": "2026-12-22T14:23+00:00",
-  "43bda2a5ec56": "2026-12-22T14:23+00:00",
-  "ca6ccd01e464": "2026-12-22T14:23+00:00",
-  "e6ecd3335f57": "2026-12-22T14:23+00:00",
-  "8585b2ecba07": "2026-12-22T14:23+00:00",
-  "95cb8e14ea61": "2026-12-22T14:23+00:00",
-  "6733857adff9": "2026-12-22T14:23+00:00",
-  "afd2194bc7fb": "2026-12-22T14:23+00:00",
-  "84da88da4064": "2026-12-22T14:23+00:00",
-  "35b1373c9d6d": "2026-12-22T14:23+00:00",
-  "c5ac7b8bbb85": "2026-12-22T14:23+00:00",
-  "03208f9ceff2": "2026-12-22T14:23+00:00",
-  "1ebc61e25ac4": "2026-12-22T14:23+00:00",
-  "6fefcb5cf10b": "2026-12-22T14:23+00:00",
-  "bb03ec99d102": "2026-12-22T14:23+00:00",
-  "bcbb0cfb9853": "2026-12-22T14:23+00:00",
-  "e53799af96df": "2026-12-22T14:23+00:00",
-  "3344ddd5dd8b": "2026-12-22T14:23+00:00",
   "c1e77c843466": "2026-12-22T15:19+00:00",
   "a24a1d36b21f": "2026-12-22T15:19+00:00",
   "b5638962a05a": "2026-12-22T15:19+00:00",
@@ -1450,35 +1430,47 @@
   "58e0ec09ea2e": "2026-12-26T14:06+00:00",
   "0e99afdfc42a": "2026-12-26T14:06+00:00",
   "73bec345cd48": "2026-12-26T14:06+00:00",
-  "5db77769f793": "2026-12-26T14:06+00:00"
+  "5db77769f793": "2026-12-26T14:06+00:00",
+  "372a75231001": "2026-12-26T14:49+00:00",
+  "6dc9d6f03b62": "2026-12-26T14:49+00:00",
+  "91098bf1b510": "2026-12-26T14:49+00:00",
+  "17c160fb1953": "2026-12-26T14:49+00:00",
+  "1bdccaee1b13": "2026-12-26T14:49+00:00",
+  "14ee36adcdbc": "2026-12-26T14:49+00:00",
+  "cdb68fa1d56d": "2026-12-26T14:49+00:00",
+  "649c5917cc7e": "2026-12-26T14:49+00:00",
+  "b3e3ebcc59d7": "2026-12-26T14:49+00:00",
+  "1037289b62cd": "2026-12-26T14:49+00:00",
+  "3de5b3541960": "2026-12-26T14:49+00:00",
+  "477902326220": "2026-12-26T14:49+00:00",
+  "ba56f46f239a": "2026-12-26T14:49+00:00",
+  "6dca3235108c": "2026-12-26T14:49+00:00",
+  "16c7858f87a3": "2026-12-26T14:49+00:00",
+  "04fa6af766c8": "2026-12-26T14:49+00:00",
+  "9b59da422c35": "2026-12-26T14:49+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-26",
-  "llamadas": 20,
-  "notas": 15
+  "llamadas": 21,
+  "notas": 18
  },
  "ultima": {
-  "hora": "2026-12-26T14:06+00:00",
-  "titulares": 162,
-  "nuevos": 10,
-  "redactadas": 2,
+  "hora": "2026-12-26T14:49+00:00",
+  "titulares": 219,
+  "nuevos": 17,
+  "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "14:06:07 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "14:06:07 Fuente con problema: GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "14:06:07 Fuente con problema: GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "14:06:07 Fuente con problema: GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "14:06:07 162 titulares recientes; 10 nuevos a evaluar; 0 pendientes",
-   "14:06:07 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "14:06:14 Titular (8): Perspectivas económicas en Venezuela para 2027: expectativas de crecimiento y tareas pendi",
-   "14:06:14 Titular (7): Mercado farmacéutico venezolano supera los 400 millones de unidades vendidas y suma siete "
+   "14:49:29 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "14:49:29 219 titulares recientes; 17 nuevos a evaluar; 0 pendientes",
+   "14:49:29 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "14:49:37 Titular (9): Valor del dólar y euro BCV para hoy 26 de diciembre: cotización para los próximos días",
+   "14:49:37 Titular (7): Empleo en Venezuela 2027: dónde habrá trabajo y qué perfiles harán falta",
+   "14:49:37 Titular (7): Banca venezolana reactivará atención presencial en taquillas este lunes 28 de diciembre"
   ]
  }
 }
