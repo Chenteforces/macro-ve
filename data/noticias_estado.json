@@ -1,18 +1,5 @@
 {
  "vistos": {
-  "2bea8f2ab3e5": "2026-12-22T04:47+00:00",
-  "ca0ce8575f51": "2026-12-22T04:47+00:00",
-  "1563b6fd7490": "2026-12-22T04:47+00:00",
-  "9d4362c02c5e": "2026-12-22T04:47+00:00",
-  "a6f678b98acb": "2026-12-22T04:47+00:00",
-  "eb640b6c61a0": "2026-12-22T04:47+00:00",
-  "930b774bda8e": "2026-12-22T04:47+00:00",
-  "97e608df0533": "2026-12-22T04:47+00:00",
-  "e7e94563d86f": "2026-12-22T04:47+00:00",
-  "579308483bcf": "2026-12-22T04:47+00:00",
-  "8ae8a3590ecc": "2026-12-22T04:47+00:00",
-  "4939d589cc24": "2026-12-22T04:47+00:00",
-  "4d1194c35e4a": "2026-12-22T04:47+00:00",
   "f814d2737dd4": "2026-12-22T05:46+00:00",
   "19f841a3c960": "2026-12-22T05:46+00:00",
   "ebde31713df8": "2026-12-22T05:46+00:00",
@@ -1464,17 +1451,23 @@
   "0f0737534805": "2026-12-26T04:05+00:00",
   "bcacaeedf959": "2026-12-26T04:05+00:00",
   "d2d1bf041136": "2026-12-26T04:05+00:00",
-  "94dd309af609": "2026-12-26T04:05+00:00"
+  "94dd309af609": "2026-12-26T04:05+00:00",
+  "b7851f83dea4": "2026-12-26T04:58+00:00",
+  "1e09c42b4427": "2026-12-26T04:58+00:00",
+  "9ba4d446aed5": "2026-12-26T04:58+00:00",
+  "ab4b4159288a": "2026-12-26T04:58+00:00",
+  "38c82e6a63f4": "2026-12-26T04:58+00:00",
+  "a2100309e3c0": "2026-12-26T04:58+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-26",
-  "llamadas": 5,
-  "notas": 5
+  "llamadas": 6,
+  "notas": 6
  },
  "ultima": {
-  "hora": "2026-12-26T04:05+00:00",
-  "titulares": 235,
+  "hora": "2026-12-26T04:58+00:00",
+  "titulares": 231,
   "nuevos": 6,
   "redactadas": 1,
   "avisos": 1,
@@ -1482,10 +1475,10 @@
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "04:05:23 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "04:05:23 235 titulares recientes; 6 nuevos a evaluar; 0 pendientes",
-   "04:05:23 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "04:05:29 Titular (7): Cavenju: venta de juguetes en Venezuela creció 10% en 2026 y será el doble para 2027"
+   "04:58:23 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "04:58:23 231 titulares recientes; 6 nuevos a evaluar; 0 pendientes",
+   "04:58:23 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "04:58:30 Titular (8): Presupuesto 2027: así se reparte la caja entre Presidencia y VP"
   ]
  }
 }

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T04:05+00:00",
+ "generado": "2026-12-26T04:58+00:00",
  "notas": [
   {
    "id": "99b81c4188b5",
@@ -316,6 +316,20 @@
    "url": "https://sandyaveledo.net/estan-pagando-bono-corresponsabilidad-y-formacion/",
    "publicado": "2026-12-25T13:13+00:00",
    "generado": "2026-12-25T14:02+00:00",
+   "otros": []
+  },
+  {
+   "id": "38c82e6a63f4",
+   "tipo": "titular",
+   "titular": "Presupuesto 2027: así se reparte la caja entre Presidencia y VP",
+   "original": "Presupuesto 2027: así se reparte la caja entre Presidencia y VP",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 8,
+   "fuente": "Curadas.com",
+   "url": "https://curadas.com/2026/12/25/presupuesto-presidencia-vicepresidencia-2027/",
+   "publicado": "2026-12-25T13:12+00:00",
+   "generado": "2026-12-26T04:58+00:00",
    "otros": []
   },
   {
@@ -4269,20 +4283,6 @@
    "url": "https://www.promar.tv/2026/12/09/profranquicias-preve-llegada-de-empresas-y-marcas-extranjeras-a-venezuela-en-2027/",
    "publicado": "2026-12-22T07:41+00:00",
    "generado": "2026-12-22T08:51+00:00",
-   "otros": []
-  },
-  {
-   "id": "68782bae15ef",
-   "tipo": "titular",
-   "titular": "¿Debe Venezuela abandonar la OPEP? Inversión, cuotas y riesgos de competir frente a la OPEP+",
-   "original": "¿Debe Venezuela abandonar la OPEP? Inversión, cuotas y riesgos de competir frente a la OPEP+",
-   "resumen": "¿Debe Venezuela abandonar la OPEP? Enrique González Porras analiza los riesgos para la inversión petrolera, las cuotas de producción y la renta nacional.",
-   "categoria": "Petróleo y energía",
-   "puntaje": 7,
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/venezuela-abandonar-opep-riesgos-inversion/",
-   "publicado": "2026-12-22T07:10+00:00",
-   "generado": "2026-12-22T07:50+00:00",
    "otros": []
   }
  ]
