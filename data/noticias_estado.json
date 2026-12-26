@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "de1e3940cacd": "2026-12-22T22:50+00:00",
-  "96b477889d15": "2026-12-22T22:50+00:00",
-  "9c8b26402c3a": "2026-12-22T22:50+00:00",
-  "313d53169464": "2026-12-22T22:50+00:00",
-  "1d911ce270eb": "2026-12-22T22:50+00:00",
-  "27dc1dab577d": "2026-12-22T22:50+00:00",
-  "403237fbf015": "2026-12-22T22:50+00:00",
-  "2e3b11c12922": "2026-12-22T22:50+00:00",
-  "dfa79289b201": "2026-12-22T22:50+00:00",
-  "6d9b8cb6e4b8": "2026-12-22T22:50+00:00",
   "66299c227590": "2026-12-22T23:33+00:00",
   "0c22ac3f3ab6": "2026-12-22T23:33+00:00",
   "a2525014488d": "2026-12-22T23:33+00:00",
@@ -1387,29 +1377,32 @@
   "f97ff0e26223": "2026-12-26T22:29+00:00",
   "01a30effc234": "2026-12-26T22:29+00:00",
   "a7ae1d6ef8fd": "2026-12-26T22:29+00:00",
-  "70c43971193e": "2026-12-26T22:29+00:00"
+  "70c43971193e": "2026-12-26T22:29+00:00",
+  "fa79953631da": "2026-12-26T23:02+00:00",
+  "66963a8b52b3": "2026-12-26T23:02+00:00",
+  "693cc4941bc0": "2026-12-26T23:02+00:00",
+  "d03a9af06dc4": "2026-12-26T23:02+00:00",
+  "277856bdd7d0": "2026-12-26T23:02+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-26",
-  "llamadas": 35,
+  "llamadas": 36,
   "notas": 42
  },
  "ultima": {
-  "hora": "2026-12-26T22:29+00:00",
-  "titulares": 237,
-  "nuevos": 10,
-  "redactadas": 2,
-  "avisos": 1,
+  "hora": "2026-12-26T23:02+00:00",
+  "titulares": 236,
+  "nuevos": 5,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "22:29:57 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "22:29:57 237 titulares recientes; 10 nuevos a evaluar; 0 pendientes",
-   "22:29:57 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "22:30:04 Titular (9): Delcy Rodríguez fija como meta duplicar la economía venezolana en cinco años",
-   "22:30:04 Titular (8): Cavecom-e reportó un crecimiento de 170% de los pagos financiados en Venezuela durante 202"
+   "23:02:38 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "23:02:38 236 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
+   "23:02:38 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
