@@ -1,9 +1,5 @@
 {
  "vistos": {
-  "2af1126c6bc2": "2026-12-22T10:44+00:00",
-  "d239b1357130": "2026-12-22T10:44+00:00",
-  "59c9706adc53": "2026-12-22T10:44+00:00",
-  "e09a8bada2ca": "2026-12-22T10:44+00:00",
   "f88dff9be7bd": "2026-12-22T11:25+00:00",
   "655938a6d080": "2026-12-22T11:25+00:00",
   "ca9bc293d57f": "2026-12-22T11:25+00:00",
@@ -1461,28 +1457,41 @@
   "774438526815": "2026-12-26T10:31+00:00",
   "97c9e0ae8deb": "2026-12-26T10:31+00:00",
   "fd12123623f9": "2026-12-26T10:31+00:00",
-  "0b6d5bdc7cbc": "2026-12-26T10:31+00:00"
+  "0b6d5bdc7cbc": "2026-12-26T10:31+00:00",
+  "87f7b7072a72": "2026-12-26T11:06+00:00",
+  "719c6e56d460": "2026-12-26T11:06+00:00",
+  "13009d54c37f": "2026-12-26T11:06+00:00",
+  "89eb48d5fa32": "2026-12-26T11:06+00:00",
+  "48cea14a15ff": "2026-12-26T11:06+00:00",
+  "509c350a8a34": "2026-12-26T11:06+00:00",
+  "8ad72dce574a": "2026-12-26T11:06+00:00",
+  "cb80a7e97e42": "2026-12-26T11:06+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-26",
-  "llamadas": 14,
-  "notas": 9
+  "llamadas": 15,
+  "notas": 11
  },
  "ultima": {
-  "hora": "2026-12-26T10:31+00:00",
-  "titulares": 227,
-  "nuevos": 6,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2026-12-26T11:06+00:00",
+  "titulares": 209,
+  "nuevos": 8,
+  "redactadas": 2,
+  "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "GN 'Venezuela exportaciones OR importaciones OR aranceles': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "10:31:35 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "10:31:35 227 titulares recientes; 6 nuevos a evaluar; 0 pendientes",
-   "10:31:35 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "10:31:35 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try "
+   "11:06:13 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "11:06:13 Fuente con problema: GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "11:06:13 Fuente con problema: GN 'Venezuela exportaciones OR importaciones OR aranceles': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "11:06:13 209 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
+   "11:06:13 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "11:06:20 Titular (7): Jefa de Estado proyecta crecimiento económico histórico",
+   "11:06:20 Titular (6): El Gobierno Nacional comete peculado con el Fondo de Pensiones de los Jubilados Petroleros"
   ]
  }
 }

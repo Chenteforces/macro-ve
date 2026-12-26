@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-26T09:12+00:00",
+ "generado": "2026-12-26T11:06+00:00",
  "notas": [
+  {
+   "id": "719c6e56d460",
+   "tipo": "titular",
+   "titular": "El Gobierno Nacional comete peculado con el Fondo de Pensiones de los Jubilados Petroleros",
+   "original": "El Gobierno Nacional comete peculado con el Fondo de Pensiones de los Jubilados Petroleros",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 6,
+   "fuente": "Aporrea",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xZGZnMXlkdnM1bmNmTHpuck9wTXlzUnhDc01qeE85alhhWjczd2xKRlJjWklYVklzbzZVcG5NZU42SV9DOXA5SGFBMHJWTjFDU01PLTM2QXJrbVRIV2fSAWNBVV95cUxNUzA5aEhTaGNUY2xaNW9pY0lMRGNrX3ltLXJ6N0gtZXhKTDQwRy1MZ1kyTGptbHhteWdmWGlXNUE3RUNGLVcxM1hYbldRaWVXeHZHckttTkNQZVlLX040M1U0cVU?oc=5",
+   "publicado": "2026-12-26T10:45+00:00",
+   "generado": "2026-12-26T11:06+00:00",
+   "otros": []
+  },
   {
    "id": "99b81c4188b5",
    "tipo": "titular",
@@ -400,6 +414,20 @@
    "url": "https://www.noticiasbarquisimeto.com/docentes-reciben-bono-de-corresponsabilidad-y-formacion-de-diciembre-con-alza-de-mas-de-6/",
    "publicado": "2026-12-25T12:50+00:00",
    "generado": "2026-12-25T19:28+00:00",
+   "otros": []
+  },
+  {
+   "id": "cb80a7e97e42",
+   "tipo": "titular",
+   "titular": "Jefa de Estado proyecta crecimiento económico histórico",
+   "original": "Jefa de Estado proyecta crecimiento económico histórico",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 7,
+   "fuente": "Industrias y Comercio Nacional",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6ZVRrUmRDYnpEUUl1VEM2YVRNSWdEcTFTLXBIdGRpNEtrd2R2YjlSOW05b2Y1MlpuNGY5akdBUmRuTFNfN0Zyd3d2Y1ZBZzA2T3pITWd3?oc=5",
+   "publicado": "2026-12-25T12:46+00:00",
+   "generado": "2026-12-26T11:06+00:00",
    "otros": []
   },
   {
@@ -4256,34 +4284,6 @@
    "otros": [
     "Cotización del Dólar en Venezuela este lunes 21 de diciembre 2026 (Aporrea)"
    ]
-  },
-  {
-   "id": "4ba58c2b06d6",
-   "tipo": "titular",
-   "titular": "Pisella: Reforma tributaria aumentará confianza de inversionistas internacionales",
-   "original": "Pisella: Reforma tributaria aumentará confianza de inversionistas internacionales",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 8,
-   "fuente": "El Aragueño",
-   "url": "https://elaragueno.com.ve/pisella-reforma-tributaria-aumentara-confianza-de-inversionistas-internacionales/",
-   "publicado": "2026-12-22T10:05+00:00",
-   "generado": "2026-12-23T02:24+00:00",
-   "otros": []
-  },
-  {
-   "id": "2c52941b6253",
-   "tipo": "titular",
-   "titular": "Banca internacional, pagos transfronterizos y el reto de producir en Venezuela",
-   "original": "Banca internacional, pagos transfronterizos y el reto de producir en Venezuela",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 7,
-   "fuente": "Diario La Nación – Lo dice siempre",
-   "url": "https://lanacionweb.com/opinion/banca-internacional-pagos-transfronterizos-y-el-reto-de-producir-en-venezuela/",
-   "publicado": "2026-12-22T09:36+00:00",
-   "generado": "2026-12-22T09:47+00:00",
-   "otros": []
   }
  ]
 }
