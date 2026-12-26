@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T05:39+00:00",
+ "generado": "2026-12-26T08:27+00:00",
  "notas": [
   {
    "id": "99b81c4188b5",
@@ -103,6 +103,20 @@
    "otros": [
     "Alquilar carro online y sin tarjeta de crédito: el nuevo servicio que proyecta llegar a Venezuela en 2027 (2001 Online)"
    ]
+  },
+  {
+   "id": "e4de9512cf3d",
+   "tipo": "titular",
+   "titular": "El consumo venezolano se desplaza hacia el comercio formal, según Asdrúbal Oliveros",
+   "original": "El consumo venezolano se desplaza hacia el comercio formal, según Asdrúbal Oliveros",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 8,
+   "fuente": "El Informador Venezuela",
+   "url": "https://elinformadorve.com/25/12/2026/actualidad/el-consumo-venezolano-se-desplaza-hacia-el-comercio-formal-segun-asdrubal-oliveros/",
+   "publicado": "2026-12-25T19:04+00:00",
+   "generado": "2026-12-26T08:27+00:00",
+   "otros": []
   },
   {
    "id": "e129877c4b84",
@@ -4269,20 +4283,6 @@
    "url": "https://curadas.com/2026/12/22/exxonmobil-negocia-vuelta-venezuela-laudo-2007-rusia/",
    "publicado": "2026-12-22T09:31+00:00",
    "generado": "2026-12-22T09:47+00:00",
-   "otros": []
-  },
-  {
-   "id": "cd7b7eb66f9a",
-   "tipo": "titular",
-   "titular": "Fedeindustria valora anuncio del acuerdo arancelario con Europa",
-   "original": "Fedeindustria valora anuncio del acuerdo arancelario con Europa",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 7,
-   "fuente": "CiudadCCS",
-   "url": "https://www.ciudadccs.info/publicacion/55457",
-   "publicado": "2026-12-22T08:21+00:00",
-   "generado": "2026-12-22T21:20+00:00",
    "otros": []
   }
  ]

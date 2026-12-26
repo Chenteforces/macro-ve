@@ -1,12 +1,5 @@
 {
  "vistos": {
-  "68782bae15ef": "2026-12-22T07:50+00:00",
-  "fb084b31b2cb": "2026-12-22T07:50+00:00",
-  "4b6543fb7dc6": "2026-12-22T07:50+00:00",
-  "c83edf4511bc": "2026-12-22T07:50+00:00",
-  "7a319c693956": "2026-12-22T07:50+00:00",
-  "ad764f87ce8b": "2026-12-22T07:50+00:00",
-  "4edb36aa0a3d": "2026-12-22T07:50+00:00",
   "e9be8fd2fb2d": "2026-12-22T08:51+00:00",
   "64a7fb5934da": "2026-12-22T08:51+00:00",
   "3d945714e7f6": "2026-12-22T08:51+00:00",
@@ -1466,27 +1459,33 @@
   "a4af74d32678": "2026-12-26T07:33+00:00",
   "c3a39996eeda": "2026-12-26T07:33+00:00",
   "af238b33ebfa": "2026-12-26T07:33+00:00",
-  "62a82a3e50c1": "2026-12-26T07:33+00:00"
+  "62a82a3e50c1": "2026-12-26T07:33+00:00",
+  "480396931f36": "2026-12-26T08:27+00:00",
+  "d83bd1623a30": "2026-12-26T08:27+00:00",
+  "1acbc43d3d07": "2026-12-26T08:27+00:00",
+  "e4de9512cf3d": "2026-12-26T08:27+00:00",
+  "65ad7c5ca3e1": "2026-12-26T08:27+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-26",
-  "llamadas": 9,
-  "notas": 7
+  "llamadas": 10,
+  "notas": 8
  },
  "ultima": {
-  "hora": "2026-12-26T07:33+00:00",
-  "titulares": 236,
-  "nuevos": 7,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2026-12-26T08:27+00:00",
+  "titulares": 239,
+  "nuevos": 5,
+  "redactadas": 1,
+  "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "07:33:30 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "07:33:30 236 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
-   "07:33:30 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "08:27:46 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "08:27:46 239 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
+   "08:27:46 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "08:27:52 Titular (8): El consumo venezolano se desplaza hacia el comercio formal, según Asdrúbal Oliveros"
   ]
  }
 }
