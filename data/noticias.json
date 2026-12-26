@@ -1,6 +1,34 @@
 {
- "generado": "2026-12-26T16:50+00:00",
+ "generado": "2026-12-26T17:28+00:00",
  "notas": [
+  {
+   "id": "bf31bbc82192",
+   "tipo": "titular",
+   "titular": "Aún se debate la fórmula de los cuatro incrementos laborales de 2027",
+   "original": "Aún se debate la fórmula de los cuatro incrementos laborales de 2027",
+   "resumen": "Aun se debate la formula de los cuatro incrementos laborales de 2027, confirmó Eduardo Piñate, mientras analizan su impacto salarial.",
+   "categoria": "Política económica",
+   "puntaje": 8,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/aun-se-debate-la-formula-de-los-cuatro-incrementos-laborales-de-2027/",
+   "publicado": "2026-12-26T17:10+00:00",
+   "generado": "2026-12-26T17:28+00:00",
+   "otros": []
+  },
+  {
+   "id": "0dbb7522c8d2",
+   "tipo": "titular",
+   "titular": "Expertos advierten que retorno a Venezuela depende de mejoras en empleo y servicios",
+   "original": "Expertos advierten que retorno a Venezuela depende de mejoras en empleo y servicios",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 6,
+   "fuente": "Diario Versión Final",
+   "url": "https://diarioversionfinal.com/ciudad/expertos-advierten-que-retorno-a-venezuela-depende-de-mejoras-en-empleo-y-servicios/",
+   "publicado": "2026-12-26T16:51+00:00",
+   "generado": "2026-12-26T17:28+00:00",
+   "otros": []
+  },
   {
    "id": "4643cd1bb141",
    "tipo": "titular",
@@ -4247,34 +4275,6 @@
    "url": "https://finanzasdigital.com/los-datos-de-la-aie-contradicen-el-repunte-petrolero-que-anuncia-el-gobierno/",
    "publicado": "2026-12-22T14:27+00:00",
    "generado": "2026-12-22T15:19+00:00",
-   "otros": []
-  },
-  {
-   "id": "445ff41ddade",
-   "tipo": "titular",
-   "titular": "¡Al rescate del Niño Jesús! Venezolanos gastan un promedio de 20 dólares por regalo y se apoyan en compras a cuotas",
-   "original": "¡Al rescate del Niño Jesús! Venezolanos gastan un promedio de 20 dólares por regalo y se apoyan en compras a cuotas",
-   "resumen": "",
-   "categoria": "Precios",
-   "puntaje": 6,
-   "fuente": "La Otra Versión",
-   "url": "https://laotraversion.net/al-rescate-del-nino-jesus-venezolanos-gastan-un-promedio-de-20-dolares-por-regalo-y-se-apoyan-en-compras-a-cuotas/",
-   "publicado": "2026-12-22T14:17+00:00",
-   "generado": "2026-12-22T23:33+00:00",
-   "otros": []
-  },
-  {
-   "id": "3d4b2bf1ad20",
-   "tipo": "titular",
-   "titular": "Incendio consume galpones de Tiendas Damasco en Guatire y alcanza a otras dos empresas: un trabajador resultó lesionado",
-   "original": "Incendio consume galpones de Tiendas Damasco en Guatire y alcanza a otras dos empresas: un trabajador resultó lesionado",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "El Pitazo",
-   "url": "https://elpitazo.net/sucesos/incendio-consume-galpones-de-tiendas-damasco-en-guatire-y-alcanza-a-otras-dos-empresas-un-trabajador-resulto-lesionado/",
-   "publicado": "2026-12-22T14:17+00:00",
-   "generado": "2026-12-22T22:10+00:00",
    "otros": []
   }
  ]
