@@ -1,30 +1,5 @@
 {
  "vistos": {
-  "2a6f193fb482": "2026-12-22T20:43+00:00",
-  "b8b33ecff7a3": "2026-12-22T20:43+00:00",
-  "0790914cccbd": "2026-12-22T20:43+00:00",
-  "3b0eb69819b5": "2026-12-22T20:43+00:00",
-  "4248e2b0ed50": "2026-12-22T20:43+00:00",
-  "078785d4d52b": "2026-12-22T20:43+00:00",
-  "a8f22a0ec75d": "2026-12-22T20:43+00:00",
-  "70b7c1ebe1c9": "2026-12-22T20:43+00:00",
-  "5f29bff4ac88": "2026-12-22T20:43+00:00",
-  "872995805b24": "2026-12-22T20:43+00:00",
-  "540d14647f2b": "2026-12-22T20:43+00:00",
-  "d71ae3cfbceb": "2026-12-22T20:43+00:00",
-  "17878e342408": "2026-12-22T20:43+00:00",
-  "62c22de430f2": "2026-12-22T20:43+00:00",
-  "c98b5cc59c8c": "2026-12-22T20:43+00:00",
-  "e3d226196313": "2026-12-22T20:43+00:00",
-  "0d3d1ba734f5": "2026-12-22T20:43+00:00",
-  "559fa30016fc": "2026-12-22T20:43+00:00",
-  "fccbbf04058b": "2026-12-22T20:43+00:00",
-  "1d38fe867d4a": "2026-12-22T20:43+00:00",
-  "e0b62a000a04": "2026-12-22T20:43+00:00",
-  "d8c659df4a8f": "2026-12-22T20:43+00:00",
-  "38da28f28956": "2026-12-22T20:43+00:00",
-  "a2e0068a7504": "2026-12-22T20:43+00:00",
-  "aa8875f93c70": "2026-12-22T20:43+00:00",
   "939d21efc39e": "2026-12-22T21:20+00:00",
   "b8e072cabe7a": "2026-12-22T21:20+00:00",
   "d07f044c447d": "2026-12-22T21:20+00:00",
@@ -1431,27 +1406,43 @@
   "212cc40a61d2": "2026-12-26T20:35+00:00",
   "b38e5ccb9b98": "2026-12-26T20:35+00:00",
   "f231830315b0": "2026-12-26T20:35+00:00",
-  "3663dcc5d24e": "2026-12-26T20:35+00:00"
+  "3663dcc5d24e": "2026-12-26T20:35+00:00",
+  "f985461badb0": "2026-12-26T21:14+00:00",
+  "415f7261ebca": "2026-12-26T21:14+00:00",
+  "ad4f3941ae7f": "2026-12-26T21:14+00:00",
+  "bbd22f296f56": "2026-12-26T21:14+00:00",
+  "109c74ad7a7b": "2026-12-26T21:14+00:00",
+  "2b89c13f0dce": "2026-12-26T21:14+00:00",
+  "33bb2dc3a6ca": "2026-12-26T21:14+00:00",
+  "2eba367d5f1b": "2026-12-26T21:14+00:00",
+  "0652b26f0be4": "2026-12-26T21:14+00:00",
+  "fb6b2fb01bc4": "2026-12-26T21:14+00:00",
+  "cd04ebfc7c0e": "2026-12-26T21:14+00:00",
+  "c9afa5fc8da6": "2026-12-26T21:14+00:00",
+  "b3217ff0c576": "2026-12-26T21:14+00:00",
+  "3e34fe52ac56": "2026-12-26T21:14+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-26",
-  "llamadas": 32,
-  "notas": 34
+  "llamadas": 33,
+  "notas": 36
  },
  "ultima": {
-  "hora": "2026-12-26T20:35+00:00",
+  "hora": "2026-12-26T21:14+00:00",
   "titulares": 245,
-  "nuevos": 19,
-  "redactadas": 0,
-  "avisos": 0,
+  "nuevos": 14,
+  "redactadas": 2,
+  "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "20:35:06 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "20:35:06 245 titulares recientes; 19 nuevos a evaluar; 0 pendientes",
-   "20:35:06 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "21:15:04 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "21:15:04 245 titulares recientes; 14 nuevos a evaluar; 0 pendientes",
+   "21:15:04 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "21:15:11 Titular (6): Salario mínimo 2027 en dólares: tabla de 13 países",
+   "21:15:11 Titular (6): Precio del dólar en 2027: qué esperan los analistas en 8 países y cuánto fallaron en 2026"
   ]
  }
 }

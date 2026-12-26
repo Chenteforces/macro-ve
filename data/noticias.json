@@ -1,6 +1,34 @@
 {
- "generado": "2026-12-26T20:00+00:00",
+ "generado": "2026-12-26T21:14+00:00",
  "notas": [
+  {
+   "id": "2b89c13f0dce",
+   "tipo": "titular",
+   "titular": "Salario mínimo 2027 en dólares: tabla de 13 países",
+   "original": "Salario mínimo 2027 en dólares: tabla de 13 países",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 6,
+   "fuente": "Criptoinforme",
+   "url": "https://criptoinforme.com/mercado/salario-minimo-2027-dolares-paises-america-latina/",
+   "publicado": "2026-12-26T20:21+00:00",
+   "generado": "2026-12-26T21:14+00:00",
+   "otros": []
+  },
+  {
+   "id": "2eba367d5f1b",
+   "tipo": "titular",
+   "titular": "Precio del dólar en 2027: qué esperan los analistas en 8 países y cuánto fallaron en 2026",
+   "original": "Precio del dólar en 2027: qué esperan los analistas en 8 países y cuánto fallaron en 2026",
+   "resumen": "",
+   "categoria": "Cambiario",
+   "puntaje": 6,
+   "fuente": "Criptoinforme",
+   "url": "https://criptoinforme.com/mercado/precio-del-dolar-2027-proyecciones-america-latina/",
+   "publicado": "2026-12-26T19:53+00:00",
+   "generado": "2026-12-26T21:14+00:00",
+   "otros": []
+  },
   {
    "id": "5c222f8f703d",
    "tipo": "titular",
@@ -4251,34 +4279,6 @@
    "otros": [
     "Precio del dólar BCV hoy 22 de diciembre: la cotización llega a 948 bolívares (El Estímulo)"
    ]
-  },
-  {
-   "id": "8f694c3f57e5",
-   "tipo": "titular",
-   "titular": "Integridad de activos ante el reto de la reactivación petrolera",
-   "original": "Integridad de activos ante el reto de la reactivación petrolera",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 6,
-   "fuente": "Inspenet",
-   "url": "https://inspenet.com/inspenet-tv/integridad-de-activos-reactivacion/",
-   "publicado": "2026-12-22T14:47+00:00",
-   "generado": "2026-12-22T23:33+00:00",
-   "otros": []
-  },
-  {
-   "id": "c650ff2df757",
-   "tipo": "titular",
-   "titular": "Cifras oficiales de producción petrolera superan en 140.000 barriles el cálculo de la AIE",
-   "original": "Cifras oficiales de producción petrolera superan en 140.000 barriles el cálculo de la AIE",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "El Informador Venezuela",
-   "url": "https://elinformadorve.com/22/12/2026/actualidad/cifras-oficiales-de-produccion-petrolera-superan-en-140-000-barriles-el-calculo-de-la-aie/",
-   "publicado": "2026-12-22T14:46+00:00",
-   "generado": "2026-12-22T17:18+00:00",
-   "otros": []
   }
  ]
 }
