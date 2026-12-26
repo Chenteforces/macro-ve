@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "66299c227590": "2026-12-22T23:33+00:00",
-  "0c22ac3f3ab6": "2026-12-22T23:33+00:00",
-  "a2525014488d": "2026-12-22T23:33+00:00",
-  "6ed9cfc1bdb2": "2026-12-22T23:33+00:00",
-  "200f5fabd600": "2026-12-22T23:33+00:00",
-  "3d1628301032": "2026-12-22T23:33+00:00",
-  "df67ba02cf60": "2026-12-22T23:33+00:00",
-  "3d152c5e8f66": "2026-12-22T23:33+00:00",
-  "39aee626f340": "2026-12-22T23:33+00:00",
-  "76b3e9674a51": "2026-12-22T23:33+00:00",
-  "680fafd69586": "2026-12-22T23:33+00:00",
-  "73e81f88c3a0": "2026-12-22T23:33+00:00",
-  "b956aa1a2490": "2026-12-22T23:33+00:00",
-  "d31e1bf066dc": "2026-12-22T23:33+00:00",
-  "04ffab461089": "2026-12-22T23:33+00:00",
   "d85d8d04481b": "2026-12-23T00:17+00:00",
   "ad1e91b12ad2": "2026-12-23T00:17+00:00",
   "ffe42459658f": "2026-12-23T00:17+00:00",
@@ -1382,27 +1367,40 @@
   "66963a8b52b3": "2026-12-26T23:02+00:00",
   "693cc4941bc0": "2026-12-26T23:02+00:00",
   "d03a9af06dc4": "2026-12-26T23:02+00:00",
-  "277856bdd7d0": "2026-12-26T23:02+00:00"
+  "277856bdd7d0": "2026-12-26T23:02+00:00",
+  "fa61aa6e389b": "2026-12-26T23:45+00:00",
+  "822bc0981413": "2026-12-26T23:45+00:00",
+  "d8ece04080a1": "2026-12-26T23:45+00:00",
+  "57e3b436f692": "2026-12-26T23:45+00:00",
+  "ee7f67e131e1": "2026-12-26T23:45+00:00",
+  "4009be67fe84": "2026-12-26T23:45+00:00",
+  "09d86c3ad9f2": "2026-12-26T23:45+00:00",
+  "9c2ebdb0e6fa": "2026-12-26T23:45+00:00",
+  "532c3e445d52": "2026-12-26T23:45+00:00",
+  "346d22c94ff2": "2026-12-26T23:45+00:00",
+  "77c82d9bd105": "2026-12-26T23:45+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-26",
-  "llamadas": 36,
-  "notas": 42
+  "llamadas": 37,
+  "notas": 44
  },
  "ultima": {
-  "hora": "2026-12-26T23:02+00:00",
-  "titulares": 236,
-  "nuevos": 5,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2026-12-26T23:45+00:00",
+  "titulares": 243,
+  "nuevos": 11,
+  "redactadas": 2,
+  "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "23:02:38 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "23:02:38 236 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
-   "23:02:38 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "23:45:32 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "23:45:32 243 titulares recientes; 11 nuevos a evaluar; 0 pendientes",
+   "23:45:32 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "23:45:38 Titular (9): Fluxus prevé recuperación de mejorador de Petrolera Roraima en 2028 con una capacidad de 1",
+   "23:45:39 Titular (7): Sudeban publicó el calendario bancario de 2027: Estos son los días feriados en que no trab"
   ]
  }
 }

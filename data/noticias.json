@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-26T22:29+00:00",
+ "generado": "2026-12-26T23:45+00:00",
  "notas": [
+  {
+   "id": "57e3b436f692",
+   "tipo": "titular",
+   "titular": "Fluxus prevé recuperación de mejorador de Petrolera Roraima en 2028 con una capacidad de 120.000 b/d",
+   "original": "Fluxus prevé recuperación de mejorador de Petrolera Roraima en 2028 con una capacidad de 120.000 b/d",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "PETROGUIA",
+   "url": "http://www.petroguia.com/pet/noticias/petr%C3%B3leo/fluxus-prev%C3%A9-recuperaci%C3%B3n-de-mejorador-de-petrolera-roraima-en-2028-con-una",
+   "publicado": "2026-12-26T23:17+00:00",
+   "generado": "2026-12-26T23:45+00:00",
+   "otros": []
+  },
   {
    "id": "6bef2d289bd2",
    "tipo": "titular",
@@ -410,6 +424,20 @@
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xZGZnMXlkdnM1bmNmTHpuck9wTXlzUnhDc01qeE85alhhWjczd2xKRlJjWklYVklzbzZVcG5NZU42SV9DOXA5SGFBMHJWTjFDU01PLTM2QXJrbVRIV2fSAWNBVV95cUxNUzA5aEhTaGNUY2xaNW9pY0lMRGNrX3ltLXJ6N0gtZXhKTDQwRy1MZ1kyTGptbHhteWdmWGlXNUE3RUNGLVcxM1hYbldRaWVXeHZHckttTkNQZVlLX040M1U0cVU?oc=5",
    "publicado": "2026-12-26T10:45+00:00",
    "generado": "2026-12-26T11:06+00:00",
+   "otros": []
+  },
+  {
+   "id": "77c82d9bd105",
+   "tipo": "titular",
+   "titular": "Sudeban publicó el calendario bancario de 2027: Estos son los días feriados en que no trabajará la Banca",
+   "original": "Sudeban publicó el calendario bancario de 2027: Estos son los días feriados en que no trabajará la Banca",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "Banca y Negocios",
+   "url": "https://www.bancaynegocios.com/sudeban-publico-el-calendario-bancario-de-2027-estos-son-los-dias-feriados-en-que-no-trabajara-la-banca/",
+   "publicado": "2026-12-26T07:58+00:00",
+   "generado": "2026-12-26T23:45+00:00",
    "otros": []
   },
   {
@@ -4248,37 +4276,6 @@
    "publicado": "2026-12-22T16:36+00:00",
    "generado": "2026-12-22T17:18+00:00",
    "otros": []
-  },
-  {
-   "id": "dbf7b3352eb7",
-   "tipo": "titular",
-   "titular": "Disputa por oro en Venezuela: una demanda alcanza a la Casa Blanca",
-   "original": "Disputa por oro en Venezuela: una demanda alcanza a la Casa Blanca",
-   "resumen": "",
-   "categoria": "Internacional",
-   "puntaje": 7,
-   "fuente": "El Argentino Diario",
-   "url": "https://elargentino.com.ar/mundo/22/12/2026/disputa-por-oro-en-venezuela-una-demanda-alcanza-a-la-casa-blanca/",
-   "publicado": "2026-12-22T16:28+00:00",
-   "generado": "2026-12-22T18:11+00:00",
-   "otros": []
-  },
-  {
-   "id": "b5bde0d6c06a",
-   "tipo": "titular",
-   "titular": "SLB inicia programa petrolero de tres años junto a Shell en Monagas",
-   "original": "SLB inicia programa petrolero de tres años junto a Shell en Monagas",
-   "resumen": "SLB inicia programa petrolero de tres anos junto a Shell en Monagas, con servicios de intervención y pruebas de pozos Carito y Pirital.",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/slb-inicia-programa-petrolero-de-tres-anos-junto-a-shell-en-monagas/",
-   "publicado": "2026-12-22T16:11+00:00",
-   "generado": "2026-12-22T16:22+00:00",
-   "otros": [
-    "SLB inició programa de 3 años de apoyo a pozos para Shell en Venezuela (Banca y Negocios)",
-    "SLB inició un programa de intervención de pozos de tres años en Venezuela (Tenemos Noticias)"
-   ]
   }
  ]
 }
