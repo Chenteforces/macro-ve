@@ -1,17 +1,5 @@
 {
  "vistos": {
-  "2c52941b6253": "2026-12-22T09:47+00:00",
-  "cae2edf2f986": "2026-12-22T09:47+00:00",
-  "1832885dc541": "2026-12-22T09:47+00:00",
-  "fd1bd16b442b": "2026-12-22T09:47+00:00",
-  "f39e1550d31a": "2026-12-22T09:47+00:00",
-  "3dc061f2f321": "2026-12-22T09:47+00:00",
-  "7b2da0127904": "2026-12-22T09:47+00:00",
-  "3d3120bd44dd": "2026-12-22T09:47+00:00",
-  "86d59f507a7d": "2026-12-22T09:47+00:00",
-  "dc7bc994c4d2": "2026-12-22T09:47+00:00",
-  "e1f70e4ff30d": "2026-12-22T09:47+00:00",
-  "082a425268f7": "2026-12-22T09:47+00:00",
   "2af1126c6bc2": "2026-12-22T10:44+00:00",
   "d239b1357130": "2026-12-22T10:44+00:00",
   "59c9706adc53": "2026-12-22T10:44+00:00",
@@ -1465,28 +1453,29 @@
   "48fa08b28509": "2026-12-26T09:12+00:00",
   "09901a937527": "2026-12-26T09:12+00:00",
   "d42b4fd216d1": "2026-12-26T09:12+00:00",
-  "ac28fd90e79b": "2026-12-26T09:12+00:00"
+  "ac28fd90e79b": "2026-12-26T09:12+00:00",
+  "e9dfddc75e83": "2026-12-26T09:51+00:00",
+  "60be3ceec8e3": "2026-12-26T09:51+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-26",
-  "llamadas": 11,
+  "llamadas": 12,
   "notas": 9
  },
  "ultima": {
-  "hora": "2026-12-26T09:12+00:00",
-  "titulares": 233,
-  "nuevos": 4,
-  "redactadas": 1,
-  "avisos": 1,
+  "hora": "2026-12-26T09:51+00:00",
+  "titulares": 229,
+  "nuevos": 2,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "09:12:08 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "09:12:08 233 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
-   "09:12:08 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "09:12:14 Titular (6): Gremios turísticos prevén repunte de visitantes en Venezuela"
+   "09:51:38 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "09:51:38 229 titulares recientes; 2 nuevos a evaluar; 0 pendientes",
+   "09:51:38 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
