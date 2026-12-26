@@ -1,8 +1,5 @@
 {
  "vistos": {
-  "e9be8fd2fb2d": "2026-12-22T08:51+00:00",
-  "64a7fb5934da": "2026-12-22T08:51+00:00",
-  "3d945714e7f6": "2026-12-22T08:51+00:00",
   "2c52941b6253": "2026-12-22T09:47+00:00",
   "cae2edf2f986": "2026-12-22T09:47+00:00",
   "1832885dc541": "2026-12-22T09:47+00:00",
@@ -1464,28 +1461,32 @@
   "d83bd1623a30": "2026-12-26T08:27+00:00",
   "1acbc43d3d07": "2026-12-26T08:27+00:00",
   "e4de9512cf3d": "2026-12-26T08:27+00:00",
-  "65ad7c5ca3e1": "2026-12-26T08:27+00:00"
+  "65ad7c5ca3e1": "2026-12-26T08:27+00:00",
+  "48fa08b28509": "2026-12-26T09:12+00:00",
+  "09901a937527": "2026-12-26T09:12+00:00",
+  "d42b4fd216d1": "2026-12-26T09:12+00:00",
+  "ac28fd90e79b": "2026-12-26T09:12+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-26",
-  "llamadas": 10,
-  "notas": 8
+  "llamadas": 11,
+  "notas": 9
  },
  "ultima": {
-  "hora": "2026-12-26T08:27+00:00",
-  "titulares": 239,
-  "nuevos": 5,
+  "hora": "2026-12-26T09:12+00:00",
+  "titulares": 233,
+  "nuevos": 4,
   "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "08:27:46 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "08:27:46 239 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
-   "08:27:46 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "08:27:52 Titular (8): El consumo venezolano se desplaza hacia el comercio formal, según Asdrúbal Oliveros"
+   "09:12:08 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "09:12:08 233 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
+   "09:12:08 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "09:12:14 Titular (6): Gremios turísticos prevén repunte de visitantes en Venezuela"
   ]
  }
 }

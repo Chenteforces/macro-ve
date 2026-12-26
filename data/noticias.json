@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T08:27+00:00",
+ "generado": "2026-12-26T09:12+00:00",
  "notas": [
   {
    "id": "99b81c4188b5",
@@ -302,6 +302,20 @@
    "url": "https://diarioversionfinal.com/politica-dinero/asdrubal-oliveros-propone-modernizar-regulacion-de-fintech-en-venezuela/",
    "publicado": "2026-12-25T13:32+00:00",
    "generado": "2026-12-25T19:28+00:00",
+   "otros": []
+  },
+  {
+   "id": "ac28fd90e79b",
+   "tipo": "titular",
+   "titular": "Gremios turísticos prevén repunte de visitantes en Venezuela",
+   "original": "Gremios turísticos prevén repunte de visitantes en Venezuela",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 6,
+   "fuente": "televen.com",
+   "url": "https://televen.com/el-noticiero/nacionales/gremios-turisticos-preven-repunte-de-visitantes-en-venezuela/",
+   "publicado": "2026-12-25T13:30+00:00",
+   "generado": "2026-12-26T09:12+00:00",
    "otros": []
   },
   {
@@ -4268,20 +4282,6 @@
    "fuente": "Diario La Nación – Lo dice siempre",
    "url": "https://lanacionweb.com/opinion/banca-internacional-pagos-transfronterizos-y-el-reto-de-producir-en-venezuela/",
    "publicado": "2026-12-22T09:36+00:00",
-   "generado": "2026-12-22T09:47+00:00",
-   "otros": []
-  },
-  {
-   "id": "cae2edf2f986",
-   "tipo": "titular",
-   "titular": "ExxonMobil negocia volver a Venezuela entre el laudo de 2007 y Rusia",
-   "original": "ExxonMobil negocia volver a Venezuela entre el laudo de 2007 y Rusia",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "Curadas.com",
-   "url": "https://curadas.com/2026/12/22/exxonmobil-negocia-vuelta-venezuela-laudo-2007-rusia/",
-   "publicado": "2026-12-22T09:31+00:00",
    "generado": "2026-12-22T09:47+00:00",
    "otros": []
   }
