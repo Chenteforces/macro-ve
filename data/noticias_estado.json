@@ -1455,27 +1455,34 @@
   "d42b4fd216d1": "2026-12-26T09:12+00:00",
   "ac28fd90e79b": "2026-12-26T09:12+00:00",
   "e9dfddc75e83": "2026-12-26T09:51+00:00",
-  "60be3ceec8e3": "2026-12-26T09:51+00:00"
+  "60be3ceec8e3": "2026-12-26T09:51+00:00",
+  "cd6b42dfd4d9": "2026-12-26T10:31+00:00",
+  "c3172533c64c": "2026-12-26T10:31+00:00",
+  "774438526815": "2026-12-26T10:31+00:00",
+  "97c9e0ae8deb": "2026-12-26T10:31+00:00",
+  "fd12123623f9": "2026-12-26T10:31+00:00",
+  "0b6d5bdc7cbc": "2026-12-26T10:31+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-26",
-  "llamadas": 12,
+  "llamadas": 14,
   "notas": 9
  },
  "ultima": {
-  "hora": "2026-12-26T09:51+00:00",
-  "titulares": 229,
-  "nuevos": 2,
+  "hora": "2026-12-26T10:31+00:00",
+  "titulares": 227,
+  "nuevos": 6,
   "redactadas": 0,
   "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "09:51:38 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "09:51:38 229 titulares recientes; 2 nuevos a evaluar; 0 pendientes",
-   "09:51:38 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "10:31:35 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "10:31:35 227 titulares recientes; 6 nuevos a evaluar; 0 pendientes",
+   "10:31:35 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "10:31:35 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try "
   ]
  }
 }
