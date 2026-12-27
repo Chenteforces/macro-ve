@@ -1,32 +1,5 @@
 {
  "vistos": {
-  "606ffa91d36b": "2026-12-23T22:12+00:00",
-  "0faf66a9b8a2": "2026-12-23T22:12+00:00",
-  "e4368d070c1e": "2026-12-23T22:12+00:00",
-  "cd2e25f0dec7": "2026-12-23T22:12+00:00",
-  "8b892ca628f9": "2026-12-23T22:12+00:00",
-  "d3188b87b388": "2026-12-23T22:12+00:00",
-  "3df0e4bf3a9d": "2026-12-23T22:12+00:00",
-  "aa8c77fde471": "2026-12-23T22:12+00:00",
-  "4e532cfa8928": "2026-12-23T22:12+00:00",
-  "d138c3876555": "2026-12-23T22:12+00:00",
-  "e645a231e073": "2026-12-23T22:12+00:00",
-  "b8b54d08f528": "2026-12-23T22:12+00:00",
-  "3578b524d63d": "2026-12-23T22:12+00:00",
-  "50c7966a8d7d": "2026-12-23T22:12+00:00",
-  "b5c3672096ee": "2026-12-23T22:12+00:00",
-  "a0446f12fc63": "2026-12-23T22:12+00:00",
-  "fb90427c36a3": "2026-12-23T22:12+00:00",
-  "79b7362aef71": "2026-12-23T22:12+00:00",
-  "f1d20445e5af": "2026-12-23T22:12+00:00",
-  "a2f8979e2c54": "2026-12-23T22:12+00:00",
-  "d9f609fce5e8": "2026-12-23T22:12+00:00",
-  "46fc99dc69f5": "2026-12-23T22:12+00:00",
-  "3f408706b92e": "2026-12-23T22:12+00:00",
-  "e13566056cd4": "2026-12-23T22:12+00:00",
-  "c7c5d2168775": "2026-12-23T22:12+00:00",
-  "8e36d3b0d622": "2026-12-23T22:12+00:00",
-  "5496d14309d4": "2026-12-23T22:12+00:00",
   "f459e85aad45": "2026-12-23T22:52+00:00",
   "28a24db839ec": "2026-12-23T22:52+00:00",
   "0d4a8ac737a0": "2026-12-23T22:52+00:00",
@@ -1337,29 +1310,37 @@
   "3e1392585507": "2026-12-27T21:52+00:00",
   "a901e1554ff7": "2026-12-27T21:52+00:00",
   "0cb0c6874bcd": "2026-12-27T21:52+00:00",
-  "f9b9f4c69bac": "2026-12-27T21:52+00:00"
+  "f9b9f4c69bac": "2026-12-27T21:52+00:00",
+  "e24f3a625e26": "2026-12-27T22:33+00:00",
+  "37d20c6a7aad": "2026-12-27T22:33+00:00",
+  "c29fd8818b1e": "2026-12-27T22:33+00:00",
+  "695868840112": "2026-12-27T22:33+00:00",
+  "737f9a754aa7": "2026-12-27T22:33+00:00",
+  "4c29e4854cda": "2026-12-27T22:33+00:00",
+  "3436c2b1385d": "2026-12-27T22:33+00:00",
+  "d3ba0ff1af7b": "2026-12-27T22:33+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-27",
-  "llamadas": 30,
-  "notas": 51
+  "llamadas": 31,
+  "notas": 53
  },
  "ultima": {
-  "hora": "2026-12-27T21:52+00:00",
-  "titulares": 239,
-  "nuevos": 10,
+  "hora": "2026-12-27T22:33+00:00",
+  "titulares": 232,
+  "nuevos": 8,
   "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "21:52:53 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "21:52:53 239 titulares recientes; 10 nuevos a evaluar; 0 pendientes",
-   "21:52:53 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "21:52:59 Titular (6): Plan crediticio venezolano beneficia a más de 20.500 familias tras doblete sísmico de juni",
-   "21:53:00 Titular (6): Proyección de Venezuela 2027: Crecimiento en el mercado aeronáutico con la suma vuelos a I"
+   "22:33:32 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "22:33:32 232 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
+   "22:33:32 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "22:33:38 Titular (7): Rendimiento por hectárea de la cosecha de arroz se reduce a menos de 5.000 kilos en el cic",
+   "22:33:39 Titular (6): Plan Venezuela Alimenta despliega 56 ferias y favorece a más de 40 mil familia de La Guair"
   ]
  }
 }
