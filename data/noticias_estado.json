@@ -1,17 +1,5 @@
 {
  "vistos": {
-  "ebe4424db1ec": "2026-12-23T01:30+00:00",
-  "17eb54f02840": "2026-12-23T01:30+00:00",
-  "bee119a4291f": "2026-12-23T01:30+00:00",
-  "2539b84689f8": "2026-12-23T01:30+00:00",
-  "e0fa39e7e212": "2026-12-23T01:30+00:00",
-  "91fe7faa5e91": "2026-12-23T01:30+00:00",
-  "5d7d9b499708": "2026-12-23T01:30+00:00",
-  "afbfae8066df": "2026-12-23T01:30+00:00",
-  "e40c11adb8e3": "2026-12-23T01:30+00:00",
-  "2cccfa25f54e": "2026-12-23T01:30+00:00",
-  "7dcee963709d": "2026-12-23T01:30+00:00",
-  "4fc4f46115af": "2026-12-23T01:30+00:00",
   "9da9af94e109": "2026-12-23T02:24+00:00",
   "c544726d5d99": "2026-12-23T02:24+00:00",
   "6ac2422bcb85": "2026-12-23T02:24+00:00",
@@ -1392,28 +1380,31 @@
   "43c03af534c7": "2026-12-27T01:26+00:00",
   "b8b3c1ecf085": "2026-12-27T01:26+00:00",
   "6909e1756bf8": "2026-12-27T01:26+00:00",
-  "eab38e8f6b3a": "2026-12-27T01:26+00:00"
+  "eab38e8f6b3a": "2026-12-27T01:26+00:00",
+  "22826f1de52f": "2026-12-27T02:17+00:00",
+  "33b3b9a3cb2a": "2026-12-27T02:17+00:00",
+  "bc9aec244d57": "2026-12-27T02:17+00:00",
+  "305db494859e": "2026-12-27T02:17+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-27",
-  "llamadas": 2,
+  "llamadas": 3,
   "notas": 2
  },
  "ultima": {
-  "hora": "2026-12-27T01:26+00:00",
-  "titulares": 240,
-  "nuevos": 11,
-  "redactadas": 1,
-  "avisos": 1,
+  "hora": "2026-12-27T02:17+00:00",
+  "titulares": 242,
+  "nuevos": 4,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "01:26:10 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "01:26:10 240 titulares recientes; 11 nuevos a evaluar; 0 pendientes",
-   "01:26:10 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "01:26:19 Titular (7): IRH America dice que buscará oportunidades en Bolívar en medio de la demanda por Siembra M"
+   "02:17:57 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "02:17:57 242 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
+   "02:17:57 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
