@@ -1,27 +1,5 @@
 {
  "vistos": {
-  "9863b2f02b26": "2026-12-23T17:24+00:00",
-  "978e750a2468": "2026-12-23T17:24+00:00",
-  "8d3ca54e661d": "2026-12-23T17:24+00:00",
-  "ad2da18d1161": "2026-12-23T17:24+00:00",
-  "014bc5042300": "2026-12-23T17:24+00:00",
-  "7c9be1f1173f": "2026-12-23T17:24+00:00",
-  "419573273eb5": "2026-12-23T17:24+00:00",
-  "049130abb729": "2026-12-23T17:24+00:00",
-  "a8fc23e179f9": "2026-12-23T17:24+00:00",
-  "5b17cb2dec59": "2026-12-23T17:24+00:00",
-  "34bd1e3ee2da": "2026-12-23T17:24+00:00",
-  "e885b0590f1b": "2026-12-23T17:24+00:00",
-  "39fc2c2ea2a7": "2026-12-23T17:24+00:00",
-  "93fd2bf8fec2": "2026-12-23T17:24+00:00",
-  "43edc2c6c4f7": "2026-12-23T17:24+00:00",
-  "82dfb93f5d7e": "2026-12-23T17:24+00:00",
-  "1fd828abd9aa": "2026-12-23T17:24+00:00",
-  "df8522794092": "2026-12-23T17:24+00:00",
-  "3fdbcaaa21a3": "2026-12-23T17:24+00:00",
-  "cce4649f8c2f": "2026-12-23T17:24+00:00",
-  "02b143d545c0": "2026-12-23T17:24+00:00",
-  "57573dd47592": "2026-12-23T17:24+00:00",
   "81b9f4c5018b": "2026-12-23T18:12+00:00",
   "18c51d04a108": "2026-12-23T18:12+00:00",
   "8ed04126e794": "2026-12-23T18:12+00:00",
@@ -1383,29 +1361,61 @@
   "f0d6fd12440b": "2026-12-27T17:15+00:00",
   "5af968dd2957": "2026-12-27T17:15+00:00",
   "f877f478db8a": "2026-12-27T17:15+00:00",
-  "bec9918cbd5f": "2026-12-27T17:15+00:00"
+  "bec9918cbd5f": "2026-12-27T17:15+00:00",
+  "4e1de93072d6": "2026-12-27T17:49+00:00",
+  "7e367fa83ce8": "2026-12-27T17:49+00:00",
+  "ffe8a925b229": "2026-12-27T17:49+00:00",
+  "7a6a4176bbb9": "2026-12-27T17:49+00:00",
+  "83cd71c8bad0": "2026-12-27T17:49+00:00",
+  "efc284f66918": "2026-12-27T17:49+00:00",
+  "6c8f9ed0161e": "2026-12-27T17:49+00:00",
+  "94d479832e3d": "2026-12-27T17:49+00:00",
+  "e5b7ececeff3": "2026-12-27T17:49+00:00",
+  "1847de104017": "2026-12-27T17:49+00:00",
+  "12b982cd911d": "2026-12-27T17:49+00:00",
+  "b15afa529863": "2026-12-27T17:49+00:00",
+  "fdeec875b92d": "2026-12-27T17:49+00:00",
+  "14d45ab6bbbb": "2026-12-27T17:49+00:00",
+  "3c20fab54ad8": "2026-12-27T17:49+00:00",
+  "59faa36b9475": "2026-12-27T17:49+00:00"
  },
- "pendientes": [],
+ "pendientes": [
+  {
+   "id": "83cd71c8bad0",
+   "titulo": "Venezuela registró un crecimiento de 48% en vuelos durante 2026",
+   "fuente": "El Cooperante",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ09mQ244OHhPM2pPYWtqZHhILXVCckNrUnFtWUNNMlZLbjhpQ21HRFRwMklxZDJRNUdFVG8xeHVyZEl4SkpkQVM3MGtoWmxaTlJoSVA2c3ZrZzI5NEc2NWhOekFZOFdCV0FNdDZjdV9uWFVVcVgxY3dGN3pQa2w3WmpOaFc2YndxVzVGS254NjVvZw?oc=5",
+   "fecha": "2026-12-27T17:33+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Comercio exterior",
+   "relacionados": []
+  }
+ ],
  "cuota": {
   "fecha": "2026-12-27",
-  "llamadas": 23,
-  "notas": 30
+  "llamadas": 24,
+  "notas": 35
  },
  "ultima": {
-  "hora": "2026-12-27T17:15+00:00",
-  "titulares": 246,
-  "nuevos": 11,
-  "redactadas": 2,
+  "hora": "2026-12-27T17:49+00:00",
+  "titulares": 247,
+  "nuevos": 16,
+  "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "17:15:05 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "17:15:05 246 titulares recientes; 11 nuevos a evaluar; 0 pendientes",
-   "17:15:05 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "17:15:12 Titular (9): SLB inicia un programa de tres años para intervenir pozos para Shell en Venezuela",
-   "17:15:12 Titular (6): Venezuela gestiona nuevas rutas aéreas con Italia, México y EEUU para inicios de 2027"
+   "17:49:13 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "17:49:13 247 titulares recientes; 16 nuevos a evaluar; 0 pendientes",
+   "17:49:13 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "17:49:20 Titular (8): Con aporte de Venezuela: Morgan Stanley prevé un superávit petrolero de 2,8 millones de ba",
+   "17:49:20 Titular (8): Economista Pedro Palma propone avanzar hacia la libertad cambiaria y descarta la dolarizac",
+   "17:49:20 Titular (7): Gobierno reporta la reincorporación de 2.408 MW al Sistema Eléctrico Nacional",
+   "17:49:21 Titular (7): Venezuela: programa «Emprender Juntos» cierra 2026 con 3,9 millones de créditos",
+   "17:49:21 Titular (7): Venezuela consolida vínculo comercial con BRICS"
   ]
  }
 }
