@@ -1,23 +1,5 @@
 {
  "vistos": {
-  "9da9af94e109": "2026-12-23T02:24+00:00",
-  "c544726d5d99": "2026-12-23T02:24+00:00",
-  "6ac2422bcb85": "2026-12-23T02:24+00:00",
-  "be5fdc330d11": "2026-12-23T02:24+00:00",
-  "abab839dc773": "2026-12-23T02:24+00:00",
-  "fb3c1c0b6a7e": "2026-12-23T02:24+00:00",
-  "c52e2000782e": "2026-12-23T02:24+00:00",
-  "e22dbaf01704": "2026-12-23T02:24+00:00",
-  "3e9cbc187ab5": "2026-12-23T02:24+00:00",
-  "dbdb257f123e": "2026-12-23T02:24+00:00",
-  "4ba58c2b06d6": "2026-12-23T02:24+00:00",
-  "62726ef7d2ad": "2026-12-23T03:18+00:00",
-  "3c0e4b1f3857": "2026-12-23T03:18+00:00",
-  "990d9187f2ec": "2026-12-23T03:18+00:00",
-  "a2a167edcb27": "2026-12-23T03:18+00:00",
-  "8e1a21080c6e": "2026-12-23T03:18+00:00",
-  "4ebd768b23c6": "2026-12-23T03:18+00:00",
-  "81da86fc8ac3": "2026-12-23T03:18+00:00",
   "3bc158d74eac": "2026-12-23T04:24+00:00",
   "9d595885ca2e": "2026-12-23T04:24+00:00",
   "f040cf476d40": "2026-12-23T04:24+00:00",
@@ -1384,27 +1366,30 @@
   "22826f1de52f": "2026-12-27T02:17+00:00",
   "33b3b9a3cb2a": "2026-12-27T02:17+00:00",
   "bc9aec244d57": "2026-12-27T02:17+00:00",
-  "305db494859e": "2026-12-27T02:17+00:00"
+  "305db494859e": "2026-12-27T02:17+00:00",
+  "8525c16e3a52": "2026-12-27T03:19+00:00",
+  "bbdf15c0f6f5": "2026-12-27T03:19+00:00",
+  "5e90532cb0c2": "2026-12-27T03:19+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-27",
-  "llamadas": 3,
+  "llamadas": 4,
   "notas": 2
  },
  "ultima": {
-  "hora": "2026-12-27T02:17+00:00",
-  "titulares": 242,
-  "nuevos": 4,
+  "hora": "2026-12-27T03:19+00:00",
+  "titulares": 236,
+  "nuevos": 3,
   "redactadas": 0,
   "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "02:17:57 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "02:17:57 242 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
-   "02:17:57 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "03:19:42 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "03:19:42 236 titulares recientes; 3 nuevos a evaluar; 0 pendientes",
+   "03:19:42 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
