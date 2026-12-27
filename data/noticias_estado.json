@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "d85d8d04481b": "2026-12-23T00:17+00:00",
-  "ad1e91b12ad2": "2026-12-23T00:17+00:00",
-  "ffe42459658f": "2026-12-23T00:17+00:00",
-  "3501c4448840": "2026-12-23T00:17+00:00",
-  "8087ce35b795": "2026-12-23T00:17+00:00",
-  "5ec2547b1ebe": "2026-12-23T00:17+00:00",
-  "63ba3c59f68a": "2026-12-23T00:17+00:00",
-  "7817a8e16651": "2026-12-23T00:17+00:00",
   "ebe4424db1ec": "2026-12-23T01:30+00:00",
   "17eb54f02840": "2026-12-23T01:30+00:00",
   "bee119a4291f": "2026-12-23T01:30+00:00",
@@ -1389,17 +1381,28 @@
   "a84dbf1f295a": "2026-12-27T00:15+00:00",
   "6e4b83967717": "2026-12-27T00:15+00:00",
   "c74aca8e4376": "2026-12-27T00:15+00:00",
-  "236ca6980684": "2026-12-27T00:15+00:00"
+  "236ca6980684": "2026-12-27T00:15+00:00",
+  "eb06482182b6": "2026-12-27T01:26+00:00",
+  "0a05acf24758": "2026-12-27T01:26+00:00",
+  "254d75c1096f": "2026-12-27T01:26+00:00",
+  "3717fa9a5665": "2026-12-27T01:26+00:00",
+  "ae4d72647329": "2026-12-27T01:26+00:00",
+  "b01fabf40b23": "2026-12-27T01:26+00:00",
+  "3f404cab23d0": "2026-12-27T01:26+00:00",
+  "43c03af534c7": "2026-12-27T01:26+00:00",
+  "b8b3c1ecf085": "2026-12-27T01:26+00:00",
+  "6909e1756bf8": "2026-12-27T01:26+00:00",
+  "eab38e8f6b3a": "2026-12-27T01:26+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-27",
-  "llamadas": 1,
-  "notas": 1
+  "llamadas": 2,
+  "notas": 2
  },
  "ultima": {
-  "hora": "2026-12-27T00:15+00:00",
-  "titulares": 244,
+  "hora": "2026-12-27T01:26+00:00",
+  "titulares": 240,
   "nuevos": 11,
   "redactadas": 1,
   "avisos": 1,
@@ -1407,10 +1410,10 @@
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "00:15:16 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "00:15:16 244 titulares recientes; 11 nuevos a evaluar; 0 pendientes",
-   "00:15:16 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "00:15:24 Titular (7): Sector farmacéutico venezolano creció 14,81% entre enero y noviembre de 2026"
+   "01:26:10 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "01:26:10 240 titulares recientes; 11 nuevos a evaluar; 0 pendientes",
+   "01:26:10 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "01:26:19 Titular (7): IRH America dice que buscará oportunidades en Bolívar en medio de la demanda por Siembra M"
   ]
  }
 }

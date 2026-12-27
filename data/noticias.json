@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-27T00:15+00:00",
+ "generado": "2026-12-27T01:26+00:00",
  "notas": [
+  {
+   "id": "eb06482182b6",
+   "tipo": "titular",
+   "titular": "IRH America dice que buscará oportunidades en Bolívar en medio de la demanda por Siembra Minera",
+   "original": "IRH America dice que buscará oportunidades en Bolívar en medio de la demanda por Siembra Minera",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "Revista Digital Minera REDIMIN",
+   "url": "https://www.redimin.cl/irh-america-dice-que-buscara-oportunidades-en-bolivar-en-medio-de-la-demanda-por-siembra-minera",
+   "publicado": "2026-12-27T01:21+00:00",
+   "generado": "2026-12-27T01:26+00:00",
+   "otros": []
+  },
   {
    "id": "3170eabbca13",
    "tipo": "titular",
@@ -4261,20 +4275,6 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcmw1cE5kSG9paXI1R3BoQW0tNDVVZ2pLODNReXVMWWZla2VsMTVlYUtnZDFETUt3TC1LSWh2QVctTGpsR3VVN2pFMUtTNHlwbkhaTU9WbWpwaUpjNUJZeTZfcUtyT1EtdWpwa0pNdkFmWk01dmY2RHJmZUN4aHRqLVBJejBUTVFaQkZpVGtYS1FVTXVTQkVOZ2xYLWtrSEFlVHBj?oc=5",
    "publicado": "2026-12-22T16:51+00:00",
    "generado": "2026-12-22T18:11+00:00",
-   "otros": []
-  },
-  {
-   "id": "e68194a898dc",
-   "tipo": "titular",
-   "titular": "Bolsa de Valores de Caracas superó los $1.400 millones",
-   "original": "Bolsa de Valores de Caracas superó los $1.400 millones",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 7,
-   "fuente": "Diario Primicia",
-   "url": "https://primicia.com.ve/economia/bolsa-valores-caracas-supera-1400-millones-2026/",
-   "publicado": "2026-12-22T16:39+00:00",
-   "generado": "2026-12-23T04:24+00:00",
    "otros": []
   }
  ]
