@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T22:33+00:00",
+ "generado": "2026-12-27T23:14+00:00",
  "notas": [
   {
    "id": "c29fd8818b1e",
@@ -13,6 +13,34 @@
    "url": "https://t.co/4lwNImAvhF",
    "publicado": "2026-12-27T22:06+00:00",
    "generado": "2026-12-27T22:33+00:00",
+   "otros": []
+  },
+  {
+   "id": "eb7fb83e4484",
+   "tipo": "titular",
+   "titular": "Juan Szabo, exdirectivo de PDVSA, sobre la recuperación petrolera de Venezuela: “La producción está algo ralentizada y seguirá así hasta mediados de 2027”",
+   "original": "Juan Szabo, exdirectivo de PDVSA, sobre la recuperación petrolera de Venezuela: “La producción está algo ralentizada y seguirá así hasta mediados de 2027”",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Escenario Mundial",
+   "url": "https://www.escenariomundial.com/2026/12/27/juan-szabo-exdirectivo-de-pdvsa-sobre-la-recuperacion-petrolera-de-venezuela-la-produccion-esta-algo-ralentizada-y-seguira-asi-hasta-mediados-de-2027/",
+   "publicado": "2026-12-27T21:34+00:00",
+   "generado": "2026-12-27T23:14+00:00",
+   "otros": []
+  },
+  {
+   "id": "bedee5e1c562",
+   "tipo": "titular",
+   "titular": "Economista Grisanti: la Ley del Trabajo impide mejorar los salarios",
+   "original": "Economista Grisanti: la Ley del Trabajo impide mejorar los salarios",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 7,
+   "fuente": "Soy Nueva Prensa Digital",
+   "url": "https://soynuevaprensadigital.com/npd/economista-grisanti-la-ley-del-trabajo-impide-mejorar-los-salarios/",
+   "publicado": "2026-12-27T21:19+00:00",
+   "generado": "2026-12-27T23:14+00:00",
    "otros": []
   },
   {
@@ -4225,34 +4253,6 @@
    "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/cuanto-puede-pagar-realmente-venezuela-y-que-tipo-de-acuerdo-evitaria-comprometer-la-recuperacion-economica/",
    "publicado": "2026-12-23T07:09+00:00",
    "generado": "2026-12-23T07:43+00:00",
-   "otros": []
-  },
-  {
-   "id": "168bef7cbd71",
-   "tipo": "titular",
-   "titular": "Repsol reactiva la operación de crudo en Venezuela",
-   "original": "Repsol reactiva la operación de crudo en Venezuela",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 10,
-   "fuente": "infoperiodistas",
-   "url": "https://diario.infoperiodistas.info/repsol-reactiva-la-operacion-de-crudo-en-venezuela/",
-   "publicado": "2026-12-23T05:54+00:00",
-   "generado": "2026-12-23T06:19+00:00",
-   "otros": []
-  },
-  {
-   "id": "d0bbf4786f3e",
-   "tipo": "titular",
-   "titular": "Seniat recuerda que declaración y pago del ISLR será hasta el 31 de marzo",
-   "original": "Seniat recuerda que declaración y pago del ISLR será hasta el 31 de marzo",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 6,
-   "fuente": "Radio Miraflores",
-   "url": "https://radiomiraflores.net.ve/seniat-recuerda-que-declaracion-y-pago-del-islr-sera-hasta-el-31-de-marzo/",
-   "publicado": "2026-12-23T04:18+00:00",
-   "generado": "2026-12-23T11:59+00:00",
    "otros": []
   }
  ]
