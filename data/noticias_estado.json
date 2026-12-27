@@ -1,18 +1,5 @@
 {
  "vistos": {
-  "e37d40a2eb8d": "2026-12-23T16:32+00:00",
-  "d41b25f6f1ec": "2026-12-23T16:32+00:00",
-  "5338f4c04c1d": "2026-12-23T16:32+00:00",
-  "0f1f471c0044": "2026-12-23T16:32+00:00",
-  "93219d5e82f7": "2026-12-23T16:32+00:00",
-  "362f75aa8711": "2026-12-23T16:32+00:00",
-  "ffbbfbcd1e9e": "2026-12-23T16:32+00:00",
-  "20ae21615e0c": "2026-12-23T16:32+00:00",
-  "ba94fb719530": "2026-12-23T16:32+00:00",
-  "9cfffceb4c84": "2026-12-23T16:32+00:00",
-  "26306d542ad1": "2026-12-23T16:32+00:00",
-  "cfc36cdcb3bf": "2026-12-23T16:32+00:00",
-  "b29565581758": "2026-12-23T16:32+00:00",
   "9863b2f02b26": "2026-12-23T17:24+00:00",
   "978e750a2468": "2026-12-23T17:24+00:00",
   "8d3ca54e661d": "2026-12-23T17:24+00:00",
@@ -1374,33 +1361,40 @@
   "92332b1ab0d0": "2026-12-27T15:47+00:00",
   "aaa31b163143": "2026-12-27T15:47+00:00",
   "33d3eb545716": "2026-12-27T15:47+00:00",
-  "b644f265eea0": "2026-12-27T15:47+00:00"
+  "b644f265eea0": "2026-12-27T15:47+00:00",
+  "9ce6989c6a8c": "2026-12-27T16:33+00:00",
+  "04f025323efe": "2026-12-27T16:33+00:00",
+  "d4a141f776e2": "2026-12-27T16:33+00:00",
+  "6a67d28da5fe": "2026-12-27T16:33+00:00",
+  "7f94a8213e50": "2026-12-27T16:33+00:00",
+  "7ee6d2ad823a": "2026-12-27T16:33+00:00",
+  "7f100900751a": "2026-12-27T16:33+00:00",
+  "415c3916fc3e": "2026-12-27T16:33+00:00",
+  "3971d5b5b2d0": "2026-12-27T16:33+00:00",
+  "da1d4d96f5d8": "2026-12-27T16:33+00:00",
+  "bf42267e8262": "2026-12-27T16:33+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-27",
-  "llamadas": 21,
-  "notas": 26
+  "llamadas": 22,
+  "notas": 28
  },
  "ultima": {
-  "hora": "2026-12-27T15:47+00:00",
-  "titulares": 255,
-  "nuevos": 24,
-  "redactadas": 5,
+  "hora": "2026-12-27T16:33+00:00",
+  "titulares": 247,
+  "nuevos": 11,
+  "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "15:47:40 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "15:47:40 255 titulares recientes; 24 nuevos a evaluar; 0 pendientes",
-   "15:47:41 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "15:47:41 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "15:47:48 Titular (9): LO ÚLTIMO | Barcaza Powership de 75 MW ya salió de Curazao rumbo a Venezuela (+Imágenes)",
-   "15:47:49 Titular (8): LATAM y United Airlines retoman operaciones en Venezuela en enero y American Airlines suma",
-   "15:47:49 Titular (8): #Claves La economía venezolana en 2026: los hitos de una reconfiguración aún incierta",
-   "15:47:49 Titular (7): Venezuela encabeza lista de países con mayor crecimiento económico de la región",
-   "15:47:49 Titular (6): Iniciativa de alquiler de vehículos terrestres y naúticos sin tarjeta de crédito de Colomb"
+   "16:33:16 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "16:33:16 247 titulares recientes; 11 nuevos a evaluar; 0 pendientes",
+   "16:33:16 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "16:33:23 Titular (7): Militares venezolanos manejan 25 empresas sin ninguna fiscalización",
+   "16:33:23 Titular (7): Proyectan sustituir 30% de importaciones agrícolas con comunas"
   ]
  }
 }

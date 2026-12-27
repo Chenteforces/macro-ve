@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-27T15:47+00:00",
+ "generado": "2026-12-27T16:33+00:00",
  "notas": [
+  {
+   "id": "6a67d28da5fe",
+   "tipo": "titular",
+   "titular": "Militares venezolanos manejan 25 empresas sin ninguna fiscalización",
+   "original": "Militares venezolanos manejan 25 empresas sin ninguna fiscalización",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 7,
+   "fuente": "Diario Versión Final",
+   "url": "https://diarioversionfinal.com/politica-dinero/militares-venezolanos-manejan-25-empresas-sin-ninguna-fiscalizacion/",
+   "publicado": "2026-12-27T15:49+00:00",
+   "generado": "2026-12-27T16:33+00:00",
+   "otros": []
+  },
   {
    "id": "9ef782816480",
    "tipo": "titular",
@@ -69,6 +83,20 @@
    "url": "https://www.correodelorinoco.gob.ve/logros-2026-programa-emprender-juntos-supera-los-1-113-millones-en-financiamiento-y-registra-mas-de-23-millones-de-emprendedores/",
    "publicado": "2026-12-27T14:42+00:00",
    "generado": "2026-12-27T15:03+00:00",
+   "otros": []
+  },
+  {
+   "id": "7ee6d2ad823a",
+   "tipo": "titular",
+   "titular": "Proyectan sustituir 30% de importaciones agrícolas con comunas",
+   "original": "Proyectan sustituir 30% de importaciones agrícolas con comunas",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "Últimas Noticias",
+   "url": "https://ultimasnoticias.com.ve/economia/proyectan-sustituir-30-de-importaciones-agricolas-con-comunas/",
+   "publicado": "2026-12-27T14:35+00:00",
+   "generado": "2026-12-27T16:33+00:00",
    "otros": []
   },
   {
@@ -4232,34 +4260,6 @@
    "url": "https://www.descifrado.com/2026/12/22/estelar-latinoamerica-obtiene-el-registro-iosa-el-mas-alto-estandar-internacional-de-seguridad-operacional/",
    "publicado": "2026-12-22T21:20+00:00",
    "generado": "2026-12-22T22:10+00:00",
-   "otros": []
-  },
-  {
-   "id": "df3c5c714185",
-   "tipo": "titular",
-   "titular": "Crisis eléctrica asfixia al comercio en Barinas: reportan cierre de 200 carnicerías",
-   "original": "Crisis eléctrica asfixia al comercio en Barinas: reportan cierre de 200 carnicerías",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 6,
-   "fuente": "El Pitazo",
-   "url": "https://elpitazo.net/economia/crisis-electrica-asfixia-al-comercio-en-barinas-reportan-cierre-de-200-carnicerias/",
-   "publicado": "2026-12-22T20:44+00:00",
-   "generado": "2026-12-22T22:50+00:00",
-   "otros": []
-  },
-  {
-   "id": "2a6f193fb482",
-   "tipo": "titular",
-   "titular": "Venezuela ha suscrito 92 CPP durante 2026 con empresas...",
-   "original": "Venezuela ha suscrito 92 CPP durante 2026 con empresas...",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "La iguana TV",
-   "url": "https://www.laiguana.tv/articulos/1673095-venezuela-suscrito-cpp-empresas/",
-   "publicado": "2026-12-22T20:37+00:00",
-   "generado": "2026-12-22T20:43+00:00",
    "otros": []
   }
  ]
