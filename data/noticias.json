@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-27T08:06+00:00",
+ "generado": "2026-12-27T08:56+00:00",
  "notas": [
+  {
+   "id": "2d5210d20cc4",
+   "tipo": "titular",
+   "titular": "José Vival: La reforma fiscal en Venezuela a partir del 1 de enero del 2027",
+   "original": "José Vival: La reforma fiscal en Venezuela a partir del 1 de enero del 2027",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 8,
+   "fuente": "Emisora Costa del Sol 93.1 FM",
+   "url": "https://www.costadelsolfm.org/2026/12/jose-vival-la-reforma-fiscal-en-venezuela-a-partir-del-1-de-enero-del-2027/",
+   "publicado": "2026-12-27T08:40+00:00",
+   "generado": "2026-12-27T08:56+00:00",
+   "otros": []
+  },
   {
    "id": "59204b4aa541",
    "tipo": "titular",
@@ -197,6 +211,20 @@
    "url": "https://www.aporrea.org/economia/a359967.html",
    "publicado": "2026-12-26T19:51+00:00",
    "generado": "2026-12-26T21:52+00:00",
+   "otros": []
+  },
+  {
+   "id": "65626f4678c7",
+   "tipo": "titular",
+   "titular": "Autoridades habilitan nuevo puente que conecta importante zona del sector agrícola nacional",
+   "original": "Autoridades habilitan nuevo puente que conecta importante zona del sector agrícola nacional",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 6,
+   "fuente": "2001 Online",
+   "url": "https://2001online.com/comunidad/autoridades-habilitan-nuevo-puente-que-conecta-importante-zona-del-sector-agricola-nacional-20261226145700",
+   "publicado": "2026-12-26T19:32+00:00",
+   "generado": "2026-12-27T08:56+00:00",
    "otros": []
   },
   {
@@ -4238,34 +4266,6 @@
    "url": "https://confirmado.com.ve/caf-y-bancaribe-abren-linea-de-usd-20-mm-para-empresas-venezolana/",
    "publicado": "2026-12-22T17:46+00:00",
    "generado": "2026-12-22T18:11+00:00",
-   "otros": []
-  },
-  {
-   "id": "7ff7d5f37a98",
-   "tipo": "titular",
-   "titular": "Esta es la proyección que tiene el Gobierno nacional en exportaciones no petroleras para el 2031",
-   "original": "Esta es la proyección que tiene el Gobierno nacional en exportaciones no petroleras para el 2031",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 8,
-   "fuente": "La iguana TV",
-   "url": "https://www.laiguana.tv/articulos/1672876-exportaciones-no-petroleras/",
-   "publicado": "2026-12-22T17:38+00:00",
-   "generado": "2026-12-23T11:59+00:00",
-   "otros": []
-  },
-  {
-   "id": "c52e2000782e",
-   "tipo": "titular",
-   "titular": "Exportaciones de carne cayeron 18% en noviembre, pero el año ya es récord",
-   "original": "Exportaciones de carne cayeron 18% en noviembre, pero el año ya es récord",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 7,
-   "fuente": "El Argentino Diario",
-   "url": "https://elargentino.com.ar/economia/22/12/2026/exportaciones-de-carne-cayeron-18-en-noviembre-pero-el-ano-ya-es-record/",
-   "publicado": "2026-12-22T17:26+00:00",
-   "generado": "2026-12-23T03:18+00:00",
    "otros": []
   }
  ]
