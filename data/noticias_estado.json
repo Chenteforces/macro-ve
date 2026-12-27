@@ -1,12 +1,5 @@
 {
  "vistos": {
-  "25f3bae9cddb": "2026-12-23T07:43+00:00",
-  "086b64d9e2ee": "2026-12-23T07:43+00:00",
-  "64ee554d6066": "2026-12-23T07:43+00:00",
-  "d3938470eb4c": "2026-12-23T07:43+00:00",
-  "4ee4d520a216": "2026-12-23T07:43+00:00",
-  "95153f07b2f2": "2026-12-23T07:43+00:00",
-  "194c4eda731e": "2026-12-23T07:43+00:00",
   "3bc86c3390de": "2026-12-23T08:37+00:00",
   "62dd56221617": "2026-12-23T08:37+00:00",
   "524e7454cb0e": "2026-12-23T08:37+00:00",
@@ -1364,28 +1357,31 @@
   "b6e56e32fb93": "2026-12-27T07:14+00:00",
   "d0bbde614050": "2026-12-27T07:14+00:00",
   "b75c6b8b58b7": "2026-12-27T07:14+00:00",
-  "a1716bf08631": "2026-12-27T07:14+00:00"
+  "a1716bf08631": "2026-12-27T07:14+00:00",
+  "2ad4d0a0800a": "2026-12-27T08:06+00:00",
+  "f76288fad9a7": "2026-12-27T08:06+00:00",
+  "a71e703e5d2c": "2026-12-27T08:06+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-27",
-  "llamadas": 9,
-  "notas": 7
+  "llamadas": 10,
+  "notas": 8
  },
  "ultima": {
-  "hora": "2026-12-27T07:14+00:00",
-  "titulares": 227,
-  "nuevos": 4,
+  "hora": "2026-12-27T08:06+00:00",
+  "titulares": 225,
+  "nuevos": 3,
   "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "07:14:48 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "07:14:48 227 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
-   "07:14:48 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "07:14:58 Titular (7): Sector juguetero venezolano proyectó crecer más de 20% en 2027 mediante alianzas con marca"
+   "08:06:48 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "08:06:48 225 titulares recientes; 3 nuevos a evaluar; 0 pendientes",
+   "08:06:48 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "08:06:55 Titular (6): Hay 4.656 acciones tokenizadas, pero 15 mueven casi todo el dinero: qué revisar antes de c"
   ]
  }
 }
