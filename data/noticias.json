@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T20:37+00:00",
+ "generado": "2026-12-27T21:52+00:00",
  "notas": [
   {
    "id": "2648ca277826",
@@ -246,6 +246,20 @@
    "otros": []
   },
   {
+   "id": "56a1889d9c72",
+   "tipo": "titular",
+   "titular": "Plan crediticio venezolano beneficia a más de 20.500 familias tras doblete sísmico de junio",
+   "original": "Plan crediticio venezolano beneficia a más de 20.500 familias tras doblete sísmico de junio",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 6,
+   "fuente": "teleSUR",
+   "url": "https://www.telesurtv.net/plan-crediticio-venezuela-beneficio-familias/",
+   "publicado": "2026-12-27T17:11+00:00",
+   "generado": "2026-12-27T21:52+00:00",
+   "otros": []
+  },
+  {
    "id": "30ee25297784",
    "tipo": "titular",
    "titular": "Venezuela gestiona nuevas rutas aéreas con Italia, México y EEUU para inicios de 2027",
@@ -327,6 +341,20 @@
    "url": "https://www.bancaynegocios.com/claves-la-economia-venezolana-en-2026-los-hitos-de-una-reconfiguracion-aun-incierta/",
    "publicado": "2026-12-27T15:16+00:00",
    "generado": "2026-12-27T15:47+00:00",
+   "otros": []
+  },
+  {
+   "id": "f9b9f4c69bac",
+   "tipo": "titular",
+   "titular": "Proyección de Venezuela 2027: Crecimiento en el mercado aeronáutico con la suma vuelos a Italia, EE.UU y México",
+   "original": "Proyección de Venezuela 2027: Crecimiento en el mercado aeronáutico con la suma vuelos a Italia, EE.UU y México",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 6,
+   "fuente": "Ciudad Valencia",
+   "url": "https://www.ciudadvalencia.com.ve/2027-venezuela-crecimiento-aeronautico/",
+   "publicado": "2026-12-27T15:13+00:00",
+   "generado": "2026-12-27T21:52+00:00",
    "otros": []
   },
   {
@@ -4225,34 +4253,6 @@
    "url": "https://www.laradiodelsur.com.ve/mercado-de-valores-venezolano-cierra-2026-con-balance-altamente-positivo/",
    "publicado": "2026-12-23T03:01+00:00",
    "generado": "2026-12-23T04:24+00:00",
-   "otros": []
-  },
-  {
-   "id": "ecbb49bf20a4",
-   "tipo": "titular",
-   "titular": "Venezuela firma acuerdos con Shell y la brasileña Eneva para impulsar proyectos de hidrocarburos",
-   "original": "Venezuela firma acuerdos con Shell y la brasileña Eneva para impulsar proyectos de hidrocarburos",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "El Cooperante",
-   "url": "https://elcooperante.com/venezuela-firma-acuerdos-con-shell-y-la-brasilena-eneva-para-impulsar-proyectos-de-hidrocarburos/",
-   "publicado": "2026-12-23T02:49+00:00",
-   "generado": "2026-12-23T21:20+00:00",
-   "otros": []
-  },
-  {
-   "id": "a2a167edcb27",
-   "tipo": "titular",
-   "titular": "Especialista Andrés Rojas Jiménez analiza el alcance de los acuerdos energéticos de Venezuela con Shell y la brasileña Eneva",
-   "original": "Especialista Andrés Rojas Jiménez analiza el alcance de los acuerdos energéticos de Venezuela con Shell y la brasileña Eneva",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 7,
-   "fuente": "Noticias Venevisión",
-   "url": "https://noticiasvenevision.com/noticias/economia/especialista-andres-rojas-jimenez-analiza-el-alcance-de-los-acuerdos-energeticos-de-venezuela-con-shell-y-la-brasilena-eneva",
-   "publicado": "2026-12-23T02:27+00:00",
-   "generado": "2026-12-23T03:18+00:00",
    "otros": []
   }
  ]

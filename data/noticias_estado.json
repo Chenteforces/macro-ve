@@ -1,22 +1,5 @@
 {
  "vistos": {
-  "5b33a5853edd": "2026-12-23T21:20+00:00",
-  "9a14784ca2e7": "2026-12-23T21:20+00:00",
-  "d52101ec4f6d": "2026-12-23T21:20+00:00",
-  "f8864a2e8ce2": "2026-12-23T21:20+00:00",
-  "f75b7566e7a0": "2026-12-23T21:20+00:00",
-  "64cbc63624b9": "2026-12-23T21:20+00:00",
-  "325ce425a197": "2026-12-23T21:20+00:00",
-  "e38f44188bb9": "2026-12-23T21:20+00:00",
-  "93ef5fdb8ba4": "2026-12-23T21:20+00:00",
-  "d4faabaf6588": "2026-12-23T21:20+00:00",
-  "3a03925e417d": "2026-12-23T21:20+00:00",
-  "853dbf4791b2": "2026-12-23T21:20+00:00",
-  "bfb59ca8d4ab": "2026-12-23T21:20+00:00",
-  "826e1063e91c": "2026-12-23T21:20+00:00",
-  "d1c59dbf81c6": "2026-12-23T21:20+00:00",
-  "83f221441148": "2026-12-23T21:20+00:00",
-  "ecbb49bf20a4": "2026-12-23T21:20+00:00",
   "606ffa91d36b": "2026-12-23T22:12+00:00",
   "0faf66a9b8a2": "2026-12-23T22:12+00:00",
   "e4368d070c1e": "2026-12-23T22:12+00:00",
@@ -1344,27 +1327,39 @@
   "df45695711a5": "2026-12-27T21:15+00:00",
   "863f79037c5d": "2026-12-27T21:15+00:00",
   "8d5f2849e575": "2026-12-27T21:15+00:00",
-  "9f24b20770c2": "2026-12-27T21:15+00:00"
+  "9f24b20770c2": "2026-12-27T21:15+00:00",
+  "ff81d7d4f3ed": "2026-12-27T21:52+00:00",
+  "5edc2c14d537": "2026-12-27T21:52+00:00",
+  "b32551d12256": "2026-12-27T21:52+00:00",
+  "117b0a81f664": "2026-12-27T21:52+00:00",
+  "62806bd453be": "2026-12-27T21:52+00:00",
+  "56a1889d9c72": "2026-12-27T21:52+00:00",
+  "3e1392585507": "2026-12-27T21:52+00:00",
+  "a901e1554ff7": "2026-12-27T21:52+00:00",
+  "0cb0c6874bcd": "2026-12-27T21:52+00:00",
+  "f9b9f4c69bac": "2026-12-27T21:52+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-27",
-  "llamadas": 29,
-  "notas": 49
+  "llamadas": 30,
+  "notas": 51
  },
  "ultima": {
-  "hora": "2026-12-27T21:15+00:00",
-  "titulares": 234,
-  "nuevos": 8,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2026-12-27T21:52+00:00",
+  "titulares": 239,
+  "nuevos": 10,
+  "redactadas": 2,
+  "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "21:15:43 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "21:15:43 234 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
-   "21:15:43 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "21:52:53 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "21:52:53 239 titulares recientes; 10 nuevos a evaluar; 0 pendientes",
+   "21:52:53 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "21:52:59 Titular (6): Plan crediticio venezolano beneficia a más de 20.500 familias tras doblete sísmico de juni",
+   "21:53:00 Titular (6): Proyección de Venezuela 2027: Crecimiento en el mercado aeronáutico con la suma vuelos a I"
   ]
  }
 }
