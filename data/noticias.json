@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T19:24+00:00",
+ "generado": "2026-12-27T20:01+00:00",
  "notas": [
   {
    "id": "27397e05bbf6",
@@ -173,6 +173,20 @@
    "url": "https://televen.com/el-noticiero/nacionales/la-oms-y-venezuela-acuerdan-cooperacion-para-invertir-en-la-produccion-de-vacunas/",
    "publicado": "2026-12-27T17:30+00:00",
    "generado": "2026-12-27T18:37+00:00",
+   "otros": []
+  },
+  {
+   "id": "63c9101fe99c",
+   "tipo": "titular",
+   "titular": "Walid El Hage, ‘el socio CLAP’ de Alex Saab que cayó en Florida",
+   "original": "Walid El Hage, ‘el socio CLAP’ de Alex Saab que cayó en Florida",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 6,
+   "fuente": "Venezuela Informa Hoy",
+   "url": "https://venezuelainformahoy.com/walid-el-hage-el-socio-clap-de-alex-saab-que-cayo-en-florida/",
+   "publicado": "2026-12-27T17:21+00:00",
+   "generado": "2026-12-27T20:01+00:00",
    "otros": []
   },
   {
@@ -4245,20 +4259,6 @@
     "Venezuela concreta alianzas estratégicas con Shell y Eneva para impulsar el sector de hidrocarburos (Gobernación Bolivariana de Miranda |)",
     "Venezuela concreta firma de acuerdos energéticos con Shell y Eneva Energía: ¿Cuál es el impacto proyectado? (2001 Online)"
    ]
-  },
-  {
-   "id": "be5fdc330d11",
-   "tipo": "titular",
-   "titular": "Shell explorará gas en más de 2.500 km² de la Plataforma Deltana Este junto a PDVSA",
-   "original": "Shell explorará gas en más de 2.500 km² de la Plataforma Deltana Este junto a PDVSA",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "La iguana TV",
-   "url": "https://www.laiguana.tv/articulos/1673582-shell-exploracion-gas-pdvsa/",
-   "publicado": "2026-12-23T01:42+00:00",
-   "generado": "2026-12-23T02:24+00:00",
-   "otros": []
   }
  ]
 }

@@ -1,29 +1,5 @@
 {
  "vistos": {
-  "6d67e78abb45": "2026-12-23T19:57+00:00",
-  "d77c3d34dcfe": "2026-12-23T19:57+00:00",
-  "fe3270d91ee0": "2026-12-23T19:57+00:00",
-  "76abeeecc4b1": "2026-12-23T19:57+00:00",
-  "ebe93bdeb37e": "2026-12-23T19:57+00:00",
-  "89c8843dfcb3": "2026-12-23T19:57+00:00",
-  "1ba04e47ccc5": "2026-12-23T19:57+00:00",
-  "dcd9e9cd0297": "2026-12-23T19:57+00:00",
-  "ef55b137c5c0": "2026-12-23T19:57+00:00",
-  "26f882bd4cc5": "2026-12-23T19:57+00:00",
-  "a359c572a6a1": "2026-12-23T19:57+00:00",
-  "f05255a74c84": "2026-12-23T19:57+00:00",
-  "e759ccf49283": "2026-12-23T19:57+00:00",
-  "3580d36c5883": "2026-12-23T19:57+00:00",
-  "458f5880f6b0": "2026-12-23T19:57+00:00",
-  "97ee57dee6f3": "2026-12-23T19:57+00:00",
-  "4b2de16396ef": "2026-12-23T19:57+00:00",
-  "c2e63ad76b29": "2026-12-23T19:57+00:00",
-  "56d2edfa7361": "2026-12-23T19:57+00:00",
-  "e3e56fbde387": "2026-12-23T19:57+00:00",
-  "c8f2e6512e20": "2026-12-23T19:57+00:00",
-  "719906984eed": "2026-12-23T19:57+00:00",
-  "eecc395bea73": "2026-12-23T19:57+00:00",
-  "4b0f4d374e6a": "2026-12-23T19:57+00:00",
   "bea877c52e0a": "2026-12-23T20:37+00:00",
   "1dd9644dd189": "2026-12-23T20:37+00:00",
   "7f2c354b42e0": "2026-12-23T20:37+00:00",
@@ -1359,32 +1335,40 @@
   "024dc8859d88": "2026-12-27T19:24+00:00",
   "8523467a2cae": "2026-12-27T19:24+00:00",
   "7e8e67e22656": "2026-12-27T19:24+00:00",
-  "afc16a41efc2": "2026-12-27T19:24+00:00"
+  "afc16a41efc2": "2026-12-27T19:24+00:00",
+  "ba371bd8b911": "2026-12-27T20:01+00:00",
+  "4caab60fda43": "2026-12-27T20:01+00:00",
+  "4e3473596c63": "2026-12-27T20:01+00:00",
+  "9ee892361d12": "2026-12-27T20:01+00:00",
+  "63c9101fe99c": "2026-12-27T20:01+00:00",
+  "91e1b4671f6a": "2026-12-27T20:01+00:00",
+  "8c99817d842e": "2026-12-27T20:01+00:00",
+  "05146d3a2c61": "2026-12-27T20:01+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-27",
-  "llamadas": 26,
-  "notas": 45
+  "llamadas": 27,
+  "notas": 46
  },
  "ultima": {
-  "hora": "2026-12-27T19:24+00:00",
-  "titulares": 242,
-  "nuevos": 17,
-  "redactadas": 5,
+  "hora": "2026-12-27T20:01+00:00",
+  "titulares": 208,
+  "nuevos": 8,
+  "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "GN 'Venezuela inversión OR empresas OR SENIAT': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "19:24:07 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "19:24:07 242 titulares recientes; 17 nuevos a evaluar; 3 pendientes",
-   "19:24:07 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "19:24:14 Titular (7): Edmundo González alertó que el presupuesto de 2027 está desconectado de las necesidades de",
-   "19:24:14 Titular (6): Pagos Sistema Patria: bonos activos entre el 28 de diciembre y el 2 de enero",
-   "19:24:14 Titular (6): #EnVideo 📹 | Barcaza eléctrica de 80 megavatios zarpó de Curazao rumbo al Zulia para refor",
-   "19:24:14 Titular (6): ALAV confirma cronograma de reaperturas aéreas para la primera quincena de enero de 2027",
-   "19:24:14 Titular (6): Venezuela registró un crecimiento de 48% en vuelos durante 2026"
+   "20:01:10 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "20:01:10 Fuente con problema: GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "20:01:10 Fuente con problema: GN 'Venezuela inversión OR empresas OR SENIAT': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "20:01:10 208 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
+   "20:01:10 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "20:01:17 Titular (6): Walid El Hage, ‘el socio CLAP’ de Alex Saab que cayó en Florida"
   ]
  }
 }
