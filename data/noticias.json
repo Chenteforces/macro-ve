@@ -1,6 +1,50 @@
 {
- "generado": "2026-12-27T17:49+00:00",
+ "generado": "2026-12-27T18:37+00:00",
  "notas": [
+  {
+   "id": "41fe3a545dc4",
+   "tipo": "titular",
+   "titular": "Venezuela incorporó 2.079 MW al Sistema Eléctrico Nacional durante 2026",
+   "original": "Venezuela incorporó 2.079 MW al Sistema Eléctrico Nacional durante 2026",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 7,
+   "fuente": "La Radio del Sur",
+   "url": "https://www.laradiodelsur.com.ve/venezuela-incorporo-2-079-mw-al-sistema-electrico-nacional-durante-2026/",
+   "publicado": "2026-12-27T18:25+00:00",
+   "generado": "2026-12-27T18:37+00:00",
+   "otros": [
+    "Gobierno reporta reincorporación de 2.408 MW al SEN y mantiene 17.116 MW operativos (AlbertoNews)"
+   ]
+  },
+  {
+   "id": "a4f14f229bcb",
+   "tipo": "titular",
+   "titular": "El fenómeno Cashea",
+   "original": "El fenómeno Cashea",
+   "resumen": "Noel Álvarez analiza el crecimiento de Cashea, el crédito al consumo en Venezuela y sus implicaciones para la banca, los comercios y las familias.",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/cashea-venezuela-credito-consumo-sistema-bancario/",
+   "publicado": "2026-12-27T18:15+00:00",
+   "generado": "2026-12-27T18:37+00:00",
+   "otros": []
+  },
+  {
+   "id": "37242d729d79",
+   "tipo": "titular",
+   "titular": "PulsoEmpresarial CAF abre una nueva vía de financiamiento para las empresas venezolanas por USD 20 millones a través de Bancaribe",
+   "original": "PulsoEmpresarial CAF abre una nueva vía de financiamiento para las empresas venezolanas por USD 20 millones a través de Bancaribe",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 8,
+   "fuente": "El Impulso",
+   "url": "https://www.elimpulso.com/2026/12/27/pulsoempresarial-caf-abre-una-nueva-via-de-financiamiento-para-las-empresas-venezolanas-por-usd-20-millones-a-traves-de-bancaribe/",
+   "publicado": "2026-12-27T18:10+00:00",
+   "generado": "2026-12-27T18:37+00:00",
+   "otros": []
+  },
   {
    "id": "4e1de93072d6",
    "tipo": "titular",
@@ -43,6 +87,20 @@
    "url": "https://www.eluniversal.com/economia/248094/economista-pedro-palma-propone-avanzar-hacia-la-libertad-cambiaria-y-descarta-la-dolarizacion-plena",
    "publicado": "2026-12-27T17:35+00:00",
    "generado": "2026-12-27T17:49+00:00",
+   "otros": []
+  },
+  {
+   "id": "bb0b04c12dd7",
+   "tipo": "titular",
+   "titular": "La OMS y Venezuela acuerdan cooperación para invertir en la producción de vacunas",
+   "original": "La OMS y Venezuela acuerdan cooperación para invertir en la producción de vacunas",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 7,
+   "fuente": "televen.com",
+   "url": "https://televen.com/el-noticiero/nacionales/la-oms-y-venezuela-acuerdan-cooperacion-para-invertir-en-la-produccion-de-vacunas/",
+   "publicado": "2026-12-27T17:30+00:00",
+   "generado": "2026-12-27T18:37+00:00",
    "otros": []
   },
   {
@@ -309,6 +367,20 @@
    "url": "https://www.criptotendencias.com/stablecoins/dolar-binance-hoy-venezuela-27-diciembre-2026/",
    "publicado": "2026-12-27T10:31+00:00",
    "generado": "2026-12-27T13:33+00:00",
+   "otros": []
+  },
+  {
+   "id": "f71355f1a1fc",
+   "tipo": "titular",
+   "titular": "Comercio binacional alista nuevas alianzas empresariales con Venezuela en 2027",
+   "original": "Comercio binacional alista nuevas alianzas empresariales con Venezuela en 2027",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "La Opinión Cúcuta",
+   "url": "https://laopinion.co/economia/comercio-binacional-alista-nuevas-alianzas-empresariales-con-venezuela-en-2027",
+   "publicado": "2026-12-27T09:00+00:00",
+   "generado": "2026-12-27T18:37+00:00",
    "otros": []
   },
   {
@@ -4185,80 +4257,6 @@
    "publicado": "2026-12-23T00:18+00:00",
    "generado": "2026-12-23T01:30+00:00",
    "otros": []
-  },
-  {
-   "id": "e0fa39e7e212",
-   "tipo": "titular",
-   "titular": "Reingreso de Venezuela al SPG europeo beneficiará al 66% del universo arancelario en 2027",
-   "original": "Reingreso de Venezuela al SPG europeo beneficiará al 66% del universo arancelario en 2027",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 8,
-   "fuente": "Radio Nacional de Venezuela - RNV",
-   "url": "https://rnv.gob.ve/reingreso-venezuela-spg-europeo-2027/",
-   "publicado": "2026-12-22T23:54+00:00",
-   "generado": "2026-12-23T01:30+00:00",
-   "otros": [
-    "Anuncia reducción de aranceles europeos para el cacao y otros rubros nacionales (El Aragueño)"
-   ]
-  },
-  {
-   "id": "66299c227590",
-   "tipo": "titular",
-   "titular": "Valero y Citgo fueron los principales compradores de petróleo venezolano en el tercer trimestre de 2026",
-   "original": "Valero y Citgo fueron los principales compradores de petróleo venezolano en el tercer trimestre de 2026",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 8,
-   "fuente": "PETROGUIA",
-   "url": "http://www.petroguia.com/pet/noticias/petr%C3%B3leo/valero-y-citgo-fueron-los-principales-compradores-de-petr%C3%B3leo-venezolano-en-el",
-   "publicado": "2026-12-22T23:20+00:00",
-   "generado": "2026-12-22T23:33+00:00",
-   "otros": []
-  },
-  {
-   "id": "8679fa5d8cac",
-   "tipo": "titular",
-   "titular": "Industrias Iberia fortalece su capacidad productiva, comercial y tecnológica durante 2026",
-   "original": "Industrias Iberia fortalece su capacidad productiva, comercial y tecnológica durante 2026",
-   "resumen": "Industrias Iberia fortaleció durante 2026 su estructura comercial, amplió su portafolio y puso en marcha un segundo turno en una de sus líneas de producción de salsas. Estos avances, junto con el inicio de un proyecto de",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "Descifrado",
-   "url": "https://www.descifrado.com/2026/12/22/industrias-iberia-fortalece-su-capacidad-productiva-comercial-y-tecnologica-durante-2026/",
-   "publicado": "2026-12-22T23:18+00:00",
-   "generado": "2026-12-23T19:57+00:00",
-   "otros": []
-  },
-  {
-   "id": "8e36d3b0d622",
-   "tipo": "titular",
-   "titular": "Venezuela ha incorporado más de 1.100 MW termoeléctricos al SEN",
-   "original": "Venezuela ha incorporado más de 1.100 MW termoeléctricos al SEN",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 7,
-   "fuente": "La Radio del Sur",
-   "url": "https://www.laradiodelsur.com.ve/venezuela-ha-incorporado-mas-de-1-100-mw-termoelectricos-al-sen/",
-   "publicado": "2026-12-22T23:15+00:00",
-   "generado": "2026-12-23T23:35+00:00",
-   "otros": []
-  },
-  {
-   "id": "a2525014488d",
-   "tipo": "titular",
-   "titular": "Venezuela tendría un crecimiento económico de hasta 12,8% en 2027, pero la recuperación aún tardaría en llegar a los hogares",
-   "original": "Venezuela tendría un crecimiento económico de hasta 12,8% en 2027, pero la recuperación aún tardaría en llegar a los hogares",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 8,
-   "fuente": "IFM Noticias",
-   "url": "https://ifmnoticias.com/mundo/venezuela-tendria-un-crecimiento-economico-de-hasta-128por-ciento-en-2027-pero-la-recuperacion-aun-tardaria-en-llegar-a-los-hogares/",
-   "publicado": "2026-12-22T23:14+00:00",
-   "generado": "2026-12-22T23:33+00:00",
-   "otros": [
-    "Bolsa de Valores de Caracas cierra 2026 con un crecimiento importante gracias a la inversión (Ciudad Valencia)"
-   ]
   }
  ]
 }
