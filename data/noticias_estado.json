@@ -1,19 +1,5 @@
 {
  "vistos": {
-  "3bc158d74eac": "2026-12-23T04:24+00:00",
-  "9d595885ca2e": "2026-12-23T04:24+00:00",
-  "f040cf476d40": "2026-12-23T04:24+00:00",
-  "2392582140c4": "2026-12-23T04:24+00:00",
-  "d06987b2a144": "2026-12-23T04:24+00:00",
-  "c47d5989c4e0": "2026-12-23T04:24+00:00",
-  "948186038d46": "2026-12-23T04:24+00:00",
-  "f389645052f8": "2026-12-23T04:24+00:00",
-  "3b84935f5f22": "2026-12-23T04:24+00:00",
-  "e68194a898dc": "2026-12-23T04:24+00:00",
-  "4ddefd8b6866": "2026-12-23T04:24+00:00",
-  "e6b5c73a4392": "2026-12-23T04:24+00:00",
-  "09a5c8583c16": "2026-12-23T04:24+00:00",
-  "525e4d5f4083": "2026-12-23T04:24+00:00",
   "6c06ba25c7d7": "2026-12-23T05:22+00:00",
   "e6efd47b6fda": "2026-12-23T05:22+00:00",
   "03f2025527da": "2026-12-23T05:22+00:00",
@@ -1378,29 +1364,32 @@
   "47b9f876dcf4": "2026-12-27T04:23+00:00",
   "2acf07017090": "2026-12-27T04:23+00:00",
   "3150b400593c": "2026-12-27T04:23+00:00",
-  "2a57e3096b5f": "2026-12-27T04:23+00:00"
+  "2a57e3096b5f": "2026-12-27T04:23+00:00",
+  "870ba2da6c41": "2026-12-27T05:19+00:00",
+  "9bbec169a867": "2026-12-27T05:19+00:00",
+  "30db2ca65426": "2026-12-27T05:19+00:00",
+  "9f040eda38f1": "2026-12-27T05:19+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-27",
-  "llamadas": 5,
+  "llamadas": 7,
   "notas": 4
  },
  "ultima": {
-  "hora": "2026-12-27T04:23+00:00",
-  "titulares": 231,
-  "nuevos": 9,
-  "redactadas": 2,
-  "avisos": 1,
+  "hora": "2026-12-27T05:19+00:00",
+  "titulares": 230,
+  "nuevos": 4,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "04:23:56 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "04:23:56 231 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
-   "04:23:56 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "04:24:03 Titular (9): Venezuela firma acuerdos petroleros y gasíferos con Shell y Eneva",
-   "04:24:03 Titular (8): Reestructurar PDVSA es urgente"
+   "05:19:16 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "05:19:16 230 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
+   "05:19:16 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "05:19:18 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try "
   ]
  }
 }
