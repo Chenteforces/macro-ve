@@ -1,6 +1,34 @@
 {
- "generado": "2026-12-27T16:33+00:00",
+ "generado": "2026-12-27T17:15+00:00",
  "notas": [
+  {
+   "id": "30ee25297784",
+   "tipo": "titular",
+   "titular": "Venezuela gestiona nuevas rutas aéreas con Italia, México y EEUU para inicios de 2027",
+   "original": "Venezuela gestiona nuevas rutas aéreas con Italia, México y EEUU para inicios de 2027",
+   "resumen": "El Ministerio de Transporte trabaja en la activación de nuevas conexiones aéreas internacionales con Italia, México y Estados Unidos, previstas para iniciar operaciones durante el primer trimestre de 2027. Así lo adelant",
+   "categoria": "Internacional",
+   "puntaje": 6,
+   "fuente": "Descifrado",
+   "url": "https://www.descifrado.com/2026/12/27/venezuela-gestiona-nuevas-rutas-aereas-con-italia-mexico-y-eeuu-para-inicios-de-2027/",
+   "publicado": "2026-12-27T17:01+00:00",
+   "generado": "2026-12-27T17:15+00:00",
+   "otros": []
+  },
+  {
+   "id": "0e5c7d6585ec",
+   "tipo": "titular",
+   "titular": "SLB inicia un programa de tres años para intervenir pozos para Shell en Venezuela",
+   "original": "SLB inicia un programa de tres años para intervenir pozos para Shell en Venezuela",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Revista Digital Minera REDIMIN",
+   "url": "https://www.redimin.cl/slb-inicia-un-programa-de-tres-anos-para-intervenir-pozos-para-shell-en-venezuela",
+   "publicado": "2026-12-27T16:43+00:00",
+   "generado": "2026-12-27T17:15+00:00",
+   "otros": []
+  },
   {
    "id": "6a67d28da5fe",
    "tipo": "titular",
@@ -4231,34 +4259,6 @@
    "fuente": "Finanzas Digital",
    "url": "https://finanzasdigital.com/tasa-de-cambio-bcv-23-diciembre-2026/",
    "publicado": "2026-12-22T21:28+00:00",
-   "generado": "2026-12-22T22:10+00:00",
-   "otros": []
-  },
-  {
-   "id": "4ecce05c7f84",
-   "tipo": "titular",
-   "titular": "Primera barcaza eléctrica para el Zulia llega a Curazao y avanza hacia Venezuela",
-   "original": "Primera barcaza eléctrica para el Zulia llega a Curazao y avanza hacia Venezuela",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "Noticia al Dia",
-   "url": "https://www.noticialdia.com/zulia/primera-barcaza-electrica-para-el-zulia-llega-a-curazao-y-avanza-hacia-venezuela/",
-   "publicado": "2026-12-22T21:22+00:00",
-   "generado": "2026-12-23T06:19+00:00",
-   "otros": []
-  },
-  {
-   "id": "f2ef8958c72e",
-   "tipo": "titular",
-   "titular": "Estelar Latinoamérica obtiene el Registro IOSA, el más alto estándar internacional de seguridad operacional",
-   "original": "Estelar Latinoamérica obtiene el Registro IOSA, el más alto estándar internacional de seguridad operacional",
-   "resumen": "Estelar Latinoamérica, C.A. obtuvo el Registro IOSA (IATA Operational Safety Audit), tras completar satisfactoriamente una exhaustiva auditoría internacional realizada bajo los estándares de la Asociación de Transporte A",
-   "categoria": "Empresas e inversión",
-   "puntaje": 6,
-   "fuente": "Descifrado",
-   "url": "https://www.descifrado.com/2026/12/22/estelar-latinoamerica-obtiene-el-registro-iosa-el-mas-alto-estandar-internacional-de-seguridad-operacional/",
-   "publicado": "2026-12-22T21:20+00:00",
    "generado": "2026-12-22T22:10+00:00",
    "otros": []
   }

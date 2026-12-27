@@ -1372,17 +1372,28 @@
   "415c3916fc3e": "2026-12-27T16:33+00:00",
   "3971d5b5b2d0": "2026-12-27T16:33+00:00",
   "da1d4d96f5d8": "2026-12-27T16:33+00:00",
-  "bf42267e8262": "2026-12-27T16:33+00:00"
+  "bf42267e8262": "2026-12-27T16:33+00:00",
+  "30ee25297784": "2026-12-27T17:15+00:00",
+  "bd29b194b785": "2026-12-27T17:15+00:00",
+  "c7b8aae3a5de": "2026-12-27T17:15+00:00",
+  "0e5c7d6585ec": "2026-12-27T17:15+00:00",
+  "fea5136d337e": "2026-12-27T17:15+00:00",
+  "836fd884dbea": "2026-12-27T17:15+00:00",
+  "409b82327094": "2026-12-27T17:15+00:00",
+  "f0d6fd12440b": "2026-12-27T17:15+00:00",
+  "5af968dd2957": "2026-12-27T17:15+00:00",
+  "f877f478db8a": "2026-12-27T17:15+00:00",
+  "bec9918cbd5f": "2026-12-27T17:15+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-27",
-  "llamadas": 22,
-  "notas": 28
+  "llamadas": 23,
+  "notas": 30
  },
  "ultima": {
-  "hora": "2026-12-27T16:33+00:00",
-  "titulares": 247,
+  "hora": "2026-12-27T17:15+00:00",
+  "titulares": 246,
   "nuevos": 11,
   "redactadas": 2,
   "avisos": 1,
@@ -1390,11 +1401,11 @@
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "16:33:16 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "16:33:16 247 titulares recientes; 11 nuevos a evaluar; 0 pendientes",
-   "16:33:16 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "16:33:23 Titular (7): Militares venezolanos manejan 25 empresas sin ninguna fiscalización",
-   "16:33:23 Titular (7): Proyectan sustituir 30% de importaciones agrícolas con comunas"
+   "17:15:05 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "17:15:05 246 titulares recientes; 11 nuevos a evaluar; 0 pendientes",
+   "17:15:05 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "17:15:12 Titular (9): SLB inicia un programa de tres años para intervenir pozos para Shell en Venezuela",
+   "17:15:12 Titular (6): Venezuela gestiona nuevas rutas aéreas con Italia, México y EEUU para inicios de 2027"
   ]
  }
 }
