@@ -1,18 +1,5 @@
 {
  "vistos": {
-  "7c8e148097d5": "2026-12-23T14:49+00:00",
-  "ecdd63a46dff": "2026-12-23T14:49+00:00",
-  "1bc37dc98ed7": "2026-12-23T14:49+00:00",
-  "7186f6bf3d82": "2026-12-23T14:49+00:00",
-  "f633ae1adec2": "2026-12-23T14:49+00:00",
-  "bf5c03784cc9": "2026-12-23T14:49+00:00",
-  "409fd378d231": "2026-12-23T14:49+00:00",
-  "1c949a025c52": "2026-12-23T14:49+00:00",
-  "51025a14b20d": "2026-12-23T14:49+00:00",
-  "ecb23c967ea4": "2026-12-23T14:49+00:00",
-  "d5c05c639d39": "2026-12-23T14:49+00:00",
-  "a29bde3ef5cb": "2026-12-23T14:49+00:00",
-  "37903ff07ce1": "2026-12-23T14:49+00:00",
   "c8a95c320db0": "2026-12-23T15:44+00:00",
   "b8413f808e7e": "2026-12-23T15:44+00:00",
   "2a083c45b48f": "2026-12-23T15:44+00:00",
@@ -1374,30 +1361,39 @@
   "a6988380ec4e": "2026-12-27T14:19+00:00",
   "370f44837a0a": "2026-12-27T14:19+00:00",
   "cc29a6a327d0": "2026-12-27T14:19+00:00",
-  "167f1fcc3bea": "2026-12-27T14:19+00:00"
+  "167f1fcc3bea": "2026-12-27T14:19+00:00",
+  "cd4c9dcff54a": "2026-12-27T15:03+00:00",
+  "d4bb5fc569d0": "2026-12-27T15:03+00:00",
+  "660145b7af16": "2026-12-27T15:03+00:00",
+  "235046203a0b": "2026-12-27T15:03+00:00",
+  "caee1eaf38b8": "2026-12-27T15:03+00:00",
+  "78aea3e48a44": "2026-12-27T15:03+00:00",
+  "6d9379645498": "2026-12-27T15:03+00:00",
+  "3b50519b5717": "2026-12-27T15:03+00:00",
+  "ad2a0e6e0b7a": "2026-12-27T15:03+00:00",
+  "0de34d2c6f0d": "2026-12-27T15:03+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-27",
-  "llamadas": 18,
-  "notas": 19
+  "llamadas": 19,
+  "notas": 21
  },
  "ultima": {
-  "hora": "2026-12-27T14:19+00:00",
-  "titulares": 251,
-  "nuevos": 16,
-  "redactadas": 3,
+  "hora": "2026-12-27T15:03+00:00",
+  "titulares": 255,
+  "nuevos": 10,
+  "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "14:19:05 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "14:19:05 251 titulares recientes; 16 nuevos a evaluar; 0 pendientes",
-   "14:19:05 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "14:19:15 Titular (7): La SUNDDE, discriminación de precios y CASHEA",
-   "14:19:15 Titular (7): ¿Un ataque de Estados Unidos a Cuba haría subir el precio del petróleo? Todo lo que debes ",
-   "14:19:15 Titular (6): Usuarios denunciaron débitos no autorizados de sus cuentas en Bancaribe"
+   "15:03:26 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "15:03:26 255 titulares recientes; 10 nuevos a evaluar; 0 pendientes",
+   "15:03:26 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "15:03:33 Titular (8): ¿Cuánto podría crecer la economía de Venezuela en 2027?",
+   "15:03:33 Titular (7): Logros 2026: Programa Emprender Juntos supera los $1.113 millones en financiamiento y regi"
   ]
  }
 }
