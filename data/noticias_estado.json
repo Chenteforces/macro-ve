@@ -1,14 +1,5 @@
 {
  "vistos": {
-  "6c06ba25c7d7": "2026-12-23T05:22+00:00",
-  "e6efd47b6fda": "2026-12-23T05:22+00:00",
-  "03f2025527da": "2026-12-23T05:22+00:00",
-  "a22c982b4996": "2026-12-23T05:22+00:00",
-  "ceddbd0421e9": "2026-12-23T05:22+00:00",
-  "73fb87c4cd6c": "2026-12-23T05:22+00:00",
-  "8d65f85a51fe": "2026-12-23T05:22+00:00",
-  "0cdb41858b8f": "2026-12-23T05:22+00:00",
-  "19bbf5a4abb9": "2026-12-23T05:22+00:00",
   "168bef7cbd71": "2026-12-23T06:19+00:00",
   "d1bf795508b2": "2026-12-23T06:19+00:00",
   "4ecce05c7f84": "2026-12-23T06:19+00:00",
@@ -1368,28 +1359,34 @@
   "870ba2da6c41": "2026-12-27T05:19+00:00",
   "9bbec169a867": "2026-12-27T05:19+00:00",
   "30db2ca65426": "2026-12-27T05:19+00:00",
-  "9f040eda38f1": "2026-12-27T05:19+00:00"
+  "9f040eda38f1": "2026-12-27T05:19+00:00",
+  "59204b4aa541": "2026-12-27T06:11+00:00",
+  "d4008992fd08": "2026-12-27T06:11+00:00",
+  "dcf280557a92": "2026-12-27T06:11+00:00",
+  "6233d1405130": "2026-12-27T06:11+00:00",
+  "bfeebdab6510": "2026-12-27T06:11+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-27",
-  "llamadas": 7,
-  "notas": 4
+  "llamadas": 8,
+  "notas": 6
  },
  "ultima": {
-  "hora": "2026-12-27T05:19+00:00",
-  "titulares": 230,
-  "nuevos": 4,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2026-12-27T06:11+00:00",
+  "titulares": 229,
+  "nuevos": 5,
+  "redactadas": 2,
+  "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "05:19:16 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "05:19:16 230 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
-   "05:19:16 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "05:19:18 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try "
+   "06:11:40 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "06:11:40 229 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
+   "06:11:40 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "06:11:46 Titular (7): Qué esperar en el 2027",
+   "06:11:46 Titular (7): Del envío familiar al pago a proveedores: así mueve Dinamicash el dinero entre países"
   ]
  }
 }

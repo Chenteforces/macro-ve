@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-27T04:23+00:00",
+ "generado": "2026-12-27T06:11+00:00",
  "notas": [
+  {
+   "id": "59204b4aa541",
+   "tipo": "titular",
+   "titular": "Qué esperar en el 2027",
+   "original": "Qué esperar en el 2027",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 7,
+   "fuente": "El Nacional",
+   "url": "https://www.elnacional.com/columnas/2026/12/que-esperar-en-el-2027/",
+   "publicado": "2026-12-27T05:21+00:00",
+   "generado": "2026-12-27T06:11+00:00",
+   "otros": []
+  },
   {
    "id": "123cd611bd7b",
    "tipo": "titular",
@@ -55,6 +69,20 @@
    "url": "https://www.elnacional.com/2026/12/sector-farmaceutico-venezolano-crecio-1481-entre-enero-y-noviembre-de-2026/",
    "publicado": "2026-12-27T00:10+00:00",
    "generado": "2026-12-27T00:15+00:00",
+   "otros": []
+  },
+  {
+   "id": "bfeebdab6510",
+   "tipo": "titular",
+   "titular": "Del envío familiar al pago a proveedores: así mueve Dinamicash el dinero entre países",
+   "original": "Del envío familiar al pago a proveedores: así mueve Dinamicash el dinero entre países",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "https://ecosistemag.com/",
+   "url": "https://ecosistemag.com/economia-y-finanzas-dinamicash-pagos-internacionales/",
+   "publicado": "2026-12-26T23:21+00:00",
+   "generado": "2026-12-27T06:11+00:00",
    "otros": []
   },
   {
@@ -4244,34 +4272,6 @@
    "otros": [
     "Petrolera SLB amplía sus operaciones en Venezuela con nuevo contrato para Shell (Descifrado)"
    ]
-  },
-  {
-   "id": "79938a02144c",
-   "tipo": "titular",
-   "titular": "Conindustria proyecta que sector manufacturero alcazará un crecimiento de 14% para 2027",
-   "original": "Conindustria proyecta que sector manufacturero alcazará un crecimiento de 14% para 2027",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 8,
-   "fuente": "EL UNIVERSAL",
-   "url": "https://www.eluniversal.com/economia/247858/conindustria-proyecta-un-crecimiento-industrial-de-14-para-2027",
-   "publicado": "2026-12-22T17:05+00:00",
-   "generado": "2026-12-22T17:18+00:00",
-   "otros": []
-  },
-  {
-   "id": "7817a8e16651",
-   "tipo": "titular",
-   "titular": "Luigi Pisella estima un crecimiento de 7 % a 9 % en la economía venezolana en 2027",
-   "original": "Luigi Pisella estima un crecimiento de 7 % a 9 % en la economía venezolana en 2027",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 8,
-   "fuente": "Radio America",
-   "url": "https://radioamerica.com.ve/luigi-pisella-estima-un-crecimiento-de-7-a-9-en-la-economia-venezolana-en-2027/",
-   "publicado": "2026-12-22T16:59+00:00",
-   "generado": "2026-12-23T00:17+00:00",
-   "otros": []
   }
  ]
 }
