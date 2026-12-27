@@ -1,6 +1,34 @@
 {
- "generado": "2026-12-27T01:26+00:00",
+ "generado": "2026-12-27T04:23+00:00",
  "notas": [
+  {
+   "id": "123cd611bd7b",
+   "tipo": "titular",
+   "titular": "Reestructurar PDVSA es urgente",
+   "original": "Reestructurar PDVSA es urgente",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "EL UNIVERSAL",
+   "url": "https://www.eluniversal.com/el-universal/248063/reestructurar-pdvsa-es-urgente",
+   "publicado": "2026-12-27T04:02+00:00",
+   "generado": "2026-12-27T04:23+00:00",
+   "otros": []
+  },
+  {
+   "id": "2acf07017090",
+   "tipo": "titular",
+   "titular": "Venezuela firma acuerdos petroleros y gasíferos con Shell y Eneva",
+   "original": "Venezuela firma acuerdos petroleros y gasíferos con Shell y Eneva",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "ContraRéplica",
+   "url": "https://www.contrareplica.mx/nota-Venezuela-firma-acuerdos-petroleros-y-gasiferos-con-Shell-y-Eneva-2026261219",
+   "publicado": "2026-12-27T01:55+00:00",
+   "generado": "2026-12-27T04:23+00:00",
+   "otros": []
+  },
   {
    "id": "eb06482182b6",
    "tipo": "titular",
@@ -4243,38 +4271,6 @@
    "url": "https://radioamerica.com.ve/luigi-pisella-estima-un-crecimiento-de-7-a-9-en-la-economia-venezolana-en-2027/",
    "publicado": "2026-12-22T16:59+00:00",
    "generado": "2026-12-23T00:17+00:00",
-   "otros": []
-  },
-  {
-   "id": "edeeffe3be7e",
-   "tipo": "titular",
-   "titular": "TSJ ordena embargo millonario contra Inversiones Dahmo tras demanda de Petroboscán",
-   "original": "TSJ ordena embargo millonario contra Inversiones Dahmo tras demanda de Petroboscán",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "Diario Versión Final",
-   "url": "https://diarioversionfinal.com/politica-dinero/tsj-ordena-embargo-millonario-contra-inversiones-dahmo-tras-demanda-de-petroboscan/",
-   "publicado": "2026-12-22T16:57+00:00",
-   "generado": "2026-12-22T18:11+00:00",
-   "otros": [
-    "TSJ ordena embargo por mÃ¡s de 3,4 millones de dÃ³lares contra Inversiones Dahmo tras demanda de empresa mixta de PDVSA y Chevron (Aporrea)",
-    "Venezuela anuncia la reducción de aranceles europeos a productos venezolanos (Yahoo)",
-    "TSJ ordena embargo por más de 3,4 millones de dólares contra contratista de Petroboscán (Primera Edición Col)"
-   ]
-  },
-  {
-   "id": "0054e1d81b99",
-   "tipo": "titular",
-   "titular": "Venezuela busca potenciar sus ventas al mercado europeo",
-   "original": "Venezuela busca potenciar sus ventas al mercado europeo",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 7,
-   "fuente": "Agroempresario",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcmw1cE5kSG9paXI1R3BoQW0tNDVVZ2pLODNReXVMWWZla2VsMTVlYUtnZDFETUt3TC1LSWh2QVctTGpsR3VVN2pFMUtTNHlwbkhaTU9WbWpwaUpjNUJZeTZfcUtyT1EtdWpwa0pNdkFmWk01dmY2RHJmZUN4aHRqLVBJejBUTVFaQkZpVGtYS1FVTXVTQkVOZ2xYLWtrSEFlVHBj?oc=5",
-   "publicado": "2026-12-22T16:51+00:00",
-   "generado": "2026-12-22T18:11+00:00",
    "otros": []
   }
  ]

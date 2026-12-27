@@ -1369,27 +1369,38 @@
   "305db494859e": "2026-12-27T02:17+00:00",
   "8525c16e3a52": "2026-12-27T03:19+00:00",
   "bbdf15c0f6f5": "2026-12-27T03:19+00:00",
-  "5e90532cb0c2": "2026-12-27T03:19+00:00"
+  "5e90532cb0c2": "2026-12-27T03:19+00:00",
+  "56d94bdf9d59": "2026-12-27T04:23+00:00",
+  "123cd611bd7b": "2026-12-27T04:23+00:00",
+  "f093aa581739": "2026-12-27T04:23+00:00",
+  "e3215df58cfd": "2026-12-27T04:23+00:00",
+  "3460b22bc4b4": "2026-12-27T04:23+00:00",
+  "47b9f876dcf4": "2026-12-27T04:23+00:00",
+  "2acf07017090": "2026-12-27T04:23+00:00",
+  "3150b400593c": "2026-12-27T04:23+00:00",
+  "2a57e3096b5f": "2026-12-27T04:23+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-27",
-  "llamadas": 4,
-  "notas": 2
+  "llamadas": 5,
+  "notas": 4
  },
  "ultima": {
-  "hora": "2026-12-27T03:19+00:00",
-  "titulares": 236,
-  "nuevos": 3,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2026-12-27T04:23+00:00",
+  "titulares": 231,
+  "nuevos": 9,
+  "redactadas": 2,
+  "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "03:19:42 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "03:19:42 236 titulares recientes; 3 nuevos a evaluar; 0 pendientes",
-   "03:19:42 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "04:23:56 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "04:23:56 231 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
+   "04:23:56 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "04:24:03 Titular (9): Venezuela firma acuerdos petroleros y gasíferos con Shell y Eneva",
+   "04:24:03 Titular (8): Reestructurar PDVSA es urgente"
   ]
  }
 }
