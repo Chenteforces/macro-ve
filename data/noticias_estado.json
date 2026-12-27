@@ -1,9 +1,5 @@
 {
  "vistos": {
-  "d4abd6651fbf": "2026-12-23T09:33+00:00",
-  "4fa932f41a39": "2026-12-23T09:33+00:00",
-  "3fd67570d5d9": "2026-12-23T09:33+00:00",
-  "ec583c9fbf40": "2026-12-23T09:33+00:00",
   "773e366b544b": "2026-12-23T10:31+00:00",
   "9bdb8b60218f": "2026-12-23T10:31+00:00",
   "1ab6efda056f": "2026-12-23T11:17+00:00",
@@ -1362,29 +1358,28 @@
   "5637c5075ff5": "2026-12-27T08:56+00:00",
   "72fbeb289c46": "2026-12-27T08:56+00:00",
   "27f3e8e9a81f": "2026-12-27T08:56+00:00",
-  "65626f4678c7": "2026-12-27T08:56+00:00"
+  "65626f4678c7": "2026-12-27T08:56+00:00",
+  "4df68da824d2": "2026-12-27T09:35+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-27",
-  "llamadas": 11,
+  "llamadas": 12,
   "notas": 10
  },
  "ultima": {
-  "hora": "2026-12-27T08:56+00:00",
-  "titulares": 227,
-  "nuevos": 7,
-  "redactadas": 2,
-  "avisos": 1,
+  "hora": "2026-12-27T09:35+00:00",
+  "titulares": 229,
+  "nuevos": 1,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "08:56:58 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "08:56:58 227 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
-   "08:56:58 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "08:57:05 Titular (8): José Vival: La reforma fiscal en Venezuela a partir del 1 de enero del 2027",
-   "08:57:05 Titular (6): Autoridades habilitan nuevo puente que conecta importante zona del sector agrícola naciona"
+   "09:35:41 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "09:35:41 229 titulares recientes; 1 nuevos a evaluar; 0 pendientes",
+   "09:35:42 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
