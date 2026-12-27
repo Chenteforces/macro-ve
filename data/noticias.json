@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-27T23:14+00:00",
+ "generado": "2026-12-27T23:49+00:00",
  "notas": [
+  {
+   "id": "974f8726c45c",
+   "tipo": "titular",
+   "titular": "Propietarios exigen la devolución de finca intervenida en Monagas en 2015",
+   "original": "Propietarios exigen la devolución de finca intervenida en Monagas en 2015",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "Noticias de Aquí",
+   "url": "https://noticiasdeaqui.co/2026/12/27/propietarios-exigen-la-devolucion-de-finca-intervenida-en-monagas-en-2015/",
+   "publicado": "2026-12-27T23:11+00:00",
+   "generado": "2026-12-27T23:49+00:00",
+   "otros": []
+  },
   {
    "id": "c29fd8818b1e",
    "tipo": "titular",
@@ -4239,20 +4253,6 @@
    "url": "https://elinformadorve.com/23/12/2026/actualidad/venezuela-firma-acuerdos-con-shell-y-eneva-para-impulsar-proyectos-de-hidrocarburos/",
    "publicado": "2026-12-23T10:16+00:00",
    "generado": "2026-12-24T06:35+00:00",
-   "otros": []
-  },
-  {
-   "id": "25f3bae9cddb",
-   "tipo": "titular",
-   "titular": "¿Cuánto puede pagar realmente Venezuela y qué tipo de acuerdo evitaría comprometer la recuperación económica?",
-   "original": "¿Cuánto puede pagar realmente Venezuela y qué tipo de acuerdo evitaría comprometer la recuperación económica?",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 8,
-   "fuente": "Bloomberg Línea",
-   "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/cuanto-puede-pagar-realmente-venezuela-y-que-tipo-de-acuerdo-evitaria-comprometer-la-recuperacion-economica/",
-   "publicado": "2026-12-23T07:09+00:00",
-   "generado": "2026-12-23T07:43+00:00",
    "otros": []
   }
  ]
