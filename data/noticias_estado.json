@@ -1,14 +1,5 @@
 {
  "vistos": {
-  "317566c41772": "2026-12-23T11:59+00:00",
-  "f56190fdfb7c": "2026-12-23T11:59+00:00",
-  "c25c5b44dafe": "2026-12-23T11:59+00:00",
-  "5edac8a7be6f": "2026-12-23T11:59+00:00",
-  "1e11f0a6b83f": "2026-12-23T11:59+00:00",
-  "d0bbf4786f3e": "2026-12-23T11:59+00:00",
-  "49ad34698905": "2026-12-23T11:59+00:00",
-  "4ed5bfb94084": "2026-12-23T11:59+00:00",
-  "7ff7d5f37a98": "2026-12-23T11:59+00:00",
   "214b2ce23cfa": "2026-12-23T12:55+00:00",
   "458321a0654d": "2026-12-23T12:55+00:00",
   "71b2bd53ebda": "2026-12-23T12:55+00:00",
@@ -1365,31 +1356,39 @@
   "6f792b9c5709": "2026-12-27T11:50+00:00",
   "0f1a7ddc13c6": "2026-12-27T11:50+00:00",
   "e6aaa7cde82b": "2026-12-27T11:50+00:00",
-  "227206b18cff": "2026-12-27T11:50+00:00"
+  "227206b18cff": "2026-12-27T11:50+00:00",
+  "76480233a540": "2026-12-27T12:44+00:00",
+  "0e849d86de58": "2026-12-27T12:44+00:00",
+  "bd7d242a929b": "2026-12-27T12:44+00:00",
+  "edbc79e3f521": "2026-12-27T12:44+00:00",
+  "0ff2df1685b6": "2026-12-27T12:44+00:00",
+  "39fa958841a1": "2026-12-27T12:44+00:00",
+  "641ecd2a2466": "2026-12-27T12:44+00:00",
+  "43a5a823e407": "2026-12-27T12:44+00:00",
+  "b12ac54d2fb7": "2026-12-27T12:44+00:00",
+  "a87c6c6444af": "2026-12-27T12:44+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-27",
-  "llamadas": 15,
-  "notas": 10
+  "llamadas": 16,
+  "notas": 12
  },
  "ultima": {
-  "hora": "2026-12-27T11:50+00:00",
-  "titulares": 198,
-  "nuevos": 8,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2026-12-27T12:44+00:00",
+  "titulares": 237,
+  "nuevos": 10,
+  "redactadas": 2,
+  "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'economía Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "11:51:04 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "11:51:04 Fuente con problema: GN 'economía Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "11:51:04 Fuente con problema: GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "11:51:04 198 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
-   "11:51:05 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "12:44:24 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "12:44:24 237 titulares recientes; 10 nuevos a evaluar; 0 pendientes",
+   "12:44:24 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "12:44:35 Titular (7): Suben los precios del pollo y cochino para las hallacas en Caracas",
+   "12:44:35 Titular (7): Un imperio de 25 empresas: el negocio de la FANB que ocultó el ministro de Defensa de Vene"
   ]
  }
 }

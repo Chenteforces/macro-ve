@@ -1,6 +1,34 @@
 {
- "generado": "2026-12-27T08:56+00:00",
+ "generado": "2026-12-27T12:44+00:00",
  "notas": [
+  {
+   "id": "0e849d86de58",
+   "tipo": "titular",
+   "titular": "Suben los precios del pollo y cochino para las hallacas en Caracas",
+   "original": "Suben los precios del pollo y cochino para las hallacas en Caracas",
+   "resumen": "",
+   "categoria": "Precios",
+   "puntaje": 7,
+   "fuente": "Crónica Uno",
+   "url": "https://cronica.uno/ingredientes-hallacas-suben-precio-caracas/",
+   "publicado": "2026-12-27T12:30+00:00",
+   "generado": "2026-12-27T12:44+00:00",
+   "otros": []
+  },
+  {
+   "id": "edbc79e3f521",
+   "tipo": "titular",
+   "titular": "Un imperio de 25 empresas: el negocio de la FANB que ocultó el ministro de Defensa de Venezuela en su reciente anuncio",
+   "original": "Un imperio de 25 empresas: el negocio de la FANB que ocultó el ministro de Defensa de Venezuela en su reciente anuncio",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/venezuela/2026/12/27/un-imperio-de-25-empresas-el-negocio-de-la-fanb-que-oculto-el-ministro-de-defensa-de-venezuela-en-su-reciente-anuncio/",
+   "publicado": "2026-12-27T12:06+00:00",
+   "generado": "2026-12-27T12:44+00:00",
+   "otros": []
+  },
   {
    "id": "2d5210d20cc4",
    "tipo": "titular",
@@ -4238,34 +4266,6 @@
    "url": "https://www.diariojornada.com.ar/429300/internacional/dos_mineras_pelean_por_el_oro_venezolano_trump_queda_en_el_medio",
    "publicado": "2026-12-22T18:22+00:00",
    "generado": "2026-12-23T18:12+00:00",
-   "otros": []
-  },
-  {
-   "id": "cbe2ba93229f",
-   "tipo": "titular",
-   "titular": "Estiman que Nueva Esparta cerrara el año con un crecimiento del 88% en el flujo de pasajeros aéreos",
-   "original": "Estiman que Nueva Esparta cerrara el año con un crecimiento del 88% en el flujo de pasajeros aéreos",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 6,
-   "fuente": "Banca y Negocios",
-   "url": "https://www.bancaynegocios.com/estiman-que-nueva-esparta-cerrara-el-ano-con-un-crecimiento-del-88-porciento-en-el-flujo-de-pasajeros-aereos/",
-   "publicado": "2026-12-22T18:03+00:00",
-   "generado": "2026-12-22T23:33+00:00",
-   "otros": []
-  },
-  {
-   "id": "efa62ac03519",
-   "tipo": "titular",
-   "titular": "CAF y Bancaribe abren línea de USD 20 MM para empresas venezolana",
-   "original": "CAF y Bancaribe abren línea de USD 20 MM para empresas venezolana",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 9,
-   "fuente": "Confirmado",
-   "url": "https://confirmado.com.ve/caf-y-bancaribe-abren-linea-de-usd-20-mm-para-empresas-venezolana/",
-   "publicado": "2026-12-22T17:46+00:00",
-   "generado": "2026-12-22T18:11+00:00",
    "otros": []
   }
  ]
