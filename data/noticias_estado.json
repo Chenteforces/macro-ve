@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "1ab6efda056f": "2026-12-23T11:17+00:00",
-  "e9462bd62108": "2026-12-23T11:17+00:00",
-  "af20e22c5641": "2026-12-23T11:17+00:00",
-  "9af45214cb82": "2026-12-23T11:17+00:00",
-  "e4ff363d1e4f": "2026-12-23T11:17+00:00",
   "317566c41772": "2026-12-23T11:59+00:00",
   "f56190fdfb7c": "2026-12-23T11:59+00:00",
   "c25c5b44dafe": "2026-12-23T11:59+00:00",
@@ -1362,27 +1357,39 @@
   "81d428673636": "2026-12-27T10:19+00:00",
   "fca064bb7af8": "2026-12-27T11:02+00:00",
   "ebd9e81ef050": "2026-12-27T11:02+00:00",
-  "1763bab0c4bb": "2026-12-27T11:02+00:00"
+  "1763bab0c4bb": "2026-12-27T11:02+00:00",
+  "8783bbd00fa0": "2026-12-27T11:50+00:00",
+  "409798ac69b0": "2026-12-27T11:50+00:00",
+  "4e5640cab582": "2026-12-27T11:50+00:00",
+  "7762d788984d": "2026-12-27T11:50+00:00",
+  "6f792b9c5709": "2026-12-27T11:50+00:00",
+  "0f1a7ddc13c6": "2026-12-27T11:50+00:00",
+  "e6aaa7cde82b": "2026-12-27T11:50+00:00",
+  "227206b18cff": "2026-12-27T11:50+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-27",
-  "llamadas": 14,
+  "llamadas": 15,
   "notas": 10
  },
  "ultima": {
-  "hora": "2026-12-27T11:02+00:00",
-  "titulares": 231,
-  "nuevos": 3,
+  "hora": "2026-12-27T11:50+00:00",
+  "titulares": 198,
+  "nuevos": 8,
   "redactadas": 0,
   "avisos": 0,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'economía Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "11:02:46 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "11:02:46 231 titulares recientes; 3 nuevos a evaluar; 0 pendientes",
-   "11:02:46 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "11:51:04 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "11:51:04 Fuente con problema: GN 'economía Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "11:51:04 Fuente con problema: GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "11:51:04 198 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
+   "11:51:05 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
