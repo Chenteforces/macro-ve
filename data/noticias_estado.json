@@ -1,14 +1,5 @@
 {
  "vistos": {
-  "214b2ce23cfa": "2026-12-23T12:55+00:00",
-  "458321a0654d": "2026-12-23T12:55+00:00",
-  "71b2bd53ebda": "2026-12-23T12:55+00:00",
-  "ae0d3ea5b91f": "2026-12-23T12:55+00:00",
-  "9cba47b8bbe6": "2026-12-23T12:55+00:00",
-  "1985353ca564": "2026-12-23T12:55+00:00",
-  "3588db5c0bf0": "2026-12-23T12:55+00:00",
-  "586342c3c20a": "2026-12-23T12:55+00:00",
-  "3eb9fb4f71ba": "2026-12-23T12:55+00:00",
   "462491be6d28": "2026-12-23T13:56+00:00",
   "550ae46287c3": "2026-12-23T13:56+00:00",
   "05fade4d3c76": "2026-12-23T13:56+00:00",
@@ -1366,29 +1357,44 @@
   "641ecd2a2466": "2026-12-27T12:44+00:00",
   "43a5a823e407": "2026-12-27T12:44+00:00",
   "b12ac54d2fb7": "2026-12-27T12:44+00:00",
-  "a87c6c6444af": "2026-12-27T12:44+00:00"
+  "a87c6c6444af": "2026-12-27T12:44+00:00",
+  "5b2f733bd526": "2026-12-27T13:33+00:00",
+  "fe1cdb9c8546": "2026-12-27T13:33+00:00",
+  "fc9e34c765d9": "2026-12-27T13:33+00:00",
+  "f06dd3ca1256": "2026-12-27T13:33+00:00",
+  "7a3280106c3c": "2026-12-27T13:33+00:00",
+  "5047f2a82cbe": "2026-12-27T13:33+00:00",
+  "3ff5c10795cb": "2026-12-27T13:33+00:00",
+  "739cb91b6e23": "2026-12-27T13:33+00:00",
+  "76206047b228": "2026-12-27T13:33+00:00",
+  "a408555b4c7e": "2026-12-27T13:33+00:00",
+  "65788c11c86e": "2026-12-27T13:33+00:00",
+  "e9ac9f573d70": "2026-12-27T13:33+00:00",
+  "2f57b3ec8740": "2026-12-27T13:33+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-27",
-  "llamadas": 16,
-  "notas": 12
+  "llamadas": 17,
+  "notas": 16
  },
  "ultima": {
-  "hora": "2026-12-27T12:44+00:00",
-  "titulares": 237,
-  "nuevos": 10,
-  "redactadas": 2,
+  "hora": "2026-12-27T13:33+00:00",
+  "titulares": 247,
+  "nuevos": 13,
+  "redactadas": 4,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "12:44:24 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "12:44:24 237 titulares recientes; 10 nuevos a evaluar; 0 pendientes",
-   "12:44:24 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "12:44:35 Titular (7): Suben los precios del pollo y cochino para las hallacas en Caracas",
-   "12:44:35 Titular (7): Un imperio de 25 empresas: el negocio de la FANB que ocultó el ministro de Defensa de Vene"
+   "13:33:41 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "13:33:41 247 titulares recientes; 13 nuevos a evaluar; 0 pendientes",
+   "13:33:41 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "13:33:48 Titular (7): Plataforma colombiana de alquiler de autos iniciará operaciones en Venezuela en 2027",
+   "13:33:49 Titular (6): ‘Hay que equilibrar la cancha para la producción nacional de calzado’: William Parrado, pr",
+   "13:33:49 Titular (6): Dólar Binance hoy: 1117.7 Bs, brecha de 17.78% con el BCV",
+   "13:33:49 Titular (6): PulsoEmpresarial BBVA Provincial acompaña la transformación sostenible del Grupo Amanecer"
   ]
  }
 }
