@@ -1378,29 +1378,39 @@
   "9c2ebdb0e6fa": "2026-12-26T23:45+00:00",
   "532c3e445d52": "2026-12-26T23:45+00:00",
   "346d22c94ff2": "2026-12-26T23:45+00:00",
-  "77c82d9bd105": "2026-12-26T23:45+00:00"
+  "77c82d9bd105": "2026-12-26T23:45+00:00",
+  "a6769bfb47c3": "2026-12-27T00:15+00:00",
+  "3170eabbca13": "2026-12-27T00:15+00:00",
+  "331dcf865599": "2026-12-27T00:15+00:00",
+  "76f80d417e9e": "2026-12-27T00:15+00:00",
+  "1d1994fa22b5": "2026-12-27T00:15+00:00",
+  "646ec275ea41": "2026-12-27T00:15+00:00",
+  "0493d8825b8f": "2026-12-27T00:15+00:00",
+  "a84dbf1f295a": "2026-12-27T00:15+00:00",
+  "6e4b83967717": "2026-12-27T00:15+00:00",
+  "c74aca8e4376": "2026-12-27T00:15+00:00",
+  "236ca6980684": "2026-12-27T00:15+00:00"
  },
  "pendientes": [],
  "cuota": {
-  "fecha": "2026-12-26",
-  "llamadas": 37,
-  "notas": 44
+  "fecha": "2026-12-27",
+  "llamadas": 1,
+  "notas": 1
  },
  "ultima": {
-  "hora": "2026-12-26T23:45+00:00",
-  "titulares": 243,
+  "hora": "2026-12-27T00:15+00:00",
+  "titulares": 244,
   "nuevos": 11,
-  "redactadas": 2,
+  "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "23:45:32 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "23:45:32 243 titulares recientes; 11 nuevos a evaluar; 0 pendientes",
-   "23:45:32 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "23:45:38 Titular (9): Fluxus prevé recuperación de mejorador de Petrolera Roraima en 2028 con una capacidad de 1",
-   "23:45:39 Titular (7): Sudeban publicó el calendario bancario de 2027: Estos son los días feriados en que no trab"
+   "00:15:16 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "00:15:16 244 titulares recientes; 11 nuevos a evaluar; 0 pendientes",
+   "00:15:16 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "00:15:24 Titular (7): Sector farmacéutico venezolano creció 14,81% entre enero y noviembre de 2026"
   ]
  }
 }

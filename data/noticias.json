@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-26T23:45+00:00",
+ "generado": "2026-12-27T00:15+00:00",
  "notas": [
+  {
+   "id": "3170eabbca13",
+   "tipo": "titular",
+   "titular": "Sector farmacéutico venezolano creció 14,81% entre enero y noviembre de 2026",
+   "original": "Sector farmacéutico venezolano creció 14,81% entre enero y noviembre de 2026",
+   "resumen": "Según el informe Faro Farmacéutico del Grupo LETI, el consumo anual por habitante superó la media de América Latina. The post Sector farmacéutico venezolano creció 14,81% entre enero y noviembre de 2026 appeared first on",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "El Nacional",
+   "url": "https://www.elnacional.com/2026/12/sector-farmaceutico-venezolano-crecio-1481-entre-enero-y-noviembre-de-2026/",
+   "publicado": "2026-12-27T00:10+00:00",
+   "generado": "2026-12-27T00:15+00:00",
+   "otros": []
+  },
   {
    "id": "57e3b436f692",
    "tipo": "titular",
@@ -4261,20 +4275,6 @@
    "url": "https://primicia.com.ve/economia/bolsa-valores-caracas-supera-1400-millones-2026/",
    "publicado": "2026-12-22T16:39+00:00",
    "generado": "2026-12-23T04:24+00:00",
-   "otros": []
-  },
-  {
-   "id": "56a6daf69bf0",
-   "tipo": "titular",
-   "titular": "Banco Central de Venezuela promete cambio en la política monetaria para aumentar el crédito",
-   "original": "Banco Central de Venezuela promete cambio en la política monetaria para aumentar el crédito",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 10,
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/venezuela/2026/12/22/banco-central-de-venezuela-promete-cambio-en-la-politica-monetaria-para-aumentar-el-credito/",
-   "publicado": "2026-12-22T16:36+00:00",
-   "generado": "2026-12-22T17:18+00:00",
    "otros": []
   }
  ]
