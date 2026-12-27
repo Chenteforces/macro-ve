@@ -1,6 +1,48 @@
 {
- "generado": "2026-12-27T13:33+00:00",
+ "generado": "2026-12-27T14:19+00:00",
  "notas": [
+  {
+   "id": "fb54201966fb",
+   "tipo": "titular",
+   "titular": "La SUNDDE, discriminación de precios y CASHEA",
+   "original": "La SUNDDE, discriminación de precios y CASHEA",
+   "resumen": "Enrique González Porras analiza la discriminación de precios, las actuaciones de la Sundde y el financiamiento mediante Cashea en Venezuela.",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/sundde-cashea-discriminacion-de-precios/",
+   "publicado": "2026-12-27T13:52+00:00",
+   "generado": "2026-12-27T14:19+00:00",
+   "otros": []
+  },
+  {
+   "id": "ed283c0b4f34",
+   "tipo": "titular",
+   "titular": "Usuarios denunciaron débitos no autorizados de sus cuentas en Bancaribe",
+   "original": "Usuarios denunciaron débitos no autorizados de sus cuentas en Bancaribe",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 6,
+   "fuente": "El Diario Venezuela",
+   "url": "https://eldiario.com/2026/12/27/debitos-no-autorizados-bancaribe/",
+   "publicado": "2026-12-27T13:48+00:00",
+   "generado": "2026-12-27T14:19+00:00",
+   "otros": []
+  },
+  {
+   "id": "f08bcda82c0a",
+   "tipo": "titular",
+   "titular": "¿Un ataque de Estados Unidos a Cuba haría subir el precio del petróleo? Todo lo que debes saber",
+   "original": "¿Un ataque de Estados Unidos a Cuba haría subir el precio del petróleo? Todo lo que debes saber",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 7,
+   "fuente": "Yahoo",
+   "url": "https://es.finance.yahoo.com/noticias/ataque-estados-unidos-cuba-har%C3%ADa-130100913.html",
+   "publicado": "2026-12-27T13:01+00:00",
+   "generado": "2026-12-27T14:19+00:00",
+   "otros": []
+  },
   {
    "id": "0e849d86de58",
    "tipo": "titular",
@@ -4222,50 +4264,6 @@
    "url": "https://lacalle.com.ve/venezuela-y-egipto-impulsan-sus-vinculos-economicos-y-energeticos-en-el-cairo/",
    "publicado": "2026-12-22T19:41+00:00",
    "generado": "2026-12-22T22:50+00:00",
-   "otros": []
-  },
-  {
-   "id": "26b2574863e5",
-   "tipo": "titular",
-   "titular": "Producción petrolera en Venezuela alcanza 1,2 millones de barriles diarios según experto",
-   "original": "Producción petrolera en Venezuela alcanza 1,2 millones de barriles diarios según experto",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "Noticiascol.com",
-   "url": "https://www.noticiascol.com/2026/12/22/produccion-petrolera-en-venezuela-alcanza-12-millones-de-barriles-diarios-segun-experto/",
-   "publicado": "2026-12-22T19:24+00:00",
-   "generado": "2026-12-22T19:59+00:00",
-   "otros": [
-    "Producción petrolera del país ha ido creciendo poquito a poquito: Experto Heliodoro Quintero (Noticia al Dia)"
-   ]
-  },
-  {
-   "id": "e40c11adb8e3",
-   "tipo": "titular",
-   "titular": "España aumenta un 54,24% el gasto en importar ron y otros aguardientes de caña de Venezuela",
-   "original": "España aumenta un 54,24% el gasto en importar ron y otros aguardientes de caña de Venezuela",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 7,
-   "fuente": "Vinetur",
-   "url": "https://www.vinetur.com/es/20261222113898/spain-more-than-tripled-the-volume-of-its-venezuelan-rum-and-cane-spirit-imports.html",
-   "publicado": "2026-12-22T18:55+00:00",
-   "generado": "2026-12-23T01:30+00:00",
-   "otros": []
-  },
-  {
-   "id": "e4ff363d1e4f",
-   "tipo": "titular",
-   "titular": "Venezuela e Italia: Delcy Rodríguez firma un memorando con GKSD para hospitales y viviendas",
-   "original": "Venezuela e Italia: Delcy Rodríguez firma un memorando con GKSD para hospitales y viviendas",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "Il Globo",
-   "url": "https://ilglobo.com/es/news/venezuela-y-un-grupo-italiano-acuerdan-obras-de-salud-y-vivienda-156781/",
-   "publicado": "2026-12-22T18:47+00:00",
-   "generado": "2026-12-23T11:17+00:00",
    "otros": []
   }
  ]

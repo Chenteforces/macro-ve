@@ -1,17 +1,5 @@
 {
  "vistos": {
-  "462491be6d28": "2026-12-23T13:56+00:00",
-  "550ae46287c3": "2026-12-23T13:56+00:00",
-  "05fade4d3c76": "2026-12-23T13:56+00:00",
-  "64443fe8f4f0": "2026-12-23T13:56+00:00",
-  "6b14c3db03d0": "2026-12-23T13:56+00:00",
-  "f8ef5f541e4d": "2026-12-23T13:56+00:00",
-  "4f7c1f781421": "2026-12-23T13:56+00:00",
-  "570dcd1719af": "2026-12-23T13:56+00:00",
-  "a0ca1cae5d15": "2026-12-23T13:56+00:00",
-  "66892a34ab8f": "2026-12-23T13:56+00:00",
-  "f6aa95dfe4fb": "2026-12-23T13:56+00:00",
-  "279279c62cc4": "2026-12-23T13:56+00:00",
   "7c8e148097d5": "2026-12-23T14:49+00:00",
   "ecdd63a46dff": "2026-12-23T14:49+00:00",
   "1bc37dc98ed7": "2026-12-23T14:49+00:00",
@@ -1370,31 +1358,46 @@
   "a408555b4c7e": "2026-12-27T13:33+00:00",
   "65788c11c86e": "2026-12-27T13:33+00:00",
   "e9ac9f573d70": "2026-12-27T13:33+00:00",
-  "2f57b3ec8740": "2026-12-27T13:33+00:00"
+  "2f57b3ec8740": "2026-12-27T13:33+00:00",
+  "d01fbd780c2f": "2026-12-27T14:19+00:00",
+  "9ee7b5d83a01": "2026-12-27T14:19+00:00",
+  "ba847cb0eb19": "2026-12-27T14:19+00:00",
+  "be1a0a4e7e28": "2026-12-27T14:19+00:00",
+  "fb54201966fb": "2026-12-27T14:19+00:00",
+  "6ef2cfa17128": "2026-12-27T14:19+00:00",
+  "ed283c0b4f34": "2026-12-27T14:19+00:00",
+  "2dc99ba9293e": "2026-12-27T14:19+00:00",
+  "a27b009fd325": "2026-12-27T14:19+00:00",
+  "2d94997fd999": "2026-12-27T14:19+00:00",
+  "f08bcda82c0a": "2026-12-27T14:19+00:00",
+  "4fe0d5261558": "2026-12-27T14:19+00:00",
+  "a6988380ec4e": "2026-12-27T14:19+00:00",
+  "370f44837a0a": "2026-12-27T14:19+00:00",
+  "cc29a6a327d0": "2026-12-27T14:19+00:00",
+  "167f1fcc3bea": "2026-12-27T14:19+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-27",
-  "llamadas": 17,
-  "notas": 16
+  "llamadas": 18,
+  "notas": 19
  },
  "ultima": {
-  "hora": "2026-12-27T13:33+00:00",
-  "titulares": 247,
-  "nuevos": 13,
-  "redactadas": 4,
+  "hora": "2026-12-27T14:19+00:00",
+  "titulares": 251,
+  "nuevos": 16,
+  "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "13:33:41 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "13:33:41 247 titulares recientes; 13 nuevos a evaluar; 0 pendientes",
-   "13:33:41 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "13:33:48 Titular (7): Plataforma colombiana de alquiler de autos iniciará operaciones en Venezuela en 2027",
-   "13:33:49 Titular (6): ‘Hay que equilibrar la cancha para la producción nacional de calzado’: William Parrado, pr",
-   "13:33:49 Titular (6): Dólar Binance hoy: 1117.7 Bs, brecha de 17.78% con el BCV",
-   "13:33:49 Titular (6): PulsoEmpresarial BBVA Provincial acompaña la transformación sostenible del Grupo Amanecer"
+   "14:19:05 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "14:19:05 251 titulares recientes; 16 nuevos a evaluar; 0 pendientes",
+   "14:19:05 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "14:19:15 Titular (7): La SUNDDE, discriminación de precios y CASHEA",
+   "14:19:15 Titular (7): ¿Un ataque de Estados Unidos a Cuba haría subir el precio del petróleo? Todo lo que debes ",
+   "14:19:15 Titular (6): Usuarios denunciaron débitos no autorizados de sus cuentas en Bancaribe"
   ]
  }
 }
