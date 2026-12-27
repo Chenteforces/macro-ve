@@ -1336,30 +1336,35 @@
   "0f7a6a42c0f4": "2026-12-27T20:37+00:00",
   "886469b93512": "2026-12-27T20:37+00:00",
   "c0e3338f51cd": "2026-12-27T20:37+00:00",
-  "225e86eea9dd": "2026-12-27T20:37+00:00"
+  "225e86eea9dd": "2026-12-27T20:37+00:00",
+  "686413ecfa52": "2026-12-27T21:15+00:00",
+  "8b08badf4495": "2026-12-27T21:15+00:00",
+  "7c49ade1bbd2": "2026-12-27T21:15+00:00",
+  "c8aef2e10290": "2026-12-27T21:15+00:00",
+  "df45695711a5": "2026-12-27T21:15+00:00",
+  "863f79037c5d": "2026-12-27T21:15+00:00",
+  "8d5f2849e575": "2026-12-27T21:15+00:00",
+  "9f24b20770c2": "2026-12-27T21:15+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-27",
-  "llamadas": 28,
+  "llamadas": 29,
   "notas": 49
  },
  "ultima": {
-  "hora": "2026-12-27T20:37+00:00",
-  "titulares": 228,
-  "nuevos": 10,
-  "redactadas": 3,
-  "avisos": 1,
+  "hora": "2026-12-27T21:15+00:00",
+  "titulares": 234,
+  "nuevos": 8,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "20:37:10 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "20:37:10 228 titulares recientes; 10 nuevos a evaluar; 0 pendientes",
-   "20:37:10 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "20:37:17 Titular (8): CRS plantea al Congreso de EE. UU. opciones para modificar o cerrar la cuenta que administ",
-   "20:37:17 Titular (8): Financiera Teucrium lanza fondo ETF en EEUU para invertir en activos venezolanos",
-   "20:37:17 Titular (7): (VIDEO) AdministraciÃ³n Federal de AviaciÃ³n de EEUU extiende restricciones a vuelos con d"
+   "21:15:43 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "21:15:43 234 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
+   "21:15:43 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
