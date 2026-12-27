@@ -1,9 +1,5 @@
 {
  "vistos": {
-  "168bef7cbd71": "2026-12-23T06:19+00:00",
-  "d1bf795508b2": "2026-12-23T06:19+00:00",
-  "4ecce05c7f84": "2026-12-23T06:19+00:00",
-  "d377f934bb6f": "2026-12-23T06:19+00:00",
   "25f3bae9cddb": "2026-12-23T07:43+00:00",
   "086b64d9e2ee": "2026-12-23T07:43+00:00",
   "64ee554d6066": "2026-12-23T07:43+00:00",
@@ -1364,29 +1360,32 @@
   "d4008992fd08": "2026-12-27T06:11+00:00",
   "dcf280557a92": "2026-12-27T06:11+00:00",
   "6233d1405130": "2026-12-27T06:11+00:00",
-  "bfeebdab6510": "2026-12-27T06:11+00:00"
+  "bfeebdab6510": "2026-12-27T06:11+00:00",
+  "b6e56e32fb93": "2026-12-27T07:14+00:00",
+  "d0bbde614050": "2026-12-27T07:14+00:00",
+  "b75c6b8b58b7": "2026-12-27T07:14+00:00",
+  "a1716bf08631": "2026-12-27T07:14+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-27",
-  "llamadas": 8,
-  "notas": 6
+  "llamadas": 9,
+  "notas": 7
  },
  "ultima": {
-  "hora": "2026-12-27T06:11+00:00",
-  "titulares": 229,
-  "nuevos": 5,
-  "redactadas": 2,
+  "hora": "2026-12-27T07:14+00:00",
+  "titulares": 227,
+  "nuevos": 4,
+  "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "06:11:40 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "06:11:40 229 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
-   "06:11:40 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "06:11:46 Titular (7): Qué esperar en el 2027",
-   "06:11:46 Titular (7): Del envío familiar al pago a proveedores: así mueve Dinamicash el dinero entre países"
+   "07:14:48 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "07:14:48 227 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
+   "07:14:48 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "07:14:58 Titular (7): Sector juguetero venezolano proyectó crecer más de 20% en 2027 mediante alianzas con marca"
   ]
  }
 }
