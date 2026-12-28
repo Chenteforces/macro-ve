@@ -1,24 +1,5 @@
 {
  "vistos": {
-  "0a44bd71517b": "2026-12-24T19:28+00:00",
-  "5c5df9c5e745": "2026-12-24T19:28+00:00",
-  "f15489481faa": "2026-12-24T19:28+00:00",
-  "0689ffd7dd2c": "2026-12-24T19:28+00:00",
-  "74a0429a0910": "2026-12-24T19:28+00:00",
-  "0b73d98d99de": "2026-12-24T19:28+00:00",
-  "a2949dae24be": "2026-12-24T19:28+00:00",
-  "eddbba6e7844": "2026-12-24T19:28+00:00",
-  "4d8621dbea2f": "2026-12-24T19:28+00:00",
-  "2a1388e85920": "2026-12-24T19:28+00:00",
-  "226789db007d": "2026-12-24T19:28+00:00",
-  "119074152e82": "2026-12-24T19:28+00:00",
-  "fe1b4cc7d8d1": "2026-12-24T19:28+00:00",
-  "5d30c16217b6": "2026-12-24T19:28+00:00",
-  "5a63be0d3557": "2026-12-24T19:28+00:00",
-  "25548f717afe": "2026-12-24T19:28+00:00",
-  "5c5683c5efbe": "2026-12-24T19:28+00:00",
-  "d563f73745d2": "2026-12-24T19:28+00:00",
-  "a3623674b1b2": "2026-12-24T19:28+00:00",
   "59c8c3f132e2": "2026-12-24T20:10+00:00",
   "9bd80dda36a3": "2026-12-24T20:10+00:00",
   "b067bd8856b8": "2026-12-24T20:10+00:00",
@@ -1318,7 +1299,34 @@
   "ffcad3f23137": "2026-12-28T19:09+00:00",
   "e2e2b5a66871": "2026-12-28T19:09+00:00",
   "7fcd4f6ae8f7": "2026-12-28T19:09+00:00",
-  "ecaa3a6e5878": "2026-12-28T19:09+00:00"
+  "ecaa3a6e5878": "2026-12-28T19:09+00:00",
+  "14b23b8825f4": "2026-12-28T19:57+00:00",
+  "ff4d771e7b69": "2026-12-28T19:57+00:00",
+  "6d2e0f6ca52e": "2026-12-28T19:57+00:00",
+  "2d6eedaac698": "2026-12-28T19:57+00:00",
+  "ca2330f6b80c": "2026-12-28T19:57+00:00",
+  "99fe72907f1c": "2026-12-28T19:57+00:00",
+  "7a2fff6ddd2f": "2026-12-28T19:57+00:00",
+  "f72af11368f0": "2026-12-28T19:57+00:00",
+  "fb13d2a13901": "2026-12-28T19:57+00:00",
+  "5a3ae39411d4": "2026-12-28T19:57+00:00",
+  "2f42102f2c1b": "2026-12-28T19:57+00:00",
+  "f67138b63937": "2026-12-28T19:57+00:00",
+  "26909adf43c0": "2026-12-28T19:57+00:00",
+  "5dee501f0f5e": "2026-12-28T19:57+00:00",
+  "305ef771c19b": "2026-12-28T19:57+00:00",
+  "fdef3207ef54": "2026-12-28T19:57+00:00",
+  "a709fc128e5d": "2026-12-28T19:57+00:00",
+  "e738efd8c643": "2026-12-28T19:57+00:00",
+  "c0ca1d119919": "2026-12-28T19:57+00:00",
+  "5041c826f01d": "2026-12-28T19:57+00:00",
+  "d98e73310c92": "2026-12-28T19:57+00:00",
+  "8d25add56117": "2026-12-28T19:57+00:00",
+  "b371906a7d3e": "2026-12-28T19:57+00:00",
+  "bc784e503fdf": "2026-12-28T19:57+00:00",
+  "c6f3e5e6ea79": "2026-12-28T19:57+00:00",
+  "1ee35723b4cd": "2026-12-28T19:57+00:00",
+  "69917b1718e2": "2026-12-28T19:57+00:00"
  },
  "pendientes": [
   {
@@ -1408,27 +1416,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-28",
-  "llamadas": 24,
-  "notas": 42
+  "llamadas": 25,
+  "notas": 47
  },
  "ultima": {
-  "hora": "2026-12-28T19:09+00:00",
-  "titulares": 256,
-  "nuevos": 26,
+  "hora": "2026-12-28T19:57+00:00",
+  "titulares": 269,
+  "nuevos": 27,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "19:09:38 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "19:09:38 256 titulares recientes; 26 nuevos a evaluar; 5 pendientes",
-   "19:09:38 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "19:09:45 Titular (10): Delcy Rodríguez promulga la reforma tributaria",
-   "19:09:45 Titular (8): Venezuela puede crecer más del 10 % en 2027 si se devuelve la autonomía al BCV, afirma Ped",
-   "19:09:45 Titular (7): Venezuela está \"condenada\" a crecer en 2027 pero apenas en 2028 los ciudadanos lo sentirán",
-   "19:09:45 Titular (7): Banco Guayaquil eleva provisiones crediticias tras estragos de El Niño en Ecuador",
-   "19:09:46 Titular (7): Compradores decembrinos buscan sus estrenos entre descuentos y liquidación que mueve el co"
+   "19:57:26 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "19:57:26 269 titulares recientes; 27 nuevos a evaluar; 7 pendientes",
+   "19:57:27 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "19:57:34 Titular (9): Reservas Internacionales cerraron la semana del 23/12/2026 en US$ 12.013 millones (-1,14%)",
+   "19:57:35 Titular (7): Economista advierte sobre limitaciones del crecimiento económico en Venezuela para 2027",
+   "19:57:35 Titular (7): Dólar Binance hoy: 1098 Bs y brecha de 15.67% con el BCV",
+   "19:57:36 Titular (6): Gobierno espera incorporar 150 megavatios en Termozulia este martes #29Dic",
+   "19:57:36 Titular (6): Cuba, Irán y Qatar: por qué Daniel Montamat ve una oportunidad para el petróleo y el gas d"
   ]
  }
 }
