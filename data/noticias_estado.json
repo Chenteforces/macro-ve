@@ -1,12 +1,5 @@
 {
  "vistos": {
-  "f4d23aa0f491": "2026-12-24T11:43+00:00",
-  "09c27655f57b": "2026-12-24T11:43+00:00",
-  "3ab42416dc5c": "2026-12-24T11:43+00:00",
-  "d7b0dcbcb53c": "2026-12-24T11:43+00:00",
-  "ee8c23321fa3": "2026-12-24T11:43+00:00",
-  "7f2e1a3e1f8a": "2026-12-24T11:43+00:00",
-  "98ebac9f057d": "2026-12-24T11:43+00:00",
   "94da23e862b1": "2026-12-24T12:28+00:00",
   "1e4158384b97": "2026-12-24T12:28+00:00",
   "09c1232c0e8a": "2026-12-24T12:28+00:00",
@@ -1263,29 +1256,46 @@
   "c6a9851894bd": "2026-12-28T10:50+00:00",
   "b915126fa58a": "2026-12-28T10:50+00:00",
   "495f06d72e4b": "2026-12-28T10:50+00:00",
-  "742b425b5bf8": "2026-12-28T10:50+00:00"
+  "742b425b5bf8": "2026-12-28T10:50+00:00",
+  "7a29d779e7ed": "2026-12-28T11:45+00:00",
+  "6984123a597b": "2026-12-28T11:45+00:00",
+  "abe636ff2cfe": "2026-12-28T11:45+00:00",
+  "51a33864be8f": "2026-12-28T11:45+00:00",
+  "3bfb289429dc": "2026-12-28T11:45+00:00",
+  "b7a4c97ae291": "2026-12-28T11:45+00:00",
+  "0240247579b3": "2026-12-28T11:45+00:00",
+  "47503fc1ca8e": "2026-12-28T11:45+00:00",
+  "707e620ce63f": "2026-12-28T11:45+00:00",
+  "f1639155742e": "2026-12-28T11:45+00:00",
+  "483aa6af9a2a": "2026-12-28T11:45+00:00",
+  "70dfbf266bed": "2026-12-28T11:45+00:00",
+  "530a0bfef595": "2026-12-28T11:45+00:00",
+  "d527e2b40a53": "2026-12-28T11:45+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-28",
-  "llamadas": 10,
-  "notas": 9
+  "llamadas": 11,
+  "notas": 12
  },
  "ultima": {
-  "hora": "2026-12-28T10:50+00:00",
-  "titulares": 228,
-  "nuevos": 13,
-  "redactadas": 2,
+  "hora": "2026-12-28T11:45+00:00",
+  "titulares": 214,
+  "nuevos": 14,
+  "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "10:50:31 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "10:50:31 228 titulares recientes; 13 nuevos a evaluar; 0 pendientes",
-   "10:50:31 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "10:50:38 Titular (7): MODETRAB El 2027 será el año del aumento del salario y el rescate económico de Venezuela",
-   "10:50:38 Titular (6): Los mercados de petróleo, Bitcoin y oro reaccionan mientras Trump toma medidas contra Cuba"
+   "11:45:16 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "11:45:16 Fuente con problema: GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "11:45:16 214 titulares recientes; 14 nuevos a evaluar; 0 pendientes",
+   "11:45:16 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "11:45:22 Titular (8): Alejandro Grisanti señala al control de cambio como el origen de la inflación en Venezuela",
+   "11:45:23 Titular (7): De María Corina Machado a Delcy Rodríguez: el giro de Estados Unidos en su relación con Ve",
+   "11:45:23 Titular (7): Edmundo González cuestionó el presupuesto 2027 de Venezuela"
   ]
  }
 }
