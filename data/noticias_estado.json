@@ -1,22 +1,5 @@
 {
  "vistos": {
-  "39f60bfbfdc5": "2026-12-24T01:41+00:00",
-  "e3c45e6557f8": "2026-12-24T01:41+00:00",
-  "c9b58831f49d": "2026-12-24T01:41+00:00",
-  "c024893413b2": "2026-12-24T01:41+00:00",
-  "e1843a3fefd5": "2026-12-24T01:41+00:00",
-  "e6510417c2ec": "2026-12-24T01:41+00:00",
-  "92bb8f34b31a": "2026-12-24T01:41+00:00",
-  "dda0c805ab11": "2026-12-24T01:41+00:00",
-  "953bfbe14769": "2026-12-24T01:41+00:00",
-  "962ed5c16744": "2026-12-24T01:41+00:00",
-  "64a46a075224": "2026-12-24T01:41+00:00",
-  "00b93664861d": "2026-12-24T01:41+00:00",
-  "16bd2e38b06e": "2026-12-24T01:41+00:00",
-  "fc35ca3f4bb4": "2026-12-24T01:41+00:00",
-  "fc581e53cef0": "2026-12-24T01:41+00:00",
-  "f0d947e66cb0": "2026-12-24T01:41+00:00",
-  "c381124a9743": "2026-12-24T01:41+00:00",
   "cae3e2b3170d": "2026-12-24T02:32+00:00",
   "93f16995f673": "2026-12-24T02:32+00:00",
   "ed92be9c3a8d": "2026-12-24T02:32+00:00",
@@ -1291,27 +1274,40 @@
   "de28216c1b22": "2026-12-28T00:55+00:00",
   "12a03ad28ccd": "2026-12-28T00:55+00:00",
   "2049c5e025fe": "2026-12-28T00:55+00:00",
-  "dc6d736bb250": "2026-12-28T00:55+00:00"
+  "dc6d736bb250": "2026-12-28T00:55+00:00",
+  "79350b9296ad": "2026-12-28T02:01+00:00",
+  "e8eae454aea1": "2026-12-28T02:01+00:00",
+  "10f1fe3ed92c": "2026-12-28T02:01+00:00",
+  "e9a3d7309dc3": "2026-12-28T02:01+00:00",
+  "3d1b8cf07be8": "2026-12-28T02:01+00:00",
+  "837083853ecf": "2026-12-28T02:01+00:00",
+  "006410b76661": "2026-12-28T02:01+00:00",
+  "97056b760e64": "2026-12-28T02:01+00:00",
+  "bdd90e0f8b3c": "2026-12-28T02:01+00:00",
+  "a47f78c112ba": "2026-12-28T02:01+00:00",
+  "3e8734f4a2a2": "2026-12-28T02:01+00:00",
+  "230a0e04ca16": "2026-12-28T02:01+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-28",
-  "llamadas": 1,
-  "notas": 0
+  "llamadas": 2,
+  "notas": 1
  },
  "ultima": {
-  "hora": "2026-12-28T00:55+00:00",
-  "titulares": 232,
-  "nuevos": 8,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2026-12-28T02:01+00:00",
+  "titulares": 228,
+  "nuevos": 12,
+  "redactadas": 1,
+  "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "00:55:14 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "00:55:14 232 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
-   "00:55:14 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "02:02:03 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "02:02:03 228 titulares recientes; 12 nuevos a evaluar; 0 pendientes",
+   "02:02:03 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "02:02:10 Titular (8): Venezuela lidera el crecimiento en América Latina este 2026. Según las proyecciones de la "
   ]
  }
 }
