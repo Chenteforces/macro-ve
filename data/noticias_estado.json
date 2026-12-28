@@ -1310,31 +1310,95 @@
   "794bc73b5afa": "2026-12-28T16:34+00:00",
   "586d2adceba5": "2026-12-28T16:34+00:00",
   "d6d9c63a7429": "2026-12-28T16:34+00:00",
-  "236492282e45": "2026-12-28T16:34+00:00"
+  "236492282e45": "2026-12-28T16:34+00:00",
+  "86ee69aa252c": "2026-12-28T17:29+00:00",
+  "9e975994906a": "2026-12-28T17:29+00:00",
+  "f43c4557a960": "2026-12-28T17:29+00:00",
+  "ace14ee95b6f": "2026-12-28T17:29+00:00",
+  "f9b88b274b5b": "2026-12-28T17:29+00:00",
+  "77f62afaf6d7": "2026-12-28T17:29+00:00",
+  "451dc22c09bf": "2026-12-28T17:29+00:00",
+  "803118c5b8ea": "2026-12-28T17:29+00:00",
+  "813e1f402384": "2026-12-28T17:29+00:00",
+  "a8c17f281ef9": "2026-12-28T17:29+00:00",
+  "ef30c4e429c9": "2026-12-28T17:29+00:00",
+  "649633e9d77c": "2026-12-28T17:29+00:00",
+  "339063a38305": "2026-12-28T17:29+00:00",
+  "f1ccbd66d655": "2026-12-28T17:29+00:00",
+  "d79b536eb048": "2026-12-28T17:29+00:00",
+  "79dc6b829160": "2026-12-28T17:29+00:00",
+  "a46c8380ef70": "2026-12-28T17:29+00:00",
+  "ed124dad6d17": "2026-12-28T17:29+00:00",
+  "3831db06dae8": "2026-12-28T17:29+00:00",
+  "eee29ac64a01": "2026-12-28T17:29+00:00",
+  "410399d45f87": "2026-12-28T17:29+00:00",
+  "a03caeeee2e3": "2026-12-28T17:29+00:00",
+  "62224276c7bf": "2026-12-28T17:29+00:00"
  },
- "pendientes": [],
+ "pendientes": [
+  {
+   "id": "ef30c4e429c9",
+   "titulo": "Agencia aérea europea recomienda evitar sobrevuelos en Cuba hasta el 4 de enero",
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/agencia-aerea-europea-recomienda-evitar-sobrevuelos-en-cuba/",
+   "fecha": "2026-12-28T16:38+00:00",
+   "resumen": "Agencia aerea europea recomienda evitar sobrevuelos en cuba hasta el 4 de enero de 2027 por riesgos de defensa antiaérea.",
+   "gn": false,
+   "puntaje": 6,
+   "categoria": "Comercio exterior",
+   "relacionados": []
+  },
+  {
+   "id": "339063a38305",
+   "titulo": "Del rezago a la revitalizaciÃ³n: una hoja de ruta para salvar las cajas de ahorro en Venezuela",
+   "fuente": "Aporrea",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fQkROOG9DN0lLZXZHTXJaVUJIUjJtWHZPb0dEU3E2VWtkak92YXBreWhPSWw0dllvNkU4a2I0dm1rRng3VEE3M1Y4Sk5tbzRxTHlqejFNN0UzN2_SAWBBVV95cUxNNUxZbmpDWS1LWVg5VUFjWGl2ZGN6cFR4eUluWUhBR0kxZ2trMDc4WEo3LVNjam5OY3JkV1ZzSTVmS29KN1B3LTh2Sy1zcXFwQmlpUmRkQWUtSDAxWlN4THk?oc=5",
+   "fecha": "2026-12-28T16:33+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Finanzas y banca",
+   "relacionados": []
+  },
+  {
+   "id": "62224276c7bf",
+   "titulo": "Brasil mantiene el impuesto del 12% a las exportaciones de crudo durante otros 60 días",
+   "fuente": "www.razonysaber.com",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSS1SbGFiOUtZLUZGTTRsc0tZMUZNUXA3Q3hIUTNtMmR1ekYwQlBFZV8xS3dBNW5WTU1JZnoyYl9JRzhxY1U2TmlvNmNLVl9sLXdwNlFlTkt0NVdQR1JXWHUwanFNZkpJRHM4dW00NzcxcDlqTWt5Qk5reGVHYlJJRE9OX2hPVkxwMXJIa2ExVGFsQUlnXzBwdWcxTQ?oc=5",
+   "fecha": "2026-12-27T21:20+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Petróleo y energía",
+   "relacionados": []
+  }
+ ],
  "cuota": {
   "fecha": "2026-12-28",
-  "llamadas": 20,
-  "notas": 27
+  "llamadas": 22,
+  "notas": 32
  },
  "ultima": {
-  "hora": "2026-12-28T16:34+00:00",
-  "titulares": 247,
-  "nuevos": 20,
-  "redactadas": 3,
+  "hora": "2026-12-28T17:29+00:00",
+  "titulares": 245,
+  "nuevos": 23,
+  "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "16:35:04 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "16:35:04 247 titulares recientes; 20 nuevos a evaluar; 0 pendientes",
-   "16:35:04 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "16:35:06 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "16:35:12 Titular (8): IESA: Gerentes miran 2027 con \"optimismo condicionado\" y 57,7% cree que bajará la inflació",
-   "16:35:13 Titular (7): American Airlines canceló sus operaciones entre Miami y Venezuela de este lunes",
-   "16:35:13 Titular (6): Costo del dólar y euro BCV para hoy 28 de diciembre"
+   "17:30:03 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "17:30:03 Fuente con problema: GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "17:30:03 245 titulares recientes; 23 nuevos a evaluar; 0 pendientes",
+   "17:30:03 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "17:30:07 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "17:30:15 Titular (9): El petróleo cae a mínimos de mediados de diciembre tras asegurar Trump que EEUU controla e",
+   "17:30:15 Titular (9): El precio del petróleo cae a mínimos de dos semanas ante el optimismo de Trump",
+   "17:30:16 Titular (8): Cuba rompe relaciones diplomáticas con Estados Unidos: ¿qué pasará con el petróleo y la en",
+   "17:30:16 Titular (7): Gobierno desmiente supuesto incremento en el precio de la gasolina y alerta sobre informac",
+   "17:30:17 Titular (7): Cuba, sin petróleo y bajo ataque: así está su economía y estos son sus socios comerciales"
   ]
  }
 }
