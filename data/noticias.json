@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-28T06:13+00:00",
+ "generado": "2026-12-28T07:47+00:00",
  "notas": [
+  {
+   "id": "efba71751a60",
+   "tipo": "titular",
+   "titular": "El petróleo se estabiliza mientras ataques a buques elevan la tensión en Medio Oriente",
+   "original": "El petróleo se estabiliza mientras ataques a buques elevan la tensión en Medio Oriente",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Bloomberg Línea",
+   "url": "https://www.bloomberglinea.com/mercados/el-petroleo-se-estabiliza-mientras-ataques-a-buques-elevan-la-tension-en-medio-oriente/",
+   "publicado": "2026-12-28T06:13+00:00",
+   "generado": "2026-12-28T07:47+00:00",
+   "otros": []
+  },
   {
    "id": "8d7d43174f51",
    "tipo": "titular",
@@ -153,6 +167,20 @@
    "url": "https://www.bancaynegocios.com/financiera-teucrium-lanza-fondo-etf-en-eeuu-para-invertir-en-activos-venezolanos/",
    "publicado": "2026-12-27T20:16+00:00",
    "generado": "2026-12-27T20:37+00:00",
+   "otros": []
+  },
+  {
+   "id": "164567d00cce",
+   "tipo": "titular",
+   "titular": "Venezolanos cierran el 2026 con una profunda crisis del poder adquisitivo",
+   "original": "Venezolanos cierran el 2026 con una profunda crisis del poder adquisitivo",
+   "resumen": "",
+   "categoria": "Precios",
+   "puntaje": 7,
+   "fuente": "El Regional del Zulia",
+   "url": "https://diarioelregionaldelzulia.com/venezolanos-cierran-el-2026-con-una-profunda-crisis-del-poder-adquisitivo/",
+   "publicado": "2026-12-27T20:13+00:00",
+   "generado": "2026-12-28T07:47+00:00",
    "otros": []
   },
   {
@@ -4225,34 +4253,6 @@
    "url": "https://www.contextoganadero.com/columna/el-dilema-de-los-3-millones",
    "publicado": "2026-12-23T12:00+00:00",
    "generado": "2026-12-24T03:33+00:00",
-   "otros": []
-  },
-  {
-   "id": "1b0bf4135d68",
-   "tipo": "titular",
-   "titular": "La Habana rechaza cualquier tutela de EEUU, pero ya Washington controla su economía",
-   "original": "La Habana rechaza cualquier tutela de EEUU, pero ya Washington controla su economía",
-   "resumen": "",
-   "categoria": "Internacional",
-   "puntaje": 6,
-   "fuente": "DIARIO DE CUBA",
-   "url": "https://diariodecuba.com/economia/1797447221_70292.html",
-   "publicado": "2026-12-23T11:49+00:00",
-   "generado": "2026-12-24T04:36+00:00",
-   "otros": []
-  },
-  {
-   "id": "bc7a929128c1",
-   "tipo": "titular",
-   "titular": "Baños, revistas y comida animal: las rarezas del Presupuesto 2027",
-   "original": "Baños, revistas y comida animal: las rarezas del Presupuesto 2027",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 6,
-   "fuente": "Curadas.com",
-   "url": "https://curadas.com/2026/12/23/rarezas-presupuesto-2027-banos-revistas-venezuela/",
-   "publicado": "2026-12-23T11:19+00:00",
-   "generado": "2026-12-24T04:36+00:00",
    "otros": []
   }
  ]

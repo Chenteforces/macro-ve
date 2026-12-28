@@ -1,12 +1,5 @@
 {
  "vistos": {
-  "da6e53619f31": "2026-12-24T06:35+00:00",
-  "756e02bb3bc7": "2026-12-24T06:35+00:00",
-  "55832cba1b55": "2026-12-24T06:35+00:00",
-  "1c703b4546d9": "2026-12-24T06:35+00:00",
-  "25b5eec3152b": "2026-12-24T06:35+00:00",
-  "0a9de9e62533": "2026-12-24T06:35+00:00",
-  "bc68ca288715": "2026-12-24T06:35+00:00",
   "2fbf5d150402": "2026-12-24T07:52+00:00",
   "52c8ff472c69": "2026-12-24T07:52+00:00",
   "24ebccdd2032": "2026-12-24T07:52+00:00",
@@ -1266,29 +1259,37 @@
   "8d7d43174f51": "2026-12-28T06:13+00:00",
   "9f8407a6d8f5": "2026-12-28T06:13+00:00",
   "15317b8356e9": "2026-12-28T06:13+00:00",
-  "a377b6fcd1e8": "2026-12-28T06:13+00:00"
+  "a377b6fcd1e8": "2026-12-28T06:13+00:00",
+  "532868260adc": "2026-12-28T07:47+00:00",
+  "c169e76a7970": "2026-12-28T07:47+00:00",
+  "46a869826384": "2026-12-28T07:47+00:00",
+  "efba71751a60": "2026-12-28T07:47+00:00",
+  "32f417dcae5d": "2026-12-28T07:47+00:00",
+  "dd2acef750d3": "2026-12-28T07:47+00:00",
+  "164567d00cce": "2026-12-28T07:47+00:00",
+  "9b6f5f9935a7": "2026-12-28T07:47+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-28",
-  "llamadas": 6,
-  "notas": 5
+  "llamadas": 7,
+  "notas": 7
  },
  "ultima": {
-  "hora": "2026-12-28T06:13+00:00",
-  "titulares": 223,
-  "nuevos": 7,
+  "hora": "2026-12-28T07:47+00:00",
+  "titulares": 225,
+  "nuevos": 8,
   "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "06:13:25 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "06:13:25 223 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
-   "06:13:25 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "06:13:31 Titular (9): Euro BCV hoy lunes 28 de diciembre: baja a Bs. 1.012,83 mientras el dólar sube",
-   "06:13:31 Titular (7): Plataforma colombiana de alquiler de autos proyecta operar en Venezuela en 2027"
+   "07:47:32 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "07:47:32 225 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
+   "07:47:32 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "07:47:39 Titular (9): El petróleo se estabiliza mientras ataques a buques elevan la tensión en Medio Oriente",
+   "07:47:40 Titular (7): Venezolanos cierran el 2026 con una profunda crisis del poder adquisitivo"
   ]
  }
 }
