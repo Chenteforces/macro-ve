@@ -1,14 +1,5 @@
 {
  "vistos": {
-  "28b81a43c143": "2026-12-24T21:33+00:00",
-  "46f9fb9cb64e": "2026-12-24T21:33+00:00",
-  "9229da395b60": "2026-12-24T21:33+00:00",
-  "531b97b901a1": "2026-12-24T21:33+00:00",
-  "e5597c230c43": "2026-12-24T21:33+00:00",
-  "3bd45b439e0f": "2026-12-24T21:33+00:00",
-  "49b8f999df18": "2026-12-24T21:33+00:00",
-  "4d917fb301e8": "2026-12-24T21:33+00:00",
-  "ad142b69d93a": "2026-12-24T21:33+00:00",
   "473e955e9123": "2026-12-24T22:22+00:00",
   "7b5c3cf311cf": "2026-12-24T22:22+00:00",
   "aa11842d63d1": "2026-12-24T22:22+00:00",
@@ -1322,9 +1313,133 @@
   "6630274a381c": "2026-12-28T20:38+00:00",
   "1cb6895e13c6": "2026-12-28T20:38+00:00",
   "e93313c14547": "2026-12-28T21:22+00:00",
-  "7d7c853646c2": "2026-12-28T21:22+00:00"
+  "7d7c853646c2": "2026-12-28T21:22+00:00",
+  "50ae43c1bdff": "2026-12-28T22:11+00:00",
+  "9923dfc66dff": "2026-12-28T22:11+00:00",
+  "8993a746fd00": "2026-12-28T22:11+00:00",
+  "6a820a621cfc": "2026-12-28T22:11+00:00",
+  "d7558d13b757": "2026-12-28T22:11+00:00",
+  "0f9f51e84a56": "2026-12-28T22:11+00:00",
+  "6abfb8d4c4aa": "2026-12-28T22:11+00:00",
+  "f7c4db5e42d0": "2026-12-28T22:11+00:00",
+  "63be06a09fd1": "2026-12-28T22:11+00:00",
+  "07c67300bfb8": "2026-12-28T22:11+00:00",
+  "a81d723b2acd": "2026-12-28T22:11+00:00",
+  "82b317808988": "2026-12-28T22:11+00:00",
+  "a58db35bba09": "2026-12-28T22:11+00:00",
+  "2bee29b9c40a": "2026-12-28T22:11+00:00",
+  "0a69d5a8034c": "2026-12-28T22:11+00:00",
+  "53dbd9664ff8": "2026-12-28T22:11+00:00",
+  "4e6fef24bb3a": "2026-12-28T22:11+00:00",
+  "69fdb5dd23b4": "2026-12-28T22:11+00:00",
+  "5c6313a420e2": "2026-12-28T22:11+00:00",
+  "37e5a2f932ef": "2026-12-28T22:11+00:00",
+  "714df0ba130b": "2026-12-28T22:11+00:00",
+  "4424e9aa063c": "2026-12-28T22:11+00:00",
+  "1af217f7df07": "2026-12-28T22:11+00:00",
+  "f73e4b92f62e": "2026-12-28T22:11+00:00",
+  "a6df886824e1": "2026-12-28T22:11+00:00",
+  "65e41b5ede87": "2026-12-28T22:11+00:00",
+  "af62251e7c77": "2026-12-28T22:11+00:00",
+  "5b8ffaa218c5": "2026-12-28T22:11+00:00",
+  "f3d4d5cbe737": "2026-12-28T22:11+00:00",
+  "ec24f9cfc0e7": "2026-12-28T22:11+00:00",
+  "4ed978b8706e": "2026-12-28T22:11+00:00"
  },
  "pendientes": [
+  {
+   "id": "f7c4db5e42d0",
+   "titulo": "Venezuela encabeza listado de proyección económica para América Latina",
+   "fuente": "Radio Miraflores",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcld6NzRPUWFla25OLTl1dXNXa1Z5R2x1dk9zVVpQczlNeUJZUnFacjBQU2Y5ZkI5dDJyNkVQOTBOWDJRaEVPMXpHaDRSdWZsSkFUc0NkZm9FSW1nbmx1dXdST0RwMEE0eTN3aTBEcDlURWxmYV9RVE5fUjZsTWJ4QXRlRFRsUkxGREZxMURVUGdtbU52VHQ0cDhOa1g3QklCXzdDUA?oc=5",
+   "fecha": "2026-12-28T21:31+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 7,
+   "categoria": "Política económica",
+   "relacionados": [
+    "Venezuela lidera crecimiento económico en la región en 2026 (Radio Nacional de Venezuela - RNV)"
+   ],
+   "alternas": [
+    {
+     "titulo": "Venezuela lidera crecimiento económico en la región en 2026",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzSDZnNVpyal82blJ1a09XWDlfQ24xWjJZTTZuWHN5ekx3R0pick55X2F1LVdDeHRSYm9qSVJ0RmlIRXVOOFA4LW5od0diTWVWVFhkajIta3VkOTk3cmlGd2xmbmhteDhfeXdKS2dpYjAzT3M4dnhKUw?oc=5",
+     "fuente": "Radio Nacional de Venezuela - RNV"
+    }
+   ]
+  },
+  {
+   "id": "a81d723b2acd",
+   "titulo": "Diputado Héctor Sulbarán perfila el 2027 como una oportunidad para estimular la inversión en Venezuela",
+   "fuente": "El Nacional",
+   "url": "https://www.elnacional.com/2026/12/diputado-hector-sulbaran-perfila-el-2027-como-una-oportunidad-para-estimular-la-inversion-en-venezuela/",
+   "fecha": "2026-12-28T21:09+00:00",
+   "resumen": "El parlamentario destacó la necesidad de incorporar a las pequeñas y medianas empresas nacionales a las cadenas de valor, fortalecer los mecanismos de financiamiento y renovar la infraestructura eléctrica e industrial. The post Diputado Héctor Sulbarán perfila el 2027 como una oportunidad para estimular la inversión en Venezuela appeared first on EL NACIONAL .",
+   "gn": false,
+   "puntaje": 7,
+   "categoria": "Empresas e inversión",
+   "relacionados": []
+  },
+  {
+   "id": "69fdb5dd23b4",
+   "titulo": "Economistas y oposición demandan mejoras salariales urgentes por pérdida del poder de compra",
+   "fuente": "El Informador Venezuela",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdXQxTVBSMmV2d0ZGdVlpNDk2T1JLMFAtOEFUdU5PM2FBWjJpZzM1emxMSm9Ya1V3dzFpZXhWeWxBaW5KQm1nZXRIVmlWaTNWb2F4VVJqRUNhZXotVVl3U21FSU5DZEpCNVRqRE5LeUpNM2I5a3hQS21RRUNLXzVtb1Ytd0J1RDRvbm9EX0owcUlsZl92MVV5RXBHRk9UZmo4Y3QxLU1jcHg3RUVrWUNjbjJrV01CdEQyckNnQzQzNFZfTE1SMWtQQlRlUTVKMTg2ei1lckpLbGVRZw?oc=5",
+   "fecha": "2026-12-28T19:55+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 7,
+   "categoria": "Precios",
+   "relacionados": []
+  },
+  {
+   "id": "1af217f7df07",
+   "titulo": "United y LATAM reiniciarán operaciones en Venezuela a partir de enero",
+   "fuente": "Soy Nueva Prensa Digital",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaWNoYi1lWFVQcTRHd2dCTEdLN3owcTBEUy1KcF9vWWFVdzBjTTRtVFJ1dlI3Nkx0ZmtEWmJrWWtyQXdUWEwyaU1EVTlkMzVfSGNTZ3V3QVV3VFQwRE5wUGtyV3J1UzJidTF3Y3VqYWVwa1VEQ3lnZGtSekhxVkp0Vnp5bFBiWGFJX0xVV2FvMDBzRDVEdUJ0Nlh1YzhfYzlSTEZMUGR5NkRfeDFr?oc=5",
+   "fecha": "2026-12-28T16:56+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 7,
+   "categoria": "Comercio exterior",
+   "relacionados": []
+  },
+  {
+   "id": "a6df886824e1",
+   "titulo": "Refinerías asiáticas buscan mayores garantías en sus contratos de suministro de petróleo para el 2027",
+   "fuente": "Rumbo Minero",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQ3VBQVZveUpreGplOU5jdUhhamVtRG5EYU9zYUhPTHhockg0RGJCZGxVV3NCTUhmNV9kZkRlRkdEdjc1c2ZEc2JXRjJDTDZPbkdlb2dwdkRmUU45MkFMc2VlZjF5bHFtd1Znb2llZFlIaFlfanBrMF9PMkhIZnlOa2diSldmY0ZqV0NWREw3Ul9yY0hxY2lrWG1Md0tUX2VmQUx0TWl3R2JwcmxWOGNsTlBycUJpSHViaXdtd3lERWhWbFVZSUJDMGtMQWYySzJWa2tYS0dIWHN5UzA?oc=5",
+   "fecha": "2026-12-28T15:04+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 7,
+   "categoria": "Petróleo y energía",
+   "relacionados": []
+  },
+  {
+   "id": "4ed978b8706e",
+   "titulo": "Gobierno venezolano proyecta sustituir 30% de importaciones agrícolas con las comunas",
+   "fuente": "La Radio del Sur",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeFBuRTdiaW5uZW02cG1mSUtMMU1nT2NDVGhRTlFWOF9SMUNOVDZsUm1qQ1JObUtRRmplNThWT1dqaEJDR0FwS2dPd0pNc29SYTdfeVhQeFJ5bXdETzBMVldXSTkxSEIzdXpHQ3ZUbnJXTnZYQmw5SXozS0Ixa0dDNGlsb0lHUnZFRHM1ekREQU5pbEZkRlMyb2ZpU0dNRVd0TzNqS2Vqb1haVWVVSDhFT0lpampWR0dBNFE?oc=5",
+   "fecha": "2026-12-27T22:51+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 7,
+   "categoria": "Comercio exterior",
+   "relacionados": []
+  },
+  {
+   "id": "07c67300bfb8",
+   "titulo": "Venezuela podría ser uno de los mayores triunfos de Trump fuera de EE. UU.",
+   "fuente": "Revista Mercado",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU0pKOFZPd2ZXbXJ6SkZ6ckRvQUJBbEtNRERyYkk5U0w5WFVPQWp5TFpJcTdlMFlSWUNoUlYzX2Y0MlJSRVA4YlFmUm11QktoR1hLS3RyQXc0aUVYa2FzQ3U0UFdvWWs3Ry1BZGd0MFg1bTlNQXRpV0lyYXFnQmFKMk52cHlnSFp3MF90eHl2em9jNDBkTWVWX2xR?oc=5",
+   "fecha": "2026-12-28T21:27+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Internacional",
+   "relacionados": []
+  },
   {
    "id": "7d7aa6c09c3f",
    "titulo": "EEUU bombardeó Cuba y Trump anticipó cómo seguirá la ofensiva: \"Como hicimos con Venezuela\"",
@@ -1362,6 +1477,18 @@
    "relacionados": []
   },
   {
+   "id": "f73e4b92f62e",
+   "titulo": "Gobierno confirma reincorporación de 2.408 MW al SEN",
+   "fuente": "Radio America",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMm9oZzFHR3piZ0RkSTgzdEFTVnc4MHlkZzlwMkZxYVk5dnl0YXA5aGpjMDRRY1k2cnlXWDg0b3RBQkxNYWRrd2JBU1hPTDdsUlAzZ1paYVRoY3BXa2pLdHVUWXNVc1I0eFJYbWdseTdvNWp2UnFEUTVDUGJNMV9iWXhaelVnenNBRi1zVDlheWVGU2pLb1Z3WDJlTW5FdU8zMEFLbDZablNJY0tha2k0cm5kNnhjazRid1E?oc=5",
+   "fecha": "2026-12-28T16:05+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Política económica",
+   "relacionados": []
+  },
+  {
    "id": "6630274a381c",
    "titulo": "Economista recomienda limitar el crédito de aplicaciones Bnpl al 20% del ingreso familiar",
    "fuente": "El Aragueño",
@@ -1388,45 +1515,33 @@
  ],
  "cuota": {
   "fecha": "2026-12-28",
-  "llamadas": 27,
-  "notas": 57
+  "llamadas": 28,
+  "notas": 62
  },
  "ultima": {
-  "hora": "2026-12-28T21:22+00:00",
-  "titulares": 20,
-  "nuevos": 2,
+  "hora": "2026-12-28T22:11+00:00",
+  "titulares": 234,
+  "nuevos": 31,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'economía Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN 'BCV Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN 'PDVSA OR petróleo Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN 'inflación Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN 'Venezuela bancos OR crédito OR encaje': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN 'Venezuela exportaciones OR importaciones OR aranceles': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN 'Venezuela inversión OR empresas OR SENIAT': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc"
+   "GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "GN 'PDVSA OR petróleo Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "21:23:45 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "21:23:45 Fuente con problema: GN 'economía Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "21:23:45 Fuente con problema: GN 'BCV Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "21:23:45 Fuente con problema: GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "21:23:45 Fuente con problema: GN 'PDVSA OR petróleo Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "21:23:45 Fuente con problema: GN 'inflación Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "21:23:45 Fuente con problema: GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "21:23:45 Fuente con problema: GN 'Venezuela bancos OR crédito OR encaje': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "21:23:45 Fuente con problema: GN 'Venezuela exportaciones OR importaciones OR aranceles': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "21:23:45 Fuente con problema: GN 'Venezuela inversión OR empresas OR SENIAT': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "21:23:45 20 titulares recientes; 2 nuevos a evaluar; 9 pendientes",
-   "21:23:45 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "21:23:51 Titular (7): Gobierno espera sumar más de 600 MW al sistema eléctrico a comienzos de 2027",
-   "21:23:57 Titular (6): American Airlines suspendió preventivamente vuelos entre Venezuela y EEUU",
-   "21:24:04 Titular (6): American Airlines suspende vuelos entre Miami y Venezuela por el cierre del espacio aéreo ",
-   "21:24:13 Titular (6): El comercio informal de comida: un salvavidas que mantiene a flote, pero no lleva a tierra",
-   "21:24:21 Titular (6): La Colonia Tovar registra 100 % de ocupación hotelera y supera los 28.000 visitantes en di"
+   "22:11:09 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "22:11:09 Fuente con problema: GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "22:11:09 Fuente con problema: GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "22:11:09 Fuente con problema: GN 'PDVSA OR petróleo Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "22:11:09 234 titulares recientes; 31 nuevos a evaluar; 5 pendientes",
+   "22:11:09 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "22:11:19 Titular (9): El petróleo Brent cae un 0,72 % hasta los 90,15 dólares entre dudas sobre el diálogo entre",
+   "22:11:20 Titular (9): #EnVideo📹| El experto petrolero Carlos Ellis aseguró que Venezuela cierra 2026 tras cumpli",
+   "22:11:20 Titular (8): Fondo de inversión privado amplía el financiamiento a productores en 22 estados de Venezue",
+   "22:11:20 Titular (7): ¿Prestaciones sociales en euros? La propuesta sindical para destrabar acuerdos laborales",
+   "22:11:21 Titular (7): Clabe Capital: fondo agropecuario emite 3,8M acciones"
   ]
  }
 }

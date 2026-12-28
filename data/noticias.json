@@ -1,6 +1,76 @@
 {
- "generado": "2026-12-28T21:22+00:00",
+ "generado": "2026-12-28T22:11+00:00",
  "notas": [
+  {
+   "id": "50ae43c1bdff",
+   "tipo": "titular",
+   "titular": "¿Prestaciones sociales en euros? La propuesta sindical para destrabar acuerdos laborales",
+   "original": "¿Prestaciones sociales en euros? La propuesta sindical para destrabar acuerdos laborales",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/prestaciones-sociales-en-euros-propuesta-sindical/",
+   "publicado": "2026-12-28T22:08+00:00",
+   "generado": "2026-12-28T22:11+00:00",
+   "otros": []
+  },
+  {
+   "id": "9923dfc66dff",
+   "tipo": "titular",
+   "titular": "Clabe Capital: fondo agropecuario emite 3,8M acciones",
+   "original": "Clabe Capital: fondo agropecuario emite 3,8M acciones",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "El Ecosistema Startup",
+   "url": "https://ecosistemastartup.com/clabe-capital-fondo-agropecuario-emite-38m-acciones/",
+   "publicado": "2026-12-28T21:51+00:00",
+   "generado": "2026-12-28T22:11+00:00",
+   "otros": []
+  },
+  {
+   "id": "0f9f51e84a56",
+   "tipo": "titular",
+   "titular": "El petróleo Brent cae un 0,72 % hasta los 90,15 dólares entre dudas sobre el diálogo entre EE UU e Irán",
+   "original": "El petróleo Brent cae un 0,72 % hasta los 90,15 dólares entre dudas sobre el diálogo entre EE UU e Irán",
+   "resumen": "El crudo europeo retrocedió en el mercado de futuros de Londres en medio de la incertidumbre sobre las negociaciones entre Washington y Teherán y los ataques contra buques petroleros en el estrecho de Ormuz. La AIE prevé",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "El Nacional",
+   "url": "https://www.elnacional.com/2026/12/el-petroleo-brent-cae-un-072-hasta-los-9015-dolares-entre-dudas-sobre-el-dialogo-entre-ee-uu-e-iran/",
+   "publicado": "2026-12-28T21:35+00:00",
+   "generado": "2026-12-28T22:11+00:00",
+   "otros": []
+  },
+  {
+   "id": "6abfb8d4c4aa",
+   "tipo": "titular",
+   "titular": "#EnVideo📹| El experto petrolero Carlos Ellis aseguró que Venezuela cierra 2026 tras cumplir sus metas de producción, destacando la superación de 1 millón 303 mil barriles diarios y reconociendo la labor de los trabajadores e instituciones del sector. De car",
+   "original": "#EnVideo📹| El experto petrolero Carlos Ellis aseguró que Venezuela cierra 2026 tras cumplir sus metas de producción, destacando la superación de 1 millón 303 mil barriles diarios y reconociendo la labor de los trabajadores e instituciones del sector. De car",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Instagram",
+   "url": "https://www.instagram.com/reel/DhgetVvy3PQ/",
+   "publicado": "2026-12-28T21:35+00:00",
+   "generado": "2026-12-28T22:11+00:00",
+   "otros": []
+  },
+  {
+   "id": "63be06a09fd1",
+   "tipo": "titular",
+   "titular": "Fondo de inversión privado amplía el financiamiento a productores en 22 estados de Venezuela",
+   "original": "Fondo de inversión privado amplía el financiamiento a productores en 22 estados de Venezuela",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 8,
+   "fuente": "Bloomberg Línea",
+   "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/fondo-de-inversion-privado-amplia-el-financiamiento-a-productores-en-22-estados-de-venezuela/",
+   "publicado": "2026-12-28T21:28+00:00",
+   "generado": "2026-12-28T22:11+00:00",
+   "otros": []
+  },
   {
    "id": "7d7c853646c2",
    "tipo": "titular",
@@ -4194,76 +4264,6 @@
    "otros": [
     "Regreso de Venezuela al Sistema Generalizado de Preferencias estándar de la Unión Europea, favorecerá exportaciones #23Dic (El Impulso)"
    ]
-  },
-  {
-   "id": "7f2c354b42e0",
-   "tipo": "titular",
-   "titular": "Demanda eléctrica incrementó en más de 10% en 2026...",
-   "original": "Demanda eléctrica incrementó en más de 10% en 2026...",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 6,
-   "fuente": "La iguana TV",
-   "url": "https://www.laiguana.tv/articulos/1674034-demanda-electrica-incremento/",
-   "publicado": "2026-12-23T20:21+00:00",
-   "generado": "2026-12-23T20:37+00:00",
-   "otros": []
-  },
-  {
-   "id": "5815e8a01354",
-   "tipo": "titular",
-   "titular": "España revisa al alza su PIB trimestral en 0,7%",
-   "original": "España revisa al alza su PIB trimestral en 0,7%",
-   "resumen": "Españaa revisa al alza su PIB trimestral en 0,7 para el tercer trimestre de 2026 según el INE, con máximo histórico de €449.396 millones.",
-   "categoria": "Internacional",
-   "puntaje": 6,
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/espana-revisa-al-alza-su-pib-trimestral/",
-   "publicado": "2026-12-23T20:16+00:00",
-   "generado": "2026-12-24T00:18+00:00",
-   "otros": []
-  },
-  {
-   "id": "e955e4daee74",
-   "tipo": "titular",
-   "titular": "¿Por qué detuvieron a Wilmer Ruperti? Esta fue la razón según Reuters",
-   "original": "¿Por qué detuvieron a Wilmer Ruperti? Esta fue la razón según Reuters",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "Primera Edición Col",
-   "url": "https://primeraedicioncol.com/por-que-detuvieron-a-wilmer-ruperti-esta-fue-la-razon-segun-reuters/",
-   "publicado": "2026-12-23T20:07+00:00",
-   "generado": "2026-12-23T20:37+00:00",
-   "otros": []
-  },
-  {
-   "id": "a0f9e0d963cf",
-   "tipo": "titular",
-   "titular": "Fedenaga asegura abastecimiento de carne y leche ante El Niño y exige combustible, seguridad y financiamiento",
-   "original": "Fedenaga asegura abastecimiento de carne y leche ante El Niño y exige combustible, seguridad y financiamiento",
-   "resumen": "El gremio advierte que la sequedad y la menor oferta forrajera podrían presionar el primer cuatrimestre de 2027, pero proyecta expansión productiva y certificación sanitaria. The post Fedenaga asegura abastecimiento de c",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "El Nacional",
-   "url": "https://www.elnacional.com/2026/12/fedenaga-asegura-abastecimiento-de-carne-y-leche-ante-el-nino-y-exige-combustible-seguridad-y-financiamiento/",
-   "publicado": "2026-12-23T20:06+00:00",
-   "generado": "2026-12-23T20:37+00:00",
-   "otros": []
-  },
-  {
-   "id": "c0bf101529eb",
-   "tipo": "titular",
-   "titular": "Análisis: Estiman en US$41.700 millones la capacidad de pago de Venezuela para reestructurar su deuda externa",
-   "original": "Análisis: Estiman en US$41.700 millones la capacidad de pago de Venezuela para reestructurar su deuda externa",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 10,
-   "fuente": "Banca y Negocios",
-   "url": "https://www.bancaynegocios.com/analisis-estiman-en-us41700-millones-la-capacidad-de-pago-de-venezuela-para-reestructurar-su-deuda-externa/",
-   "publicado": "2026-12-23T19:46+00:00",
-   "generado": "2026-12-24T17:57+00:00",
-   "otros": []
   }
  ]
 }
