@@ -1,23 +1,5 @@
 {
  "vistos": {
-  "85694b4102f3": "2026-12-24T15:22+00:00",
-  "31932e9ddae3": "2026-12-24T15:22+00:00",
-  "246eae525d72": "2026-12-24T15:22+00:00",
-  "37f4d2020bfc": "2026-12-24T15:22+00:00",
-  "b5bce2eb78af": "2026-12-24T15:22+00:00",
-  "97b65d8fc25c": "2026-12-24T15:22+00:00",
-  "3dd8f7f8fadb": "2026-12-24T15:22+00:00",
-  "e2671dc6d0e4": "2026-12-24T15:22+00:00",
-  "67b72cf85afc": "2026-12-24T15:22+00:00",
-  "32b981cec70a": "2026-12-24T15:22+00:00",
-  "eee1e019d7e1": "2026-12-24T15:22+00:00",
-  "58aaf1393b3b": "2026-12-24T15:22+00:00",
-  "a087f06b92a7": "2026-12-24T15:22+00:00",
-  "147d302d54bd": "2026-12-24T15:22+00:00",
-  "d13741f74e91": "2026-12-24T15:22+00:00",
-  "684ea325355c": "2026-12-24T15:22+00:00",
-  "8202c50ca104": "2026-12-24T15:22+00:00",
-  "8d09d85956f2": "2026-12-24T15:22+00:00",
   "b599e1c5dd24": "2026-12-24T16:18+00:00",
   "f2900dd1777d": "2026-12-24T16:18+00:00",
   "a7078137fa63": "2026-12-24T16:18+00:00",
@@ -1313,30 +1295,57 @@
   "531e6186d3ba": "2026-12-28T14:50+00:00",
   "8531fdb1bcf9": "2026-12-28T14:50+00:00",
   "d2323c3560f0": "2026-12-28T14:50+00:00",
-  "e85bc9cbc84b": "2026-12-28T14:50+00:00"
+  "e85bc9cbc84b": "2026-12-28T14:50+00:00",
+  "dcdfbcf4b785": "2026-12-28T15:46+00:00",
+  "49f5f8cf7b9f": "2026-12-28T15:46+00:00",
+  "648ad3f03662": "2026-12-28T15:46+00:00",
+  "e77584965466": "2026-12-28T15:46+00:00",
+  "d7e6071937f5": "2026-12-28T15:46+00:00",
+  "0c0a2930b5d2": "2026-12-28T15:46+00:00",
+  "6fc1206ac654": "2026-12-28T15:46+00:00",
+  "8eb9cf31b38a": "2026-12-28T15:46+00:00",
+  "6c06b6ab3076": "2026-12-28T15:46+00:00",
+  "31a896de2909": "2026-12-28T15:46+00:00",
+  "1a323002c976": "2026-12-28T15:46+00:00",
+  "6114d7518e7d": "2026-12-28T15:46+00:00",
+  "18227cc7713a": "2026-12-28T15:46+00:00",
+  "976600b2a25a": "2026-12-28T15:46+00:00",
+  "e24a692d42b5": "2026-12-28T15:46+00:00",
+  "6588541e404f": "2026-12-28T15:46+00:00",
+  "488d8289cc08": "2026-12-28T15:46+00:00",
+  "bfb845e95659": "2026-12-28T15:46+00:00",
+  "102c6dbd665a": "2026-12-28T15:46+00:00",
+  "8b370c287f07": "2026-12-28T15:46+00:00",
+  "e327336ef747": "2026-12-28T15:46+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-28",
-  "llamadas": 17,
-  "notas": 19
+  "llamadas": 18,
+  "notas": 24
  },
  "ultima": {
-  "hora": "2026-12-28T14:50+00:00",
-  "titulares": 251,
-  "nuevos": 37,
-  "redactadas": 2,
+  "hora": "2026-12-28T15:46+00:00",
+  "titulares": 229,
+  "nuevos": 21,
+  "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "GN 'Venezuela exportaciones OR importaciones OR aranceles': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "14:50:47 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "14:50:47 251 titulares recientes; 37 nuevos a evaluar; 0 pendientes",
-   "14:50:47 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "14:50:48 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "14:51:14 Titular (7): ¿Ecuador vuelve a mirar a Venezuela? Empresarios vendrán a explorar opciones",
-   "14:51:15 Titular (7): OKX en Venezuela: los titulares de su tarjeta casi se triplican y los dólares digitales pa"
+   "15:46:26 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "15:46:26 Fuente con problema: GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "15:46:26 Fuente con problema: GN 'Venezuela exportaciones OR importaciones OR aranceles': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "15:46:26 229 titulares recientes; 21 nuevos a evaluar; 0 pendientes",
+   "15:46:26 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "15:46:36 Titular (7): María Beatriz Martínez (PJ): Merecemos iniciar 2027 con salarios dignos",
+   "15:46:36 Titular (6): Plan Venezuela Renace planifica nuevas estrategias de inversión para recuperación económic",
+   "15:46:36 Titular (6): Cuba rompe relaciones con EEUU y dará plazo para la salida del cuerpo diplomático",
+   "15:46:36 Titular (6): Venezuela: señalan crisis de capital humano en la Corporación Eléctrica por salida de 20 m",
+   "15:46:36 Titular (6): Plataforma colombiana Reizen Connections alista su desembarco en Venezuela para 2027 sin e"
   ]
  }
 }
