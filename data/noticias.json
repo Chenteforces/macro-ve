@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-28T13:48+00:00",
+ "generado": "2026-12-28T14:50+00:00",
  "notas": [
+  {
+   "id": "0e53951953c9",
+   "tipo": "titular",
+   "titular": "¿Ecuador vuelve a mirar a Venezuela? Empresarios vendrán a explorar opciones",
+   "original": "¿Ecuador vuelve a mirar a Venezuela? Empresarios vendrán a explorar opciones",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "El Estímulo",
+   "url": "https://elestimulo.com/elinteres/empresas/2026-12-28/ecuador-vuelve-a-mirar-a-venezuela-empresarios-vendran-a-explorar-opciones/",
+   "publicado": "2026-12-28T13:56+00:00",
+   "generado": "2026-12-28T14:50+00:00",
+   "otros": []
+  },
   {
    "id": "3d2f08b42339",
    "tipo": "titular",
@@ -43,6 +57,20 @@
    "url": "https://www.redimin.cl/ee-uu-cerro-una-via-arancelaria-por-el-petroleo-para-cuba-pero-amplio-las-sanciones",
    "publicado": "2026-12-28T12:53+00:00",
    "generado": "2026-12-28T13:48+00:00",
+   "otros": []
+  },
+  {
+   "id": "e0ed4cfe34b8",
+   "tipo": "titular",
+   "titular": "OKX en Venezuela: los titulares de su tarjeta casi se triplican y los dólares digitales pasan del ahorro al gasto",
+   "original": "OKX en Venezuela: los titulares de su tarjeta casi se triplican y los dólares digitales pasan del ahorro al gasto",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "Criptotendencias",
+   "url": "https://www.criptotendencias.com/actualidad/okx-venezuela-entrevista/",
+   "publicado": "2026-12-28T12:45+00:00",
+   "generado": "2026-12-28T14:50+00:00",
    "otros": []
   },
   {
@@ -4224,34 +4252,6 @@
    "url": "https://cronica.uno/cena-navidad-casi-cuatro-veces-mas-2025/",
    "publicado": "2026-12-23T14:30+00:00",
    "generado": "2026-12-23T17:24+00:00",
-   "otros": []
-  },
-  {
-   "id": "ecdd63a46dff",
-   "tipo": "titular",
-   "titular": "Doble golpe al camarón ecuatoriano: menos financiamiento internacional por EE. UU. y mayor competencia venezolana en Europa",
-   "original": "Doble golpe al camarón ecuatoriano: menos financiamiento internacional por EE. UU. y mayor competencia venezolana en Europa",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 7,
-   "fuente": "Diario La Hora",
-   "url": "https://www.lahora.com.ec/economia/doble-golpe-al-camaron-ecuatoriano-menos-financiamiento-internacional-por-ee.-uu.-y-mayor-competencia-venezolana-en-europa-20261223-0012.html",
-   "publicado": "2026-12-23T14:24+00:00",
-   "generado": "2026-12-23T14:49+00:00",
-   "otros": []
-  },
-  {
-   "id": "f633ae1adec2",
-   "tipo": "titular",
-   "titular": "Bloomberg | Barclays advierte que los bonos venezolanos podrían valer menos de lo que descuenta el mercado",
-   "original": "Bloomberg | Barclays advierte que los bonos venezolanos podrían valer menos de lo que descuenta el mercado",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 9,
-   "fuente": "AlbertoNews",
-   "url": "https://albertonews.com/economia/bloomberg-barclays-advierte-que-los-bonos-venezolanos-podrian-valer-menos-de-lo-que-descuenta-el-mercado/",
-   "publicado": "2026-12-23T14:15+00:00",
-   "generado": "2026-12-23T14:49+00:00",
    "otros": []
   }
  ]
