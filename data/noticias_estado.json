@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "364dbf7ed3ac": "2026-12-24T04:36+00:00",
-  "da3a24419d39": "2026-12-24T04:36+00:00",
-  "7c19ee8c0633": "2026-12-24T04:36+00:00",
-  "7e23e209826a": "2026-12-24T04:36+00:00",
-  "347b2e38cd6c": "2026-12-24T04:36+00:00",
-  "74a770c41da1": "2026-12-24T04:36+00:00",
-  "9241b59e0940": "2026-12-24T04:36+00:00",
-  "8e4616d8089f": "2026-12-24T04:36+00:00",
   "c68ff4da5b07": "2026-12-24T05:34+00:00",
   "0712427f2563": "2026-12-24T05:34+00:00",
   "228d8ac146eb": "2026-12-24T05:34+00:00",
@@ -1272,27 +1264,36 @@
   "afff0ebddcfd": "2026-12-28T03:54+00:00",
   "4a671c83ff05": "2026-12-28T03:54+00:00",
   "db1720e6e161": "2026-12-28T03:54+00:00",
-  "d68ace739d42": "2026-12-28T03:54+00:00"
+  "d68ace739d42": "2026-12-28T03:54+00:00",
+  "cdbc362646c2": "2026-12-28T05:03+00:00",
+  "f5c91ccf347a": "2026-12-28T05:03+00:00",
+  "2cbe058be37e": "2026-12-28T05:03+00:00",
+  "e0d51793295d": "2026-12-28T05:03+00:00",
+  "e2e05f20ebeb": "2026-12-28T05:03+00:00",
+  "a216d3bfdd41": "2026-12-28T05:03+00:00",
+  "73ba9d9c0a20": "2026-12-28T05:03+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-28",
-  "llamadas": 4,
-  "notas": 1
+  "llamadas": 5,
+  "notas": 3
  },
  "ultima": {
-  "hora": "2026-12-28T03:54+00:00",
+  "hora": "2026-12-28T05:03+00:00",
   "titulares": 223,
-  "nuevos": 4,
-  "redactadas": 0,
-  "avisos": 0,
+  "nuevos": 7,
+  "redactadas": 2,
+  "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "03:54:11 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "03:54:11 223 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
-   "03:54:11 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "05:03:19 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "05:03:19 223 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
+   "05:03:19 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "05:03:26 Titular (8): Así blindó Trump el control del petróleo venezolano junto a un oligarca bajo sospecha",
+   "05:03:26 Titular (6): La guerra de Irán mueve el dominio petrolero hacia América"
   ]
  }
 }

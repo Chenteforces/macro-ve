@@ -1,6 +1,34 @@
 {
- "generado": "2026-12-28T02:01+00:00",
+ "generado": "2026-12-28T05:03+00:00",
  "notas": [
+  {
+   "id": "cdbc362646c2",
+   "tipo": "titular",
+   "titular": "La guerra de Irán mueve el dominio petrolero hacia América",
+   "original": "La guerra de Irán mueve el dominio petrolero hacia América",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 6,
+   "fuente": "Cinco Días",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-28/la-guerra-de-iran-mueve-el-dominio-petrolero-hacia-america.html",
+   "publicado": "2026-12-28T04:45+00:00",
+   "generado": "2026-12-28T05:03+00:00",
+   "otros": []
+  },
+  {
+   "id": "2cbe058be37e",
+   "tipo": "titular",
+   "titular": "Así blindó Trump el control del petróleo venezolano junto a un oligarca bajo sospecha",
+   "original": "Así blindó Trump el control del petróleo venezolano junto a un oligarca bajo sospecha",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "Diario Sabemos",
+   "url": "https://diariosabemos.com/internacional/asi-blindo-trump-el-control-del-petroleo-venezolano-junto-a-un-oligarca-bajo-sospecha_520631_102.html",
+   "publicado": "2026-12-28T04:30+00:00",
+   "generado": "2026-12-28T05:03+00:00",
+   "otros": []
+  },
   {
    "id": "e8eae454aea1",
    "tipo": "titular",
@@ -4225,34 +4253,6 @@
    "url": "https://www.promar.tv/2026/12/08/consecomercio-llama-a-respetar-la-tasa-oficial-del-bcv-y-advierte-riesgos-legales/",
    "publicado": "2026-12-23T10:57+00:00",
    "generado": "2026-12-24T01:41+00:00",
-   "otros": []
-  },
-  {
-   "id": "1e11f0a6b83f",
-   "tipo": "titular",
-   "titular": "Exportaciones lácteas equivalente suben 8,7% hasta noviembre, con leche en polvo entera y preparaciones infantiles a la cabeza",
-   "original": "Exportaciones lácteas equivalente suben 8,7% hasta noviembre, con leche en polvo entera y preparaciones infantiles a la cabeza",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 7,
-   "fuente": "FEDELECHE F.G.",
-   "url": "https://www.fedeleche.cl/ww5/index.php/noticias/noticias-nacionales/10223-exportaciones-lacteas-equivalente-suben-8-7-hasta-noviembre-con-leche-en-polvo-entera-y-preparaciones-infantiles-a-la-cabeza",
-   "publicado": "2026-12-23T10:33+00:00",
-   "generado": "2026-12-23T11:59+00:00",
-   "otros": []
-  },
-  {
-   "id": "df8522794092",
-   "tipo": "titular",
-   "titular": "Alcalde Di Martino: “El presupuesto 2027 estará dirigido a revertir desinversión de los servicios públicos en Maracaibo”",
-   "original": "Alcalde Di Martino: “El presupuesto 2027 estará dirigido a revertir desinversión de los servicios públicos en Maracaibo”",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 7,
-   "fuente": "Noticia al Dia",
-   "url": "https://www.noticialdia.com/al-dia/alcalde-di-martino-el-presupuesto-2027-estara-dirigido-a-revertir-desinversion-de-los-servicios-publicos-en-maracaibo/",
-   "publicado": "2026-12-23T10:24+00:00",
-   "generado": "2026-12-23T18:12+00:00",
    "otros": []
   }
  ]
