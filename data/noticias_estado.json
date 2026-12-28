@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "2fbf5d150402": "2026-12-24T07:52+00:00",
-  "52c8ff472c69": "2026-12-24T07:52+00:00",
-  "24ebccdd2032": "2026-12-24T07:52+00:00",
-  "a2d92a9f2216": "2026-12-24T07:52+00:00",
-  "9a3b02368a27": "2026-12-24T07:52+00:00",
-  "97f7c8d70f5b": "2026-12-24T07:52+00:00",
-  "0ca39b670626": "2026-12-24T07:52+00:00",
-  "a56b6930cd64": "2026-12-24T07:52+00:00",
-  "731822fcef31": "2026-12-24T07:52+00:00",
-  "ec8ee5ba1482": "2026-12-24T07:52+00:00",
-  "fdf96425349c": "2026-12-24T08:52+00:00",
-  "096c3f34c2f2": "2026-12-24T08:52+00:00",
-  "479f2091f257": "2026-12-24T08:52+00:00",
-  "2e597f9362a5": "2026-12-24T08:52+00:00",
-  "e8a199b658ca": "2026-12-24T08:52+00:00",
   "01241eee6978": "2026-12-24T10:50+00:00",
   "0d0772b9777a": "2026-12-24T10:50+00:00",
   "02e4bc6ceac2": "2026-12-24T10:50+00:00",
@@ -1267,29 +1252,42 @@
   "32f417dcae5d": "2026-12-28T07:47+00:00",
   "dd2acef750d3": "2026-12-28T07:47+00:00",
   "164567d00cce": "2026-12-28T07:47+00:00",
-  "9b6f5f9935a7": "2026-12-28T07:47+00:00"
+  "9b6f5f9935a7": "2026-12-28T07:47+00:00",
+  "324102e24558": "2026-12-28T09:56+00:00",
+  "855bc394df46": "2026-12-28T09:56+00:00",
+  "f0cf95e65173": "2026-12-28T09:56+00:00",
+  "51b018b5aef5": "2026-12-28T09:56+00:00",
+  "517c74b64a61": "2026-12-28T09:56+00:00",
+  "e4a1033b8697": "2026-12-28T09:56+00:00",
+  "fb31b3ea3b47": "2026-12-28T09:56+00:00",
+  "0ce279b8f7af": "2026-12-28T09:56+00:00",
+  "0b0d661bec0f": "2026-12-28T09:56+00:00",
+  "9e01421d7d84": "2026-12-28T09:56+00:00",
+  "1349f80f56ef": "2026-12-28T09:56+00:00",
+  "d3076028b540": "2026-12-28T09:56+00:00",
+  "7ebf535813a5": "2026-12-28T09:56+00:00",
+  "b472a2caeac7": "2026-12-28T09:56+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-28",
-  "llamadas": 7,
+  "llamadas": 9,
   "notas": 7
  },
  "ultima": {
-  "hora": "2026-12-28T07:47+00:00",
-  "titulares": 225,
-  "nuevos": 8,
-  "redactadas": 2,
-  "avisos": 1,
+  "hora": "2026-12-28T09:56+00:00",
+  "titulares": 227,
+  "nuevos": 14,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "07:47:32 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "07:47:32 225 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
-   "07:47:32 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "07:47:39 Titular (9): El petróleo se estabiliza mientras ataques a buques elevan la tensión en Medio Oriente",
-   "07:47:40 Titular (7): Venezolanos cierran el 2026 con una profunda crisis del poder adquisitivo"
+   "09:56:40 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "09:56:40 227 titulares recientes; 14 nuevos a evaluar; 0 pendientes",
+   "09:56:40 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "09:56:41 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try "
   ]
  }
 }
