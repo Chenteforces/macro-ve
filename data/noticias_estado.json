@@ -1,14 +1,5 @@
 {
  "vistos": {
-  "59c8c3f132e2": "2026-12-24T20:10+00:00",
-  "9bd80dda36a3": "2026-12-24T20:10+00:00",
-  "b067bd8856b8": "2026-12-24T20:10+00:00",
-  "4e7f377c045b": "2026-12-24T20:10+00:00",
-  "b3d6da5eba12": "2026-12-24T20:10+00:00",
-  "2ec4072aa143": "2026-12-24T20:10+00:00",
-  "2b882bd6d0e3": "2026-12-24T20:10+00:00",
-  "65fb25aef1eb": "2026-12-24T20:10+00:00",
-  "f2542df94c5e": "2026-12-24T20:10+00:00",
   "f3bca4d46680": "2026-12-24T20:55+00:00",
   "1e8276468d03": "2026-12-24T20:55+00:00",
   "8192911bdadb": "2026-12-24T20:55+00:00",
@@ -1326,9 +1317,52 @@
   "bc784e503fdf": "2026-12-28T19:57+00:00",
   "c6f3e5e6ea79": "2026-12-28T19:57+00:00",
   "1ee35723b4cd": "2026-12-28T19:57+00:00",
-  "69917b1718e2": "2026-12-28T19:57+00:00"
+  "69917b1718e2": "2026-12-28T19:57+00:00",
+  "b330b6ba2983": "2026-12-28T20:38+00:00",
+  "758b372aed44": "2026-12-28T20:38+00:00",
+  "56ac52bb8cff": "2026-12-28T20:38+00:00",
+  "b9469658e1d6": "2026-12-28T20:38+00:00",
+  "7c0806c95870": "2026-12-28T20:38+00:00",
+  "3e4ac2f43d4f": "2026-12-28T20:38+00:00",
+  "11a17aa1b6ab": "2026-12-28T20:38+00:00",
+  "0f2915bf08c1": "2026-12-28T20:38+00:00",
+  "83bdf008fac9": "2026-12-28T20:38+00:00",
+  "13293584ce15": "2026-12-28T20:38+00:00",
+  "7349c56dcd75": "2026-12-28T20:38+00:00",
+  "44c76da9a7e2": "2026-12-28T20:38+00:00",
+  "dfa6b3785939": "2026-12-28T20:38+00:00",
+  "52ca7c1aa973": "2026-12-28T20:38+00:00",
+  "29dd6009dea7": "2026-12-28T20:38+00:00",
+  "4856a29e00cd": "2026-12-28T20:38+00:00",
+  "e0de0c9b3fc1": "2026-12-28T20:38+00:00",
+  "55d289716ae5": "2026-12-28T20:38+00:00",
+  "3f58aeeb51a0": "2026-12-28T20:38+00:00",
+  "314cf89361e0": "2026-12-28T20:38+00:00",
+  "6630274a381c": "2026-12-28T20:38+00:00",
+  "1cb6895e13c6": "2026-12-28T20:38+00:00"
  },
  "pendientes": [
+  {
+   "id": "758b372aed44",
+   "titulo": "American Airlines suspendió preventivamente vuelos entre Venezuela y EEUU",
+   "fuente": "Banca y Negocios",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU1lUNXJjaS1fVUZZWWRIUTVzYmdFeG1QLXNqbWFfdjQ5LXRrQ3dvbXBpTnNoTEhuTExhSlJoTnJjZTc0djFPS3RjN3NOTmxRY2tHUm1HUy1JdmRmZEw3MnhrSl91R0ZlcHpTQ28zdmo0UDROV1l1WHdHNDIwRnpPOGVOcHVDTE0zaVgtZWVSM2llUHFsNTgwX2NUNVB4X2ViN1o1Y3E3d1E?oc=5",
+   "fecha": "2026-12-28T20:32+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Comercio exterior",
+   "relacionados": [
+    "American Airlines canceló vuelos entre Miami y Venezuela por cierre aéreo cubano (Cactus24)"
+   ],
+   "alternas": [
+    {
+     "titulo": "American Airlines canceló vuelos entre Miami y Venezuela por cierre aéreo cubano",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOEVoTmhDUHdWeTVXdHBUZ1FJVGN0ZlRvS1pGdm9IdFZuRDA1eS1ZMngzZGJqSi1adVNwcng4RW9VNkJrWFNfRGZ4TmNqc1BlZXp2YjRUX0IzN2NxRFBObmkxQTNzbUl3a2NzTTQzQnoyMGllOC1VTVM4QUhIQjFKS3JsTkQ1N0pxc0h6YUdDNkotQlBMa2k4YmhKeVVBWklVR1JFUVFmYlg?oc=5",
+     "fuente": "Cactus24"
+    }
+   ]
+  },
   {
    "id": "b9867ca9aeb1",
    "titulo": "American Airlines suspende vuelos entre Miami y Venezuela por el cierre del espacio aéreo en Cuba",
@@ -1402,6 +1436,18 @@
    "relacionados": []
   },
   {
+   "id": "6630274a381c",
+   "titulo": "Economista recomienda limitar el crédito de aplicaciones Bnpl al 20% del ingreso familiar",
+   "fuente": "El Aragueño",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMnlKM0xqSmw1SlQ0OEJuZmhvRjNtVXBjY2JobE1vbnZUcDdDUl9LU1NjM1RzV09HX24yS2JOWnVvdnk3YXpNcTNQbVlzOHZvZnlSdFdHNnlvSmlIZXY2NmU5ZVlPX08tdXJSamtRWmlsS2Z6NXhyVjFEUHB4S0tEU0hDaWVnY3VwQWRKTHRzLVEyYkwyYXJCTkNvNmg0Z203aTBtbGxoLW9uTm8tVlBmdXhzenN5QQ?oc=5",
+   "fecha": "2026-12-28T13:04+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Finanzas y banca",
+   "relacionados": []
+  },
+  {
    "id": "62224276c7bf",
    "titulo": "Brasil mantiene el impuesto del 12% a las exportaciones de crudo durante otros 60 días",
    "fuente": "www.razonysaber.com",
@@ -1416,27 +1462,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-28",
-  "llamadas": 25,
-  "notas": 47
+  "llamadas": 26,
+  "notas": 52
  },
  "ultima": {
-  "hora": "2026-12-28T19:57+00:00",
-  "titulares": 269,
-  "nuevos": 27,
+  "hora": "2026-12-28T20:38+00:00",
+  "titulares": 285,
+  "nuevos": 22,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "19:57:26 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "19:57:26 269 titulares recientes; 27 nuevos a evaluar; 7 pendientes",
-   "19:57:27 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "19:57:34 Titular (9): Reservas Internacionales cerraron la semana del 23/12/2026 en US$ 12.013 millones (-1,14%)",
-   "19:57:35 Titular (7): Economista advierte sobre limitaciones del crecimiento económico en Venezuela para 2027",
-   "19:57:35 Titular (7): Dólar Binance hoy: 1098 Bs y brecha de 15.67% con el BCV",
-   "19:57:36 Titular (6): Gobierno espera incorporar 150 megavatios en Termozulia este martes #29Dic",
-   "19:57:36 Titular (6): Cuba, Irán y Qatar: por qué Daniel Montamat ve una oportunidad para el petróleo y el gas d"
+   "20:38:12 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "20:38:12 285 titulares recientes; 22 nuevos a evaluar; 7 pendientes",
+   "20:38:12 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "20:38:23 Titular (9): Venezuela proyecta alza en producción petrolera para 2027...",
+   "20:38:24 Titular (9): (VENEZUELA) PRESIDENTA PROMULGA LEY DE REMISIÓN Y AMNISTÍA TRIBUTRIA Y REFORMA DEL CÓDIGO ",
+   "20:38:24 Titular (8): AVEX celebra retorno de Venezuela al SGP europeo",
+   "20:38:24 Titular (7): Mercado farmacéutico registra séptimo año de crecimiento",
+   "20:38:25 Titular (7): Comercio en Valencia creció un 4,8 % durante 2026"
   ]
  }
 }

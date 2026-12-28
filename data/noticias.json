@@ -1,6 +1,80 @@
 {
- "generado": "2026-12-28T19:57+00:00",
+ "generado": "2026-12-28T20:38+00:00",
  "notas": [
+  {
+   "id": "56ac52bb8cff",
+   "tipo": "titular",
+   "titular": "Mercado farmacéutico registra séptimo año de crecimiento",
+   "original": "Mercado farmacéutico registra séptimo año de crecimiento",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "El Periódico de Monagas",
+   "url": "https://elperiodicodemonagas.com.ve/economia/mercado-farmaceutico-registra-septimo-ano-de-crecimiento/",
+   "publicado": "2026-12-28T20:31+00:00",
+   "generado": "2026-12-28T20:38+00:00",
+   "otros": []
+  },
+  {
+   "id": "7c0806c95870",
+   "tipo": "titular",
+   "titular": "Venezuela proyecta alza en producción petrolera para 2027...",
+   "original": "Venezuela proyecta alza en producción petrolera para 2027...",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "MIPPCI",
+   "url": "https://mippci.gob.ve/venezuela-proyecta-alza-en-produccion-petrolera-para/",
+   "publicado": "2026-12-28T20:25+00:00",
+   "generado": "2026-12-28T20:38+00:00",
+   "otros": []
+  },
+  {
+   "id": "3e4ac2f43d4f",
+   "tipo": "titular",
+   "titular": "AVEX celebra retorno de Venezuela al SGP europeo",
+   "original": "AVEX celebra retorno de Venezuela al SGP europeo",
+   "resumen": "AVEX celebra retorno de venezuela al sgp europeo con reducciones arancelarias desde enero de 2027 y proyección de 20% más en exportaciones.",
+   "categoria": "Comercio exterior",
+   "puntaje": 8,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/avex-celebra-retorno-de-venezuela-al-sgp-europeo/",
+   "publicado": "2026-12-28T20:22+00:00",
+   "generado": "2026-12-28T20:38+00:00",
+   "otros": [
+    "AVEX celebra retorno de Venezuela al SGP europeo rumbo a rebajas arancelarias (Finanzas Digital)"
+   ]
+  },
+  {
+   "id": "83bdf008fac9",
+   "tipo": "titular",
+   "titular": "(VENEZUELA) PRESIDENTA PROMULGA LEY DE REMISIÓN Y AMNISTÍA TRIBUTRIA Y REFORMA DEL CÓDIGO IRGÁNICO TRIBUTARIO",
+   "original": "(VENEZUELA) PRESIDENTA PROMULGA LEY DE REMISIÓN Y AMNISTÍA TRIBUTRIA Y REFORMA DEL CÓDIGO IRGÁNICO TRIBUTARIO",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 9,
+   "fuente": "Venezolana de Información",
+   "url": "https://venezolanadeinformacion.com/2026/12/venezuela-presidenta-promulga-ley-de-remision-y-amnistia-tributria-y-reforma-del-codigo-irganico-tributario/",
+   "publicado": "2026-12-28T20:14+00:00",
+   "generado": "2026-12-28T20:38+00:00",
+   "otros": [
+    "Delcy Rodríguez promulga Ley de Amnistía de Obligaciones Fiscales y reformas tributarias (Primera Edición Col)"
+   ]
+  },
+  {
+   "id": "52ca7c1aa973",
+   "tipo": "titular",
+   "titular": "Comercio en Valencia creció un 4,8 % durante 2026",
+   "original": "Comercio en Valencia creció un 4,8 % durante 2026",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "Mundo UR",
+   "url": "https://mundour.com/2026/12/28/comercio-en-valencia-crecio-un-48-durante-2026/",
+   "publicado": "2026-12-28T19:57+00:00",
+   "generado": "2026-12-28T20:38+00:00",
+   "otros": []
+  },
   {
    "id": "6d2e0f6ca52e",
    "tipo": "titular",
@@ -4187,76 +4261,6 @@
    "url": "https://finanzasdigital.com/financiamiento-de-inteligencia-artificial-subira-en-2027/",
    "publicado": "2026-12-23T19:10+00:00",
    "generado": "2026-12-23T19:57+00:00",
-   "otros": []
-  },
-  {
-   "id": "fb456ca073a2",
-   "tipo": "titular",
-   "titular": "EXCLUSIVA | Comisionado Eduardo Piñate: «Tenemos 22 trimestres consecutivos de crecimiento del PIB» (+Salarios)",
-   "original": "EXCLUSIVA | Comisionado Eduardo Piñate: «Tenemos 22 trimestres consecutivos de crecimiento del PIB» (+Salarios)",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 8,
-   "fuente": "La iguana TV",
-   "url": "https://www.laiguana.tv/articulos/1673924-eduardo-pinate-22-trimestres-pib/",
-   "publicado": "2026-12-23T19:06+00:00",
-   "generado": "2026-12-23T19:08+00:00",
-   "otros": []
-  },
-  {
-   "id": "ff8933b2ffc2",
-   "tipo": "titular",
-   "titular": "¿Cuántos dólares inyectó el BCV en el mercado cambiario durante 2026?",
-   "original": "¿Cuántos dólares inyectó el BCV en el mercado cambiario durante 2026?",
-   "resumen": "El Banco Central de Venezuela (BCV) alcanzó una racha de 10 meses consecutivos colocando más de 1.000 millones de dólares mensuales en el mercado oficial. Solo hasta el pasado 18 de diciembre, el ente emisor sumó 1.445 m",
-   "categoria": "Cambiario",
-   "puntaje": 9,
-   "fuente": "Descifrado",
-   "url": "https://www.descifrado.com/2026/12/23/cuantos-dolares-inyecto-el-bcv-en-el-mercado-cambiario-durante-2026/",
-   "publicado": "2026-12-23T19:03+00:00",
-   "generado": "2026-12-23T19:08+00:00",
-   "otros": []
-  },
-  {
-   "id": "15bdbe933448",
-   "tipo": "titular",
-   "titular": "No tiene apuro en unas elecciones: The New York Times cuestiona estrategia de Trump en Venezuela",
-   "original": "No tiene apuro en unas elecciones: The New York Times cuestiona estrategia de Trump en Venezuela",
-   "resumen": "",
-   "categoria": "Internacional",
-   "puntaje": 8,
-   "fuente": "Venezuela Informa Hoy",
-   "url": "https://venezuelainformahoy.com/elecciones-the-new-york-times-cuestiona-estrategia-de-trump-en-venezuela/",
-   "publicado": "2026-12-23T18:50+00:00",
-   "generado": "2026-12-24T18:42+00:00",
-   "otros": []
-  },
-  {
-   "id": "302c8b7f16a3",
-   "tipo": "titular",
-   "titular": "Tras golpe del terremoto en Maiquetía, sector aéreo proyecta repunte para 2027",
-   "original": "Tras golpe del terremoto en Maiquetía, sector aéreo proyecta repunte para 2027",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 6,
-   "fuente": "Correo del Caroní",
-   "url": "https://correodelcaroni.com/laboral-economia/tras-golpe-del-terremoto-en-maiquetia-sector-aereo-proyecta-repunte-para-2027/",
-   "publicado": "2026-12-23T18:50+00:00",
-   "generado": "2026-12-24T02:32+00:00",
-   "otros": []
-  },
-  {
-   "id": "8d4a22708d90",
-   "tipo": "titular",
-   "titular": "Tiendas Maiso se posiciona como la juguetería líder de Venezuela con la distribución de marcas americanas",
-   "original": "Tiendas Maiso se posiciona como la juguetería líder de Venezuela con la distribución de marcas americanas",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 6,
-   "fuente": "Radio America",
-   "url": "https://radioamerica.com.ve/tiendas-maiso-se-posiciona-como-la-jugueteria-lider-de-venezuela-con-la-distribucion-de-marcas-americanas/",
-   "publicado": "2026-12-23T18:33+00:00",
-   "generado": "2026-12-24T02:32+00:00",
    "otros": []
   }
  ]
