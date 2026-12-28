@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "cae3e2b3170d": "2026-12-24T02:32+00:00",
-  "93f16995f673": "2026-12-24T02:32+00:00",
-  "ed92be9c3a8d": "2026-12-24T02:32+00:00",
-  "4fbdf16856e2": "2026-12-24T02:32+00:00",
-  "384d98e3033e": "2026-12-24T02:32+00:00",
-  "5956a2b28d94": "2026-12-24T02:32+00:00",
-  "a7cf96a4ad81": "2026-12-24T02:32+00:00",
-  "133d5987268f": "2026-12-24T02:32+00:00",
   "99edb775b0b6": "2026-12-24T03:33+00:00",
   "6371e1352a07": "2026-12-24T03:33+00:00",
   "2e17f4c03356": "2026-12-24T03:33+00:00",
@@ -1286,28 +1278,32 @@
   "bdd90e0f8b3c": "2026-12-28T02:01+00:00",
   "a47f78c112ba": "2026-12-28T02:01+00:00",
   "3e8734f4a2a2": "2026-12-28T02:01+00:00",
-  "230a0e04ca16": "2026-12-28T02:01+00:00"
+  "230a0e04ca16": "2026-12-28T02:01+00:00",
+  "97d4dc31d2b1": "2026-12-28T02:52+00:00",
+  "d3c550d3de2d": "2026-12-28T02:52+00:00",
+  "bdc5ca49a003": "2026-12-28T02:52+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-28",
-  "llamadas": 2,
+  "llamadas": 3,
   "notas": 1
  },
  "ultima": {
-  "hora": "2026-12-28T02:01+00:00",
-  "titulares": 228,
-  "nuevos": 12,
-  "redactadas": 1,
-  "avisos": 1,
+  "hora": "2026-12-28T02:52+00:00",
+  "titulares": 209,
+  "nuevos": 3,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "02:02:03 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "02:02:03 228 titulares recientes; 12 nuevos a evaluar; 0 pendientes",
-   "02:02:03 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "02:02:10 Titular (8): Venezuela lidera el crecimiento en América Latina este 2026. Según las proyecciones de la "
+   "02:52:57 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "02:52:57 Fuente con problema: GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "02:52:57 209 titulares recientes; 3 nuevos a evaluar; 0 pendientes",
+   "02:52:57 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
