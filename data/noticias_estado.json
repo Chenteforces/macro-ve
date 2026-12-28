@@ -1,18 +1,5 @@
 {
  "vistos": {
-  "99edb775b0b6": "2026-12-24T03:33+00:00",
-  "6371e1352a07": "2026-12-24T03:33+00:00",
-  "2e17f4c03356": "2026-12-24T03:33+00:00",
-  "97c159aa96d9": "2026-12-24T03:33+00:00",
-  "08c1eac67992": "2026-12-24T03:33+00:00",
-  "9afb5f5abc13": "2026-12-24T03:33+00:00",
-  "4561a4349703": "2026-12-24T03:33+00:00",
-  "ab3bfae40fb1": "2026-12-24T03:33+00:00",
-  "73f067b298bb": "2026-12-24T03:33+00:00",
-  "43ec7e1c5b65": "2026-12-24T03:33+00:00",
-  "0298cd27f2c6": "2026-12-24T03:33+00:00",
-  "a415b35edf73": "2026-12-24T03:33+00:00",
-  "1b0bf4135d68": "2026-12-24T03:33+00:00",
   "364dbf7ed3ac": "2026-12-24T04:36+00:00",
   "da3a24419d39": "2026-12-24T04:36+00:00",
   "7c19ee8c0633": "2026-12-24T04:36+00:00",
@@ -1281,29 +1268,31 @@
   "230a0e04ca16": "2026-12-28T02:01+00:00",
   "97d4dc31d2b1": "2026-12-28T02:52+00:00",
   "d3c550d3de2d": "2026-12-28T02:52+00:00",
-  "bdc5ca49a003": "2026-12-28T02:52+00:00"
+  "bdc5ca49a003": "2026-12-28T02:52+00:00",
+  "afff0ebddcfd": "2026-12-28T03:54+00:00",
+  "4a671c83ff05": "2026-12-28T03:54+00:00",
+  "db1720e6e161": "2026-12-28T03:54+00:00",
+  "d68ace739d42": "2026-12-28T03:54+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-28",
-  "llamadas": 3,
+  "llamadas": 4,
   "notas": 1
  },
  "ultima": {
-  "hora": "2026-12-28T02:52+00:00",
-  "titulares": 209,
-  "nuevos": 3,
+  "hora": "2026-12-28T03:54+00:00",
+  "titulares": 223,
+  "nuevos": 4,
   "redactadas": 0,
   "avisos": 0,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "02:52:57 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "02:52:57 Fuente con problema: GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "02:52:57 209 titulares recientes; 3 nuevos a evaluar; 0 pendientes",
-   "02:52:57 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "03:54:11 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "03:54:11 223 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
+   "03:54:11 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
