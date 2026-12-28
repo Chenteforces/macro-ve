@@ -1,6 +1,34 @@
 {
- "generado": "2026-12-28T15:46+00:00",
+ "generado": "2026-12-28T16:34+00:00",
  "notas": [
+  {
+   "id": "43c5137f7e29",
+   "tipo": "titular",
+   "titular": "American Airlines canceló sus operaciones entre Miami y Venezuela de este lunes",
+   "original": "American Airlines canceló sus operaciones entre Miami y Venezuela de este lunes",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "El Cooperante",
+   "url": "https://elcooperante.com/american-airlines-cancelo-sus-operaciones-entre-miami-y-venezuela-de-este-lunes/",
+   "publicado": "2026-12-28T16:28+00:00",
+   "generado": "2026-12-28T16:34+00:00",
+   "otros": []
+  },
+  {
+   "id": "a19f96f92a8f",
+   "tipo": "titular",
+   "titular": "IESA: Gerentes miran 2027 con \"optimismo condicionado\" y 57,7% cree que bajará la inflación",
+   "original": "IESA: Gerentes miran 2027 con \"optimismo condicionado\" y 57,7% cree que bajará la inflación",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 8,
+   "fuente": "Banca y Negocios",
+   "url": "https://www.bancaynegocios.com/iesa-gerentes-miran-2027-con-optimismo-condicionado-y-57con7-porciento-cree-que-bajara-la-inflacion/",
+   "publicado": "2026-12-28T16:16+00:00",
+   "generado": "2026-12-28T16:34+00:00",
+   "otros": []
+  },
   {
    "id": "648ad3f03662",
    "tipo": "titular",
@@ -146,6 +174,20 @@
    "url": "https://www.criptotendencias.com/actualidad/okx-venezuela-entrevista/",
    "publicado": "2026-12-28T12:45+00:00",
    "generado": "2026-12-28T14:50+00:00",
+   "otros": []
+  },
+  {
+   "id": "586d2adceba5",
+   "tipo": "titular",
+   "titular": "Costo del dólar y euro BCV para hoy 28 de diciembre",
+   "original": "Costo del dólar y euro BCV para hoy 28 de diciembre",
+   "resumen": "",
+   "categoria": "Cambiario",
+   "puntaje": 6,
+   "fuente": "Venezuela Informa Hoy",
+   "url": "https://venezuelainformahoy.com/costo-del-dolar-y-euro-bcv-para-hoy-28-de-diciembre/",
+   "publicado": "2026-12-28T11:12+00:00",
+   "generado": "2026-12-28T16:34+00:00",
    "otros": []
   },
   {
@@ -4213,48 +4255,6 @@
    "url": "https://www.tves.gob.ve/presidenta-delcy-rodriguez-lidero-firma-de-acuerdos/",
    "publicado": "2026-12-23T16:08+00:00",
    "generado": "2026-12-23T22:52+00:00",
-   "otros": []
-  },
-  {
-   "id": "a0446f12fc63",
-   "tipo": "titular",
-   "titular": "Venezuela ha suscrito 92 Contratos de Participación Productiva en 2026",
-   "original": "Venezuela ha suscrito 92 Contratos de Participación Productiva en 2026",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "TVES | Sonríe Contigo",
-   "url": "https://www.tves.gob.ve/venezuela-ha-suscrito-92-contratos-de-participacion-productiva-en-2026/",
-   "publicado": "2026-12-23T16:08+00:00",
-   "generado": "2026-12-23T22:12+00:00",
-   "otros": []
-  },
-  {
-   "id": "5338f4c04c1d",
-   "tipo": "titular",
-   "titular": "Aumento salarial en Venezuela: cuánto aumentaría en enero de 2027 y qué se sabe del plan",
-   "original": "Aumento salarial en Venezuela: cuánto aumentaría en enero de 2027 y qué se sabe del plan",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 8,
-   "fuente": "Minuto60",
-   "url": "https://www.minuto60.com/economia/esto-aumentaria-salario-venezuela-desde-enero-2027/21522",
-   "publicado": "2026-12-23T16:07+00:00",
-   "generado": "2026-12-23T16:32+00:00",
-   "otros": []
-  },
-  {
-   "id": "ffbbfbcd1e9e",
-   "tipo": "titular",
-   "titular": "Asdrúbal Oliveros: El acceso al financiamiento estaría cambiando las decisiones de compra de los venezolanos",
-   "original": "Asdrúbal Oliveros: El acceso al financiamiento estaría cambiando las decisiones de compra de los venezolanos",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 8,
-   "fuente": "El Cooperante",
-   "url": "https://elcooperante.com/asdrubal-oliveros-el-acceso-al-financiamiento-estaria-cambiando-las-decisiones-de-compra-de-los-venezolanos/",
-   "publicado": "2026-12-23T15:51+00:00",
-   "generado": "2026-12-23T16:32+00:00",
    "otros": []
   }
  ]
