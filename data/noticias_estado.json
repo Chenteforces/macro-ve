@@ -1,24 +1,5 @@
 {
  "vistos": {
-  "f3bca4d46680": "2026-12-24T20:55+00:00",
-  "1e8276468d03": "2026-12-24T20:55+00:00",
-  "8192911bdadb": "2026-12-24T20:55+00:00",
-  "c0e95abf0fc0": "2026-12-24T20:55+00:00",
-  "83a19990310d": "2026-12-24T20:55+00:00",
-  "4dc22b9c176a": "2026-12-24T20:55+00:00",
-  "62e7d8f2c3f8": "2026-12-24T20:55+00:00",
-  "cdf27c869f3b": "2026-12-24T20:55+00:00",
-  "e60a004c5822": "2026-12-24T20:55+00:00",
-  "c2eb7e00a9a3": "2026-12-24T20:55+00:00",
-  "84b9cded4b6d": "2026-12-24T20:55+00:00",
-  "59ed8e1a4f81": "2026-12-24T20:55+00:00",
-  "9d7d46beff96": "2026-12-24T20:55+00:00",
-  "587e3299faea": "2026-12-24T20:55+00:00",
-  "4f721874c1f6": "2026-12-24T20:55+00:00",
-  "a318b7e8a87f": "2026-12-24T20:55+00:00",
-  "a339543d14d6": "2026-12-24T20:55+00:00",
-  "86f8d6361b9c": "2026-12-24T20:55+00:00",
-  "b80e9cc2dbfd": "2026-12-24T20:55+00:00",
   "28b81a43c143": "2026-12-24T21:33+00:00",
   "46f9fb9cb64e": "2026-12-24T21:33+00:00",
   "9229da395b60": "2026-12-24T21:33+00:00",
@@ -1339,66 +1320,11 @@
   "3f58aeeb51a0": "2026-12-28T20:38+00:00",
   "314cf89361e0": "2026-12-28T20:38+00:00",
   "6630274a381c": "2026-12-28T20:38+00:00",
-  "1cb6895e13c6": "2026-12-28T20:38+00:00"
+  "1cb6895e13c6": "2026-12-28T20:38+00:00",
+  "e93313c14547": "2026-12-28T21:22+00:00",
+  "7d7c853646c2": "2026-12-28T21:22+00:00"
  },
  "pendientes": [
-  {
-   "id": "758b372aed44",
-   "titulo": "American Airlines suspendió preventivamente vuelos entre Venezuela y EEUU",
-   "fuente": "Banca y Negocios",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU1lUNXJjaS1fVUZZWWRIUTVzYmdFeG1QLXNqbWFfdjQ5LXRrQ3dvbXBpTnNoTEhuTExhSlJoTnJjZTc0djFPS3RjN3NOTmxRY2tHUm1HUy1JdmRmZEw3MnhrSl91R0ZlcHpTQ28zdmo0UDROV1l1WHdHNDIwRnpPOGVOcHVDTE0zaVgtZWVSM2llUHFsNTgwX2NUNVB4X2ViN1o1Y3E3d1E?oc=5",
-   "fecha": "2026-12-28T20:32+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Comercio exterior",
-   "relacionados": [
-    "American Airlines canceló vuelos entre Miami y Venezuela por cierre aéreo cubano (Cactus24)"
-   ],
-   "alternas": [
-    {
-     "titulo": "American Airlines canceló vuelos entre Miami y Venezuela por cierre aéreo cubano",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOEVoTmhDUHdWeTVXdHBUZ1FJVGN0ZlRvS1pGdm9IdFZuRDA1eS1ZMngzZGJqSi1adVNwcng4RW9VNkJrWFNfRGZ4TmNqc1BlZXp2YjRUX0IzN2NxRFBObmkxQTNzbUl3a2NzTTQzQnoyMGllOC1VTVM4QUhIQjFKS3JsTkQ1N0pxc0h6YUdDNkotQlBMa2k4YmhKeVVBWklVR1JFUVFmYlg?oc=5",
-     "fuente": "Cactus24"
-    }
-   ]
-  },
-  {
-   "id": "b9867ca9aeb1",
-   "titulo": "American Airlines suspende vuelos entre Miami y Venezuela por el cierre del espacio aéreo en Cuba",
-   "fuente": "Globovisión",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR2poNkZxZ1pLR2dmc1RNSHVaUUdsMjRkTzA4bTRvX2ViekZEUmQwdEs1U0JvM3lYRlhPTGVROE9CVkdYOTRJUE9kMmVtVmlQYVMtOFNYclBzTjFlUS1NQlJBY1ZIdzRjRFlWcnBBTS1takxtckZfM05XZGRVNjUxcVVXa083NGtrUTdtVTNDX1BmVDctYVFVRGYwWndyYmlYVEI5dHR3bGRiRm5IQ2pSRkI1SHdoQ1E4YlpyNmhndnlENmUwU1ZCLUk0VWF5aDlkM3IwOEc3MA?oc=5",
-   "fecha": "2026-12-28T18:56+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Comercio exterior",
-   "relacionados": []
-  },
-  {
-   "id": "dc9c04e27c3d",
-   "titulo": "El comercio informal de comida: un salvavidas que mantiene a flote, pero no lleva a tierra firme",
-   "fuente": "El Tiempo - Informando al pueblo oriental",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZnM3djRjLTRFRjFCQ0JFcng2Njk1WlFVbDl4NjVUYzNjOTNBWW84dnhtUnFlTFNiME5ObEFZalFWaW9RWXQxTlVQLTduWnFLNmhLUzJ1TVJkYkJPcUN2THpyRU1FUUlCZjN4RGt2bGpubWFjUzU3cFk3cVBacXdwdnZLOGgyZGFscTVvbUtGUlVMVjlIMGR3TWpQVHdEZko4dWZRSWxja1prOElUNVZnWUJnQ054VGpvMkE?oc=5",
-   "fecha": "2026-12-28T18:35+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Empresas e inversión",
-   "relacionados": []
-  },
-  {
-   "id": "117b8757e2ad",
-   "titulo": "La Colonia Tovar registra 100 % de ocupación hotelera y supera los 28.000 visitantes en diciembre",
-   "fuente": "El Cooperante",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaGpqSEt2cUNYSGdCZGxIeV9BcTA0S0RIaG1Ya0d0c2JtN293MlVUamNPeUc4Mlp2cGhoeDVxWnduQjhub05zYVo3TjJyZU9lV1FOd1FRbFJNamJWQmljUWRtcmVUN1RGVUsyTGcteHJneEh0LWgwdWNLTjhtS2kyei1lUjFQMUVlaDZIRkZiQUpGTW12MVJXMlJuZm10NVZmQ2VSNWFlTno5OElJdjVkTUJoWXh3TGMydGJGWTlB?oc=5",
-   "fecha": "2026-12-28T17:43+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Empresas e inversión",
-   "relacionados": []
-  },
   {
    "id": "7d7aa6c09c3f",
    "titulo": "EEUU bombardeó Cuba y Trump anticipó cómo seguirá la ofensiva: \"Como hicimos con Venezuela\"",
@@ -1462,27 +1388,45 @@
  ],
  "cuota": {
   "fecha": "2026-12-28",
-  "llamadas": 26,
-  "notas": 52
+  "llamadas": 27,
+  "notas": 57
  },
  "ultima": {
-  "hora": "2026-12-28T20:38+00:00",
-  "titulares": 285,
-  "nuevos": 22,
+  "hora": "2026-12-28T21:22+00:00",
+  "titulares": 20,
+  "nuevos": 2,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'economía Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "GN 'BCV Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "GN 'PDVSA OR petróleo Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "GN 'inflación Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "GN 'Venezuela bancos OR crédito OR encaje': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "GN 'Venezuela exportaciones OR importaciones OR aranceles': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "GN 'Venezuela inversión OR empresas OR SENIAT': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc"
   ],
   "log": [
-   "20:38:12 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "20:38:12 285 titulares recientes; 22 nuevos a evaluar; 7 pendientes",
-   "20:38:12 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "20:38:23 Titular (9): Venezuela proyecta alza en producción petrolera para 2027...",
-   "20:38:24 Titular (9): (VENEZUELA) PRESIDENTA PROMULGA LEY DE REMISIÓN Y AMNISTÍA TRIBUTRIA Y REFORMA DEL CÓDIGO ",
-   "20:38:24 Titular (8): AVEX celebra retorno de Venezuela al SGP europeo",
-   "20:38:24 Titular (7): Mercado farmacéutico registra séptimo año de crecimiento",
-   "20:38:25 Titular (7): Comercio en Valencia creció un 4,8 % durante 2026"
+   "21:23:45 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "21:23:45 Fuente con problema: GN 'economía Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "21:23:45 Fuente con problema: GN 'BCV Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "21:23:45 Fuente con problema: GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "21:23:45 Fuente con problema: GN 'PDVSA OR petróleo Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "21:23:45 Fuente con problema: GN 'inflación Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "21:23:45 Fuente con problema: GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "21:23:45 Fuente con problema: GN 'Venezuela bancos OR crédito OR encaje': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "21:23:45 Fuente con problema: GN 'Venezuela exportaciones OR importaciones OR aranceles': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "21:23:45 Fuente con problema: GN 'Venezuela inversión OR empresas OR SENIAT': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
+   "21:23:45 20 titulares recientes; 2 nuevos a evaluar; 9 pendientes",
+   "21:23:45 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "21:23:51 Titular (7): Gobierno espera sumar más de 600 MW al sistema eléctrico a comienzos de 2027",
+   "21:23:57 Titular (6): American Airlines suspendió preventivamente vuelos entre Venezuela y EEUU",
+   "21:24:04 Titular (6): American Airlines suspende vuelos entre Miami y Venezuela por el cierre del espacio aéreo ",
+   "21:24:13 Titular (6): El comercio informal de comida: un salvavidas que mantiene a flote, pero no lleva a tierra",
+   "21:24:21 Titular (6): La Colonia Tovar registra 100 % de ocupación hotelera y supera los 28.000 visitantes en di"
   ]
  }
 }
