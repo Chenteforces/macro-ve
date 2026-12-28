@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-28T05:03+00:00",
+ "generado": "2026-12-28T06:13+00:00",
  "notas": [
+  {
+   "id": "8d7d43174f51",
+   "tipo": "titular",
+   "titular": "Euro BCV hoy lunes 28 de diciembre: baja a Bs. 1.012,83 mientras el dólar sube",
+   "original": "Euro BCV hoy lunes 28 de diciembre: baja a Bs. 1.012,83 mientras el dólar sube",
+   "resumen": "",
+   "categoria": "Cambiario",
+   "puntaje": 9,
+   "fuente": "Criptoinforme",
+   "url": "https://criptoinforme.com/mercado/euro-bcv-hoy-28-diciembre-2026/",
+   "publicado": "2026-12-28T05:10+00:00",
+   "generado": "2026-12-28T06:13+00:00",
+   "otros": []
+  },
   {
    "id": "cdbc362646c2",
    "tipo": "titular",
@@ -523,6 +537,20 @@
    "url": "https://finanzasdigital.com/cuanto-podria-crecer-la-economia-de-venezuela-en-2027/",
    "publicado": "2026-12-27T14:20+00:00",
    "generado": "2026-12-27T15:03+00:00",
+   "otros": []
+  },
+  {
+   "id": "a377b6fcd1e8",
+   "tipo": "titular",
+   "titular": "Plataforma colombiana de alquiler de autos proyecta operar en Venezuela en 2027",
+   "original": "Plataforma colombiana de alquiler de autos proyecta operar en Venezuela en 2027",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "diarioeltiempo.com.ve",
+   "url": "https://diarioeltiempo.com.ve/plataforma-colombiana-de-alquiler-de-autos-proyecta-operar-en-venezuela-en-2027/",
+   "publicado": "2026-12-27T14:04+00:00",
+   "generado": "2026-12-28T06:13+00:00",
    "otros": []
   },
   {
@@ -4225,34 +4253,6 @@
    "url": "https://curadas.com/2026/12/23/rarezas-presupuesto-2027-banos-revistas-venezuela/",
    "publicado": "2026-12-23T11:19+00:00",
    "generado": "2026-12-24T04:36+00:00",
-   "otros": []
-  },
-  {
-   "id": "79b7362aef71",
-   "tipo": "titular",
-   "titular": "Por falta de pagos, PBA puso bajo reserva total un contrato millonario con Venezuela",
-   "original": "Por falta de pagos, PBA puso bajo reserva total un contrato millonario con Venezuela",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 6,
-   "fuente": "La Tecla",
-   "url": "https://www.latecla.info/172082-astillero-rio-santiago-la-provincia-puso-bajo-reserva-total-un-contrato-millonario-con-venezuela",
-   "publicado": "2026-12-23T11:00+00:00",
-   "generado": "2026-12-24T04:36+00:00",
-   "otros": []
-  },
-  {
-   "id": "c381124a9743",
-   "tipo": "titular",
-   "titular": "Consecomercio llama a respetar la tasa oficial del BCV y advierte riesgos legales – Noticias de Barquisimeto",
-   "original": "Consecomercio llama a respetar la tasa oficial del BCV y advierte riesgos legales – Noticias de Barquisimeto",
-   "resumen": "",
-   "categoria": "Cambiario",
-   "puntaje": 7,
-   "fuente": "Promar TV",
-   "url": "https://www.promar.tv/2026/12/08/consecomercio-llama-a-respetar-la-tasa-oficial-del-bcv-y-advierte-riesgos-legales/",
-   "publicado": "2026-12-23T10:57+00:00",
-   "generado": "2026-12-24T01:41+00:00",
    "otros": []
   }
  ]

@@ -1,17 +1,5 @@
 {
  "vistos": {
-  "c68ff4da5b07": "2026-12-24T05:34+00:00",
-  "0712427f2563": "2026-12-24T05:34+00:00",
-  "228d8ac146eb": "2026-12-24T05:34+00:00",
-  "20e5970cdcdf": "2026-12-24T05:34+00:00",
-  "c5421980f78c": "2026-12-24T05:34+00:00",
-  "201bb883fe3f": "2026-12-24T05:34+00:00",
-  "acccdcdfac9a": "2026-12-24T05:34+00:00",
-  "d1a5d2e457d0": "2026-12-24T05:34+00:00",
-  "e931f6263dca": "2026-12-24T05:34+00:00",
-  "4d39cb1716f4": "2026-12-24T05:34+00:00",
-  "14dc6de6c562": "2026-12-24T05:34+00:00",
-  "fd1b538bd1aa": "2026-12-24T05:34+00:00",
   "da6e53619f31": "2026-12-24T06:35+00:00",
   "756e02bb3bc7": "2026-12-24T06:35+00:00",
   "55832cba1b55": "2026-12-24T06:35+00:00",
@@ -1271,16 +1259,23 @@
   "e0d51793295d": "2026-12-28T05:03+00:00",
   "e2e05f20ebeb": "2026-12-28T05:03+00:00",
   "a216d3bfdd41": "2026-12-28T05:03+00:00",
-  "73ba9d9c0a20": "2026-12-28T05:03+00:00"
+  "73ba9d9c0a20": "2026-12-28T05:03+00:00",
+  "ee46d0fc0910": "2026-12-28T06:13+00:00",
+  "9de7be2f76d8": "2026-12-28T06:13+00:00",
+  "caa4dee15570": "2026-12-28T06:13+00:00",
+  "8d7d43174f51": "2026-12-28T06:13+00:00",
+  "9f8407a6d8f5": "2026-12-28T06:13+00:00",
+  "15317b8356e9": "2026-12-28T06:13+00:00",
+  "a377b6fcd1e8": "2026-12-28T06:13+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-28",
-  "llamadas": 5,
-  "notas": 3
+  "llamadas": 6,
+  "notas": 5
  },
  "ultima": {
-  "hora": "2026-12-28T05:03+00:00",
+  "hora": "2026-12-28T06:13+00:00",
   "titulares": 223,
   "nuevos": 7,
   "redactadas": 2,
@@ -1289,11 +1284,11 @@
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "05:03:19 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "05:03:19 223 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
-   "05:03:19 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "05:03:26 Titular (8): Así blindó Trump el control del petróleo venezolano junto a un oligarca bajo sospecha",
-   "05:03:26 Titular (6): La guerra de Irán mueve el dominio petrolero hacia América"
+   "06:13:25 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "06:13:25 223 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
+   "06:13:25 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "06:13:31 Titular (9): Euro BCV hoy lunes 28 de diciembre: baja a Bs. 1.012,83 mientras el dólar sube",
+   "06:13:31 Titular (7): Plataforma colombiana de alquiler de autos proyecta operar en Venezuela en 2027"
   ]
  }
 }
