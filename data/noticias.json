@@ -1,6 +1,64 @@
 {
- "generado": "2026-12-28T11:45+00:00",
+ "generado": "2026-12-28T13:48+00:00",
  "notas": [
+  {
+   "id": "3d2f08b42339",
+   "tipo": "titular",
+   "titular": "Pedro Palma considera indispensable recuperar la autonomía del BCV",
+   "original": "Pedro Palma considera indispensable recuperar la autonomía del BCV",
+   "resumen": "Pedro Palma considera indispensable recuperar la autonomia del bcv, liberar el mercado cambiario y reducir el encaje legal.",
+   "categoria": "Política económica",
+   "puntaje": 9,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/pedro-palma-considera-indispensable-recuperar-la-autonomia-del-bcv/",
+   "publicado": "2026-12-28T13:25+00:00",
+   "generado": "2026-12-28T13:48+00:00",
+   "otros": [
+    "Precio del dólar BCV hoy 28 de diciembre: la cotización supera los 949 bolívares (El Estímulo)"
+   ]
+  },
+  {
+   "id": "ce6ffc5e46b7",
+   "tipo": "titular",
+   "titular": "Gerardo Lucas: Petróleo después del 3 de enero",
+   "original": "Gerardo Lucas: Petróleo después del 3 de enero",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 7,
+   "fuente": "LaPatilla.com",
+   "url": "https://lapatilla.com/2026/12/28/gerardo-lucas-petroleo-despues-del-3-de-enero/",
+   "publicado": "2026-12-28T12:59+00:00",
+   "generado": "2026-12-28T13:48+00:00",
+   "otros": []
+  },
+  {
+   "id": "8a45bab0ccda",
+   "tipo": "titular",
+   "titular": "EE.UU. cerró una vía arancelaria por el petróleo para Cuba, pero amplió las sanciones",
+   "original": "EE.UU. cerró una vía arancelaria por el petróleo para Cuba, pero amplió las sanciones",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 7,
+   "fuente": "Revista Digital Minera REDIMIN",
+   "url": "https://www.redimin.cl/ee-uu-cerro-una-via-arancelaria-por-el-petroleo-para-cuba-pero-amplio-las-sanciones",
+   "publicado": "2026-12-28T12:53+00:00",
+   "generado": "2026-12-28T13:48+00:00",
+   "otros": []
+  },
+  {
+   "id": "aa84ee6eb220",
+   "tipo": "titular",
+   "titular": "Asitillero busca destrabar el conflicto por los buques de Venezuela",
+   "original": "Asitillero busca destrabar el conflicto por los buques de Venezuela",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "Fuerte Barragán",
+   "url": "https://www.fuertebarragan.com/2026/12/28/asitillero-busca-destrabar-el-conflicto-por-los-buques-de-venezuela/",
+   "publicado": "2026-12-28T11:05+00:00",
+   "generado": "2026-12-28T13:48+00:00",
+   "otros": []
+  },
   {
    "id": "0240247579b3",
    "tipo": "titular",
@@ -55,6 +113,20 @@
    "url": "https://es.beincrypto.com/precios-del-petroleo-trump-cuba-huelga-bitcoin/",
    "publicado": "2026-12-28T08:02+00:00",
    "generado": "2026-12-28T10:50+00:00",
+   "otros": []
+  },
+  {
+   "id": "d0bbf4786f3e",
+   "tipo": "titular",
+   "titular": "Seniat recuerda que declaración y pago del ISLR será hasta el 31 de marzo",
+   "original": "Seniat recuerda que declaración y pago del ISLR será hasta el 31 de marzo",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 8,
+   "fuente": "Radio Miraflores",
+   "url": "https://radiomiraflores.net.ve/seniat-recuerda-que-declaracion-y-pago-del-islr-sera-hasta-el-31-de-marzo/",
+   "publicado": "2026-12-28T07:45+00:00",
+   "generado": "2026-12-28T13:48+00:00",
    "otros": []
   },
   {
@@ -4180,79 +4252,6 @@
    "url": "https://albertonews.com/economia/bloomberg-barclays-advierte-que-los-bonos-venezolanos-podrian-valer-menos-de-lo-que-descuenta-el-mercado/",
    "publicado": "2026-12-23T14:15+00:00",
    "generado": "2026-12-23T14:49+00:00",
-   "otros": []
-  },
-  {
-   "id": "1c949a025c52",
-   "tipo": "titular",
-   "titular": "SLB prestará servicios petroleros a Shell durante tres años en campos de Monagas",
-   "original": "SLB prestará servicios petroleros a Shell durante tres años en campos de Monagas",
-   "resumen": "El contrato contempla trabajos de intervención de pozos, pruebas y suministro de equipos de producción en Carito y Pirital, al norte del estado. The post SLB prestará servicios petroleros a Shell durante tres años en cam",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "El Nacional",
-   "url": "https://www.elnacional.com/2026/12/slb-prestara-servicios-petroleros-a-shell-en-campos-de-monagas/",
-   "publicado": "2026-12-23T13:58+00:00",
-   "generado": "2026-12-23T14:49+00:00",
-   "otros": []
-  },
-  {
-   "id": "462491be6d28",
-   "tipo": "titular",
-   "titular": "La producción de crudo en Suramérica",
-   "original": "La producción de crudo en Suramérica",
-   "resumen": "César Tinoco analiza el crecimiento de la producción de crudo en Suramérica y su importancia para el suministro mundial ante la crisis en Ormuz.",
-   "categoria": "Petróleo y energía",
-   "puntaje": 6,
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/produccion-crudo-suramerica/",
-   "publicado": "2026-12-23T13:42+00:00",
-   "generado": "2026-12-23T13:56+00:00",
-   "otros": []
-  },
-  {
-   "id": "e931f6263dca",
-   "tipo": "titular",
-   "titular": "Venezuela otorgó licencia de gas a británica Shell y firma contrato con la brasileña Eneva",
-   "original": "Venezuela otorgó licencia de gas a británica Shell y firma contrato con la brasileña Eneva",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 10,
-   "fuente": "El Carabobeño",
-   "url": "https://www.el-carabobeno.com/venezuela-otorgo-licencia-de-gas-a-britanica-shell-y-firma-contrato-con-la-brasilena-eneva/",
-   "publicado": "2026-12-23T13:37+00:00",
-   "generado": "2026-12-24T05:34+00:00",
-   "otros": [
-    "Venezuela otorga licencia de gas a Shell y firma contrato con la brasileña Eneva (Promar TV)",
-    "Venezuela otorga dos licencias de hidrocarburos a Shell y Eneva (energynews.pro)"
-   ]
-  },
-  {
-   "id": "64443fe8f4f0",
-   "tipo": "titular",
-   "titular": "«Cerramos el año con nuevas inversiones para Venezuela»: Presidenta Delcy Rodríguez celebra alcance de contratos en el sector hidrocarburos",
-   "original": "«Cerramos el año con nuevas inversiones para Venezuela»: Presidenta Delcy Rodríguez celebra alcance de contratos en el sector hidrocarburos",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "La iguana TV",
-   "url": "https://www.laiguana.tv/articulos/1673682-delcy-rodriguez-contratos/",
-   "publicado": "2026-12-23T13:26+00:00",
-   "generado": "2026-12-23T13:56+00:00",
-   "otros": []
-  },
-  {
-   "id": "f8ef5f541e4d",
-   "tipo": "titular",
-   "titular": "Segunda fase de venta para Shakira: Bancamiga pone a Cashea al bate",
-   "original": "Segunda fase de venta para Shakira: Bancamiga pone a Cashea al bate",
-   "resumen": "Bancamiga y Cashea, la plataforma líder de compras, unen esfuerzos para que todos disfruten del fascinante espectáculo de Shakira, combinando innovación bancaria con un esquema de pago financiado al alcance del público. ",
-   "categoria": "Finanzas y banca",
-   "puntaje": 6,
-   "fuente": "Descifrado",
-   "url": "https://www.descifrado.com/2026/12/23/segunda-fase-de-venta-para-shakira-bancamiga-pone-a-cashea-al-bate/",
-   "publicado": "2026-12-23T13:04+00:00",
-   "generado": "2026-12-23T13:56+00:00",
    "otros": []
   }
  ]

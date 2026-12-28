@@ -1,19 +1,5 @@
 {
  "vistos": {
-  "21687e8059ad": "2026-12-24T13:35+00:00",
-  "5eb8f5dafdce": "2026-12-24T13:35+00:00",
-  "a7be3c092dd9": "2026-12-24T13:35+00:00",
-  "a7779dcaa33d": "2026-12-24T13:35+00:00",
-  "c84025f5329b": "2026-12-24T13:35+00:00",
-  "62f46be07125": "2026-12-24T13:35+00:00",
-  "c32ae9da7b7e": "2026-12-24T13:35+00:00",
-  "bc515a085832": "2026-12-24T13:35+00:00",
-  "523bc26b7b3b": "2026-12-24T13:35+00:00",
-  "6bcfc8cf1272": "2026-12-24T13:35+00:00",
-  "72d5c66322f4": "2026-12-24T13:35+00:00",
-  "70820c1105ba": "2026-12-24T13:35+00:00",
-  "dd5ae179b3c5": "2026-12-24T13:35+00:00",
-  "a5a03f892b00": "2026-12-24T13:35+00:00",
   "a76eb8d57412": "2026-12-24T14:30+00:00",
   "dd9a2fa53919": "2026-12-24T14:30+00:00",
   "bdfd8a588d12": "2026-12-24T14:30+00:00",
@@ -1271,28 +1257,65 @@
   "91ef1ec3a783": "2026-12-28T12:33+00:00",
   "1642e58eadbb": "2026-12-28T12:33+00:00",
   "fe5e6eb8c4ce": "2026-12-28T12:33+00:00",
-  "1c5076f375dd": "2026-12-28T12:33+00:00"
+  "1c5076f375dd": "2026-12-28T12:33+00:00",
+  "953ed099948d": "2026-12-28T13:48+00:00",
+  "8cd4da18e09f": "2026-12-28T13:48+00:00",
+  "607d69f99e4d": "2026-12-28T13:48+00:00",
+  "0a04d8e19af7": "2026-12-28T13:48+00:00",
+  "07109ac2c89f": "2026-12-28T13:48+00:00",
+  "3d2f08b42339": "2026-12-28T13:48+00:00",
+  "f781a7e71da3": "2026-12-28T13:48+00:00",
+  "884851a3bc29": "2026-12-28T13:48+00:00",
+  "02c9702cbb81": "2026-12-28T13:48+00:00",
+  "feae4be63b6f": "2026-12-28T13:48+00:00",
+  "9cabdce3981c": "2026-12-28T13:48+00:00",
+  "b7c4f40fa840": "2026-12-28T13:48+00:00",
+  "559ca45ac638": "2026-12-28T13:48+00:00",
+  "8a7fcded9067": "2026-12-28T13:48+00:00",
+  "9d58d46d33a2": "2026-12-28T13:48+00:00",
+  "ce6ffc5e46b7": "2026-12-28T13:48+00:00",
+  "0c44c938aba6": "2026-12-28T13:48+00:00",
+  "20e5e4628433": "2026-12-28T13:48+00:00",
+  "8a45bab0ccda": "2026-12-28T13:48+00:00",
+  "424c276cf644": "2026-12-28T13:48+00:00",
+  "ce9e657726f6": "2026-12-28T13:48+00:00",
+  "70ec821ffb20": "2026-12-28T13:48+00:00",
+  "a220a1f811fa": "2026-12-28T13:48+00:00",
+  "0d5224628889": "2026-12-28T13:48+00:00",
+  "4f76212a3758": "2026-12-28T13:48+00:00",
+  "4f47763a1acf": "2026-12-28T13:48+00:00",
+  "aa84ee6eb220": "2026-12-28T13:48+00:00",
+  "175c4a8834c2": "2026-12-28T13:48+00:00",
+  "03ec08d13d70": "2026-12-28T13:48+00:00",
+  "d0bbf4786f3e": "2026-12-28T13:48+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-28",
-  "llamadas": 13,
-  "notas": 12
+  "llamadas": 15,
+  "notas": 17
  },
  "ultima": {
-  "hora": "2026-12-28T12:33+00:00",
+  "hora": "2026-12-28T13:48+00:00",
   "titulares": 220,
-  "nuevos": 10,
-  "redactadas": 0,
-  "avisos": 0,
+  "nuevos": 30,
+  "redactadas": 5,
+  "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "12:33:58 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "12:33:58 220 titulares recientes; 10 nuevos a evaluar; 0 pendientes",
-   "12:33:58 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "12:33:59 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try "
+   "13:49:04 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "13:49:04 Fuente con problema: GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "13:49:04 220 titulares recientes; 30 nuevos a evaluar; 0 pendientes",
+   "13:49:05 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "13:49:06 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "13:49:15 Titular (9): Pedro Palma considera indispensable recuperar la autonomía del BCV",
+   "13:49:15 Titular (8): Seniat recuerda que declaración y pago del ISLR será hasta el 31 de marzo",
+   "13:49:16 Titular (7): Gerardo Lucas: Petróleo después del 3 de enero",
+   "13:49:16 Titular (7): EE.UU. cerró una vía arancelaria por el petróleo para Cuba, pero amplió las sanciones",
+   "13:49:16 Titular (7): Asitillero busca destrabar el conflicto por los buques de Venezuela"
   ]
  }
 }
