@@ -1,6 +1,34 @@
 {
- "generado": "2026-12-28T07:47+00:00",
+ "generado": "2026-12-28T10:50+00:00",
  "notas": [
+  {
+   "id": "0bb902a9df87",
+   "tipo": "titular",
+   "titular": "MODETRAB El 2027 será el año del aumento del salario y el rescate económico de Venezuela",
+   "original": "MODETRAB El 2027 será el año del aumento del salario y el rescate económico de Venezuela",
+   "resumen": "",
+   "categoria": "Precios",
+   "puntaje": 7,
+   "fuente": "Emisora Costa del Sol 93.1 FM",
+   "url": "https://www.costadelsolfm.org/2026/12/modetrab-el-2027-sera-el-ano-del-aumento-del-salario-y-el-rescate-economico-de-venezuela/",
+   "publicado": "2026-12-28T10:08+00:00",
+   "generado": "2026-12-28T10:50+00:00",
+   "otros": []
+  },
+  {
+   "id": "742b425b5bf8",
+   "tipo": "titular",
+   "titular": "Los mercados de petróleo, Bitcoin y oro reaccionan mientras Trump toma medidas contra Cuba",
+   "original": "Los mercados de petróleo, Bitcoin y oro reaccionan mientras Trump toma medidas contra Cuba",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 6,
+   "fuente": "BeInCrypto",
+   "url": "https://es.beincrypto.com/precios-del-petroleo-trump-cuba-huelga-bitcoin/",
+   "publicado": "2026-12-28T08:02+00:00",
+   "generado": "2026-12-28T10:50+00:00",
+   "otros": []
+  },
   {
    "id": "efba71751a60",
    "tipo": "titular",
@@ -4225,34 +4253,6 @@
    "url": "https://www.aporrea.org/actualidad/n427768.html",
    "publicado": "2026-12-23T12:18+00:00",
    "generado": "2026-12-24T00:18+00:00",
-   "otros": []
-  },
-  {
-   "id": "ec8ee5ba1482",
-   "tipo": "titular",
-   "titular": "¿Cuánto de su deuda puede pagar Venezuela?",
-   "original": "¿Cuánto de su deuda puede pagar Venezuela?",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 8,
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/cuanto-de-su-deuda-puede-pagar-venezuela/",
-   "publicado": "2026-12-23T12:04+00:00",
-   "generado": "2026-12-24T07:52+00:00",
-   "otros": []
-  },
-  {
-   "id": "74c54438515a",
-   "tipo": "titular",
-   "titular": "El dilema de los 3 millones: búfalos para Colombia, carne a pasto para el mundo y Venezuela en la puerta",
-   "original": "El dilema de los 3 millones: búfalos para Colombia, carne a pasto para el mundo y Venezuela en la puerta",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 6,
-   "fuente": "CONtexto ganadero",
-   "url": "https://www.contextoganadero.com/columna/el-dilema-de-los-3-millones",
-   "publicado": "2026-12-23T12:00+00:00",
-   "generado": "2026-12-24T03:33+00:00",
    "otros": []
   }
  ]
