@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "d5850bd1571b": "2026-12-24T23:14+00:00",
-  "de3a9355a7bc": "2026-12-24T23:14+00:00",
-  "ff35dd331743": "2026-12-24T23:14+00:00",
-  "9a9cd7324f96": "2026-12-24T23:14+00:00",
-  "d4404aa33a02": "2026-12-24T23:14+00:00",
-  "fd4b731091ab": "2026-12-24T23:14+00:00",
-  "f77d39c85448": "2026-12-24T23:14+00:00",
-  "ddd9c7d52f52": "2026-12-24T23:14+00:00",
-  "eb24db22315f": "2026-12-24T23:14+00:00",
-  "e047c46afa73": "2026-12-24T23:14+00:00",
-  "b89c8031bc0c": "2026-12-24T23:14+00:00",
-  "7c8cf2361ca2": "2026-12-24T23:14+00:00",
-  "5aeebc78a378": "2026-12-24T23:14+00:00",
-  "67803d7c5e3b": "2026-12-24T23:14+00:00",
-  "bb53f13af002": "2026-12-24T23:14+00:00",
   "7a7fc24663e1": "2026-12-24T23:51+00:00",
   "75242b2e6740": "2026-12-24T23:51+00:00",
   "db5e5de74c43": "2026-12-24T23:51+00:00",
@@ -1352,66 +1337,19 @@
   "d48bc7501fb7": "2026-12-28T22:55+00:00",
   "954b1f91141d": "2026-12-28T22:55+00:00",
   "7ef23d73e417": "2026-12-28T22:55+00:00",
-  "7108c46eac41": "2026-12-28T22:55+00:00"
+  "7108c46eac41": "2026-12-28T22:55+00:00",
+  "d7b0935df751": "2026-12-28T23:37+00:00",
+  "e969b181e914": "2026-12-28T23:37+00:00",
+  "c4618e02b535": "2026-12-28T23:37+00:00",
+  "9951d184cb85": "2026-12-28T23:37+00:00",
+  "f5a8ff3cf42a": "2026-12-28T23:37+00:00",
+  "2208583e1ba5": "2026-12-28T23:37+00:00",
+  "5b972060635b": "2026-12-28T23:37+00:00",
+  "dd4bcbd4b756": "2026-12-28T23:37+00:00",
+  "e71708a0c828": "2026-12-28T23:37+00:00",
+  "c5d7182ab9bb": "2026-12-28T23:37+00:00"
  },
  "pendientes": [
-  {
-   "id": "7ef23d73e417",
-   "titulo": "USDT hoy en Venezuela, 28 de diciembre: Bs. 1.104,70",
-   "fuente": "Criptoinforme",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOU1KcXJlQUFuczJkNElXcy01aWNDY2R0UmR0dm5ieVZSaGM0VmpCcFFyd2Rmek5QSFNMVjhwU2xYR29rUjhaYUFoTHhLbC1FV25mV2xZT1NXR1g4d0VNNzJERWhyelUwOUQ5ZGNLTENsWDgya2NIYWZOemEyWmFMTTVkeGdoWTZz?oc=5",
-   "fecha": "2026-12-28T09:55+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 8,
-   "categoria": "Cambiario",
-   "relacionados": []
-  },
-  {
-   "id": "f7c4db5e42d0",
-   "titulo": "Venezuela encabeza listado de proyección económica para América Latina",
-   "fuente": "Radio Miraflores",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcld6NzRPUWFla25OLTl1dXNXa1Z5R2x1dk9zVVpQczlNeUJZUnFacjBQU2Y5ZkI5dDJyNkVQOTBOWDJRaEVPMXpHaDRSdWZsSkFUc0NkZm9FSW1nbmx1dXdST0RwMEE0eTN3aTBEcDlURWxmYV9RVE5fUjZsTWJ4QXRlRFRsUkxGREZxMURVUGdtbU52VHQ0cDhOa1g3QklCXzdDUA?oc=5",
-   "fecha": "2026-12-28T21:31+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Política económica",
-   "relacionados": [
-    "Venezuela lidera crecimiento económico en la región en 2026 (Radio Nacional de Venezuela - RNV)"
-   ],
-   "alternas": [
-    {
-     "titulo": "Venezuela lidera crecimiento económico en la región en 2026",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzSDZnNVpyal82blJ1a09XWDlfQ24xWjJZTTZuWHN5ekx3R0pick55X2F1LVdDeHRSYm9qSVJ0RmlIRXVOOFA4LW5od0diTWVWVFhkajIta3VkOTk3cmlGd2xmbmhteDhfeXdKS2dpYjAzT3M4dnhKUw?oc=5",
-     "fuente": "Radio Nacional de Venezuela - RNV"
-    }
-   ]
-  },
-  {
-   "id": "a81d723b2acd",
-   "titulo": "Diputado Héctor Sulbarán perfila el 2027 como una oportunidad para estimular la inversión en Venezuela",
-   "fuente": "El Nacional",
-   "url": "https://www.elnacional.com/2026/12/diputado-hector-sulbaran-perfila-el-2027-como-una-oportunidad-para-estimular-la-inversion-en-venezuela/",
-   "fecha": "2026-12-28T21:09+00:00",
-   "resumen": "El parlamentario destacó la necesidad de incorporar a las pequeñas y medianas empresas nacionales a las cadenas de valor, fortalecer los mecanismos de financiamiento y renovar la infraestructura eléctrica e industrial. The post Diputado Héctor Sulbarán perfila el 2027 como una oportunidad para estimular la inversión en Venezuela appeared first on EL NACIONAL .",
-   "gn": false,
-   "puntaje": 7,
-   "categoria": "Empresas e inversión",
-   "relacionados": []
-  },
-  {
-   "id": "69fdb5dd23b4",
-   "titulo": "Economistas y oposición demandan mejoras salariales urgentes por pérdida del poder de compra",
-   "fuente": "El Informador Venezuela",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdXQxTVBSMmV2d0ZGdVlpNDk2T1JLMFAtOEFUdU5PM2FBWjJpZzM1emxMSm9Ya1V3dzFpZXhWeWxBaW5KQm1nZXRIVmlWaTNWb2F4VVJqRUNhZXotVVl3U21FSU5DZEpCNVRqRE5LeUpNM2I5a3hQS21RRUNLXzVtb1Ytd0J1RDRvbm9EX0owcUlsZl92MVV5RXBHRk9UZmo4Y3QxLU1jcHg3RUVrWUNjbjJrV01CdEQyckNnQzQzNFZfTE1SMWtQQlRlUTVKMTg2ei1lckpLbGVRZw?oc=5",
-   "fecha": "2026-12-28T19:55+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Precios",
-   "relacionados": []
-  },
   {
    "id": "1af217f7df07",
    "titulo": "United y LATAM reiniciarán operaciones en Venezuela a partir de enero",
@@ -1437,6 +1375,18 @@
    "relacionados": []
   },
   {
+   "id": "5b972060635b",
+   "titulo": "Venezuela registra un crecimiento de 48% en vuelos durante 2026",
+   "fuente": "Diario Primicia",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdkJjNk9rNloyNERoaWlBOWJURldwYWc0RmplZTI4NEJPS05OeV9Ibjd0U0FkX0t1UWxGOG9GczhZeFNBWldoaEVzR0NwQk5JSmJJd00tMlB3bE5PUWNZRGloMmpBbF9rUmdqRk1MM2NOV042MXhNbkVuN0J2T3dDVVFINmVCenF4NEJrNzE1SnlLWkVNNkd4amhRd1Y?oc=5",
+   "fecha": "2026-12-28T16:01+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 7,
+   "categoria": "Comercio exterior",
+   "relacionados": []
+  },
+  {
    "id": "a6df886824e1",
    "titulo": "Refinerías asiáticas buscan mayores garantías en sus contratos de suministro de petróleo para el 2027",
    "fuente": "Rumbo Minero",
@@ -1458,6 +1408,18 @@
    "gn": true,
    "puntaje": 7,
    "categoria": "Comercio exterior",
+   "relacionados": []
+  },
+  {
+   "id": "e71708a0c828",
+   "titulo": "1.650 hectáreas productivas impulsan economía en Sucre",
+   "fuente": "Industrias y Comercio Nacional",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4WTg0NEw0a2ZBelNlemRzeG1DQ3JpUFNjR1MwNVQxeDl3anpFWVdwZjVQZTBTS2Vpam16S1lpSkR3VDVQYWZmMlNwUVJUeHVheG84TmdB?oc=5",
+   "fecha": "2026-12-28T11:19+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 7,
+   "categoria": "Empresas e inversión",
    "relacionados": []
   },
   {
@@ -1547,27 +1509,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-28",
-  "llamadas": 29,
-  "notas": 67
+  "llamadas": 30,
+  "notas": 72
  },
  "ultima": {
-  "hora": "2026-12-28T22:55+00:00",
-  "titulares": 302,
-  "nuevos": 24,
+  "hora": "2026-12-28T23:37+00:00",
+  "titulares": 304,
+  "nuevos": 10,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "22:55:57 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "22:55:57 302 titulares recientes; 24 nuevos a evaluar; 13 pendientes",
-   "22:55:57 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "22:56:04 Titular (9): Dólar BCV rompió la barrera de los 950 bolívares y exprime aún más el bolsillo de los vene",
-   "22:56:05 Titular (9): Dólar BCV abre la última semana del año en alza: Así se cotizó este 28Dic",
-   "22:56:05 Titular (9): Dólar BCV hoy 29 de diciembre: tasa de hoy y la de mañana",
-   "22:56:05 Titular (8): David Morán Bohórquez: ¿Cuánto petróleo produce realmente Venezuela?",
-   "22:56:05 Titular (8): Plataforma Patria inicia pago de Ingreso Integral"
+   "23:37:22 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "23:37:22 304 titulares recientes; 10 nuevos a evaluar; 15 pendientes",
+   "23:37:22 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "23:37:28 Titular (8): Moody’s ve “baja” probabilidad de que el PIB crezca más de 2,75% en 2027 y que el desemple",
+   "23:37:28 Titular (8): USDT hoy en Venezuela, 28 de diciembre: Bs. 1.104,70",
+   "23:37:28 Titular (7): Venezuela encabeza listado de proyección económica para América Latina",
+   "23:37:28 Titular (7): Diputado Héctor Sulbarán perfila el 2027 como una oportunidad para estimular la inversión ",
+   "23:37:29 Titular (7): Economistas y oposición demandan mejoras salariales urgentes por pérdida del poder de comp"
   ]
  }
 }

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T22:55+00:00",
+ "generado": "2026-12-28T23:37+00:00",
  "notas": [
   {
    "id": "50ae43c1bdff",
@@ -100,6 +100,22 @@
    "otros": []
   },
   {
+   "id": "f7c4db5e42d0",
+   "tipo": "titular",
+   "titular": "Venezuela encabeza listado de proyección económica para América Latina",
+   "original": "Venezuela encabeza listado de proyección económica para América Latina",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 7,
+   "fuente": "Radio Miraflores",
+   "url": "https://radiomiraflores.net.ve/venezuela-encabeza-listado-de-proyeccion-economica-para-america-latina/",
+   "publicado": "2026-12-28T21:31+00:00",
+   "generado": "2026-12-28T23:37+00:00",
+   "otros": [
+    "Venezuela lidera crecimiento económico en la región en 2026 (Radio Nacional de Venezuela - RNV)"
+   ]
+  },
+  {
    "id": "63be06a09fd1",
    "tipo": "titular",
    "titular": "Fondo de inversión privado amplía el financiamiento a productores en 22 estados de Venezuela",
@@ -111,6 +127,20 @@
    "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/fondo-de-inversion-privado-amplia-el-financiamiento-a-productores-en-22-estados-de-venezuela/",
    "publicado": "2026-12-28T21:28+00:00",
    "generado": "2026-12-28T22:11+00:00",
+   "otros": []
+  },
+  {
+   "id": "a81d723b2acd",
+   "tipo": "titular",
+   "titular": "Diputado Héctor Sulbarán perfila el 2027 como una oportunidad para estimular la inversión en Venezuela",
+   "original": "Diputado Héctor Sulbarán perfila el 2027 como una oportunidad para estimular la inversión en Venezuela",
+   "resumen": "El parlamentario destacó la necesidad de incorporar a las pequeñas y medianas empresas nacionales a las cadenas de valor, fortalecer los mecanismos de financiamiento y renovar la infraestructura eléctrica e industrial. T",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "El Nacional",
+   "url": "https://www.elnacional.com/2026/12/diputado-hector-sulbaran-perfila-el-2027-como-una-oportunidad-para-estimular-la-inversion-en-venezuela/",
+   "publicado": "2026-12-28T21:09+00:00",
+   "generado": "2026-12-28T23:37+00:00",
    "otros": []
   },
   {
@@ -232,6 +262,20 @@
    "otros": []
   },
   {
+   "id": "69fdb5dd23b4",
+   "tipo": "titular",
+   "titular": "Economistas y oposición demandan mejoras salariales urgentes por pérdida del poder de compra",
+   "original": "Economistas y oposición demandan mejoras salariales urgentes por pérdida del poder de compra",
+   "resumen": "",
+   "categoria": "Precios",
+   "puntaje": 7,
+   "fuente": "El Informador Venezuela",
+   "url": "https://elinformadorve.com/28/12/2026/actualidad/economistas-y-oposicion-demandan-mejoras-salariales-urgentes-por-perdida-del-poder-de-compra/",
+   "publicado": "2026-12-28T19:55+00:00",
+   "generado": "2026-12-28T23:37+00:00",
+   "otros": []
+  },
+  {
    "id": "6d2e0f6ca52e",
    "tipo": "titular",
    "titular": "Gobierno espera incorporar 150 megavatios en Termozulia este martes #29Dic",
@@ -257,6 +301,20 @@
    "url": "https://www.shale24.com/oil-gas/cuba-iran-qatar-daniel-montamat-ve-una-oportunidad-petroleo-gas-vaca-muerta-n2404",
    "publicado": "2026-12-28T19:15+00:00",
    "generado": "2026-12-28T19:57+00:00",
+   "otros": []
+  },
+  {
+   "id": "9951d184cb85",
+   "tipo": "titular",
+   "titular": "Moody’s ve “baja” probabilidad de que el PIB crezca más de 2,75% en 2027 y que el desempleo baje del 9%",
+   "original": "Moody’s ve “baja” probabilidad de que el PIB crezca más de 2,75% en 2027 y que el desempleo baje del 9%",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 8,
+   "fuente": "La Tercera",
+   "url": "https://www.latercera.com/pulso/noticia/moodys-ve-baja-probabilidad-de-que-el-pib-crezca-mas-de-275-en-2027-y-que-el-desempleo-baje-del-9/",
+   "publicado": "2026-12-28T19:12+00:00",
+   "generado": "2026-12-28T23:37+00:00",
    "otros": []
   },
   {
@@ -812,6 +870,20 @@
    "url": "https://www.costadelsolfm.org/2026/12/modetrab-el-2027-sera-el-ano-del-aumento-del-salario-y-el-rescate-economico-de-venezuela/",
    "publicado": "2026-12-28T10:08+00:00",
    "generado": "2026-12-28T10:50+00:00",
+   "otros": []
+  },
+  {
+   "id": "7ef23d73e417",
+   "tipo": "titular",
+   "titular": "USDT hoy en Venezuela, 28 de diciembre: Bs. 1.104,70",
+   "original": "USDT hoy en Venezuela, 28 de diciembre: Bs. 1.104,70",
+   "resumen": "",
+   "categoria": "Cambiario",
+   "puntaje": 8,
+   "fuente": "Criptoinforme",
+   "url": "https://criptoinforme.com/mercado/usdt-hoy-28-diciembre-2026-venezuela-bolivares/",
+   "publicado": "2026-12-28T09:55+00:00",
+   "generado": "2026-12-28T23:37+00:00",
    "otros": []
   },
   {
@@ -4191,76 +4263,6 @@
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tWF9BSmlxd0hpUmhDSFlSQWVJd280UmR0bm9OZE9pZ3hHa3BfUnhmMDBKUjk5ZVVSYkgtd3Mxby0xVUR3SjRiQVhfN1EyVzBV?oc=5",
    "publicado": "2026-12-23T21:42+00:00",
    "generado": "2026-12-24T01:41+00:00",
-   "otros": []
-  },
-  {
-   "id": "00e91e4aa7c0",
-   "tipo": "titular",
-   "titular": "Dólar BCV hoy 24 de diciembre: la tasa de Navidad y la del lunes",
-   "original": "Dólar BCV hoy 24 de diciembre: la tasa de Navidad y la del lunes",
-   "resumen": "",
-   "categoria": "Cambiario",
-   "puntaje": 6,
-   "fuente": "Criptoinforme",
-   "url": "https://criptoinforme.com/mercado/dolar-bcv-hoy-24-diciembre-2026/",
-   "publicado": "2026-12-23T21:22+00:00",
-   "generado": "2026-12-24T11:43+00:00",
-   "otros": []
-  },
-  {
-   "id": "9a14784ca2e7",
-   "tipo": "titular",
-   "titular": "AmCham: \"Resulta fundamental acompañar los ajustes salariales con productividad\"",
-   "original": "AmCham: \"Resulta fundamental acompañar los ajustes salariales con productividad\"",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 7,
-   "fuente": "republica.com",
-   "url": "https://republica.com/actualidad/amcham-resulta-fundamental-acompanar-los-ajustes-salariales-con-productividad-20261223150200",
-   "publicado": "2026-12-23T21:14+00:00",
-   "generado": "2026-12-23T21:20+00:00",
-   "otros": []
-  },
-  {
-   "id": "d3188b87b388",
-   "tipo": "titular",
-   "titular": "Cadena colombiana D1 llegaría a Venezuela en 2027 y desafiaría a supermercados, abastos y bodegas – AlbertoNews",
-   "original": "Cadena colombiana D1 llegaría a Venezuela en 2027 y desafiaría a supermercados, abastos y bodegas – AlbertoNews",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 8,
-   "fuente": "Tenemos Noticias",
-   "url": "https://tenemosnoticias.com/internacionales/albertonews-com/cadena-colombiana-d1-llegaria-a-venezuela-en-2027-y-desafiaria-a-supermercados-abastos-y-bodegas-albertonews/",
-   "publicado": "2026-12-23T21:08+00:00",
-   "generado": "2026-12-23T22:12+00:00",
-   "otros": []
-  },
-  {
-   "id": "16bd2e38b06e",
-   "tipo": "titular",
-   "titular": "Tasa de Cambio BCV 28 de diciembre de 2026: 949,2226 Bs/USD (+0,027%)",
-   "original": "Tasa de Cambio BCV 28 de diciembre de 2026: 949,2226 Bs/USD (+0,027%)",
-   "resumen": "Consulta aquí la tasa de cambio publicada al 28 de diciembre de 2026 por el Banco Central de Venezuela. Tipo de cambio actualizado hoy.",
-   "categoria": "Cambiario",
-   "puntaje": 6,
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/tasa-de-cambio-bcv-28-diciembre-2026/",
-   "publicado": "2026-12-23T21:04+00:00",
-   "generado": "2026-12-24T01:41+00:00",
-   "otros": []
-  },
-  {
-   "id": "f9f651bf5b78",
-   "tipo": "titular",
-   "titular": "Venezuela potenciará su red eléctrica junto a General Electric, Siemens, Mastec e IMSA",
-   "original": "Venezuela potenciará su red eléctrica junto a General Electric, Siemens, Mastec e IMSA",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "Ciudad Valencia",
-   "url": "https://www.ciudadvalencia.com.ve/venezuela-red-electrica/",
-   "publicado": "2026-12-23T20:55+00:00",
-   "generado": "2026-12-23T22:52+00:00",
    "otros": []
   }
  ]
