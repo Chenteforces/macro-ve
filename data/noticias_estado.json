@@ -1,18 +1,5 @@
 {
  "vistos": {
-  "8ae6d5c188c5": "2026-12-24T00:18+00:00",
-  "422ecab6fe0c": "2026-12-24T00:18+00:00",
-  "525f33136490": "2026-12-24T00:18+00:00",
-  "ab25d16cba6b": "2026-12-24T00:18+00:00",
-  "032ac4639df8": "2026-12-24T00:18+00:00",
-  "a9de356da208": "2026-12-24T00:18+00:00",
-  "a3b423467f19": "2026-12-24T00:18+00:00",
-  "bcad93c2519a": "2026-12-24T00:18+00:00",
-  "9281b4fae11f": "2026-12-24T00:18+00:00",
-  "837c48f7eed1": "2026-12-24T00:18+00:00",
-  "f57dfbd2ab8c": "2026-12-24T00:18+00:00",
-  "c2071cacc4a6": "2026-12-24T00:18+00:00",
-  "78f9bbca284f": "2026-12-24T00:18+00:00",
   "39f60bfbfdc5": "2026-12-24T01:41+00:00",
   "e3c45e6557f8": "2026-12-24T01:41+00:00",
   "c9b58831f49d": "2026-12-24T01:41+00:00",
@@ -1296,28 +1283,35 @@
   "b6aeffe72394": "2026-12-27T23:49+00:00",
   "179e7d5756eb": "2026-12-27T23:49+00:00",
   "8d16a64a0f16": "2026-12-27T23:49+00:00",
-  "c954be8e7e77": "2026-12-27T23:49+00:00"
+  "c954be8e7e77": "2026-12-27T23:49+00:00",
+  "afe400c99184": "2026-12-28T00:55+00:00",
+  "7c3136ac029b": "2026-12-28T00:55+00:00",
+  "5f1fd3bbe821": "2026-12-28T00:55+00:00",
+  "3586ebce7a29": "2026-12-28T00:55+00:00",
+  "de28216c1b22": "2026-12-28T00:55+00:00",
+  "12a03ad28ccd": "2026-12-28T00:55+00:00",
+  "2049c5e025fe": "2026-12-28T00:55+00:00",
+  "dc6d736bb250": "2026-12-28T00:55+00:00"
  },
  "pendientes": [],
  "cuota": {
-  "fecha": "2026-12-27",
-  "llamadas": 33,
-  "notas": 56
+  "fecha": "2026-12-28",
+  "llamadas": 1,
+  "notas": 0
  },
  "ultima": {
-  "hora": "2026-12-27T23:49+00:00",
-  "titulares": 238,
+  "hora": "2026-12-28T00:55+00:00",
+  "titulares": 232,
   "nuevos": 8,
-  "redactadas": 1,
-  "avisos": 1,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "23:49:34 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "23:49:34 238 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
-   "23:49:34 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "23:49:40 Titular (7): Propietarios exigen la devolución de finca intervenida en Monagas en 2015"
+   "00:55:14 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "00:55:14 232 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
+   "00:55:14 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
