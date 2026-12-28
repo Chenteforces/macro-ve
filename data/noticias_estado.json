@@ -1,21 +1,5 @@
 {
  "vistos": {
-  "473e955e9123": "2026-12-24T22:22+00:00",
-  "7b5c3cf311cf": "2026-12-24T22:22+00:00",
-  "aa11842d63d1": "2026-12-24T22:22+00:00",
-  "1af8ea0b7a90": "2026-12-24T22:22+00:00",
-  "f0d0a7efd1b9": "2026-12-24T22:22+00:00",
-  "6dcd569efa4b": "2026-12-24T22:22+00:00",
-  "3d8a6706093d": "2026-12-24T22:22+00:00",
-  "4838ccb2b917": "2026-12-24T22:22+00:00",
-  "b26cff33d660": "2026-12-24T22:22+00:00",
-  "a20725de592b": "2026-12-24T22:22+00:00",
-  "7f35afa0bb66": "2026-12-24T22:22+00:00",
-  "3e561f596437": "2026-12-24T22:22+00:00",
-  "9c6f9a0d7ba8": "2026-12-24T22:22+00:00",
-  "ee772e727b0f": "2026-12-24T22:22+00:00",
-  "92bf83dbfafc": "2026-12-24T22:22+00:00",
-  "ca4cdbc8b3f9": "2026-12-24T22:22+00:00",
   "d5850bd1571b": "2026-12-24T23:14+00:00",
   "de3a9355a7bc": "2026-12-24T23:14+00:00",
   "ff35dd331743": "2026-12-24T23:14+00:00",
@@ -1344,9 +1328,45 @@
   "5b8ffaa218c5": "2026-12-28T22:11+00:00",
   "f3d4d5cbe737": "2026-12-28T22:11+00:00",
   "ec24f9cfc0e7": "2026-12-28T22:11+00:00",
-  "4ed978b8706e": "2026-12-28T22:11+00:00"
+  "4ed978b8706e": "2026-12-28T22:11+00:00",
+  "d1e57f336f9f": "2026-12-28T22:55+00:00",
+  "c1505c46cbe5": "2026-12-28T22:55+00:00",
+  "881a22c16ee7": "2026-12-28T22:55+00:00",
+  "2fd51bba9943": "2026-12-28T22:55+00:00",
+  "d866c284e9ed": "2026-12-28T22:55+00:00",
+  "2f15b7f98610": "2026-12-28T22:55+00:00",
+  "6e061cb3ef01": "2026-12-28T22:55+00:00",
+  "48df23d5f9d7": "2026-12-28T22:55+00:00",
+  "28fe9ecbfd82": "2026-12-28T22:55+00:00",
+  "9b34c1cd8d58": "2026-12-28T22:55+00:00",
+  "c1515eea4a4f": "2026-12-28T22:55+00:00",
+  "6e58c72efe19": "2026-12-28T22:55+00:00",
+  "11fef73816f2": "2026-12-28T22:55+00:00",
+  "e3a5fd2cc060": "2026-12-28T22:55+00:00",
+  "9a2859609a18": "2026-12-28T22:55+00:00",
+  "87d228f806de": "2026-12-28T22:55+00:00",
+  "2a16322aec07": "2026-12-28T22:55+00:00",
+  "75a85346201a": "2026-12-28T22:55+00:00",
+  "23c80b869de2": "2026-12-28T22:55+00:00",
+  "2d5639fa1254": "2026-12-28T22:55+00:00",
+  "d48bc7501fb7": "2026-12-28T22:55+00:00",
+  "954b1f91141d": "2026-12-28T22:55+00:00",
+  "7ef23d73e417": "2026-12-28T22:55+00:00",
+  "7108c46eac41": "2026-12-28T22:55+00:00"
  },
  "pendientes": [
+  {
+   "id": "7ef23d73e417",
+   "titulo": "USDT hoy en Venezuela, 28 de diciembre: Bs. 1.104,70",
+   "fuente": "Criptoinforme",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOU1KcXJlQUFuczJkNElXcy01aWNDY2R0UmR0dm5ieVZSaGM0VmpCcFFyd2Rmek5QSFNMVjhwU2xYR29rUjhaYUFoTHhLbC1FV25mV2xZT1NXR1g4d0VNNzJERWhyelUwOUQ5ZGNLTENsWDgya2NIYWZOemEyWmFMTTVkeGdoWTZz?oc=5",
+   "fecha": "2026-12-28T09:55+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 8,
+   "categoria": "Cambiario",
+   "relacionados": []
+  },
   {
    "id": "f7c4db5e42d0",
    "titulo": "Venezuela encabeza listado de proyección económica para América Latina",
@@ -1405,6 +1425,18 @@
    "relacionados": []
   },
   {
+   "id": "d48bc7501fb7",
+   "titulo": "Las criptomonedas crecieron 107% en Venezuela: qué mide esa cifra y qué no",
+   "fuente": "Criptoinforme",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN0RCNjlSdDY2b2l4a0FPVkp5cEpNeXV4aFRseTY2M0RGYlh2ajEyek1reHptb3FLSlJrMHJFTHpNZ1ZKVUluejJMSW5xWHdicW4tVjRwMnVpeTk2TU5VZXpCMWZsWmw5RVRjZGtocUc1QjJFb2UtWnRKc3BDb3VXRWw5QWZtYUxOMzdZOHlFa25lRUJqOVlsT2xNRQ?oc=5",
+   "fecha": "2026-12-28T16:35+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 7,
+   "categoria": "Finanzas y banca",
+   "relacionados": []
+  },
+  {
    "id": "a6df886824e1",
    "titulo": "Refinerías asiáticas buscan mayores garantías en sus contratos de suministro de petróleo para el 2027",
    "fuente": "Rumbo Minero",
@@ -1414,6 +1446,18 @@
    "gn": true,
    "puntaje": 7,
    "categoria": "Petróleo y energía",
+   "relacionados": []
+  },
+  {
+   "id": "954b1f91141d",
+   "titulo": "Venezuela establecerá rutas aéreas con Italia, México y EE UU",
+   "fuente": "Radio America",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORWdtRGNtWnhnclMwNnpKZ0h4U0pPZFQxdk0yZWRnUXN0ZUl1NFkwVlZ5WU8wNjRQQnIwWVczWi1pUmdMNEFsOExJdFBfWU5sX3lxNWxmTG5IUWZEWVd1RUVCeUtBQW5YV1NiTlNubV9vb0NoU2dtOXJlU2FzUUI5ZWhncUwyOTN4SUFHeHRPZXF2R2pSRk5FdXJ3bE1ZSkNxYXYtdkFRZG5HN20tb0xpUjdyNmJYZWs0Z3djQjNvNVpFWV9fN19ySUJVd2NwanBp?oc=5",
+   "fecha": "2026-12-28T13:44+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 7,
+   "categoria": "Comercio exterior",
    "relacionados": []
   },
   {
@@ -1499,49 +1543,31 @@
    "puntaje": 6,
    "categoria": "Finanzas y banca",
    "relacionados": []
-  },
-  {
-   "id": "62224276c7bf",
-   "titulo": "Brasil mantiene el impuesto del 12% a las exportaciones de crudo durante otros 60 días",
-   "fuente": "www.razonysaber.com",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSS1SbGFiOUtZLUZGTTRsc0tZMUZNUXA3Q3hIUTNtMmR1ekYwQlBFZV8xS3dBNW5WTU1JZnoyYl9JRzhxY1U2TmlvNmNLVl9sLXdwNlFlTkt0NVdQR1JXWHUwanFNZkpJRHM4dW00NzcxcDlqTWt5Qk5reGVHYlJJRE9OX2hPVkxwMXJIa2ExVGFsQUlnXzBwdWcxTQ?oc=5",
-   "fecha": "2026-12-27T21:20+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Petróleo y energía",
-   "relacionados": []
   }
  ],
  "cuota": {
   "fecha": "2026-12-28",
-  "llamadas": 28,
-  "notas": 62
+  "llamadas": 29,
+  "notas": 67
  },
  "ultima": {
-  "hora": "2026-12-28T22:11+00:00",
-  "titulares": 234,
-  "nuevos": 31,
+  "hora": "2026-12-28T22:55+00:00",
+  "titulares": 302,
+  "nuevos": 24,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "GN 'PDVSA OR petróleo Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "22:11:09 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "22:11:09 Fuente con problema: GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "22:11:09 Fuente con problema: GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "22:11:09 Fuente con problema: GN 'PDVSA OR petróleo Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "22:11:09 234 titulares recientes; 31 nuevos a evaluar; 5 pendientes",
-   "22:11:09 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "22:11:19 Titular (9): El petróleo Brent cae un 0,72 % hasta los 90,15 dólares entre dudas sobre el diálogo entre",
-   "22:11:20 Titular (9): #EnVideo📹| El experto petrolero Carlos Ellis aseguró que Venezuela cierra 2026 tras cumpli",
-   "22:11:20 Titular (8): Fondo de inversión privado amplía el financiamiento a productores en 22 estados de Venezue",
-   "22:11:20 Titular (7): ¿Prestaciones sociales en euros? La propuesta sindical para destrabar acuerdos laborales",
-   "22:11:21 Titular (7): Clabe Capital: fondo agropecuario emite 3,8M acciones"
+   "22:55:57 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "22:55:57 302 titulares recientes; 24 nuevos a evaluar; 13 pendientes",
+   "22:55:57 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "22:56:04 Titular (9): Dólar BCV rompió la barrera de los 950 bolívares y exprime aún más el bolsillo de los vene",
+   "22:56:05 Titular (9): Dólar BCV abre la última semana del año en alza: Así se cotizó este 28Dic",
+   "22:56:05 Titular (9): Dólar BCV hoy 29 de diciembre: tasa de hoy y la de mañana",
+   "22:56:05 Titular (8): David Morán Bohórquez: ¿Cuánto petróleo produce realmente Venezuela?",
+   "22:56:05 Titular (8): Plataforma Patria inicia pago de Ingreso Integral"
   ]
  }
 }
