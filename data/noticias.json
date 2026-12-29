@@ -1,6 +1,39 @@
 {
- "generado": "2026-12-29T16:21+00:00",
+ "generado": "2026-12-29T17:19+00:00",
  "notas": [
+  {
+   "id": "f4c112d72770",
+   "tipo": "titular",
+   "titular": "(VENEZUELA) BARCAZA POWERSHIP DE 80MW LLEGÓ AL ESTADO ZULIA",
+   "original": "(VENEZUELA) BARCAZA POWERSHIP DE 80MW LLEGÓ AL ESTADO ZULIA",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "Venezolana de Información",
+   "url": "https://venezolanadeinformacion.com/2026/12/venezuela-barcaza-powership-de-80mw-llego-al-estado-zulia/",
+   "publicado": "2026-12-29T16:34+00:00",
+   "generado": "2026-12-29T17:19+00:00",
+   "otros": [
+    "(VENEZUELA) A TRAVÉS DEL SISTEMA PATRIA COMIENZA PAGO DE LA SEGUNDA PARTE DEL INGRESO INTEGRAL DE LOS TRABAJADORES (Venezolana de Información)",
+    "Comienza el pago de la segunda parte del Ingreso Integral de diciembre: Conoce el monto (Notitarde)"
+   ]
+  },
+  {
+   "id": "ad3410b62299",
+   "tipo": "titular",
+   "titular": "Casi 450 dólares al cambio: comienza la entrega del último bono especial de diciembre",
+   "original": "Casi 450 dólares al cambio: comienza la entrega del último bono especial de diciembre",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 6,
+   "fuente": "Cactus24",
+   "url": "https://cactus24.com.ve/casi-450-dolares-al-cambio-comienza-la-entrega-del-ultimo-bono-especial-de-diciembre/",
+   "publicado": "2026-12-29T16:03+00:00",
+   "generado": "2026-12-29T17:19+00:00",
+   "otros": [
+    "Cobran hasta 1.039 dólares a tasa BCV en Patria: activan bono este 29 de diciembre (2001 Online)"
+   ]
+  },
   {
    "id": "85988a27532f",
    "tipo": "titular",
@@ -72,6 +105,20 @@
    "otros": []
   },
   {
+   "id": "8002e9a0af56",
+   "tipo": "titular",
+   "titular": "Sector de bebidas gaseosas de Venezuela trabaja al 20% de su capacidad y puede abastecer el mercado",
+   "original": "Sector de bebidas gaseosas de Venezuela trabaja al 20% de su capacidad y puede abastecer el mercado",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 6,
+   "fuente": "Food News Latam",
+   "url": "https://foodnewslatam.com/sector-de-bebidas-gaseosas-de-venezuela-trabaja-al-20-de-su-capacidad-y-puede-abastecer-el-mercado/",
+   "publicado": "2026-12-29T14:58+00:00",
+   "generado": "2026-12-29T17:19+00:00",
+   "otros": []
+  },
+  {
    "id": "8674c9435a72",
    "tipo": "titular",
    "titular": "Industria láctea venezolana propone: Eliminar el IGTF y promover el financiamiento",
@@ -83,6 +130,20 @@
    "url": "https://foodnewslatam.com/industria-lactea-venezolana-propone-eliminar-el-igtf-y-promover-el-financiamiento/",
    "publicado": "2026-12-29T14:58+00:00",
    "generado": "2026-12-29T16:21+00:00",
+   "otros": []
+  },
+  {
+   "id": "0fabbd77883d",
+   "tipo": "titular",
+   "titular": "Repunte de la Industria Gráfica en Venezuela impulsado por el sector de envases de alimentos y bebidas",
+   "original": "Repunte de la Industria Gráfica en Venezuela impulsado por el sector de envases de alimentos y bebidas",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 6,
+   "fuente": "Food News Latam",
+   "url": "https://foodnewslatam.com/repunte-de-la-industria-grafica-en-venezuela-impulsado-por-el-sector-de-envases-de-alimentos-y-bebidas-2/",
+   "publicado": "2026-12-29T14:55+00:00",
+   "generado": "2026-12-29T17:19+00:00",
    "otros": []
   },
   {
@@ -139,6 +200,20 @@
    "url": "https://elcooperante.com/new-stratus-energy-obtiene-participaciones-mayoritarias-en-dos-contratos-petroleros-con-pdvsa-segun-reuters/",
    "publicado": "2026-12-29T14:20+00:00",
    "generado": "2026-12-29T14:29+00:00",
+   "otros": []
+  },
+  {
+   "id": "63ddb090058d",
+   "tipo": "titular",
+   "titular": "Sistema Patria inicia pago hasta por $1000 a nóminas especiales: 29 de diciembre",
+   "original": "Sistema Patria inicia pago hasta por $1000 a nóminas especiales: 29 de diciembre",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 7,
+   "fuente": "Venezuela Informa Hoy",
+   "url": "https://venezuelainformahoy.com/sistema-patria-inicia-pago-diciembre/",
+   "publicado": "2026-12-29T13:59+00:00",
+   "generado": "2026-12-29T17:19+00:00",
    "otros": []
   },
   {
@@ -4177,76 +4252,6 @@
    "url": "https://prensaoriente.com.ve/2026/12/24/excarcelan-en-anzoategui-a-24-vinculados-al-caso-pdvsa-obrero",
    "publicado": "2026-12-24T16:44+00:00",
    "generado": "2026-12-24T17:57+00:00",
-   "otros": []
-  },
-  {
-   "id": "c9a5fe551d45",
-   "tipo": "titular",
-   "titular": "De $35 en efectivo a $50 por cuotas: denuncian cobro de precios diferentes según el método de pago en tiendas de Caracas",
-   "original": "De $35 en efectivo a $50 por cuotas: denuncian cobro de precios diferentes según el método de pago en tiendas de Caracas",
-   "resumen": "La periodista especializada en economía y editora del portal Descifrado, Ginette González, denunció públicamente a través de su cuenta en la red social X la aplicación de distintos precios para un mismo producto dependie",
-   "categoria": "Precios",
-   "puntaje": 8,
-   "fuente": "Descifrado",
-   "url": "https://www.descifrado.com/2026/12/24/de-35-en-efectivo-a-50-por-cuotas-denuncian-cobro-de-precios-diferentes-segun-el-metodo-de-pago-en-tiendas-de-caracas/",
-   "publicado": "2026-12-24T16:42+00:00",
-   "generado": "2026-12-24T17:57+00:00",
-   "otros": []
-  },
-  {
-   "id": "f2900dd1777d",
-   "tipo": "titular",
-   "titular": "Intercambio comercial entre Venezuela y Colombia alcanza $1.160 millones hasta octubre",
-   "original": "Intercambio comercial entre Venezuela y Colombia alcanza $1.160 millones hasta octubre",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 8,
-   "fuente": "EL UNIVERSAL",
-   "url": "https://www.eluniversal.com/economia/247950/intercambio-comercial-entre-venezuela-y-colombia-alcanza-1160-millones-hasta-octubre",
-   "publicado": "2026-12-24T16:06+00:00",
-   "generado": "2026-12-24T16:18+00:00",
-   "otros": []
-  },
-  {
-   "id": "70d4d96949e3",
-   "tipo": "titular",
-   "titular": "De 20 a 208 dólares por noche: el repunte hotelero que refleja la reapertura económica de Venezuela",
-   "original": "De 20 a 208 dólares por noche: el repunte hotelero que refleja la reapertura económica de Venezuela",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "El Informador Venezuela",
-   "url": "https://elinformadorve.com/24/12/2026/actualidad/de-20-a-208-dolares-por-noche-el-repunte-hotelero-que-refleja-la-reapertura-economica-de-venezuela/",
-   "publicado": "2026-12-24T16:04+00:00",
-   "generado": "2026-12-24T17:57+00:00",
-   "otros": []
-  },
-  {
-   "id": "25548f717afe",
-   "tipo": "titular",
-   "titular": "Lo que casi nadie nota en su perfil de Cashea: así desbloqueas el nuevo cupón de $10",
-   "original": "Lo que casi nadie nota en su perfil de Cashea: así desbloqueas el nuevo cupón de $10",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 6,
-   "fuente": "2001 Online",
-   "url": "https://2001online.com/servicios/lo-que-casi-nadie-nota-en-su-perfil-de-cashea-asi-desbloqueas-el-nuevo-cupon-de-10-20261224120000",
-   "publicado": "2026-12-24T16:02+00:00",
-   "generado": "2026-12-24T20:10+00:00",
-   "otros": []
-  },
-  {
-   "id": "97408a73b256",
-   "tipo": "titular",
-   "titular": "Trump lanza nueva advertencia a Venezuela e Irán a días del aniversario del 3 de enero",
-   "original": "Trump lanza nueva advertencia a Venezuela e Irán a días del aniversario del 3 de enero",
-   "resumen": "",
-   "categoria": "Internacional",
-   "puntaje": 9,
-   "fuente": "TalCual Digital",
-   "url": "https://talcualdigital.com/noticias/trump-lanza-nueva-advertencia-a-venezuela-e-iran-a-dias-del-aniversario-del-3-de-enero/",
-   "publicado": "2026-12-24T15:55+00:00",
-   "generado": "2026-12-24T23:51+00:00",
    "otros": []
   }
  ]
