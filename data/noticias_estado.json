@@ -1,9 +1,5 @@
 {
  "vistos": {
-  "9176393a03d0": "2026-12-25T06:58+00:00",
-  "863656aaa986": "2026-12-25T06:58+00:00",
-  "e788116018a7": "2026-12-25T06:58+00:00",
-  "a1e6acb9efb8": "2026-12-25T06:58+00:00",
   "d85a65732980": "2026-12-25T08:06+00:00",
   "f597dfe71484": "2026-12-25T08:06+00:00",
   "e9ed48416683": "2026-12-25T08:06+00:00",
@@ -1341,81 +1337,38 @@
   "5b4b08e27637": "2026-12-29T06:23+00:00",
   "d97fc0297b93": "2026-12-29T06:23+00:00",
   "96ae303ee5d0": "2026-12-29T06:23+00:00",
-  "4b398dc6a0df": "2026-12-29T06:23+00:00"
+  "4b398dc6a0df": "2026-12-29T06:23+00:00",
+  "4eb4950264c7": "2026-12-29T07:50+00:00",
+  "f45014fd90f4": "2026-12-29T07:50+00:00",
+  "a8b0f4633ee2": "2026-12-29T07:50+00:00",
+  "d1cbaed85c27": "2026-12-29T07:50+00:00",
+  "c107537ff8af": "2026-12-29T07:50+00:00",
+  "871ec84b81d0": "2026-12-29T07:50+00:00"
  },
- "pendientes": [
-  {
-   "id": "f73e4b92f62e",
-   "titulo": "Gobierno confirma reincorporación de 2.408 MW al SEN",
-   "fuente": "Radio America",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMm9oZzFHR3piZ0RkSTgzdEFTVnc4MHlkZzlwMkZxYVk5dnl0YXA5aGpjMDRRY1k2cnlXWDg0b3RBQkxNYWRrd2JBU1hPTDdsUlAzZ1paYVRoY3BXa2pLdHVUWXNVc1I0eFJYbWdseTdvNWp2UnFEUTVDUGJNMV9iWXhaelVnenNBRi1zVDlheWVGU2pLb1Z3WDJlTW5FdU8zMEFLbDZablNJY0tha2k0cm5kNnhjazRid1E?oc=5",
-   "fecha": "2026-12-28T16:05+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Política económica",
-   "relacionados": []
-  },
-  {
-   "id": "0ea5298ad3f4",
-   "titulo": "Bonos activos desde el 28 de diciembre y el 2 de enero",
-   "fuente": "Noticias Barquisimeto",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNGtId25YRU90M3NTcE5FaUxEU2l2VnBqcU13R3RhWGVUMGpyNUs3TUhfeHVwTV85S1BueVFkNWJCWFlGV2NHbWFwbnNyVTVWd3VsMndaS2NmZEN1Q2NlWERmSzZqX1N6ZWFQRWQ5MFRIR25RLWlET3N4dDliNlIxVWpvbWhtQXZ5NEVIR01wZkZmX3lCa1lN?oc=5",
-   "fecha": "2026-12-28T14:51+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Fiscal",
-   "relacionados": []
-  },
-  {
-   "id": "4b398dc6a0df",
-   "titulo": "Petroecuador anuncia la reanudación de exportaciones de crudo y despachos de combustibles",
-   "fuente": "Energynews.pro",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbmVWd3lXMWZXV1AxOFhuRmVHOUxETFRwSjdVOXJqRzZ0ZWpfcWZKZWVpQklrRXptUTZ2d25kMUhkTFdZeG9ocHFVNmVpLVRpa3dIUFhTS2NyYnh5RTl5M2dOdnVwUXpCaldPVGN0SWRWSWFWa2ctb1R0Z3o2d2hraElxRFNlcXg0RDdyY2xnT2dwYUJMZFdXLXBUSUpCSHdvLWp1NUtNcjlxR2g1U0xTbi1RWm9OZw?oc=5",
-   "fecha": "2026-12-28T13:35+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Petróleo y energía",
-   "relacionados": []
-  },
-  {
-   "id": "6630274a381c",
-   "titulo": "Economista recomienda limitar el crédito de aplicaciones Bnpl al 20% del ingreso familiar",
-   "fuente": "El Aragueño",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMnlKM0xqSmw1SlQ0OEJuZmhvRjNtVXBjY2JobE1vbnZUcDdDUl9LU1NjM1RzV09HX24yS2JOWnVvdnk3YXpNcTNQbVlzOHZvZnlSdFdHNnlvSmlIZXY2NmU5ZVlPX08tdXJSamtRWmlsS2Z6NXhyVjFEUHB4S0tEU0hDaWVnY3VwQWRKTHRzLVEyYkwyYXJCTkNvNmg0Z203aTBtbGxoLW9uTm8tVlBmdXhzenN5QQ?oc=5",
-   "fecha": "2026-12-28T13:04+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Finanzas y banca",
-   "relacionados": []
-  }
- ],
+ "pendientes": [],
  "cuota": {
   "fecha": "2026-12-29",
-  "llamadas": 4,
-  "notas": 20
+  "llamadas": 5,
+  "notas": 25
  },
  "ultima": {
-  "hora": "2026-12-29T06:23+00:00",
-  "titulares": 295,
-  "nuevos": 15,
+  "hora": "2026-12-29T07:50+00:00",
+  "titulares": 302,
+  "nuevos": 6,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "06:23:52 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "06:23:52 295 titulares recientes; 15 nuevos a evaluar; 4 pendientes",
-   "06:23:53 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "06:23:59 Titular (8): Una filial de Keo Capital es designada agente comercializador de petróleo y gas en Venezue",
-   "06:23:59 Titular (8): Venezuela diversificó su economía y proyecta crecimiento petrolero en 2027",
-   "06:24:00 Titular (8): Venezuela lidera la proyección de crecimiento económico en Latinoamérica para 2026 según l",
-   "06:24:00 Titular (7): ARCA Sociedad Titularizadora C.A. | Oferta Pública de Títulos de Participación. Emisión 20",
-   "06:24:00 Titular (6): Del rezago a la revitalizaciÃ³n: una hoja de ruta para salvar las cajas de ahorro en Venez"
+   "07:50:45 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "07:50:45 302 titulares recientes; 6 nuevos a evaluar; 4 pendientes",
+   "07:50:45 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "07:50:51 Titular (9): BCV: Oferta de divisas totalizó US$19.879,70 millones hasta el 18 de diciembre",
+   "07:50:52 Titular (6): Gobierno confirma reincorporación de 2.408 MW al SEN",
+   "07:50:52 Titular (6): Bonos activos desde el 28 de diciembre y el 2 de enero",
+   "07:50:52 Titular (6): Petroecuador anuncia la reanudación de exportaciones de crudo y despachos de combustibles",
+   "07:50:52 Titular (6): Economista recomienda limitar el crédito de aplicaciones Bnpl al 20% del ingreso familiar"
   ]
  }
 }

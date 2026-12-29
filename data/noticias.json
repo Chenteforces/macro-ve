@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T06:23+00:00",
+ "generado": "2026-12-29T07:50+00:00",
  "notas": [
   {
    "id": "128f7a7cff7f",
@@ -55,6 +55,20 @@
    "url": "https://mippci.gob.ve/venezuela-diversifico-su-economia-y-proyecta-crecimi/",
    "publicado": "2026-12-29T02:02+00:00",
    "generado": "2026-12-29T06:23+00:00",
+   "otros": []
+  },
+  {
+   "id": "d1cbaed85c27",
+   "tipo": "titular",
+   "titular": "BCV: Oferta de divisas totalizó US$19.879,70 millones hasta el 18 de diciembre",
+   "original": "BCV: Oferta de divisas totalizó US$19.879,70 millones hasta el 18 de diciembre",
+   "resumen": "",
+   "categoria": "Cambiario",
+   "puntaje": 9,
+   "fuente": "El Regional del Zulia",
+   "url": "https://diarioelregionaldelzulia.com/bcv-oferta-de-divisas-totalizo-us19-87970-millones-hasta-el-18-de-diciembre/",
+   "publicado": "2026-12-29T00:44+00:00",
+   "generado": "2026-12-29T07:50+00:00",
    "otros": []
   },
   {
@@ -799,6 +813,20 @@
    "otros": []
   },
   {
+   "id": "f73e4b92f62e",
+   "tipo": "titular",
+   "titular": "Gobierno confirma reincorporación de 2.408 MW al SEN",
+   "original": "Gobierno confirma reincorporación de 2.408 MW al SEN",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 6,
+   "fuente": "Radio America",
+   "url": "https://radioamerica.com.ve/ejecutivo-nacional-confirma-reincorporacion-de-2-mil-408-mw-al-sistema-electrico-nacional/",
+   "publicado": "2026-12-28T16:05+00:00",
+   "generado": "2026-12-29T07:50+00:00",
+   "otros": []
+  },
+  {
    "id": "5b972060635b",
    "tipo": "titular",
    "titular": "Venezuela registra un crecimiento de 48% en vuelos durante 2026",
@@ -930,6 +958,20 @@
    "otros": []
   },
   {
+   "id": "0ea5298ad3f4",
+   "tipo": "titular",
+   "titular": "Bonos activos desde el 28 de diciembre y el 2 de enero",
+   "original": "Bonos activos desde el 28 de diciembre y el 2 de enero",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 6,
+   "fuente": "Noticias Barquisimeto",
+   "url": "https://www.noticiasbarquisimeto.com/bonos-activos-desde-el-28-de-diciembre-y-el-2-de-enero/",
+   "publicado": "2026-12-28T14:51+00:00",
+   "generado": "2026-12-29T07:50+00:00",
+   "otros": []
+  },
+  {
    "id": "0e53951953c9",
    "tipo": "titular",
    "titular": "¿Ecuador vuelve a mirar a Venezuela? Empresarios vendrán a explorar opciones",
@@ -958,6 +1000,20 @@
    "otros": []
   },
   {
+   "id": "4b398dc6a0df",
+   "tipo": "titular",
+   "titular": "Petroecuador anuncia la reanudación de exportaciones de crudo y despachos de combustibles",
+   "original": "Petroecuador anuncia la reanudación de exportaciones de crudo y despachos de combustibles",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 6,
+   "fuente": "Energynews.pro",
+   "url": "https://energynews.pro/es/petroecuador-anuncia-la-reanudacion-de-exportaciones-de-crudo-y-despachos-de-combustibles",
+   "publicado": "2026-12-28T13:35+00:00",
+   "generado": "2026-12-29T07:50+00:00",
+   "otros": []
+  },
+  {
    "id": "3d2f08b42339",
    "tipo": "titular",
    "titular": "Pedro Palma considera indispensable recuperar la autonomía del BCV",
@@ -972,6 +1028,20 @@
    "otros": [
     "Precio del dólar BCV hoy 28 de diciembre: la cotización supera los 949 bolívares (El Estímulo)"
    ]
+  },
+  {
+   "id": "6630274a381c",
+   "tipo": "titular",
+   "titular": "Economista recomienda limitar el crédito de aplicaciones Bnpl al 20% del ingreso familiar",
+   "original": "Economista recomienda limitar el crédito de aplicaciones Bnpl al 20% del ingreso familiar",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 6,
+   "fuente": "El Aragueño",
+   "url": "https://elaragueno.com.ve/economista-recomienda-limitar-el-credito-de-aplicaciones-bnpl-al-20-del-ingreso-familiar/",
+   "publicado": "2026-12-28T13:04+00:00",
+   "generado": "2026-12-29T07:50+00:00",
+   "otros": []
   },
   {
    "id": "ce6ffc5e46b7",
@@ -4185,76 +4255,6 @@
    "url": "https://www.aporrea.org/contraloria/n427802.html",
    "publicado": "2026-12-24T10:33+00:00",
    "generado": "2026-12-24T10:50+00:00",
-   "otros": []
-  },
-  {
-   "id": "b9e9879b12bd",
-   "tipo": "titular",
-   "titular": "Se cumplen los compromisos primer aumento del 2027 serÃ¡ en enero, la presidenta Delcy cumple",
-   "original": "Se cumplen los compromisos primer aumento del 2027 serÃ¡ en enero, la presidenta Delcy cumple",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 8,
-   "fuente": "Aporrea",
-   "url": "https://www.aporrea.org/ideologia/a359924.html",
-   "publicado": "2026-12-24T10:26+00:00",
-   "generado": "2026-12-24T10:50+00:00",
-   "otros": []
-  },
-  {
-   "id": "38497ff66775",
-   "tipo": "titular",
-   "titular": "La estabilizaciÃ³n del bolÃ­var",
-   "original": "La estabilizaciÃ³n del bolÃ­var",
-   "resumen": "",
-   "categoria": "Cambiario",
-   "puntaje": 8,
-   "fuente": "Aporrea",
-   "url": "https://www.aporrea.org/economia/a359927.html",
-   "publicado": "2026-12-24T10:26+00:00",
-   "generado": "2026-12-24T10:50+00:00",
-   "otros": []
-  },
-  {
-   "id": "02e4bc6ceac2",
-   "tipo": "titular",
-   "titular": "Por qué Venezuela tiene respaldo para salarizar y reactivar el crédito sin disparar la inflación",
-   "original": "Por qué Venezuela tiene respaldo para salarizar y reactivar el crédito sin disparar la inflación",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 7,
-   "fuente": "Diario La Nación – Lo dice siempre",
-   "url": "https://lanacionweb.com/opinion/por-que-venezuela-tiene-respaldo-para-salarizar-y-reactivar-el-credito-sin-disparar-la-inflacion/",
-   "publicado": "2026-12-24T10:26+00:00",
-   "generado": "2026-12-24T10:50+00:00",
-   "otros": []
-  },
-  {
-   "id": "2e597f9362a5",
-   "tipo": "titular",
-   "titular": "Ecuador, Venezuela y Uruguay actualizan sus normas tributarias",
-   "original": "Ecuador, Venezuela y Uruguay actualizan sus normas tributarias",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 7,
-   "fuente": "BeritaJejaring.co.id",
-   "url": "https://beritajejaring.co.id/es/reformas-fiscales-ecuador-venezuela-uruguay",
-   "publicado": "2026-12-24T08:08+00:00",
-   "generado": "2026-12-24T08:52+00:00",
-   "otros": []
-  },
-  {
-   "id": "da6e53619f31",
-   "tipo": "titular",
-   "titular": "SLB inició un contrato de tres años con Shell en los campos Carito y Pirital de Venezuela",
-   "original": "SLB inició un contrato de tres años con Shell en los campos Carito y Pirital de Venezuela",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "eolomedia",
-   "url": "https://eolomedia.com.ar/slb-inicio-un-contrato-de-tres-anos-con-shell-en-los-campos-carito-y-pirital-de-venezuela/",
-   "publicado": "2026-12-24T05:59+00:00",
-   "generado": "2026-12-24T06:35+00:00",
    "otros": []
   }
  ]
