@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "3b512cc3b37a": "2026-12-25T11:24+00:00",
-  "d0d359cdd804": "2026-12-25T11:24+00:00",
-  "286952fdbf8d": "2026-12-25T11:24+00:00",
-  "b69461e3e163": "2026-12-25T11:24+00:00",
-  "a689c20bf5fb": "2026-12-25T11:24+00:00",
-  "08a8c2b6372c": "2026-12-25T11:24+00:00",
-  "073aaba01655": "2026-12-25T11:24+00:00",
-  "7ae2a19a28e2": "2026-12-25T11:24+00:00",
   "3f6333af6564": "2026-12-25T12:08+00:00",
   "3bf6ac319e5a": "2026-12-25T12:08+00:00",
   "5c79496258cc": "2026-12-25T12:08+00:00",
@@ -1353,30 +1345,44 @@
   "f748ffa87108": "2026-12-29T10:48+00:00",
   "6f99aed04704": "2026-12-29T10:48+00:00",
   "53a95c292d3e": "2026-12-29T10:48+00:00",
-  "da8b7c2e388a": "2026-12-29T10:48+00:00"
+  "da8b7c2e388a": "2026-12-29T10:48+00:00",
+  "79d06b8dafcd": "2026-12-29T11:43+00:00",
+  "490e7b7e194c": "2026-12-29T11:43+00:00",
+  "0616008d04de": "2026-12-29T11:43+00:00",
+  "b5859cb097a9": "2026-12-29T11:43+00:00",
+  "cf2f3ee14a91": "2026-12-29T11:43+00:00",
+  "07a373e4ea9b": "2026-12-29T11:43+00:00",
+  "6594f6df63ea": "2026-12-29T11:43+00:00",
+  "68c3bcee651a": "2026-12-29T11:43+00:00",
+  "2bd5f6b6aa0a": "2026-12-29T11:43+00:00",
+  "ef4d83a5d011": "2026-12-29T11:43+00:00",
+  "2735317939fc": "2026-12-29T11:43+00:00",
+  "c1226802358d": "2026-12-29T11:43+00:00",
+  "1f104b6794f7": "2026-12-29T11:43+00:00",
+  "12e0f679900b": "2026-12-29T11:43+00:00",
+  "0f16fbcbcaa2": "2026-12-29T11:43+00:00",
+  "23981e746087": "2026-12-29T11:43+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-29",
-  "llamadas": 8,
+  "llamadas": 10,
   "notas": 30
  },
  "ultima": {
-  "hora": "2026-12-29T10:48+00:00",
-  "titulares": 313,
+  "hora": "2026-12-29T11:43+00:00",
+  "titulares": 318,
   "nuevos": 16,
-  "redactadas": 3,
-  "avisos": 1,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "10:48:29 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "10:48:29 313 titulares recientes; 16 nuevos a evaluar; 0 pendientes",
-   "10:48:30 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "10:48:36 Titular (6): BNC en línea: BNCNET, pago móvil y cuentas en divisas",
-   "10:48:36 Titular (6): BBVA Provincial en línea: Provinet, app y Dinero Rápido",
-   "10:48:36 Titular (6): USDT hoy en Venezuela, 29 de diciembre: Bs. 1.105,90"
+   "11:43:42 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "11:43:42 318 titulares recientes; 16 nuevos a evaluar; 0 pendientes",
+   "11:43:42 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "11:43:43 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try "
   ]
  }
 }
