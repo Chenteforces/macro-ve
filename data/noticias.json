@@ -1,6 +1,48 @@
 {
- "generado": "2026-12-29T18:11+00:00",
+ "generado": "2026-12-29T19:11+00:00",
  "notas": [
+  {
+   "id": "14ccc3b0a501",
+   "tipo": "titular",
+   "titular": "Tema: Cobran hasta 1.039 dólares a tasa BCV en Patria",
+   "original": "Tema: Cobran hasta 1.039 dólares a tasa BCV en Patria",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 7,
+   "fuente": "2001 Online",
+   "url": "https://2001online.com/tag/cobran-hasta-1-039-dolares-a-tasa-bcv-en-patria",
+   "publicado": "2026-12-29T18:35+00:00",
+   "generado": "2026-12-29T19:11+00:00",
+   "otros": []
+  },
+  {
+   "id": "15ef99b6a3dd",
+   "tipo": "titular",
+   "titular": "CVG celebra sus 66 años de trayectoria con avances industriales y nuevos retos",
+   "original": "CVG celebra sus 66 años de trayectoria con avances industriales y nuevos retos",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 6,
+   "fuente": "Globovisión",
+   "url": "https://www.globovision.com/regiones/66638/la-corporacion-venezolana-de-guayana-celebra-su-66-aniversario-con-avances-estrategicos-en-los-del",
+   "publicado": "2026-12-29T18:07+00:00",
+   "generado": "2026-12-29T19:11+00:00",
+   "otros": []
+  },
+  {
+   "id": "3910aee97077",
+   "tipo": "titular",
+   "titular": "Exportaciones de trusas crecieron 23.4% entre enero y octubre",
+   "original": "Exportaciones de trusas crecieron 23.4% entre enero y octubre",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "Revista Economía",
+   "url": "https://www.revistaeconomia.com/exportaciones-de-trusas-crecieron-23-4-entre-enero-y-octubre/",
+   "publicado": "2026-12-29T17:56+00:00",
+   "generado": "2026-12-29T19:11+00:00",
+   "otros": []
+  },
   {
    "id": "df4bd458438b",
    "tipo": "titular",
@@ -4210,48 +4252,6 @@
    "url": "https://elcomercio.pe/respuestas/venezuela/dolar-bcv-hoy-revisa-la-cotizacion-de-la-tasa-oficial-en-venezuela-segun-el-banco-central-tdpe-noticia/",
    "publicado": "2026-12-24T17:21+00:00",
    "generado": "2026-12-24T19:28+00:00",
-   "otros": []
-  },
-  {
-   "id": "c2b623e7dca7",
-   "tipo": "titular",
-   "titular": "Pago de atrasos de Venezuela al BID es positivo multilaterales",
-   "original": "Pago de atrasos de Venezuela al BID es positivo multilaterales",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 8,
-   "fuente": "Tenemos Noticias",
-   "url": "https://tenemosnoticias.com/nacionales/clasificadas-tenemosnoticias-com/pago-de-atrasos-de-venezuela-al-bid-es-positivo-multilaterales/",
-   "publicado": "2026-12-24T17:20+00:00",
-   "generado": "2026-12-25T01:57+00:00",
-   "otros": []
-  },
-  {
-   "id": "5163163847c4",
-   "tipo": "titular",
-   "titular": "Excarcelan a 25 detenidos por el caso Pdvsa Obrero en vísperas de Navidad",
-   "original": "Excarcelan a 25 detenidos por el caso Pdvsa Obrero en vísperas de Navidad",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "TalCual Digital",
-   "url": "https://talcualdigital.com/noticias/excarcelan-a-25-detenidos-por-el-caso-pdvsa-obrero-en-visperas-de-navidad/",
-   "publicado": "2026-12-24T17:03+00:00",
-   "generado": "2026-12-25T01:57+00:00",
-   "otros": []
-  },
-  {
-   "id": "7ad9ad4cb378",
-   "tipo": "titular",
-   "titular": "Antigua y Barbuda apuesta por el mercado emisor venezolano tras la FITVEN 2026",
-   "original": "Antigua y Barbuda apuesta por el mercado emisor venezolano tras la FITVEN 2026",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 6,
-   "fuente": "Expreso - Diario de viajes y turismo",
-   "url": "https://www.expreso.info/noticias/internacional/116155_antigua_y_barbuda_apuesta_por_el_mercado_emisor_venezolano_tras_la",
-   "publicado": "2026-12-24T17:01+00:00",
-   "generado": "2026-12-24T18:42+00:00",
    "otros": []
   }
  ]
