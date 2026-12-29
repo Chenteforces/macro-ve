@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-29T07:50+00:00",
+ "generado": "2026-12-29T08:52+00:00",
  "notas": [
+  {
+   "id": "0b5f78533451",
+   "tipo": "titular",
+   "titular": "Einstein Millan Arcia: Mensaje de fin de año; Entorno, inversión y producción petrolera",
+   "original": "Einstein Millan Arcia: Mensaje de fin de año; Entorno, inversión y producción petrolera",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 7,
+   "fuente": "Emisora Costa del Sol 93.1 FM",
+   "url": "https://www.costadelsolfm.org/2026/12/einstein-millan-arcia-mensaje-de-fin-de-ano-entorno-inversion-y-produccion-petrolera/",
+   "publicado": "2026-12-29T08:36+00:00",
+   "generado": "2026-12-29T08:52+00:00",
+   "otros": []
+  },
   {
    "id": "128f7a7cff7f",
    "tipo": "titular",
@@ -69,6 +83,20 @@
    "url": "https://diarioelregionaldelzulia.com/bcv-oferta-de-divisas-totalizo-us19-87970-millones-hasta-el-18-de-diciembre/",
    "publicado": "2026-12-29T00:44+00:00",
    "generado": "2026-12-29T07:50+00:00",
+   "otros": []
+  },
+  {
+   "id": "b876f691e8cd",
+   "tipo": "titular",
+   "titular": "Presidenta Delcy Rodríguez firmó ejecútese a las leyes que reforman el sistema tributario",
+   "original": "Presidenta Delcy Rodríguez firmó ejecútese a las leyes que reforman el sistema tributario",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 10,
+   "fuente": "El Regional del Zulia",
+   "url": "https://diarioelregionaldelzulia.com/delcy-rodriguez-firmo-ejecutese-a-leyes-que-reforman-el-sistema-tributario/",
+   "publicado": "2026-12-29T00:37+00:00",
+   "generado": "2026-12-29T08:52+00:00",
    "otros": []
   },
   {
@@ -4227,34 +4255,6 @@
    "url": "https://www.promar.tv/2026/12/09/reino-unido-descarta-intervenir-en-devolucion-de-oro-venezolano-retenido-en-el-banco-de-inglaterra/",
    "publicado": "2026-12-24T11:08+00:00",
    "generado": "2026-12-24T16:18+00:00",
-   "otros": []
-  },
-  {
-   "id": "01241eee6978",
-   "tipo": "titular",
-   "titular": "Cavecom-e: 98 % de las transacciones en Venezuela se realizan por medios digitales",
-   "original": "Cavecom-e: 98 % de las transacciones en Venezuela se realizan por medios digitales",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 7,
-   "fuente": "Analitica.com",
-   "url": "https://www.analitica.com/economia/cavecom-e-98-de-las-transacciones-en-venezuela-se-realizan-por-medios-digitales/",
-   "publicado": "2026-12-24T10:47+00:00",
-   "generado": "2026-12-24T10:50+00:00",
-   "otros": []
-  },
-  {
-   "id": "0d0772b9777a",
-   "tipo": "titular",
-   "titular": "Reuters: Wilmer Ruperti afirma que fue detenido por reclamar una deuda de USD 610 millones a Pdvsa",
-   "original": "Reuters: Wilmer Ruperti afirma que fue detenido por reclamar una deuda de USD 610 millones a Pdvsa",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "Aporrea",
-   "url": "https://www.aporrea.org/contraloria/n427802.html",
-   "publicado": "2026-12-24T10:33+00:00",
-   "generado": "2026-12-24T10:50+00:00",
    "otros": []
   }
  ]

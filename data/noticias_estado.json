@@ -1,17 +1,5 @@
 {
  "vistos": {
-  "d85a65732980": "2026-12-25T08:06+00:00",
-  "f597dfe71484": "2026-12-25T08:06+00:00",
-  "e9ed48416683": "2026-12-25T08:06+00:00",
-  "58aba7883477": "2026-12-25T08:06+00:00",
-  "e4cfff0036d3": "2026-12-25T08:06+00:00",
-  "94145766b37e": "2026-12-25T08:06+00:00",
-  "c1cc8f1e861e": "2026-12-25T08:06+00:00",
-  "628e7102f9ea": "2026-12-25T08:06+00:00",
-  "b32f4dbcf2f3": "2026-12-25T08:06+00:00",
-  "3df51ace3f3d": "2026-12-25T08:06+00:00",
-  "e2eec502eb43": "2026-12-25T08:06+00:00",
-  "89087ff6f504": "2026-12-25T08:06+00:00",
   "9c3639ec0974": "2026-12-25T09:00+00:00",
   "c6fbb0914e2d": "2026-12-25T09:00+00:00",
   "b01725c94f7f": "2026-12-25T09:00+00:00",
@@ -1343,32 +1331,40 @@
   "a8b0f4633ee2": "2026-12-29T07:50+00:00",
   "d1cbaed85c27": "2026-12-29T07:50+00:00",
   "c107537ff8af": "2026-12-29T07:50+00:00",
-  "871ec84b81d0": "2026-12-29T07:50+00:00"
+  "871ec84b81d0": "2026-12-29T07:50+00:00",
+  "fd02b76b084d": "2026-12-29T08:52+00:00",
+  "0b5f78533451": "2026-12-29T08:52+00:00",
+  "3dfc03a6b9b1": "2026-12-29T08:52+00:00",
+  "554c879ba2f8": "2026-12-29T08:52+00:00",
+  "d4e0638ddbfb": "2026-12-29T08:52+00:00",
+  "b876f691e8cd": "2026-12-29T08:52+00:00",
+  "2592c650a7f3": "2026-12-29T08:52+00:00",
+  "6305f887159b": "2026-12-29T08:52+00:00",
+  "a65ec6a6e5ed": "2026-12-29T08:52+00:00",
+  "7905eefe9f32": "2026-12-29T08:52+00:00",
+  "e00f9497232c": "2026-12-29T08:52+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-29",
-  "llamadas": 5,
-  "notas": 25
+  "llamadas": 6,
+  "notas": 27
  },
  "ultima": {
-  "hora": "2026-12-29T07:50+00:00",
-  "titulares": 302,
-  "nuevos": 6,
-  "redactadas": 5,
+  "hora": "2026-12-29T08:52+00:00",
+  "titulares": 307,
+  "nuevos": 11,
+  "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "07:50:45 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "07:50:45 302 titulares recientes; 6 nuevos a evaluar; 4 pendientes",
-   "07:50:45 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "07:50:51 Titular (9): BCV: Oferta de divisas totalizó US$19.879,70 millones hasta el 18 de diciembre",
-   "07:50:52 Titular (6): Gobierno confirma reincorporación de 2.408 MW al SEN",
-   "07:50:52 Titular (6): Bonos activos desde el 28 de diciembre y el 2 de enero",
-   "07:50:52 Titular (6): Petroecuador anuncia la reanudación de exportaciones de crudo y despachos de combustibles",
-   "07:50:52 Titular (6): Economista recomienda limitar el crédito de aplicaciones Bnpl al 20% del ingreso familiar"
+   "08:52:45 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "08:52:45 307 titulares recientes; 11 nuevos a evaluar; 0 pendientes",
+   "08:52:45 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "08:52:52 Titular (10): Presidenta Delcy Rodríguez firmó ejecútese a las leyes que reforman el sistema tributario",
+   "08:52:52 Titular (7): Einstein Millan Arcia: Mensaje de fin de año; Entorno, inversión y producción petrolera"
   ]
  }
 }
