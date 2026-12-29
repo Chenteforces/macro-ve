@@ -1,12 +1,5 @@
 {
  "vistos": {
-  "80a7c729e33a": "2026-12-25T17:49+00:00",
-  "a0d87b99592b": "2026-12-25T17:49+00:00",
-  "957051c63266": "2026-12-25T17:49+00:00",
-  "b307cdf3642f": "2026-12-25T17:49+00:00",
-  "659e51463c67": "2026-12-25T17:49+00:00",
-  "69354a795658": "2026-12-25T17:49+00:00",
-  "feaa0451504c": "2026-12-25T17:49+00:00",
   "e129877c4b84": "2026-12-25T18:42+00:00",
   "4ab5cfb0c4ff": "2026-12-25T18:42+00:00",
   "6ab118fda6fa": "2026-12-25T18:42+00:00",
@@ -1399,58 +1392,56 @@
   "2b5cae2cd568": "2026-12-29T17:19+00:00",
   "21b2072d2934": "2026-12-29T17:19+00:00",
   "95153f07b2f2": "2026-12-29T17:19+00:00",
-  "f99d3dbafa9b": "2026-12-29T17:19+00:00"
+  "f99d3dbafa9b": "2026-12-29T17:19+00:00",
+  "8d48275122d2": "2026-12-29T18:11+00:00",
+  "cbb1ebce14ec": "2026-12-29T18:11+00:00",
+  "9065728a11b0": "2026-12-29T18:11+00:00",
+  "5355d0d66f12": "2026-12-29T18:11+00:00",
+  "38466da66e27": "2026-12-29T18:11+00:00",
+  "2eda4aca3be8": "2026-12-29T18:11+00:00",
+  "46f9acc4b2c2": "2026-12-29T18:11+00:00",
+  "a917fc8ffd9a": "2026-12-29T18:11+00:00",
+  "829da255d7d4": "2026-12-29T18:11+00:00",
+  "7503c7f692fa": "2026-12-29T18:11+00:00",
+  "88d346547a7f": "2026-12-29T18:11+00:00",
+  "7a34d50f5d13": "2026-12-29T18:11+00:00",
+  "93e83c6691d5": "2026-12-29T18:11+00:00",
+  "e18934a7381d": "2026-12-29T18:11+00:00",
+  "df4bd458438b": "2026-12-29T18:11+00:00",
+  "9d92d1d45d50": "2026-12-29T18:11+00:00",
+  "2dac275646fd": "2026-12-29T18:11+00:00",
+  "23a482692aa8": "2026-12-29T18:11+00:00",
+  "9d8f9dfada20": "2026-12-29T18:11+00:00",
+  "ee5211e9b32a": "2026-12-29T18:11+00:00",
+  "cbe33d9c131c": "2026-12-29T18:11+00:00"
  },
- "pendientes": [
-  {
-   "id": "7166aba404e4",
-   "titulo": "P.A.N. cumple 63 años en el mercado afianzándose como marca global",
-   "fuente": "FoodNewsLatam.com",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX0RKRENyd3BlRzNTdXZYbndsUWpPaGczTDNzUDVHYTZjcjNRdXEtbG5heFFnekdsSVMxOXg3TGhaOVhKTTBhd05Eclh3Q1dKekRwZEFTVXBibm5WcC03RDhETkxLbjlBUTJrMDl3VFBQYVU2MmZqU0hnQldrczZ4cWxGem1HQm5aTDRPbUpJQmtVTjJnWEJz?oc=5",
-   "fecha": "2026-12-29T14:55+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Empresas e inversión",
-   "relacionados": []
-  },
-  {
-   "id": "61c36a1e83ac",
-   "titulo": "Dólar Binance hoy: 1104.29 Bs y brecha de 16.24% con el BCV",
-   "fuente": "Criptotendencias",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZG9INkVxM1FNTzdHWV9RSzRlVWM3cEJydzdIZ1IxVlhoQS1yOWpzMXZOWF90aHFlbzZ5OU41T0xoSnp1d0tSTXkxTVlZZkt2SUc3TXlsRzJyRFU3aUdyUTVMZmYtRkRDZW9mU08zOURRLUJYeTdmOW52dU9kS2p2VmNsNXBLdmpGTm5WcnJyZk1CQXE5a1E?oc=5",
-   "fecha": "2026-12-29T10:31+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Cambiario",
-   "relacionados": []
-  }
- ],
+ "pendientes": [],
  "cuota": {
   "fecha": "2026-12-29",
-  "llamadas": 17,
-  "notas": 56
+  "llamadas": 19,
+  "notas": 59
  },
  "ultima": {
-  "hora": "2026-12-29T17:19+00:00",
-  "titulares": 323,
-  "nuevos": 24,
-  "redactadas": 5,
+  "hora": "2026-12-29T18:11+00:00",
+  "titulares": 275,
+  "nuevos": 21,
+  "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "GN 'Venezuela exportaciones OR importaciones OR aranceles': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "17:19:37 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "17:19:37 323 titulares recientes; 24 nuevos a evaluar; 6 pendientes",
-   "17:19:37 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "17:19:38 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "17:19:45 Titular (8): (VENEZUELA) BARCAZA POWERSHIP DE 80MW LLEGÓ AL ESTADO ZULIA",
-   "17:19:45 Titular (7): Sistema Patria inicia pago hasta por $1000 a nóminas especiales: 29 de diciembre",
-   "17:19:45 Titular (6): Casi 450 dólares al cambio: comienza la entrega del último bono especial de diciembre",
-   "17:19:45 Titular (6): Sector de bebidas gaseosas de Venezuela trabaja al 20% de su capacidad y puede abastecer e",
-   "17:19:46 Titular (6): Repunte de la Industria Gráfica en Venezuela impulsado por el sector de envases de aliment"
+   "18:11:30 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "18:11:30 Fuente con problema: GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "18:11:30 Fuente con problema: GN 'Venezuela exportaciones OR importaciones OR aranceles': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "18:11:30 275 titulares recientes; 21 nuevos a evaluar; 2 pendientes",
+   "18:11:30 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "18:11:32 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "18:11:40 Titular (7): Aarón Olmos advierte sobre el desafío salarial de Venezuela para 2027",
+   "18:11:40 Titular (6): P.A.N. cumple 63 años en el mercado afianzándose como marca global",
+   "18:11:40 Titular (6): Dólar Binance hoy: 1104.29 Bs y brecha de 16.24% con el BCV"
   ]
  }
 }
