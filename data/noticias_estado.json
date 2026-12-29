@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "9c3639ec0974": "2026-12-25T09:00+00:00",
-  "c6fbb0914e2d": "2026-12-25T09:00+00:00",
-  "b01725c94f7f": "2026-12-25T09:00+00:00",
-  "6c84ed41c3c5": "2026-12-25T09:00+00:00",
-  "238f856487aa": "2026-12-25T09:48+00:00",
-  "58e4be6e4d94": "2026-12-25T09:48+00:00",
-  "951e681b6d81": "2026-12-25T09:48+00:00",
-  "3c454903ecb6": "2026-12-25T09:48+00:00",
   "daeb5ed99bcc": "2026-12-25T10:42+00:00",
   "234c3dd214d9": "2026-12-25T10:42+00:00",
   "4044cf0d93bd": "2026-12-25T10:42+00:00",
@@ -1342,29 +1334,34 @@
   "6305f887159b": "2026-12-29T08:52+00:00",
   "a65ec6a6e5ed": "2026-12-29T08:52+00:00",
   "7905eefe9f32": "2026-12-29T08:52+00:00",
-  "e00f9497232c": "2026-12-29T08:52+00:00"
+  "e00f9497232c": "2026-12-29T08:52+00:00",
+  "bc049e68264e": "2026-12-29T09:49+00:00",
+  "94cc2a617ac8": "2026-12-29T09:49+00:00",
+  "fefcf907b53a": "2026-12-29T09:49+00:00",
+  "8c6c7cc5044f": "2026-12-29T09:49+00:00",
+  "5b113ae99b52": "2026-12-29T09:49+00:00",
+  "03280c21b64e": "2026-12-29T09:49+00:00",
+  "ebba74337912": "2026-12-29T09:49+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-29",
-  "llamadas": 6,
+  "llamadas": 7,
   "notas": 27
  },
  "ultima": {
-  "hora": "2026-12-29T08:52+00:00",
-  "titulares": 307,
-  "nuevos": 11,
-  "redactadas": 2,
-  "avisos": 1,
+  "hora": "2026-12-29T09:49+00:00",
+  "titulares": 304,
+  "nuevos": 7,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "08:52:45 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "08:52:45 307 titulares recientes; 11 nuevos a evaluar; 0 pendientes",
-   "08:52:45 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "08:52:52 Titular (10): Presidenta Delcy Rodríguez firmó ejecútese a las leyes que reforman el sistema tributario",
-   "08:52:52 Titular (7): Einstein Millan Arcia: Mensaje de fin de año; Entorno, inversión y producción petrolera"
+   "09:49:20 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "09:49:20 304 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
+   "09:49:20 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
