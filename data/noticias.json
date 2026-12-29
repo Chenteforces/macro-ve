@@ -1,6 +1,50 @@
 {
- "generado": "2026-12-29T22:49+00:00",
+ "generado": "2026-12-29T23:32+00:00",
  "notas": [
+  {
+   "id": "e08eaa8595b3",
+   "tipo": "titular",
+   "titular": "El bolívar pierde 68,64% de su valor frente al dólar en 2026",
+   "original": "El bolívar pierde 68,64% de su valor frente al dólar en 2026",
+   "resumen": "El bolivar pierde 6864 de su valor frente al dolar en 2026, cerrando la tasa oficial del BCV en 950,6469 bolívares.",
+   "categoria": "Cambiario",
+   "puntaje": 9,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/el-bolivar-pierde-valor-frente-al-dolar-2026/",
+   "publicado": "2026-12-29T23:08+00:00",
+   "generado": "2026-12-29T23:32+00:00",
+   "otros": []
+  },
+  {
+   "id": "c1a68fc23fc0",
+   "tipo": "titular",
+   "titular": "Jefa de Estado: en primer cuatrimestre del 2027 se recuperarán 1.100 megavatios más del sistema termoeléctrico",
+   "original": "Jefa de Estado: en primer cuatrimestre del 2027 se recuperarán 1.100 megavatios más del sistema termoeléctrico",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "Howl.Link",
+   "url": "https://t.co/j6Bts3jaWK",
+   "publicado": "2026-12-29T23:01+00:00",
+   "generado": "2026-12-29T23:32+00:00",
+   "otros": [
+    "Dólar BCV hoy, 29 de diciembre: Bs. 950,05 y USDT a 1.107,00 (Criptoinforme)"
+   ]
+  },
+  {
+   "id": "40c9b4c8acc8",
+   "tipo": "titular",
+   "titular": "Pablo Zambrano desestimó que el Gobierno pague un «bono extra» por el momento",
+   "original": "Pablo Zambrano desestimó que el Gobierno pague un «bono extra» por el momento",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 7,
+   "fuente": "Mundo UR",
+   "url": "https://mundour.com/2026/12/29/pablo-zambrano-desestimo-que-el-gobierno-pague-un-bono-extra-por-el-momento/",
+   "publicado": "2026-12-29T22:52+00:00",
+   "generado": "2026-12-29T23:32+00:00",
+   "otros": []
+  },
   {
    "id": "6b12e2076118",
    "tipo": "titular",
@@ -4213,48 +4257,6 @@
    "url": "https://primicia.com.ve/economia/comercio-electronico-en-venezuela-cierra-2026-con-cifras-record/",
    "publicado": "2026-12-24T23:49+00:00",
    "generado": "2026-12-24T23:51+00:00",
-   "otros": []
-  },
-  {
-   "id": "7f01c749f297",
-   "tipo": "titular",
-   "titular": "UE plantea reintegrar a Venezuela a sistema preferencial arancelario",
-   "original": "UE plantea reintegrar a Venezuela a sistema preferencial arancelario",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 9,
-   "fuente": "CiudadCCS",
-   "url": "http://ciudadccs.info/publicacion/55537-ue-plantea-reintegrar-a-venezuela-a-sistema-preferencial-arancelario",
-   "publicado": "2026-12-24T23:22+00:00",
-   "generado": "2026-12-25T00:52+00:00",
-   "otros": []
-  },
-  {
-   "id": "9e4a15eb0f37",
-   "tipo": "titular",
-   "titular": "El apagón financiero que debilita día a día al comercio en la zona norte de Anzoátegui",
-   "original": "El apagón financiero que debilita día a día al comercio en la zona norte de Anzoátegui",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 7,
-   "fuente": "El Tiempo - Informando al pueblo oriental",
-   "url": "https://eltiempove.com/el-apagon-financiero-que-debilita-dia-a-dia-al-comercio-en-la-zona-norte-de-anzoategui/",
-   "publicado": "2026-12-24T22:43+00:00",
-   "generado": "2026-12-25T04:52+00:00",
-   "otros": []
-  },
-  {
-   "id": "7b5c3cf311cf",
-   "tipo": "titular",
-   "titular": "Venezuela y Francia evalúan agenda bilateral de cooperación en sector aéreo",
-   "original": "Venezuela y Francia evalúan agenda bilateral de cooperación en sector aéreo",
-   "resumen": "",
-   "categoria": "Internacional",
-   "puntaje": 6,
-   "fuente": "Howl.link",
-   "url": "https://t.co/jEvn0y17Bq",
-   "publicado": "2026-12-24T22:08+00:00",
-   "generado": "2026-12-24T22:22+00:00",
    "otros": []
   }
  ]

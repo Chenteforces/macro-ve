@@ -1,17 +1,5 @@
 {
  "vistos": {
-  "5d19bf4d79b8": "2026-12-25T23:04+00:00",
-  "df42db2106c7": "2026-12-25T23:04+00:00",
-  "6d86fcacbd73": "2026-12-25T23:04+00:00",
-  "a5a0fe4e020c": "2026-12-25T23:04+00:00",
-  "05cfa7a77fb7": "2026-12-25T23:04+00:00",
-  "0076742e33a2": "2026-12-25T23:04+00:00",
-  "d8846449cfc3": "2026-12-25T23:04+00:00",
-  "2e392591dcfa": "2026-12-25T23:04+00:00",
-  "738efc47caf1": "2026-12-25T23:04+00:00",
-  "1c7c96af7a36": "2026-12-25T23:04+00:00",
-  "7c8d3bfe59a9": "2026-12-25T23:04+00:00",
-  "d6d073e21178": "2026-12-25T23:04+00:00",
   "7d160741ccc9": "2026-12-25T23:45+00:00",
   "3006e17b0748": "2026-12-25T23:45+00:00",
   "397685970377": "2026-12-25T23:45+00:00",
@@ -1439,31 +1427,48 @@
   "1d690b3e566f": "2026-12-29T22:49+00:00",
   "5ea244379e86": "2026-12-29T22:49+00:00",
   "7060165ab647": "2026-12-29T22:49+00:00",
-  "e635635d7d0c": "2026-12-29T22:49+00:00"
+  "e635635d7d0c": "2026-12-29T22:49+00:00",
+  "d294b8bc7ff8": "2026-12-29T23:32+00:00",
+  "e08eaa8595b3": "2026-12-29T23:32+00:00",
+  "c1a68fc23fc0": "2026-12-29T23:32+00:00",
+  "2b9aaa433208": "2026-12-29T23:32+00:00",
+  "f87e9953702d": "2026-12-29T23:32+00:00",
+  "40c9b4c8acc8": "2026-12-29T23:32+00:00",
+  "2cfa2cab816a": "2026-12-29T23:32+00:00",
+  "26ca7035f428": "2026-12-29T23:32+00:00",
+  "ea64902e39d7": "2026-12-29T23:32+00:00",
+  "7bf71cfa46d7": "2026-12-29T23:32+00:00",
+  "ca58b4ed4f1f": "2026-12-29T23:32+00:00",
+  "4c80a8faebc1": "2026-12-29T23:32+00:00",
+  "e98ab25e1060": "2026-12-29T23:32+00:00",
+  "8fa042f6c166": "2026-12-29T23:32+00:00",
+  "c4c67b9ee526": "2026-12-29T23:32+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-29",
-  "llamadas": 26,
-  "notas": 82
+  "llamadas": 28,
+  "notas": 85
  },
  "ultima": {
-  "hora": "2026-12-29T22:49+00:00",
-  "titulares": 319,
-  "nuevos": 14,
-  "redactadas": 4,
+  "hora": "2026-12-29T23:32+00:00",
+  "titulares": 309,
+  "nuevos": 15,
+  "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "22:49:50 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "22:49:50 319 titulares recientes; 14 nuevos a evaluar; 1 pendientes",
-   "22:49:50 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "22:49:57 Titular (7): Lara cerró 2026 con 1.973 toneladas de café exportadas a diez mercados internacionales",
-   "22:49:57 Titular (7): ‎ANSA: Compras con aplicaciones de financiamiento alcanzaron cerca del 40 % en diciembre",
-   "22:49:58 Titular (6): ¿Cómo evitar que el crédito decembrino asfixie las finanzas en 2027?",
-   "22:49:58 Titular (6): Desde dólar hasta oro: el rompecabezas monetario de los venezolanos"
+   "23:32:21 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "23:32:21 Fuente con problema: GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "23:32:21 309 titulares recientes; 15 nuevos a evaluar; 0 pendientes",
+   "23:32:22 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "23:32:22 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "23:32:29 Titular (9): El bolívar pierde 68,64% de su valor frente al dólar en 2026",
+   "23:32:29 Titular (8): Jefa de Estado: en primer cuatrimestre del 2027 se recuperarán 1.100 megavatios más del si",
+   "23:32:30 Titular (7): Pablo Zambrano desestimó que el Gobierno pague un «bono extra» por el momento"
   ]
  }
 }
