@@ -1,6 +1,48 @@
 {
- "generado": "2026-12-29T15:24+00:00",
+ "generado": "2026-12-29T16:21+00:00",
  "notas": [
+  {
+   "id": "85988a27532f",
+   "tipo": "titular",
+   "titular": "¿Qué pasará con la producción nacional tras la reducción de aranceles europeos?",
+   "original": "¿Qué pasará con la producción nacional tras la reducción de aranceles europeos?",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "Ciudad Valencia",
+   "url": "https://www.ciudadvalencia.com.ve/reduccion-aranceles-europeos/",
+   "publicado": "2026-12-29T15:45+00:00",
+   "generado": "2026-12-29T16:21+00:00",
+   "otros": []
+  },
+  {
+   "id": "2c49b64dd845",
+   "tipo": "titular",
+   "titular": "¡9 mil pagos móviles por minuto!: Así se movió el comercio electrónico en Venezuela en 2026",
+   "original": "¡9 mil pagos móviles por minuto!: Así se movió el comercio electrónico en Venezuela en 2026",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "Ciudad Valencia",
+   "url": "https://www.ciudadvalencia.com.ve/pagos-moviles-en-venezuela/",
+   "publicado": "2026-12-29T15:26+00:00",
+   "generado": "2026-12-29T16:21+00:00",
+   "otros": []
+  },
+  {
+   "id": "ca1ae8007d64",
+   "tipo": "titular",
+   "titular": "Caja Venezolana de Valores reporta intento de vulneración de sus sistemas",
+   "original": "Caja Venezolana de Valores reporta intento de vulneración de sus sistemas",
+   "resumen": "Caja Venezolana de Valores reporta intento de vulneracion de sus sistemas web y API, aplicando medidas que ralentizan la custodia.",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/caja-venezolana-de-valores-reporta-intento-de-vulneracion-de-sus-sistemas/",
+   "publicado": "2026-12-29T15:20+00:00",
+   "generado": "2026-12-29T16:21+00:00",
+   "otros": []
+  },
   {
    "id": "7694d67636fe",
    "tipo": "titular",
@@ -27,6 +69,34 @@
    "url": "https://elcooperante.com/avex-estima-que-las-exportaciones-no-petroleras-superen-los-3-000-millones-de-dolares-en-2026/",
    "publicado": "2026-12-29T15:04+00:00",
    "generado": "2026-12-29T15:24+00:00",
+   "otros": []
+  },
+  {
+   "id": "8674c9435a72",
+   "tipo": "titular",
+   "titular": "Industria láctea venezolana propone: Eliminar el IGTF y promover el financiamiento",
+   "original": "Industria láctea venezolana propone: Eliminar el IGTF y promover el financiamiento",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 7,
+   "fuente": "Food News Latam",
+   "url": "https://foodnewslatam.com/industria-lactea-venezolana-propone-eliminar-el-igtf-y-promover-el-financiamiento/",
+   "publicado": "2026-12-29T14:58+00:00",
+   "generado": "2026-12-29T16:21+00:00",
+   "otros": []
+  },
+  {
+   "id": "42dbb55bc98f",
+   "tipo": "titular",
+   "titular": "Empresas Polar se expande a Ecuador con su producto P.A.N",
+   "original": "Empresas Polar se expande a Ecuador con su producto P.A.N",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "Food News Latam",
+   "url": "https://foodnewslatam.com/empresas-polar-se-expande-a-ecuador-con-su-producto-p-a-n/",
+   "publicado": "2026-12-29T14:52+00:00",
+   "generado": "2026-12-29T16:21+00:00",
    "otros": []
   },
   {
@@ -4177,84 +4247,6 @@
    "url": "https://talcualdigital.com/noticias/trump-lanza-nueva-advertencia-a-venezuela-e-iran-a-dias-del-aniversario-del-3-de-enero/",
    "publicado": "2026-12-24T15:55+00:00",
    "generado": "2026-12-24T23:51+00:00",
-   "otros": []
-  },
-  {
-   "id": "6e0826a236ad",
-   "tipo": "titular",
-   "titular": "BID Invest otorga $20 millones a Megalabs Venezuela",
-   "original": "BID Invest otorga $20 millones a Megalabs Venezuela",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 8,
-   "fuente": "Diario Primicia",
-   "url": "https://primicia.com.ve/economia/bid-invest-financiamiento-megalabs-venezuela-20-millones/",
-   "publicado": "2026-12-24T15:49+00:00",
-   "generado": "2026-12-25T03:48+00:00",
-   "otros": [
-    "BID Invest otorgó 20 millones de dólares al grupo Megalabs en Venezuela (Noticias Venevisión)",
-    "BID Invest otorga financiamiento de $20 millones a Megalabs en Venezuela (EL UNIVERSAL)",
-    "#Dato: BID Invest otorga financiación de US$ 20 millones al grupo Megalabs en Venezuela (Banca y Negocios)"
-   ]
-  },
-  {
-   "id": "6308d224b9bc",
-   "tipo": "titular",
-   "titular": "Advierten que escasez de diésel y fallas eléctricas golpean al sector agropecuario",
-   "original": "Advierten que escasez de diésel y fallas eléctricas golpean al sector agropecuario",
-   "resumen": "La Federación Nacional de Ganaderos (Fedenaga) hizo un llamado al Ejecutivo Nacional para normalizar el despacho de carburantes en las estaciones de servicio situadas en zonas rurales, advirtiendo que el sector agropecua",
-   "categoria": "Petróleo y energía",
-   "puntaje": 7,
-   "fuente": "Descifrado",
-   "url": "https://www.descifrado.com/2026/12/24/advierten-que-escasez-de-diesel-y-fallas-electricas-golpean-al-sector-agropecuario/",
-   "publicado": "2026-12-24T15:45+00:00",
-   "generado": "2026-12-24T16:18+00:00",
-   "otros": []
-  },
-  {
-   "id": "42d74c164436",
-   "tipo": "titular",
-   "titular": "Venezuela y Francia revisan acuerdos de conectividad aérea y cooperación estratégica en Caracas",
-   "original": "Venezuela y Francia revisan acuerdos de conectividad aérea y cooperación estratégica en Caracas",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 6,
-   "fuente": "Extra News Mundo",
-   "url": "https://extranewsmundo.com/venezuela-francia-acuerdos-conectividad-aerea9/",
-   "publicado": "2026-12-24T15:42+00:00",
-   "generado": "2026-12-24T20:10+00:00",
-   "otros": [
-    "Venezuela y Francia revisan acuerdos aéreos y fijan directrices técnicas con participación del INAC (EL UNIVERSAL)"
-   ]
-  },
-  {
-   "id": "4540a20f3fb9",
-   "tipo": "titular",
-   "titular": "Yván Gil: El Niño reducirá lluvias en Venezuela hasta abril y eleva la demanda eléctrica en 10,23 %",
-   "original": "Yván Gil: El Niño reducirá lluvias en Venezuela hasta abril y eleva la demanda eléctrica en 10,23 %",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 7,
-   "fuente": "EL UNIVERSAL",
-   "url": "https://www.eluniversal.com/venezuela/247946/yvan-gil-el-nino-reducira-lluvias-en-venezuela-hasta-abril-y-eleva-la-demanda-electrica-en-1023",
-   "publicado": "2026-12-24T15:32+00:00",
-   "generado": "2026-12-24T16:18+00:00",
-   "otros": [
-    "Magnate naviero venezolano asegura que su detención se produjo por intentar recuperar monto adeudado por PDVSA (PortalPortuario)"
-   ]
-  },
-  {
-   "id": "5fe5d6bce475",
-   "tipo": "titular",
-   "titular": "De 6.500 a 9.000 por minuto: pago móvil cierra 2026 con 390 millones de operaciones mensuales",
-   "original": "De 6.500 a 9.000 por minuto: pago móvil cierra 2026 con 390 millones de operaciones mensuales",
-   "resumen": "Venezuela cierra el año con una expansión en el sector digital que supera la media de América Latina, apalancada en las opciones de crédito al consumo, las transferencias inmediatas y las monedas digitales. Así lo dio a ",
-   "categoria": "Finanzas y banca",
-   "puntaje": 8,
-   "fuente": "Descifrado",
-   "url": "https://www.descifrado.com/2026/12/24/de-6-500-a-9-000-por-minuto-pago-movil-cierra-2026-con-390-millones-de-operaciones-mensuales/",
-   "publicado": "2026-12-24T15:23+00:00",
-   "generado": "2026-12-24T16:18+00:00",
    "otros": []
   }
  ]

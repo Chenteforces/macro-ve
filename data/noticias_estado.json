@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "8802b00f7015": "2026-12-25T15:39+00:00",
-  "30f136663689": "2026-12-25T15:39+00:00",
-  "e81c3fdfaa51": "2026-12-25T15:39+00:00",
-  "803ffb7271c4": "2026-12-25T15:39+00:00",
-  "1b7fbcc69666": "2026-12-25T15:39+00:00",
-  "a086b82559bb": "2026-12-25T15:39+00:00",
-  "f0c76e814014": "2026-12-25T15:39+00:00",
-  "72b24d5d4f20": "2026-12-25T15:39+00:00",
-  "81ddf2727b4d": "2026-12-25T15:39+00:00",
-  "756ddea8ebba": "2026-12-25T15:39+00:00",
-  "44953cd8b554": "2026-12-25T15:39+00:00",
-  "5542957b3805": "2026-12-25T15:39+00:00",
-  "87efd90870a8": "2026-12-25T15:39+00:00",
-  "9589c1c2fc33": "2026-12-25T15:39+00:00",
-  "125acfc8ed30": "2026-12-25T15:39+00:00",
   "797f0283426e": "2026-12-25T16:25+00:00",
   "9342ec368fe1": "2026-12-25T16:25+00:00",
   "31035b030748": "2026-12-25T16:25+00:00",
@@ -1410,45 +1395,29 @@
   "2d588683bbec": "2026-12-29T15:24+00:00",
   "c2376e17a9e5": "2026-12-29T15:24+00:00",
   "47175375903e": "2026-12-29T15:24+00:00",
-  "4b48cb916cf7": "2026-12-29T15:24+00:00"
+  "4b48cb916cf7": "2026-12-29T15:24+00:00",
+  "377714881c08": "2026-12-29T16:21+00:00",
+  "ad3410b62299": "2026-12-29T16:21+00:00",
+  "655e3ebf0933": "2026-12-29T16:21+00:00",
+  "179094303278": "2026-12-29T16:21+00:00",
+  "528433f76cd8": "2026-12-29T16:21+00:00",
+  "cde8c20326bf": "2026-12-29T16:21+00:00",
+  "32d5a1ca0346": "2026-12-29T16:21+00:00",
+  "c689be680540": "2026-12-29T16:21+00:00",
+  "c361f7d65d18": "2026-12-29T16:21+00:00",
+  "85988a27532f": "2026-12-29T16:21+00:00",
+  "592f861a1ed6": "2026-12-29T16:21+00:00",
+  "b9b8b1109237": "2026-12-29T16:21+00:00",
+  "4d68c768fc0f": "2026-12-29T16:21+00:00",
+  "2c49b64dd845": "2026-12-29T16:21+00:00",
+  "c3bcacc3b446": "2026-12-29T16:21+00:00",
+  "61c36a1e83ac": "2026-12-29T16:21+00:00",
+  "71bdb75a6597": "2026-12-29T16:21+00:00",
+  "233c1a89eeb8": "2026-12-29T16:21+00:00",
+  "eb790c9311a5": "2026-12-29T16:21+00:00",
+  "9e84216cadc2": "2026-12-29T16:21+00:00"
  },
  "pendientes": [
-  {
-   "id": "ca1ae8007d64",
-   "titulo": "Caja Venezolana de Valores reporta intento de vulneración de sus sistemas",
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/caja-venezolana-de-valores-reporta-intento-de-vulneracion-de-sus-sistemas/",
-   "fecha": "2026-12-29T15:20+00:00",
-   "resumen": "Caja Venezolana de Valores reporta intento de vulneracion de sus sistemas web y API, aplicando medidas que ralentizan la custodia.",
-   "gn": false,
-   "puntaje": 7,
-   "categoria": "Finanzas y banca",
-   "relacionados": []
-  },
-  {
-   "id": "8674c9435a72",
-   "titulo": "Industria láctea venezolana propone: Eliminar el IGTF y promover el financiamiento",
-   "fuente": "Food News Latam",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVk1IbFR0MnVaU0tYN2x4dVBwd3UyRi1vR0ZaMC1KaHdJWjRJM3FtbFNxOXQyb2wycWQybUNhTms2aGlOdXNMQzkteTZQM0xlbjlpdXZwSjROUTQwajdOVUhBNzRHZDNKOTNzQTlaS21VQU5jclkzU21UdjhtYkpFZGc4SGV5NVllQ2hKZll4Q1ZFMXVtRkV3c3Atd2VlTmJFamU2OWdWZTl2aG1p?oc=5",
-   "fecha": "2026-12-29T14:58+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Fiscal",
-   "relacionados": []
-  },
-  {
-   "id": "42dbb55bc98f",
-   "titulo": "Empresas Polar se expande a Ecuador con su producto P.A.N",
-   "fuente": "Food News Latam",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZVpwV0pYd2lfYjh1TnBSQXk1T2tVZzJScWhONkY2elBuYnFaOHFsYko4ZUZnbzFLc1RWd1VDRzEtVV9NWk5fekZYcHNhNUJGczhIb05zaGxTT1RsSW1hOXhwMy10VUJvUFBFUFlQY28xeUgzS3RkQnNCbUF1MXlwQnd2ckxteWlYS3pkSw?oc=5",
-   "fecha": "2026-12-29T14:52+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Empresas e inversión",
-   "relacionados": []
-  },
   {
    "id": "63ddb090058d",
    "titulo": "Sistema Patria inicia pago hasta por $1000 a nóminas especiales: 29 de diciembre",
@@ -1460,6 +1429,27 @@
    "puntaje": 7,
    "categoria": "Fiscal",
    "relacionados": []
+  },
+  {
+   "id": "ad3410b62299",
+   "titulo": "Casi 450 dólares al cambio: comienza la entrega del último bono especial de diciembre",
+   "fuente": "Cactus24",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSURWLW4tenhTUlVieURfOXd5Rm42QXUyZm1LUHc0SGVydWMyRGsyLWNPci1na3hHTlFiaTNPcGZkZjFubFJxUGVaMlRrbTE1NUtsRWp0cXZqRS1VZ3Awd1hia084cl80VVRYMlRzOTJ1Wk9RWmdvbi02aFREU0N4MGxkdkFUMDlrMjA2b2U4VVdBYTdZTmIyc0hVaVU0ZHZGdzBmNGF4Tm5wRlJRX0E?oc=5",
+   "fecha": "2026-12-29T16:03+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Fiscal",
+   "relacionados": [
+    "Cobran hasta 1.039 dólares a tasa BCV en Patria: activan bono este 29 de diciembre (2001 Online)"
+   ],
+   "alternas": [
+    {
+     "titulo": "Cobran hasta 1.039 dólares a tasa BCV en Patria: activan bono este 29 de diciembre",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMzJCTTdnaG1zbjN0bHFQa2gwbWJBa3BhUmpsaFFPZmRVeGNacG9mcko2N3d6X2wyV0tWRGFNbEV4SWkxYVp5REZQM3NIcWxoYjZYa25lellEcjBBSkNNZ3hGSDlhdG5udFhYaDFYbGphMzJuZ0VNaXlUWDBtQkF4YkxTSmFfT1pNY2NVbkpWVkd1dWt3STNlTDk1Wm41ekkzcnZFbkdTZl9ieXNlcmVQaVpaZUVfLW1UdU0zNG1sWDRMT3J3WVA4bldwbmF3R1k?oc=5",
+     "fuente": "2001 Online"
+    }
+   ]
   },
   {
    "id": "8002e9a0af56",
@@ -1496,31 +1486,43 @@
    "puntaje": 6,
    "categoria": "Empresas e inversión",
    "relacionados": []
+  },
+  {
+   "id": "61c36a1e83ac",
+   "titulo": "Dólar Binance hoy: 1104.29 Bs y brecha de 16.24% con el BCV",
+   "fuente": "Criptotendencias",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZG9INkVxM1FNTzdHWV9RSzRlVWM3cEJydzdIZ1IxVlhoQS1yOWpzMXZOWF90aHFlbzZ5OU41T0xoSnp1d0tSTXkxTVlZZkt2SUc3TXlsRzJyRFU3aUdyUTVMZmYtRkRDZW9mU08zOURRLUJYeTdmOW52dU9kS2p2VmNsNXBLdmpGTm5WcnJyZk1CQXE5a1E?oc=5",
+   "fecha": "2026-12-29T10:31+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Cambiario",
+   "relacionados": []
   }
  ],
  "cuota": {
   "fecha": "2026-12-29",
-  "llamadas": 14,
-  "notas": 46
+  "llamadas": 15,
+  "notas": 51
  },
  "ultima": {
-  "hora": "2026-12-29T15:24+00:00",
-  "titulares": 328,
-  "nuevos": 36,
+  "hora": "2026-12-29T16:21+00:00",
+  "titulares": 332,
+  "nuevos": 20,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "15:24:17 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "15:24:17 328 titulares recientes; 36 nuevos a evaluar; 0 pendientes",
-   "15:24:17 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "15:24:28 Titular (9): Venezuela busca alcanzar producción de 1,5 millones de barriles diarios de petróleo a fina",
-   "15:24:28 Titular (9): KEO Energy comercializará crudo de PetroUrdaneta mediante acuerdo de intercambio con Pdvsa",
-   "15:24:28 Titular (8): AVEX estima que las exportaciones no petroleras superen los 3.000 millones de dólares en 2",
-   "15:24:29 Titular (8): Venezuela: quién debe declarar criptomonedas ante el Seniat",
-   "15:24:29 Titular (8): Edmundo González alertó que el presupuesto de 2027 está alejado de la realidad social del "
+   "16:21:13 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "16:21:13 332 titulares recientes; 20 nuevos a evaluar; 7 pendientes",
+   "16:21:13 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "16:21:25 Titular (7): ¿Qué pasará con la producción nacional tras la reducción de aranceles europeos?",
+   "16:21:25 Titular (7): ¡9 mil pagos móviles por minuto!: Así se movió el comercio electrónico en Venezuela en 202",
+   "16:21:25 Titular (7): Caja Venezolana de Valores reporta intento de vulneración de sus sistemas",
+   "16:21:26 Titular (7): Industria láctea venezolana propone: Eliminar el IGTF y promover el financiamiento",
+   "16:21:26 Titular (7): Empresas Polar se expande a Ecuador con su producto P.A.N"
   ]
  }
 }
