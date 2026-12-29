@@ -1,14 +1,5 @@
 {
  "vistos": {
-  "a9bd05ab8b76": "2026-12-25T22:21+00:00",
-  "5f6c77f0bd2e": "2026-12-25T22:21+00:00",
-  "7f3701b4010d": "2026-12-25T22:21+00:00",
-  "d859cf7dc426": "2026-12-25T22:21+00:00",
-  "4d27df707843": "2026-12-25T22:21+00:00",
-  "041c6e133c51": "2026-12-25T22:21+00:00",
-  "e4428071a731": "2026-12-25T22:21+00:00",
-  "e1040ee29c16": "2026-12-25T22:21+00:00",
-  "7fe6bab8ea0a": "2026-12-25T22:21+00:00",
   "5d19bf4d79b8": "2026-12-25T23:04+00:00",
   "df42db2106c7": "2026-12-25T23:04+00:00",
   "6d86fcacbd73": "2026-12-25T23:04+00:00",
@@ -1434,45 +1425,45 @@
   "4118f104d440": "2026-12-29T22:09+00:00",
   "89e0c222b126": "2026-12-29T22:09+00:00",
   "2d38f36a7914": "2026-12-29T22:09+00:00",
-  "7c4088098af2": "2026-12-29T22:09+00:00"
+  "7c4088098af2": "2026-12-29T22:09+00:00",
+  "6b12e2076118": "2026-12-29T22:49+00:00",
+  "5da2eef78095": "2026-12-29T22:49+00:00",
+  "101fc674ebb0": "2026-12-29T22:49+00:00",
+  "df0acfbebf9d": "2026-12-29T22:49+00:00",
+  "58514e515b50": "2026-12-29T22:49+00:00",
+  "441558e6c16d": "2026-12-29T22:49+00:00",
+  "ea07c90ef7c3": "2026-12-29T22:49+00:00",
+  "5bd4fc77941a": "2026-12-29T22:49+00:00",
+  "4b128a4834b2": "2026-12-29T22:49+00:00",
+  "dec79e8f0e52": "2026-12-29T22:49+00:00",
+  "1d690b3e566f": "2026-12-29T22:49+00:00",
+  "5ea244379e86": "2026-12-29T22:49+00:00",
+  "7060165ab647": "2026-12-29T22:49+00:00",
+  "e635635d7d0c": "2026-12-29T22:49+00:00"
  },
- "pendientes": [
-  {
-   "id": "4118f104d440",
-   "titulo": "Desde dólar hasta oro: el rompecabezas monetario de los venezolanos",
-   "fuente": "TalCual Digital",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMkNVeHFJa2ZLcVBwdkRKMVUtOTBZRHV2Z2NCRXducWRSNUdORHlKMEJmejR1U1pYRXI1T0RPUnI4SzNQSmZBLW5ZdVhvQ1FBeE9DanJaRUR2a2JlZHZzVG1yd3dUQV9UOGh6ZnlxSkVFNmhVb3F6VkozQ0lJZnJPRm5GbkFxUG1wX2toaTUyQWhLaVpyQWNPelVHNlQzZ3N4QkdQNg?oc=5",
-   "fecha": "2026-12-29T17:00+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Cambiario",
-   "relacionados": []
-  }
- ],
+ "pendientes": [],
  "cuota": {
   "fecha": "2026-12-29",
-  "llamadas": 25,
-  "notas": 78
+  "llamadas": 26,
+  "notas": 82
  },
  "ultima": {
-  "hora": "2026-12-29T22:09+00:00",
-  "titulares": 318,
-  "nuevos": 18,
-  "redactadas": 5,
+  "hora": "2026-12-29T22:49+00:00",
+  "titulares": 319,
+  "nuevos": 14,
+  "redactadas": 4,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "22:09:57 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "22:09:57 318 titulares recientes; 18 nuevos a evaluar; 0 pendientes",
-   "22:09:57 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "22:10:05 Titular (9): VIDEO | Delcy Rodríguez promulga la reforma tributaria en Venezuela: Ley de Remisión, camb",
-   "22:10:05 Titular (8): Clabe Capital levanta fondos en la BVC para financiar a 4.000 pequeños productores agropec",
-   "22:10:05 Titular (6): Tasa de Cambio BCV 30 de diciembre de 2026: 950,6469 Bs/USD (+0,063%)",
-   "22:10:06 Titular (6): Presidenta Delcy Rodríguez saluda llegada de central eléctrica flotante para reforzar el S",
-   "22:10:06 Titular (6): #EnVideo l La presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, destac"
+   "22:49:50 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "22:49:50 319 titulares recientes; 14 nuevos a evaluar; 1 pendientes",
+   "22:49:50 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "22:49:57 Titular (7): Lara cerró 2026 con 1.973 toneladas de café exportadas a diez mercados internacionales",
+   "22:49:57 Titular (7): ‎ANSA: Compras con aplicaciones de financiamiento alcanzaron cerca del 40 % en diciembre",
+   "22:49:58 Titular (6): ¿Cómo evitar que el crédito decembrino asfixie las finanzas en 2027?",
+   "22:49:58 Titular (6): Desde dólar hasta oro: el rompecabezas monetario de los venezolanos"
   ]
  }
 }
