@@ -1,22 +1,5 @@
 {
  "vistos": {
-  "6a494c9c0194": "2026-12-25T20:52+00:00",
-  "725b5e385be7": "2026-12-25T20:52+00:00",
-  "3b3e79c7b152": "2026-12-25T20:52+00:00",
-  "bc1741623cb5": "2026-12-25T20:52+00:00",
-  "c9740068c9c3": "2026-12-25T20:52+00:00",
-  "de1cd78a2d13": "2026-12-25T20:52+00:00",
-  "2fe7dda0e578": "2026-12-25T20:52+00:00",
-  "8425f6825c83": "2026-12-25T20:52+00:00",
-  "823e23d38373": "2026-12-25T20:52+00:00",
-  "9f37c8c20c80": "2026-12-25T20:52+00:00",
-  "3129bb6f55c2": "2026-12-25T20:52+00:00",
-  "cd6be3815f95": "2026-12-25T20:52+00:00",
-  "7c3fe2ac291f": "2026-12-25T20:52+00:00",
-  "9172b096f20c": "2026-12-25T20:52+00:00",
-  "d34f850d40d9": "2026-12-25T20:52+00:00",
-  "3f50c511d74b": "2026-12-25T20:52+00:00",
-  "ebf89a3bc962": "2026-12-25T20:52+00:00",
   "d9ae46843e36": "2026-12-25T21:34+00:00",
   "2f362523bcf9": "2026-12-25T21:34+00:00",
   "ea3c63d053df": "2026-12-25T21:34+00:00",
@@ -1430,29 +1413,48 @@
   "f1b3ef9a12b4": "2026-12-29T20:45+00:00",
   "b82f0f1b59c4": "2026-12-29T20:45+00:00",
   "8a3c9d392992": "2026-12-29T20:45+00:00",
-  "4a083bd306eb": "2026-12-29T20:45+00:00"
+  "4a083bd306eb": "2026-12-29T20:45+00:00",
+  "c79b2a4bf7f6": "2026-12-29T21:25+00:00",
+  "09b77440136c": "2026-12-29T21:25+00:00",
+  "43e848a53a43": "2026-12-29T21:25+00:00",
+  "ad0cafef14c5": "2026-12-29T21:25+00:00",
+  "909c8a5ac3c4": "2026-12-29T21:25+00:00",
+  "7bfd827e58bf": "2026-12-29T21:25+00:00",
+  "08d5898dc363": "2026-12-29T21:25+00:00",
+  "644d0156e0a4": "2026-12-29T21:25+00:00",
+  "4e6cafe4a662": "2026-12-29T21:25+00:00",
+  "0b7aa85ae535": "2026-12-29T21:25+00:00",
+  "315c7dee2349": "2026-12-29T21:25+00:00",
+  "5407aaa112f2": "2026-12-29T21:25+00:00",
+  "88f63f716132": "2026-12-29T21:25+00:00",
+  "b756a42fda9b": "2026-12-29T21:25+00:00",
+  "cc9846798551": "2026-12-29T21:25+00:00",
+  "79e1ca826815": "2026-12-29T21:25+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-29",
-  "llamadas": 23,
-  "notas": 68
+  "llamadas": 24,
+  "notas": 73
  },
  "ultima": {
-  "hora": "2026-12-29T20:45+00:00",
-  "titulares": 312,
-  "nuevos": 9,
-  "redactadas": 1,
+  "hora": "2026-12-29T21:25+00:00",
+  "titulares": 316,
+  "nuevos": 16,
+  "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "20:45:06 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "20:45:06 312 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
-   "20:45:06 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "20:45:07 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "20:45:13 Titular (9): El dólar mayorista subió 12% en el año, casi 19 puntos por debajo de la inflación proyecta"
+   "21:25:40 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "21:25:40 316 titulares recientes; 16 nuevos a evaluar; 0 pendientes",
+   "21:25:40 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "21:25:47 Titular (10): Publicada en Gaceta Oficial Extraordinaria 7.120 la reforma del Código Orgánico Tributario",
+   "21:25:47 Titular (9): Ley de Amnistía Tributaria permite la remisión de hasta 60% de las deudas fiscales",
+   "21:25:47 Titular (9): Reforma tributaria aprobada por unanimidad impulsará la automatización fiscal en 2027",
+   "21:25:47 Titular (9): De Vaca Muerta a Venezuela: SLB, Halliburton, Baker Hughes, Weatherford y Tenaris suman co",
+   "21:25:47 Titular (7): Trabajadores públicos recibirían pago de 50 dólares por concepto de cestaticket"
   ]
  }
 }
