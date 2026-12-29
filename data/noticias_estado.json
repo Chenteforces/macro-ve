@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "471ee47f8ef6": "2026-12-25T14:02+00:00",
-  "b413dcf923a4": "2026-12-25T14:02+00:00",
-  "1214e1b7f63a": "2026-12-25T14:02+00:00",
-  "289ddae89eb0": "2026-12-25T14:02+00:00",
-  "85d5518aa381": "2026-12-25T14:02+00:00",
-  "d7359500c0b2": "2026-12-25T14:02+00:00",
-  "2114e2f62c0d": "2026-12-25T14:02+00:00",
-  "6622043edab2": "2026-12-25T14:02+00:00",
   "bbcc55ad283f": "2026-12-25T14:48+00:00",
   "9a71730f796d": "2026-12-25T14:48+00:00",
   "7ed88d949380": "2026-12-25T14:48+00:00",
@@ -1372,32 +1364,51 @@
   "76171ba5dc58": "2026-12-29T13:40+00:00",
   "f66b5c13a73e": "2026-12-29T13:40+00:00",
   "80c5e2f1da33": "2026-12-29T13:40+00:00",
-  "3f6333af6564": "2026-12-29T13:40+00:00"
+  "3f6333af6564": "2026-12-29T13:40+00:00",
+  "9faa5490a333": "2026-12-29T14:29+00:00",
+  "6c95fd4afa62": "2026-12-29T14:29+00:00",
+  "1e8440c00f2b": "2026-12-29T14:29+00:00",
+  "c66253a3399c": "2026-12-29T14:29+00:00",
+  "3ae6a25c3d3a": "2026-12-29T14:29+00:00",
+  "089940d86784": "2026-12-29T14:29+00:00",
+  "cdffe42d896c": "2026-12-29T14:29+00:00",
+  "614fd37f965c": "2026-12-29T14:29+00:00",
+  "cd526832be99": "2026-12-29T14:29+00:00",
+  "d7a33fdee880": "2026-12-29T14:29+00:00",
+  "82e49ffcbae4": "2026-12-29T14:29+00:00",
+  "fcbdf301c54a": "2026-12-29T14:29+00:00",
+  "02796849f709": "2026-12-29T14:29+00:00",
+  "7240db3403c0": "2026-12-29T14:29+00:00",
+  "64d1462e8eee": "2026-12-29T14:29+00:00",
+  "f36bc1ef9450": "2026-12-29T14:29+00:00",
+  "d1000bcc68c0": "2026-12-29T14:29+00:00",
+  "733ddc2d9ce4": "2026-12-29T14:29+00:00",
+  "727bd7c74a33": "2026-12-29T14:29+00:00",
+  "76242ebe9ca1": "2026-12-29T14:29+00:00",
+  "3f4d7060008a": "2026-12-29T14:29+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-29",
-  "llamadas": 12,
-  "notas": 38
+  "llamadas": 13,
+  "notas": 41
  },
  "ultima": {
-  "hora": "2026-12-29T13:40+00:00",
-  "titulares": 316,
-  "nuevos": 25,
-  "redactadas": 5,
+  "hora": "2026-12-29T14:29+00:00",
+  "titulares": 317,
+  "nuevos": 21,
+  "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "13:40:10 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "13:40:10 316 titulares recientes; 25 nuevos a evaluar; 0 pendientes",
-   "13:40:10 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "13:40:22 Titular (9): Exclusivo: Oferta de divisas del BCV aumenta 182% para cerrar en US$20.396 millones hasta ",
-   "13:40:23 Titular (8): Oliveros advierte que Venezuela podría crecer en 2027 sin recuperar rápidamente el poder a",
-   "13:40:23 Titular (8): Trump dice que el petróleo venezolano cubre varias veces el costo de la guerra en Irán",
-   "13:40:23 Titular (6): Para este miércoles se espera el pago del complemento del ingreso integral",
-   "13:40:23 Titular (6): La DEA traslada a Florida a un empresario socio de Alex Saab, acusado de lavar dinero proc"
+   "14:29:32 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "14:29:32 317 titulares recientes; 21 nuevos a evaluar; 0 pendientes",
+   "14:29:32 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "14:29:45 Titular (9): New Stratus Energy obtiene participaciones mayoritarias en dos contratos petroleros con Pd",
+   "14:29:45 Titular (7): Exportaciones lácteas equivalente suben 8,7% hasta noviembre",
+   "14:29:45 Titular (6): José Ignacio Guarino: Venezuela debe «montarse en la ola» de la inteligencia artificial"
   ]
  }
 }

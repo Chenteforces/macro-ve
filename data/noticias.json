@@ -1,6 +1,34 @@
 {
- "generado": "2026-12-29T13:40+00:00",
+ "generado": "2026-12-29T14:29+00:00",
  "notas": [
+  {
+   "id": "6c95fd4afa62",
+   "tipo": "titular",
+   "titular": "New Stratus Energy obtiene participaciones mayoritarias en dos contratos petroleros con Pdvsa, según Reuters",
+   "original": "New Stratus Energy obtiene participaciones mayoritarias en dos contratos petroleros con Pdvsa, según Reuters",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "El Cooperante",
+   "url": "https://elcooperante.com/new-stratus-energy-obtiene-participaciones-mayoritarias-en-dos-contratos-petroleros-con-pdvsa-segun-reuters/",
+   "publicado": "2026-12-29T14:20+00:00",
+   "generado": "2026-12-29T14:29+00:00",
+   "otros": []
+  },
+  {
+   "id": "82e49ffcbae4",
+   "tipo": "titular",
+   "titular": "José Ignacio Guarino: Venezuela debe «montarse en la ola» de la inteligencia artificial",
+   "original": "José Ignacio Guarino: Venezuela debe «montarse en la ola» de la inteligencia artificial",
+   "resumen": "José Ignacio Guarino Venezuela debe montarse en la ola de la inteligencia artificial, desbloquear plataformas como ChatGPT.",
+   "categoria": "Política económica",
+   "puntaje": 6,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/jose-ignacio-guarino-venezuela-debe-montarse-en-la-ola-de-la-inteligencia-artificial/",
+   "publicado": "2026-12-29T13:49+00:00",
+   "generado": "2026-12-29T14:29+00:00",
+   "otros": []
+  },
   {
    "id": "48d48e2ef717",
    "tipo": "titular",
@@ -452,6 +480,20 @@
    "url": "https://www.elnacional.com/2026/12/diputado-hector-sulbaran-perfila-el-2027-como-una-oportunidad-para-estimular-la-inversion-en-venezuela/",
    "publicado": "2026-12-28T21:09+00:00",
    "generado": "2026-12-28T23:37+00:00",
+   "otros": []
+  },
+  {
+   "id": "3f4d7060008a",
+   "tipo": "titular",
+   "titular": "Exportaciones lácteas equivalente suben 8,7% hasta noviembre",
+   "original": "Exportaciones lácteas equivalente suben 8,7% hasta noviembre",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "Diario Lechero",
+   "url": "https://www.diariolechero.cl/noticia/actualidad/2026/12/exportaciones-lacteas-equivalente-suben-87-hasta-noviembre",
+   "publicado": "2026-12-28T21:01+00:00",
+   "generado": "2026-12-29T14:29+00:00",
    "otros": []
   },
   {
@@ -4213,48 +4255,6 @@
    "url": "https://elcooperante.com/gobierno-activo-el-pago-de-un-bono-de-4899-dolares-por-la-plataforma-patria-quienes-lo-reciben/",
    "publicado": "2026-12-24T15:03+00:00",
    "generado": "2026-12-24T21:33+00:00",
-   "otros": []
-  },
-  {
-   "id": "32b981cec70a",
-   "tipo": "titular",
-   "titular": "Comercio entre Colombia y Venezuela incrementó en un 21% con respecto a 2025",
-   "original": "Comercio entre Colombia y Venezuela incrementó en un 21% con respecto a 2025",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 8,
-   "fuente": "Unionradio.net",
-   "url": "https://unionradio.net/comercio-entre-colombia-y-venezuela-incremento-en-un-21-con-respecto-a-2025/",
-   "publicado": "2026-12-24T14:24+00:00",
-   "generado": "2026-12-24T15:22+00:00",
-   "otros": []
-  },
-  {
-   "id": "3e70c78315b1",
-   "tipo": "titular",
-   "titular": "Venezuela exportará seis contenedores de alga Eucheuma a España desde Nueva Esparta",
-   "original": "Venezuela exportará seis contenedores de alga Eucheuma a España desde Nueva Esparta",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 7,
-   "fuente": ".: El Sol de Margarita :.",
-   "url": "https://elsoldemargarita.com.ve/posts/post/id:259559/Eucheuma-a-Espa%C3%B1a",
-   "publicado": "2026-12-24T13:51+00:00",
-   "generado": "2026-12-24T14:30+00:00",
-   "otros": []
-  },
-  {
-   "id": "147d302d54bd",
-   "tipo": "titular",
-   "titular": "Chevron, Eni, GeoPark y Ecopetrol mueven sus fichas en Venezuela para reactivar el negocio petrolero y gasífero",
-   "original": "Chevron, Eni, GeoPark y Ecopetrol mueven sus fichas en Venezuela para reactivar el negocio petrolero y gasífero",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "Portafolio.co",
-   "url": "https://www.portafolio.co/energia/chevron-eni-geopark-y-ecopetrol-mueven-sus-fichas-en-venezuela-para-reactivar-el-negocio-petrolero-y-gasifero-508963",
-   "publicado": "2026-12-24T13:21+00:00",
-   "generado": "2026-12-24T15:22+00:00",
    "otros": []
   }
  ]
