@@ -1,6 +1,48 @@
 {
- "generado": "2026-12-29T08:52+00:00",
+ "generado": "2026-12-29T10:48+00:00",
  "notas": [
+  {
+   "id": "5305a7b72a02",
+   "tipo": "titular",
+   "titular": "BNC en línea: BNCNET, pago móvil y cuentas en divisas",
+   "original": "BNC en línea: BNCNET, pago móvil y cuentas en divisas",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 6,
+   "fuente": "El Nacional",
+   "url": "https://www.elnacional.com/tecnoguia/fichas/bnc/",
+   "publicado": "2026-12-29T10:03+00:00",
+   "generado": "2026-12-29T10:48+00:00",
+   "otros": []
+  },
+  {
+   "id": "f748ffa87108",
+   "tipo": "titular",
+   "titular": "BBVA Provincial en línea: Provinet, app y Dinero Rápido",
+   "original": "BBVA Provincial en línea: Provinet, app y Dinero Rápido",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 6,
+   "fuente": "El Nacional",
+   "url": "https://www.elnacional.com/tecnoguia/fichas/bbva-provincial/",
+   "publicado": "2026-12-29T10:03+00:00",
+   "generado": "2026-12-29T10:48+00:00",
+   "otros": []
+  },
+  {
+   "id": "53a95c292d3e",
+   "tipo": "titular",
+   "titular": "USDT hoy en Venezuela, 29 de diciembre: Bs. 1.105,90",
+   "original": "USDT hoy en Venezuela, 29 de diciembre: Bs. 1.105,90",
+   "resumen": "",
+   "categoria": "Cambiario",
+   "puntaje": 6,
+   "fuente": "Criptoinforme",
+   "url": "https://criptoinforme.com/mercado/usdt-hoy-29-diciembre-2026-venezuela-bolivares/",
+   "publicado": "2026-12-29T09:55+00:00",
+   "generado": "2026-12-29T10:48+00:00",
+   "otros": []
+  },
   {
    "id": "0b5f78533451",
    "tipo": "titular",
@@ -4213,48 +4255,6 @@
    "url": "https://www.eloriente.com/articulo/venezuela-otorga-licencia-a-shell-para-explorar-gas-y-firma-acuerdo-con-la-brasilena-eneva/60898",
    "publicado": "2026-12-24T12:01+00:00",
    "generado": "2026-12-24T12:28+00:00",
-   "otros": []
-  },
-  {
-   "id": "6ef1af9f7efe",
-   "tipo": "titular",
-   "titular": "Gold Reserve e IRH se disputan un proyecto aurífero en Venezuela con una inversión inicial de 2.600 millones de dólares",
-   "original": "Gold Reserve e IRH se disputan un proyecto aurífero en Venezuela con una inversión inicial de 2.600 millones de dólares",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 9,
-   "fuente": "Emisora Costa del Sol 93.1 FM",
-   "url": "https://www.costadelsolfm.org/2026/12/gold-reserve-e-irh-se-disputan-un-proyecto-aurifero-en-venezuela-con-una-inversion-inicial-de-2-600-millones-de-dolares/",
-   "publicado": "2026-12-24T11:33+00:00",
-   "generado": "2026-12-25T01:57+00:00",
-   "otros": []
-  },
-  {
-   "id": "f4d23aa0f491",
-   "tipo": "titular",
-   "titular": "Otorgan casa por cárcel para expresidente de Pdvsa",
-   "original": "Otorgan casa por cárcel para expresidente de Pdvsa",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 8,
-   "fuente": "Howl.link",
-   "url": "https://t.co/lJldOlR9PE",
-   "publicado": "2026-12-24T11:32+00:00",
-   "generado": "2026-12-24T11:43+00:00",
-   "otros": []
-  },
-  {
-   "id": "38255e4c6844",
-   "tipo": "titular",
-   "titular": "Reino Unido descarta intervenir en devolución de oro venezolano retenido en el Banco de Inglaterra",
-   "original": "Reino Unido descarta intervenir en devolución de oro venezolano retenido en el Banco de Inglaterra",
-   "resumen": "",
-   "categoria": "Internacional",
-   "puntaje": 7,
-   "fuente": "Promar TV",
-   "url": "https://www.promar.tv/2026/12/09/reino-unido-descarta-intervenir-en-devolucion-de-oro-venezolano-retenido-en-el-banco-de-inglaterra/",
-   "publicado": "2026-12-24T11:08+00:00",
-   "generado": "2026-12-24T16:18+00:00",
    "otros": []
   }
  ]

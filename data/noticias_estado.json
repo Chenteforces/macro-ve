@@ -1,9 +1,5 @@
 {
  "vistos": {
-  "daeb5ed99bcc": "2026-12-25T10:42+00:00",
-  "234c3dd214d9": "2026-12-25T10:42+00:00",
-  "4044cf0d93bd": "2026-12-25T10:42+00:00",
-  "017adaa34a40": "2026-12-25T10:42+00:00",
   "3b512cc3b37a": "2026-12-25T11:24+00:00",
   "d0d359cdd804": "2026-12-25T11:24+00:00",
   "286952fdbf8d": "2026-12-25T11:24+00:00",
@@ -1341,27 +1337,46 @@
   "8c6c7cc5044f": "2026-12-29T09:49+00:00",
   "5b113ae99b52": "2026-12-29T09:49+00:00",
   "03280c21b64e": "2026-12-29T09:49+00:00",
-  "ebba74337912": "2026-12-29T09:49+00:00"
+  "ebba74337912": "2026-12-29T09:49+00:00",
+  "957637a3a2d9": "2026-12-29T10:48+00:00",
+  "576d40845dae": "2026-12-29T10:48+00:00",
+  "f6eec4311029": "2026-12-29T10:48+00:00",
+  "4c86f48f0e57": "2026-12-29T10:48+00:00",
+  "35aa5d25b899": "2026-12-29T10:48+00:00",
+  "f0396264adf6": "2026-12-29T10:48+00:00",
+  "6fe5acbaa8e6": "2026-12-29T10:48+00:00",
+  "6119b3106a32": "2026-12-29T10:48+00:00",
+  "5305a7b72a02": "2026-12-29T10:48+00:00",
+  "9972315d33eb": "2026-12-29T10:48+00:00",
+  "0027cded4ba7": "2026-12-29T10:48+00:00",
+  "0f352c88e3c3": "2026-12-29T10:48+00:00",
+  "f748ffa87108": "2026-12-29T10:48+00:00",
+  "6f99aed04704": "2026-12-29T10:48+00:00",
+  "53a95c292d3e": "2026-12-29T10:48+00:00",
+  "da8b7c2e388a": "2026-12-29T10:48+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-29",
-  "llamadas": 7,
-  "notas": 27
+  "llamadas": 8,
+  "notas": 30
  },
  "ultima": {
-  "hora": "2026-12-29T09:49+00:00",
-  "titulares": 304,
-  "nuevos": 7,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2026-12-29T10:48+00:00",
+  "titulares": 313,
+  "nuevos": 16,
+  "redactadas": 3,
+  "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "09:49:20 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "09:49:20 304 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
-   "09:49:20 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "10:48:29 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "10:48:29 313 titulares recientes; 16 nuevos a evaluar; 0 pendientes",
+   "10:48:30 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "10:48:36 Titular (6): BNC en línea: BNCNET, pago móvil y cuentas en divisas",
+   "10:48:36 Titular (6): BBVA Provincial en línea: Provinet, app y Dinero Rápido",
+   "10:48:36 Titular (6): USDT hoy en Venezuela, 29 de diciembre: Bs. 1.105,90"
   ]
  }
 }
