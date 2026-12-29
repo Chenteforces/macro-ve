@@ -1,17 +1,5 @@
 {
  "vistos": {
-  "d5f911f8db8e": "2026-12-25T19:28+00:00",
-  "310862ec1e72": "2026-12-25T19:28+00:00",
-  "f10343efd7e4": "2026-12-25T19:28+00:00",
-  "4c360b22ff7d": "2026-12-25T19:28+00:00",
-  "e97987c2c3e6": "2026-12-25T19:28+00:00",
-  "4b8785f6aad6": "2026-12-25T19:28+00:00",
-  "7a8bd574a470": "2026-12-25T19:28+00:00",
-  "195b17a3459c": "2026-12-25T19:28+00:00",
-  "c3761b1ac359": "2026-12-25T19:28+00:00",
-  "f297177a2eec": "2026-12-25T19:28+00:00",
-  "7982cc74ab73": "2026-12-25T19:28+00:00",
-  "35ad2eda3035": "2026-12-25T19:28+00:00",
   "9d4d711e1dbd": "2026-12-25T20:09+00:00",
   "2aa2e298a7f1": "2026-12-25T20:09+00:00",
   "bd853b364ebe": "2026-12-25T20:09+00:00",
@@ -1426,32 +1414,55 @@
   "22f11d58747c": "2026-12-29T19:11+00:00",
   "8de1fb00660b": "2026-12-29T19:11+00:00",
   "1f4b78fb89a7": "2026-12-29T19:11+00:00",
-  "734c4852e646": "2026-12-29T19:11+00:00"
+  "734c4852e646": "2026-12-29T19:11+00:00",
+  "21b5bb56b9ca": "2026-12-29T20:00+00:00",
+  "ac09d5b841c6": "2026-12-29T20:00+00:00",
+  "1f366a6100fc": "2026-12-29T20:00+00:00",
+  "5bdd12241287": "2026-12-29T20:00+00:00",
+  "4044ddce23aa": "2026-12-29T20:00+00:00",
+  "ffe81b891464": "2026-12-29T20:00+00:00",
+  "8b636a25446a": "2026-12-29T20:00+00:00",
+  "3b1674322513": "2026-12-29T20:00+00:00",
+  "2ddc4f43ba29": "2026-12-29T20:00+00:00",
+  "7f8601586ae2": "2026-12-29T20:00+00:00",
+  "fafe2a60d462": "2026-12-29T20:00+00:00",
+  "837bfbff4918": "2026-12-29T20:00+00:00",
+  "b268c54eaa90": "2026-12-29T20:00+00:00",
+  "0df8253db916": "2026-12-29T20:00+00:00",
+  "46fb21f75aa9": "2026-12-29T20:00+00:00",
+  "71a1f4942a48": "2026-12-29T20:00+00:00",
+  "767b073e7302": "2026-12-29T20:00+00:00",
+  "1e12c4057d2e": "2026-12-29T20:00+00:00",
+  "b12faf08b18e": "2026-12-29T20:00+00:00",
+  "363f85b3b232": "2026-12-29T20:00+00:00",
+  "1b77f3fa6d35": "2026-12-29T20:00+00:00",
+  "cb47711e58a1": "2026-12-29T20:00+00:00",
+  "a454bd5278ca": "2026-12-29T20:00+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-29",
-  "llamadas": 20,
-  "notas": 62
+  "llamadas": 21,
+  "notas": 67
  },
  "ultima": {
-  "hora": "2026-12-29T19:11+00:00",
-  "titulares": 325,
-  "nuevos": 32,
-  "redactadas": 3,
+  "hora": "2026-12-29T20:00+00:00",
+  "titulares": 319,
+  "nuevos": 23,
+  "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "19:11:14 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "19:11:14 Fuente con problema: GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "19:11:14 325 titulares recientes; 32 nuevos a evaluar; 0 pendientes",
-   "19:11:15 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "19:11:24 Titular (7): Tema: Cobran hasta 1.039 dólares a tasa BCV en Patria",
-   "19:11:25 Titular (7): Exportaciones de trusas crecieron 23.4% entre enero y octubre",
-   "19:11:25 Titular (6): CVG celebra sus 66 años de trayectoria con avances industriales y nuevos retos"
+   "20:00:56 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "20:00:56 319 titulares recientes; 23 nuevos a evaluar; 0 pendientes",
+   "20:00:56 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "20:01:06 Titular (8): Gaceta Oficial N° 43.514: Sumario",
+   "20:01:07 Titular (7): Gobierno acuerda aumentar exportaciones de huevos y pollos e incluye a Fenavi en Procolomb",
+   "20:01:07 Titular (7): (VENEZUELA) EN LARA: EMCOEX EXPORTA MÁS DE 19 TONELADAS DE CAFÉ VERDE A REPÚBLICA CHECA",
+   "20:01:07 Titular (7): Venezuela estudia crear un centro de carga aérea para América Latina",
+   "20:01:08 Titular (6): Patria deposita la segunda parte del Ingreso Integral de diciembre para personal público c"
   ]
  }
 }
