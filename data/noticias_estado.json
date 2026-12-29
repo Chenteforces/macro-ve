@@ -1,21 +1,5 @@
 {
  "vistos": {
-  "9d4d711e1dbd": "2026-12-25T20:09+00:00",
-  "2aa2e298a7f1": "2026-12-25T20:09+00:00",
-  "bd853b364ebe": "2026-12-25T20:09+00:00",
-  "e230fa157f1e": "2026-12-25T20:09+00:00",
-  "129533c61458": "2026-12-25T20:09+00:00",
-  "1930bf2b022e": "2026-12-25T20:09+00:00",
-  "f72a1430934e": "2026-12-25T20:09+00:00",
-  "dbd81770c444": "2026-12-25T20:09+00:00",
-  "cba1da819f6c": "2026-12-25T20:09+00:00",
-  "6cfe60f02205": "2026-12-25T20:09+00:00",
-  "3fd15a9ca52e": "2026-12-25T20:09+00:00",
-  "491c47db2cc0": "2026-12-25T20:09+00:00",
-  "fc73baf3a822": "2026-12-25T20:09+00:00",
-  "eab9b69f360e": "2026-12-25T20:09+00:00",
-  "14861c46bb37": "2026-12-25T20:09+00:00",
-  "fd4140cc8ffd": "2026-12-25T20:09+00:00",
   "6a494c9c0194": "2026-12-25T20:52+00:00",
   "725b5e385be7": "2026-12-25T20:52+00:00",
   "3b3e79c7b152": "2026-12-25T20:52+00:00",
@@ -1437,32 +1421,38 @@
   "363f85b3b232": "2026-12-29T20:00+00:00",
   "1b77f3fa6d35": "2026-12-29T20:00+00:00",
   "cb47711e58a1": "2026-12-29T20:00+00:00",
-  "a454bd5278ca": "2026-12-29T20:00+00:00"
+  "a454bd5278ca": "2026-12-29T20:00+00:00",
+  "8807336bbf4f": "2026-12-29T20:45+00:00",
+  "899002fa1210": "2026-12-29T20:45+00:00",
+  "137fe9914395": "2026-12-29T20:45+00:00",
+  "e126d812dc45": "2026-12-29T20:45+00:00",
+  "ed995320e40f": "2026-12-29T20:45+00:00",
+  "f1b3ef9a12b4": "2026-12-29T20:45+00:00",
+  "b82f0f1b59c4": "2026-12-29T20:45+00:00",
+  "8a3c9d392992": "2026-12-29T20:45+00:00",
+  "4a083bd306eb": "2026-12-29T20:45+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-29",
-  "llamadas": 21,
-  "notas": 67
+  "llamadas": 23,
+  "notas": 68
  },
  "ultima": {
-  "hora": "2026-12-29T20:00+00:00",
-  "titulares": 319,
-  "nuevos": 23,
-  "redactadas": 5,
+  "hora": "2026-12-29T20:45+00:00",
+  "titulares": 312,
+  "nuevos": 9,
+  "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "20:00:56 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "20:00:56 319 titulares recientes; 23 nuevos a evaluar; 0 pendientes",
-   "20:00:56 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "20:01:06 Titular (8): Gaceta Oficial N° 43.514: Sumario",
-   "20:01:07 Titular (7): Gobierno acuerda aumentar exportaciones de huevos y pollos e incluye a Fenavi en Procolomb",
-   "20:01:07 Titular (7): (VENEZUELA) EN LARA: EMCOEX EXPORTA MÁS DE 19 TONELADAS DE CAFÉ VERDE A REPÚBLICA CHECA",
-   "20:01:07 Titular (7): Venezuela estudia crear un centro de carga aérea para América Latina",
-   "20:01:08 Titular (6): Patria deposita la segunda parte del Ingreso Integral de diciembre para personal público c"
+   "20:45:06 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "20:45:06 312 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
+   "20:45:06 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "20:45:07 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "20:45:13 Titular (9): El dólar mayorista subió 12% en el año, casi 19 puntos por debajo de la inflación proyecta"
   ]
  }
 }

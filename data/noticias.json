@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-29T20:00+00:00",
+ "generado": "2026-12-29T20:45+00:00",
  "notas": [
+  {
+   "id": "8807336bbf4f",
+   "tipo": "titular",
+   "titular": "El dólar mayorista subió 12% en el año, casi 19 puntos por debajo de la inflación proyectada",
+   "original": "El dólar mayorista subió 12% en el año, casi 19 puntos por debajo de la inflación proyectada",
+   "resumen": "",
+   "categoria": "Cambiario",
+   "puntaje": 9,
+   "fuente": "somosciclico.com",
+   "url": "https://somosciclico.com/nota/el-dolar-mayorista-subio-12-en-el-ano-casi-19-puntos-por-debajo-de-la-inflacion-proyectada/",
+   "publicado": "2026-12-29T20:41+00:00",
+   "generado": "2026-12-29T20:45+00:00",
+   "otros": []
+  },
   {
    "id": "21b5bb56b9ca",
    "tipo": "titular",
@@ -4241,20 +4255,6 @@
    "url": "https://prensaoriente.com.ve/2026/12/24/trump-prioriza-acuerdos-petroleros-y-respalda-la-continuidad-de-delcy-rodriguez-segun-the-new-york-times",
    "publicado": "2026-12-24T18:17+00:00",
    "generado": "2026-12-24T18:42+00:00",
-   "otros": []
-  },
-  {
-   "id": "59ed8e1a4f81",
-   "tipo": "titular",
-   "titular": "Banco de la República consideró subir tasa a 12,75% tras incremento mínimo",
-   "original": "Banco de la República consideró subir tasa a 12,75% tras incremento mínimo",
-   "resumen": "",
-   "categoria": "Internacional",
-   "puntaje": 7,
-   "fuente": "Uruguay Al Día",
-   "url": "https://uruguayaldia.com.uy/banco-de-la-republica-considero-subir-tasa-a-1275-tras-incremento-minimo/",
-   "publicado": "2026-12-24T18:15+00:00",
-   "generado": "2026-12-24T20:55+00:00",
    "otros": []
   }
  ]
