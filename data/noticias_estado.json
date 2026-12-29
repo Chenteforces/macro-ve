@@ -1,18 +1,5 @@
 {
  "vistos": {
-  "d9ae46843e36": "2026-12-25T21:34+00:00",
-  "2f362523bcf9": "2026-12-25T21:34+00:00",
-  "ea3c63d053df": "2026-12-25T21:34+00:00",
-  "1fa1fbb0abd2": "2026-12-25T21:34+00:00",
-  "19e8c0198a42": "2026-12-25T21:34+00:00",
-  "8c0aef979006": "2026-12-25T21:34+00:00",
-  "636b89e2bef4": "2026-12-25T21:34+00:00",
-  "1ae4264bc38c": "2026-12-25T21:34+00:00",
-  "9b7e33e6978d": "2026-12-25T21:34+00:00",
-  "3552bd4865e0": "2026-12-25T21:34+00:00",
-  "53648a011fba": "2026-12-25T21:34+00:00",
-  "d777f1929604": "2026-12-25T21:34+00:00",
-  "05f58a88e001": "2026-12-25T21:34+00:00",
   "a9bd05ab8b76": "2026-12-25T22:21+00:00",
   "5f6c77f0bd2e": "2026-12-25T22:21+00:00",
   "7f3701b4010d": "2026-12-25T22:21+00:00",
@@ -1429,32 +1416,63 @@
   "88f63f716132": "2026-12-29T21:25+00:00",
   "b756a42fda9b": "2026-12-29T21:25+00:00",
   "cc9846798551": "2026-12-29T21:25+00:00",
-  "79e1ca826815": "2026-12-29T21:25+00:00"
+  "79e1ca826815": "2026-12-29T21:25+00:00",
+  "36f31c887c59": "2026-12-29T22:09+00:00",
+  "f40171ea16e6": "2026-12-29T22:09+00:00",
+  "a9fa9c0684c3": "2026-12-29T22:09+00:00",
+  "c122651dd862": "2026-12-29T22:09+00:00",
+  "d6d9b5eb18b0": "2026-12-29T22:09+00:00",
+  "5ff15bffb785": "2026-12-29T22:09+00:00",
+  "4e88ab3d69b5": "2026-12-29T22:09+00:00",
+  "86ee8855a74d": "2026-12-29T22:09+00:00",
+  "74ed1478164a": "2026-12-29T22:09+00:00",
+  "6e108bf746ff": "2026-12-29T22:09+00:00",
+  "816b1dcac817": "2026-12-29T22:09+00:00",
+  "cf97efbf9350": "2026-12-29T22:09+00:00",
+  "d6c4ad324d62": "2026-12-29T22:09+00:00",
+  "143c2adcf577": "2026-12-29T22:09+00:00",
+  "4118f104d440": "2026-12-29T22:09+00:00",
+  "89e0c222b126": "2026-12-29T22:09+00:00",
+  "2d38f36a7914": "2026-12-29T22:09+00:00",
+  "7c4088098af2": "2026-12-29T22:09+00:00"
  },
- "pendientes": [],
+ "pendientes": [
+  {
+   "id": "4118f104d440",
+   "titulo": "Desde dólar hasta oro: el rompecabezas monetario de los venezolanos",
+   "fuente": "TalCual Digital",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMkNVeHFJa2ZLcVBwdkRKMVUtOTBZRHV2Z2NCRXducWRSNUdORHlKMEJmejR1U1pYRXI1T0RPUnI4SzNQSmZBLW5ZdVhvQ1FBeE9DanJaRUR2a2JlZHZzVG1yd3dUQV9UOGh6ZnlxSkVFNmhVb3F6VkozQ0lJZnJPRm5GbkFxUG1wX2toaTUyQWhLaVpyQWNPelVHNlQzZ3N4QkdQNg?oc=5",
+   "fecha": "2026-12-29T17:00+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Cambiario",
+   "relacionados": []
+  }
+ ],
  "cuota": {
   "fecha": "2026-12-29",
-  "llamadas": 24,
-  "notas": 73
+  "llamadas": 25,
+  "notas": 78
  },
  "ultima": {
-  "hora": "2026-12-29T21:25+00:00",
-  "titulares": 316,
-  "nuevos": 16,
+  "hora": "2026-12-29T22:09+00:00",
+  "titulares": 318,
+  "nuevos": 18,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "21:25:40 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "21:25:40 316 titulares recientes; 16 nuevos a evaluar; 0 pendientes",
-   "21:25:40 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "21:25:47 Titular (10): Publicada en Gaceta Oficial Extraordinaria 7.120 la reforma del Código Orgánico Tributario",
-   "21:25:47 Titular (9): Ley de Amnistía Tributaria permite la remisión de hasta 60% de las deudas fiscales",
-   "21:25:47 Titular (9): Reforma tributaria aprobada por unanimidad impulsará la automatización fiscal en 2027",
-   "21:25:47 Titular (9): De Vaca Muerta a Venezuela: SLB, Halliburton, Baker Hughes, Weatherford y Tenaris suman co",
-   "21:25:47 Titular (7): Trabajadores públicos recibirían pago de 50 dólares por concepto de cestaticket"
+   "22:09:57 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "22:09:57 318 titulares recientes; 18 nuevos a evaluar; 0 pendientes",
+   "22:09:57 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "22:10:05 Titular (9): VIDEO | Delcy Rodríguez promulga la reforma tributaria en Venezuela: Ley de Remisión, camb",
+   "22:10:05 Titular (8): Clabe Capital levanta fondos en la BVC para financiar a 4.000 pequeños productores agropec",
+   "22:10:05 Titular (6): Tasa de Cambio BCV 30 de diciembre de 2026: 950,6469 Bs/USD (+0,063%)",
+   "22:10:06 Titular (6): Presidenta Delcy Rodríguez saluda llegada de central eléctrica flotante para reforzar el S",
+   "22:10:06 Titular (6): #EnVideo l La presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, destac"
   ]
  }
 }
