@@ -1,6 +1,34 @@
 {
- "generado": "2026-12-29T04:58+00:00",
+ "generado": "2026-12-29T06:23+00:00",
  "notas": [
+  {
+   "id": "128f7a7cff7f",
+   "tipo": "titular",
+   "titular": "Una filial de Keo Capital es designada agente comercializador de petróleo y gas en Venezuela",
+   "original": "Una filial de Keo Capital es designada agente comercializador de petróleo y gas en Venezuela",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "MarketScreener España",
+   "url": "https://es.marketscreener.com/noticias/una-filial-de-keo-capital-es-designada-agente-comercializador-de-petr-leo-y-gas-en-venezuela-ce7959d8d981f021",
+   "publicado": "2026-12-29T05:08+00:00",
+   "generado": "2026-12-29T06:23+00:00",
+   "otros": []
+  },
+  {
+   "id": "e6b5c73a4392",
+   "tipo": "titular",
+   "titular": "ARCA Sociedad Titularizadora C.A. | Oferta Pública de Títulos de Participación. Emisión 2026 Serie VII",
+   "original": "ARCA Sociedad Titularizadora C.A. | Oferta Pública de Títulos de Participación. Emisión 2026 Serie VII",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/clasificado/arca-sociedad-titularizadora-aviso-oferta-publica-emision-2026-serie-vii/",
+   "publicado": "2026-12-29T04:31+00:00",
+   "generado": "2026-12-29T06:23+00:00",
+   "otros": []
+  },
   {
    "id": "c381124a9743",
    "tipo": "titular",
@@ -13,6 +41,20 @@
    "url": "https://www.promar.tv/2026/12/08/consecomercio-llama-a-respetar-la-tasa-oficial-del-bcv-y-advierte-riesgos-legales/",
    "publicado": "2026-12-29T02:22+00:00",
    "generado": "2026-12-29T02:58+00:00",
+   "otros": []
+  },
+  {
+   "id": "29c364727d4e",
+   "tipo": "titular",
+   "titular": "Venezuela diversificó su economía y proyecta crecimiento petrolero en 2027",
+   "original": "Venezuela diversificó su economía y proyecta crecimiento petrolero en 2027",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "MIPPCI",
+   "url": "https://mippci.gob.ve/venezuela-diversifico-su-economia-y-proyecta-crecimi/",
+   "publicado": "2026-12-29T02:02+00:00",
+   "generado": "2026-12-29T06:23+00:00",
    "otros": []
   },
   {
@@ -184,6 +226,23 @@
    "publicado": "2026-12-28T21:27+00:00",
    "generado": "2026-12-29T04:58+00:00",
    "otros": []
+  },
+  {
+   "id": "5b4b08e27637",
+   "tipo": "titular",
+   "titular": "Venezuela lidera la proyección de crecimiento económico en Latinoamérica para 2026 según la Cepal",
+   "original": "Venezuela lidera la proyección de crecimiento económico en Latinoamérica para 2026 según la Cepal",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 8,
+   "fuente": "Noticias24hrs.com.ve",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZU5Zb2ZlWWpXNGZSdUJOTE1SYWlNaHFYQXQ5dUk4RzgtYXJySUNwc2RnX2Jnd2FmYUFmczRfY3ZLYXk5QVhJR1FfZkNOZmt0S1UwNG1ybnpLZnI5V0YtNk1MMXdfRWpaMThHekNBOHdvQkRLTVJsSUx4TlkzNkRaRlA0S1d3ZFFYakhXa3JzU0dhYnktaHhyc3RnSzZ3ZjFtVnRVWXRnRUdZNXQ5Y3JUWVJ3cHUyX3NJX2xnZGNrcUR4eDRXdjliR2hPRQ?oc=5",
+   "publicado": "2026-12-28T21:20+00:00",
+   "generado": "2026-12-29T06:23+00:00",
+   "otros": [
+    "Venezuela lidera las proyecciones de crecimiento económico de la Cepal para 2026 (El Cooperante)",
+    "Venezuela lidera crecimiento regional en 2026 según Cepal (El Periódico de Monagas)"
+   ]
   },
   {
    "id": "a81d723b2acd",
@@ -681,6 +740,20 @@
    "url": "https://criptoinforme.com/mercado/venezuela-criptomonedas-107-por-ciento-2026-que-mide-cavecom/",
    "publicado": "2026-12-28T16:35+00:00",
    "generado": "2026-12-29T00:33+00:00",
+   "otros": []
+  },
+  {
+   "id": "339063a38305",
+   "tipo": "titular",
+   "titular": "Del rezago a la revitalizaciÃ³n: una hoja de ruta para salvar las cajas de ahorro en Venezuela",
+   "original": "Del rezago a la revitalizaciÃ³n: una hoja de ruta para salvar las cajas de ahorro en Venezuela",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 6,
+   "fuente": "Aporrea",
+   "url": "https://www.aporrea.org/actualidad/a360012.html",
+   "publicado": "2026-12-28T16:33+00:00",
+   "generado": "2026-12-29T06:23+00:00",
    "otros": []
   },
   {
@@ -4182,76 +4255,6 @@
    "url": "https://eolomedia.com.ar/slb-inicio-un-contrato-de-tres-anos-con-shell-en-los-campos-carito-y-pirital-de-venezuela/",
    "publicado": "2026-12-24T05:59+00:00",
    "generado": "2026-12-24T06:35+00:00",
-   "otros": []
-  },
-  {
-   "id": "0712427f2563",
-   "tipo": "titular",
-   "titular": "Venezuela: Entre los anuncios de inversión y la administración de las expectativas",
-   "original": "Venezuela: Entre los anuncios de inversión y la administración de las expectativas",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 6,
-   "fuente": "El Nacional",
-   "url": "https://www.elnacional.com/columnas/2026/12/venezuela-entre-los-anuncios-de-inversion-y-la-administracion-de-las-expectativas/",
-   "publicado": "2026-12-24T05:14+00:00",
-   "generado": "2026-12-24T05:34+00:00",
-   "otros": []
-  },
-  {
-   "id": "e8a199b658ca",
-   "tipo": "titular",
-   "titular": "\"Esperamos empezar a rentar vehículos en Venezuela y El Salvador el próximo año\"",
-   "original": "\"Esperamos empezar a rentar vehículos en Venezuela y El Salvador el próximo año\"",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "LaRepublica.co",
-   "url": "https://www.larepublica.co/empresas/entrevista-con-aldemar-rodriguez-ceo-de-reizen-sobre-su-expansion-4553259",
-   "publicado": "2026-12-24T05:01+00:00",
-   "generado": "2026-12-24T08:52+00:00",
-   "otros": []
-  },
-  {
-   "id": "107426cc605a",
-   "tipo": "titular",
-   "titular": "Dólar Binance cae 7.1 % en Venezuela y se ubica en 1014 bolívares",
-   "original": "Dólar Binance cae 7.1 % en Venezuela y se ubica en 1014 bolívares",
-   "resumen": "",
-   "categoria": "Cambiario",
-   "puntaje": 7,
-   "fuente": "Criptotendencias",
-   "url": "https://www.criptotendencias.com/stablecoins/dolar-binance-hoy-19/",
-   "publicado": "2026-12-24T04:15+00:00",
-   "generado": "2026-12-24T11:43+00:00",
-   "otros": []
-  },
-  {
-   "id": "7c19ee8c0633",
-   "tipo": "titular",
-   "titular": "El mapa del petróleo y el gas en Galicia: EE UU consolida liderazgo, pero Rusia y Venezuela disparan su negocio",
-   "original": "El mapa del petróleo y el gas en Galicia: EE UU consolida liderazgo, pero Rusia y Venezuela disparan su negocio",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 7,
-   "fuente": "Economía Digital",
-   "url": "https://www.economiadigital.es/galicia/empresas/mapa-petroleo-gas-galicia-ee-uu-consolida-liderazgo-pero-rusia-venezuela-disparan-negocio.html",
-   "publicado": "2026-12-24T03:55+00:00",
-   "generado": "2026-12-24T04:36+00:00",
-   "otros": []
-  },
-  {
-   "id": "a3623674b1b2",
-   "tipo": "titular",
-   "titular": "Supermercados venezolanos alcanzan 99 % de abastecimiento en 2026 Los supermercados venezolanos abrieron, remodelaron o cambiaron el modelo de negocio en más de 131 tiendas en toda Venezuela durante 2026, así lo informó el presidente de la A",
-   "original": "Supermercados venezolanos alcanzan 99 % de abastecimiento en 2026 Los supermercados venezolanos abrieron, remodelaron o cambiaron el modelo de negocio en más de 131 tiendas en toda Venezuela durante 2026, así lo informó el presidente de la A",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "Instagram",
-   "url": "https://www.instagram.com/p/DhSyfOVRftj/",
-   "publicado": "2026-12-24T01:49+00:00",
-   "generado": "2026-12-24T19:28+00:00",
    "otros": []
   }
  ]

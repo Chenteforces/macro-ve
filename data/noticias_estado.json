@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "7b711fcb3211": "2026-12-25T05:50+00:00",
-  "78ff88817c08": "2026-12-25T05:50+00:00",
-  "7a94819a3aa9": "2026-12-25T05:50+00:00",
-  "f3ef5b213862": "2026-12-25T05:50+00:00",
-  "af41a1becec7": "2026-12-25T05:50+00:00",
   "9176393a03d0": "2026-12-25T06:58+00:00",
   "863656aaa986": "2026-12-25T06:58+00:00",
   "e788116018a7": "2026-12-25T06:58+00:00",
@@ -1331,21 +1326,24 @@
   "a26890a1dea0": "2026-12-29T04:58+00:00",
   "40c7057e3aba": "2026-12-29T04:58+00:00",
   "34d250a8b6c6": "2026-12-29T04:58+00:00",
-  "6a7ddaa27cd2": "2026-12-29T04:58+00:00"
+  "6a7ddaa27cd2": "2026-12-29T04:58+00:00",
+  "a53a9fc24c66": "2026-12-29T06:23+00:00",
+  "aa4b44ceda2d": "2026-12-29T06:23+00:00",
+  "34c72fe5a9b9": "2026-12-29T06:23+00:00",
+  "5d7a7da00dc4": "2026-12-29T06:23+00:00",
+  "128f7a7cff7f": "2026-12-29T06:23+00:00",
+  "652679da5bd6": "2026-12-29T06:23+00:00",
+  "908e91f7eae7": "2026-12-29T06:23+00:00",
+  "ff874329b29e": "2026-12-29T06:23+00:00",
+  "e6b5c73a4392": "2026-12-29T06:23+00:00",
+  "2bf7414eaffe": "2026-12-29T06:23+00:00",
+  "29c364727d4e": "2026-12-29T06:23+00:00",
+  "5b4b08e27637": "2026-12-29T06:23+00:00",
+  "d97fc0297b93": "2026-12-29T06:23+00:00",
+  "96ae303ee5d0": "2026-12-29T06:23+00:00",
+  "4b398dc6a0df": "2026-12-29T06:23+00:00"
  },
  "pendientes": [
-  {
-   "id": "339063a38305",
-   "titulo": "Del rezago a la revitalizaciÃ³n: una hoja de ruta para salvar las cajas de ahorro en Venezuela",
-   "fuente": "Aporrea",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fQkROOG9DN0lLZXZHTXJaVUJIUjJtWHZPb0dEU3E2VWtkak92YXBreWhPSWw0dllvNkU4a2I0dm1rRng3VEE3M1Y4Sk5tbzRxTHlqejFNN0UzN2_SAWBBVV95cUxNNUxZbmpDWS1LWVg5VUFjWGl2ZGN6cFR4eUluWUhBR0kxZ2trMDc4WEo3LVNjam5OY3JkV1ZzSTVmS29KN1B3LTh2Sy1zcXFwQmlpUmRkQWUtSDAxWlN4THk?oc=5",
-   "fecha": "2026-12-28T16:33+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Finanzas y banca",
-   "relacionados": []
-  },
   {
    "id": "f73e4b92f62e",
    "titulo": "Gobierno confirma reincorporación de 2.408 MW al SEN",
@@ -1371,6 +1369,18 @@
    "relacionados": []
   },
   {
+   "id": "4b398dc6a0df",
+   "titulo": "Petroecuador anuncia la reanudación de exportaciones de crudo y despachos de combustibles",
+   "fuente": "Energynews.pro",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbmVWd3lXMWZXV1AxOFhuRmVHOUxETFRwSjdVOXJqRzZ0ZWpfcWZKZWVpQklrRXptUTZ2d25kMUhkTFdZeG9ocHFVNmVpLVRpa3dIUFhTS2NyYnh5RTl5M2dOdnVwUXpCaldPVGN0SWRWSWFWa2ctb1R0Z3o2d2hraElxRFNlcXg0RDdyY2xnT2dwYUJMZFdXLXBUSUpCSHdvLWp1NUtNcjlxR2g1U0xTbi1RWm9OZw?oc=5",
+   "fecha": "2026-12-28T13:35+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Petróleo y energía",
+   "relacionados": []
+  },
+  {
    "id": "6630274a381c",
    "titulo": "Economista recomienda limitar el crédito de aplicaciones Bnpl al 20% del ingreso familiar",
    "fuente": "El Aragueño",
@@ -1385,12 +1395,12 @@
  ],
  "cuota": {
   "fecha": "2026-12-29",
-  "llamadas": 3,
-  "notas": 15
+  "llamadas": 4,
+  "notas": 20
  },
  "ultima": {
-  "hora": "2026-12-29T04:58+00:00",
-  "titulares": 292,
+  "hora": "2026-12-29T06:23+00:00",
+  "titulares": 295,
   "nuevos": 15,
   "redactadas": 5,
   "avisos": 1,
@@ -1398,14 +1408,14 @@
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "04:59:03 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "04:59:03 292 titulares recientes; 15 nuevos a evaluar; 9 pendientes",
-   "04:59:03 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "04:59:10 Titular (7): 1.650 hectáreas productivas impulsan economía en Sucre",
-   "04:59:10 Titular (7): Gobierno venezolano proyecta sustituir 30% de importaciones agrícolas con las comunas",
-   "04:59:11 Titular (6): Venezuela podría ser uno de los mayores triunfos de Trump fuera de EE. UU.",
-   "04:59:12 Titular (6): EEUU bombardeó Cuba y Trump anticipó cómo seguirá la ofensiva: \"Como hicimos con Venezuela",
-   "04:59:12 Titular (6): Agencia aérea europea recomienda evitar sobrevuelos en Cuba hasta el 4 de enero"
+   "06:23:52 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "06:23:52 295 titulares recientes; 15 nuevos a evaluar; 4 pendientes",
+   "06:23:53 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "06:23:59 Titular (8): Una filial de Keo Capital es designada agente comercializador de petróleo y gas en Venezue",
+   "06:23:59 Titular (8): Venezuela diversificó su economía y proyecta crecimiento petrolero en 2027",
+   "06:24:00 Titular (8): Venezuela lidera la proyección de crecimiento económico en Latinoamérica para 2026 según l",
+   "06:24:00 Titular (7): ARCA Sociedad Titularizadora C.A. | Oferta Pública de Títulos de Participación. Emisión 20",
+   "06:24:00 Titular (6): Del rezago a la revitalizaciÃ³n: una hoja de ruta para salvar las cajas de ahorro en Venez"
   ]
  }
 }
