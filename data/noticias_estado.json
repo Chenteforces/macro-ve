@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "3f6333af6564": "2026-12-25T12:08+00:00",
-  "3bf6ac319e5a": "2026-12-25T12:08+00:00",
-  "5c79496258cc": "2026-12-25T12:08+00:00",
-  "3304a3c4662f": "2026-12-25T12:08+00:00",
-  "6f1e1743903b": "2026-12-25T12:08+00:00",
-  "127d2a75e907": "2026-12-25T12:08+00:00",
-  "f29f4f683184": "2026-12-25T12:08+00:00",
-  "3f9886c3424b": "2026-12-25T12:08+00:00",
-  "72e71318ae50": "2026-12-25T12:08+00:00",
-  "a71db4dbe5bf": "2026-12-25T12:08+00:00",
-  "a2bb9440e7de": "2026-12-25T12:08+00:00",
-  "6e28d0ec0b38": "2026-12-25T12:08+00:00",
-  "d480869ed4a6": "2026-12-25T12:08+00:00",
-  "07398de712db": "2026-12-25T12:08+00:00",
-  "a7e6a457c7cd": "2026-12-25T12:08+00:00",
   "4ffa437b083f": "2026-12-25T13:07+00:00",
   "a419cb600973": "2026-12-25T13:07+00:00",
   "f49c071fe0a9": "2026-12-25T13:07+00:00",
@@ -1361,28 +1346,49 @@
   "1f104b6794f7": "2026-12-29T11:43+00:00",
   "12e0f679900b": "2026-12-29T11:43+00:00",
   "0f16fbcbcaa2": "2026-12-29T11:43+00:00",
-  "23981e746087": "2026-12-29T11:43+00:00"
+  "23981e746087": "2026-12-29T11:43+00:00",
+  "35eda8adac4f": "2026-12-29T12:31+00:00",
+  "c66a175de9ac": "2026-12-29T12:31+00:00",
+  "a7a7b9d12d8a": "2026-12-29T12:31+00:00",
+  "4609ca741de1": "2026-12-29T12:31+00:00",
+  "5f14147d80d4": "2026-12-29T12:31+00:00",
+  "2cc522e46577": "2026-12-29T12:31+00:00",
+  "98d61a5da844": "2026-12-29T12:31+00:00",
+  "c0f8e4450895": "2026-12-29T12:31+00:00",
+  "c64aa91d210c": "2026-12-29T12:31+00:00",
+  "04627c2b4fb8": "2026-12-29T12:31+00:00",
+  "3ae532fcb44a": "2026-12-29T12:31+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-29",
-  "llamadas": 10,
-  "notas": 30
+  "llamadas": 11,
+  "notas": 33
  },
  "ultima": {
-  "hora": "2026-12-29T11:43+00:00",
-  "titulares": 318,
-  "nuevos": 16,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2026-12-29T12:31+00:00",
+  "titulares": 212,
+  "nuevos": 11,
+  "redactadas": 3,
+  "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'economía Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "GN 'Venezuela inversión OR empresas OR SENIAT': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "11:43:42 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "11:43:42 318 titulares recientes; 16 nuevos a evaluar; 0 pendientes",
-   "11:43:42 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "11:43:43 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try "
+   "12:31:27 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "12:31:27 Fuente con problema: GN 'economía Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "12:31:27 Fuente con problema: GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "12:31:27 Fuente con problema: GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "12:31:27 Fuente con problema: GN 'Venezuela inversión OR empresas OR SENIAT': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "12:31:27 212 titulares recientes; 11 nuevos a evaluar; 0 pendientes",
+   "12:31:27 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "12:31:33 Titular (9): Venezuela oficializa reforma tributaria que alcanza a criptomonedas",
+   "12:31:34 Titular (8): El círculo de Trump se disputa los negocios petroleros de Venezuela mientras la población ",
+   "12:31:34 Titular (7): ¿Cuál es el motor para la integración económica entre Colombia y Venezuela?"
   ]
  }
 }

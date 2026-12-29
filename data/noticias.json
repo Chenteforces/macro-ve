@@ -1,6 +1,48 @@
 {
- "generado": "2026-12-29T10:48+00:00",
+ "generado": "2026-12-29T12:31+00:00",
  "notas": [
+  {
+   "id": "c66a175de9ac",
+   "tipo": "titular",
+   "titular": "Venezuela oficializa reforma tributaria que alcanza a criptomonedas",
+   "original": "Venezuela oficializa reforma tributaria que alcanza a criptomonedas",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 9,
+   "fuente": "CriptoNoticias",
+   "url": "https://www.criptonoticias.com/regulacion/venezuela-reforma-tributaria-criptomonedas/",
+   "publicado": "2026-12-29T12:14+00:00",
+   "generado": "2026-12-29T12:31+00:00",
+   "otros": []
+  },
+  {
+   "id": "4609ca741de1",
+   "tipo": "titular",
+   "titular": "El círculo de Trump se disputa los negocios petroleros de Venezuela mientras la población espera beneficios económicos",
+   "original": "El círculo de Trump se disputa los negocios petroleros de Venezuela mientras la población espera beneficios económicos",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "AlbertoNews",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORDZjUGRhTnE3MUpSZWx3NTh0TE1YWFp4Q1NLRkt6Y0txekxuRXNkQXlDTmhHS3dCMWFIX3Jxc0VPaGIyRXpnUFVQWktSR0RqMm5XNEx1eXNZZWdYUUZCM0pyYjMwd2d6b1VuYW43NzQ2WE43cGJCTUZ4NHBENDVZc2wtQ2pCbkRNdUw5RHZxUWFrYjg4dnQ0cXlPY19tTTNZUDdFTHBpUHdtTVlzeWdkUmpqNGJtLUgzNWhMNVYxLWdkMXE3cHl0N285ZGdNMU5ZRmNyQTlONnJKYzN5MHNUYjZFNUVrdkl3Q2M4?oc=5",
+   "publicado": "2026-12-29T11:55+00:00",
+   "generado": "2026-12-29T12:31+00:00",
+   "otros": []
+  },
+  {
+   "id": "5f14147d80d4",
+   "tipo": "titular",
+   "titular": "¿Cuál es el motor para la integración económica entre Colombia y Venezuela?",
+   "original": "¿Cuál es el motor para la integración económica entre Colombia y Venezuela?",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "Caracol Radio",
+   "url": "https://caracol.com.co/2026/12/28/cual-es-el-motor-para-la-integracion-economica-entre-colombia-y-venezuela/?outputType=amp",
+   "publicado": "2026-12-29T10:32+00:00",
+   "generado": "2026-12-29T12:31+00:00",
+   "otros": []
+  },
   {
    "id": "5305a7b72a02",
    "tipo": "titular",
@@ -4213,48 +4255,6 @@
    "url": "https://www.minuto60.com/economia/pagos-cestaticket-navideno-venezuela-monto-confirmado-subsidio/21579",
    "publicado": "2026-12-24T12:52+00:00",
    "generado": "2026-12-24T13:35+00:00",
-   "otros": []
-  },
-  {
-   "id": "9a5c90ad2f72",
-   "tipo": "titular",
-   "titular": "La capacidad de pago de Venezuela para reestructurar su deuda externa la estiman en 41.700 millones de dólares",
-   "original": "La capacidad de pago de Venezuela para reestructurar su deuda externa la estiman en 41.700 millones de dólares",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 8,
-   "fuente": "Emisora Costa del Sol 93.1 FM",
-   "url": "https://www.costadelsolfm.org/2026/12/la-capacidad-de-pago-de-venezuela-para-reestructurar-su-deuda-externa-la-estiman-en-41-700-millones-de-dolares/",
-   "publicado": "2026-12-24T12:24+00:00",
-   "generado": "2026-12-25T03:48+00:00",
-   "otros": []
-  },
-  {
-   "id": "94da23e862b1",
-   "tipo": "titular",
-   "titular": "Exportaciones petroleras venezolanas a EEUU dan otro giro en su reciente vaivén y suben 151%",
-   "original": "Exportaciones petroleras venezolanas a EEUU dan otro giro en su reciente vaivén y suben 151%",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "Banca y Negocios",
-   "url": "https://www.bancaynegocios.com/exportaciones-petroleras-venezolanas-a-eeuu-dan-otro-giro-en-su-reciente-vaiven-y-suben-151-porciento/",
-   "publicado": "2026-12-24T12:17+00:00",
-   "generado": "2026-12-24T12:28+00:00",
-   "otros": []
-  },
-  {
-   "id": "09c1232c0e8a",
-   "tipo": "titular",
-   "titular": "Venezuela otorga licencia a Shell para explorar gas y firma acuerdo con la brasileña Eneva",
-   "original": "Venezuela otorga licencia a Shell para explorar gas y firma acuerdo con la brasileña Eneva",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "ElOriente.com",
-   "url": "https://www.eloriente.com/articulo/venezuela-otorga-licencia-a-shell-para-explorar-gas-y-firma-acuerdo-con-la-brasilena-eneva/60898",
-   "publicado": "2026-12-24T12:01+00:00",
-   "generado": "2026-12-24T12:28+00:00",
    "otros": []
   }
  ]
