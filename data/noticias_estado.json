@@ -1,16 +1,5 @@
 {
  "vistos": {
-  "7a7fc24663e1": "2026-12-24T23:51+00:00",
-  "75242b2e6740": "2026-12-24T23:51+00:00",
-  "db5e5de74c43": "2026-12-24T23:51+00:00",
-  "dab5eb3cface": "2026-12-24T23:51+00:00",
-  "5b803c9c19a1": "2026-12-24T23:51+00:00",
-  "0331ea9e6096": "2026-12-24T23:51+00:00",
-  "e76a6ce068f4": "2026-12-24T23:51+00:00",
-  "2946093daec6": "2026-12-24T23:51+00:00",
-  "97408a73b256": "2026-12-24T23:51+00:00",
-  "56ed245956fe": "2026-12-24T23:51+00:00",
-  "aa478e5edbac": "2026-12-24T23:51+00:00",
   "1b7e1737b35e": "2026-12-25T00:52+00:00",
   "881bc734ae02": "2026-12-25T00:52+00:00",
   "ee76350a4a88": "2026-12-25T00:52+00:00",
@@ -1347,33 +1336,23 @@
   "5b972060635b": "2026-12-28T23:37+00:00",
   "dd4bcbd4b756": "2026-12-28T23:37+00:00",
   "e71708a0c828": "2026-12-28T23:37+00:00",
-  "c5d7182ab9bb": "2026-12-28T23:37+00:00"
+  "c5d7182ab9bb": "2026-12-28T23:37+00:00",
+  "a4fffad4bee0": "2026-12-29T00:33+00:00",
+  "317e811a745f": "2026-12-29T00:33+00:00",
+  "0b7dadb1be25": "2026-12-29T00:33+00:00",
+  "77bce190d1c2": "2026-12-29T00:33+00:00",
+  "7ff0e42e1320": "2026-12-29T00:33+00:00",
+  "8a9bede63381": "2026-12-29T00:33+00:00",
+  "99518e7037b7": "2026-12-29T00:33+00:00",
+  "9233d076a1a4": "2026-12-29T00:33+00:00",
+  "16bd2e38b06e": "2026-12-29T00:33+00:00",
+  "78998266d2fd": "2026-12-29T00:33+00:00",
+  "72c072762ef6": "2026-12-29T00:33+00:00",
+  "85668e0e74ad": "2026-12-29T00:33+00:00",
+  "5b9b3a3b74f5": "2026-12-29T00:33+00:00",
+  "e96e0ae5e4f8": "2026-12-29T00:33+00:00"
  },
  "pendientes": [
-  {
-   "id": "1af217f7df07",
-   "titulo": "United y LATAM reiniciarán operaciones en Venezuela a partir de enero",
-   "fuente": "Soy Nueva Prensa Digital",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaWNoYi1lWFVQcTRHd2dCTEdLN3owcTBEUy1KcF9vWWFVdzBjTTRtVFJ1dlI3Nkx0ZmtEWmJrWWtyQXdUWEwyaU1EVTlkMzVfSGNTZ3V3QVV3VFQwRE5wUGtyV3J1UzJidTF3Y3VqYWVwa1VEQ3lnZGtSekhxVkp0Vnp5bFBiWGFJX0xVV2FvMDBzRDVEdUJ0Nlh1YzhfYzlSTEZMUGR5NkRfeDFr?oc=5",
-   "fecha": "2026-12-28T16:56+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Comercio exterior",
-   "relacionados": []
-  },
-  {
-   "id": "d48bc7501fb7",
-   "titulo": "Las criptomonedas crecieron 107% en Venezuela: qué mide esa cifra y qué no",
-   "fuente": "Criptoinforme",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN0RCNjlSdDY2b2l4a0FPVkp5cEpNeXV4aFRseTY2M0RGYlh2ajEyek1reHptb3FLSlJrMHJFTHpNZ1ZKVUluejJMSW5xWHdicW4tVjRwMnVpeTk2TU5VZXpCMWZsWmw5RVRjZGtocUc1QjJFb2UtWnRKc3BDb3VXRWw5QWZtYUxOMzdZOHlFa25lRUJqOVlsT2xNRQ?oc=5",
-   "fecha": "2026-12-28T16:35+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Finanzas y banca",
-   "relacionados": []
-  },
   {
    "id": "5b972060635b",
    "titulo": "Venezuela registra un crecimiento de 48% en vuelos durante 2026",
@@ -1408,6 +1387,18 @@
    "gn": true,
    "puntaje": 7,
    "categoria": "Comercio exterior",
+   "relacionados": []
+  },
+  {
+   "id": "5b9b3a3b74f5",
+   "titulo": "El fenómeno Cashea, por Noel Álvarez",
+   "fuente": "LaPatilla.com",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9waV9OQ1JrTWtJd21zZlVTLWIyU0k2RGpROUZjalAybm5SaDZYdVZyNXR6N0ZDdHF0SkJocTNoWlY0UldjbGI3VGdWLVFpWWRsbmhOT256OHJ4MnRYMi1vVENkMi14UWQwajlGS2dUa1gxY2NyS2NBUw?oc=5",
+   "fecha": "2026-12-28T12:40+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 7,
+   "categoria": "Empresas e inversión",
    "relacionados": []
   },
   {
@@ -1508,28 +1499,28 @@
   }
  ],
  "cuota": {
-  "fecha": "2026-12-28",
-  "llamadas": 30,
-  "notas": 72
+  "fecha": "2026-12-29",
+  "llamadas": 1,
+  "notas": 5
  },
  "ultima": {
-  "hora": "2026-12-28T23:37+00:00",
-  "titulares": 304,
-  "nuevos": 10,
+  "hora": "2026-12-29T00:33+00:00",
+  "titulares": 306,
+  "nuevos": 14,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "23:37:22 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "23:37:22 304 titulares recientes; 10 nuevos a evaluar; 15 pendientes",
-   "23:37:22 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "23:37:28 Titular (8): Moody’s ve “baja” probabilidad de que el PIB crezca más de 2,75% en 2027 y que el desemple",
-   "23:37:28 Titular (8): USDT hoy en Venezuela, 28 de diciembre: Bs. 1.104,70",
-   "23:37:28 Titular (7): Venezuela encabeza listado de proyección económica para América Latina",
-   "23:37:28 Titular (7): Diputado Héctor Sulbarán perfila el 2027 como una oportunidad para estimular la inversión ",
-   "23:37:29 Titular (7): Economistas y oposición demandan mejoras salariales urgentes por pérdida del poder de comp"
+   "00:33:33 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "00:33:33 306 titulares recientes; 14 nuevos a evaluar; 13 pendientes",
+   "00:33:33 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "00:33:44 Titular (9): Estas son las empresas estadounidenses que firmaron acuerdos con Venezuela durante 2026",
+   "00:33:44 Titular (9): (VENEZUELA) CENTRAL FLOTANTE ZARPÓ DE CURAZAO CON DESTINO AL ESTADO ZULIA",
+   "00:33:45 Titular (7): Proyectan oportunidades de inversión para Ciudad Guayana en 2027",
+   "00:33:45 Titular (7): United y LATAM reiniciarán operaciones en Venezuela a partir de enero",
+   "00:33:45 Titular (7): Las criptomonedas crecieron 107% en Venezuela: qué mide esa cifra y qué no"
   ]
  }
 }
