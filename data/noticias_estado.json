@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "4ffa437b083f": "2026-12-25T13:07+00:00",
-  "a419cb600973": "2026-12-25T13:07+00:00",
-  "f49c071fe0a9": "2026-12-25T13:07+00:00",
-  "2065d7e34d79": "2026-12-25T13:07+00:00",
-  "1f13c24d8c64": "2026-12-25T13:07+00:00",
-  "847a7263b350": "2026-12-25T13:07+00:00",
-  "5585ddc2679c": "2026-12-25T13:07+00:00",
-  "b30f66b686c6": "2026-12-25T13:07+00:00",
-  "91b02e0e1c1a": "2026-12-25T13:07+00:00",
-  "bed031d4b9ea": "2026-12-25T13:07+00:00",
   "471ee47f8ef6": "2026-12-25T14:02+00:00",
   "b413dcf923a4": "2026-12-25T14:02+00:00",
   "1214e1b7f63a": "2026-12-25T14:02+00:00",
@@ -1357,38 +1347,57 @@
   "c0f8e4450895": "2026-12-29T12:31+00:00",
   "c64aa91d210c": "2026-12-29T12:31+00:00",
   "04627c2b4fb8": "2026-12-29T12:31+00:00",
-  "3ae532fcb44a": "2026-12-29T12:31+00:00"
+  "3ae532fcb44a": "2026-12-29T12:31+00:00",
+  "48d48e2ef717": "2026-12-29T13:40+00:00",
+  "52df6c50485b": "2026-12-29T13:40+00:00",
+  "dc144194d5e3": "2026-12-29T13:40+00:00",
+  "863aee970471": "2026-12-29T13:40+00:00",
+  "c73469b83f26": "2026-12-29T13:40+00:00",
+  "9af45214cb82": "2026-12-29T13:40+00:00",
+  "9d59ccdceb1e": "2026-12-29T13:40+00:00",
+  "da8cf210b04b": "2026-12-29T13:40+00:00",
+  "a36141214fea": "2026-12-29T13:40+00:00",
+  "6cee6a53f477": "2026-12-29T13:40+00:00",
+  "7a7c658c0d1c": "2026-12-29T13:40+00:00",
+  "e5f157f2df3e": "2026-12-29T13:40+00:00",
+  "c21929158e37": "2026-12-29T13:40+00:00",
+  "6cabca27a429": "2026-12-29T13:40+00:00",
+  "787ef3d3b0af": "2026-12-29T13:40+00:00",
+  "5f9df9ef42fb": "2026-12-29T13:40+00:00",
+  "671f322815a1": "2026-12-29T13:40+00:00",
+  "87bba5dbc186": "2026-12-29T13:40+00:00",
+  "616f1d897d42": "2026-12-29T13:40+00:00",
+  "deb29d661d81": "2026-12-29T13:40+00:00",
+  "bfa1fd397b74": "2026-12-29T13:40+00:00",
+  "76171ba5dc58": "2026-12-29T13:40+00:00",
+  "f66b5c13a73e": "2026-12-29T13:40+00:00",
+  "80c5e2f1da33": "2026-12-29T13:40+00:00",
+  "3f6333af6564": "2026-12-29T13:40+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-29",
-  "llamadas": 11,
-  "notas": 33
+  "llamadas": 12,
+  "notas": 38
  },
  "ultima": {
-  "hora": "2026-12-29T12:31+00:00",
-  "titulares": 212,
-  "nuevos": 11,
-  "redactadas": 3,
+  "hora": "2026-12-29T13:40+00:00",
+  "titulares": 316,
+  "nuevos": 25,
+  "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'economía Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "GN 'Venezuela inversión OR empresas OR SENIAT': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "12:31:27 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "12:31:27 Fuente con problema: GN 'economía Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "12:31:27 Fuente con problema: GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "12:31:27 Fuente con problema: GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "12:31:27 Fuente con problema: GN 'Venezuela inversión OR empresas OR SENIAT': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "12:31:27 212 titulares recientes; 11 nuevos a evaluar; 0 pendientes",
-   "12:31:27 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "12:31:33 Titular (9): Venezuela oficializa reforma tributaria que alcanza a criptomonedas",
-   "12:31:34 Titular (8): El círculo de Trump se disputa los negocios petroleros de Venezuela mientras la población ",
-   "12:31:34 Titular (7): ¿Cuál es el motor para la integración económica entre Colombia y Venezuela?"
+   "13:40:10 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "13:40:10 316 titulares recientes; 25 nuevos a evaluar; 0 pendientes",
+   "13:40:10 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "13:40:22 Titular (9): Exclusivo: Oferta de divisas del BCV aumenta 182% para cerrar en US$20.396 millones hasta ",
+   "13:40:23 Titular (8): Oliveros advierte que Venezuela podría crecer en 2027 sin recuperar rápidamente el poder a",
+   "13:40:23 Titular (8): Trump dice que el petróleo venezolano cubre varias veces el costo de la guerra en Irán",
+   "13:40:23 Titular (6): Para este miércoles se espera el pago del complemento del ingreso integral",
+   "13:40:23 Titular (6): La DEA traslada a Florida a un empresario socio de Alex Saab, acusado de lavar dinero proc"
   ]
  }
 }
