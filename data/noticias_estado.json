@@ -1,19 +1,5 @@
 {
  "vistos": {
-  "f985461badb0": "2026-12-26T21:14+00:00",
-  "415f7261ebca": "2026-12-26T21:14+00:00",
-  "ad4f3941ae7f": "2026-12-26T21:14+00:00",
-  "bbd22f296f56": "2026-12-26T21:14+00:00",
-  "109c74ad7a7b": "2026-12-26T21:14+00:00",
-  "2b89c13f0dce": "2026-12-26T21:14+00:00",
-  "33bb2dc3a6ca": "2026-12-26T21:14+00:00",
-  "2eba367d5f1b": "2026-12-26T21:14+00:00",
-  "0652b26f0be4": "2026-12-26T21:14+00:00",
-  "fb6b2fb01bc4": "2026-12-26T21:14+00:00",
-  "cd04ebfc7c0e": "2026-12-26T21:14+00:00",
-  "c9afa5fc8da6": "2026-12-26T21:14+00:00",
-  "b3217ff0c576": "2026-12-26T21:14+00:00",
-  "3e34fe52ac56": "2026-12-26T21:14+00:00",
   "d5e0519bd7f7": "2026-12-26T21:52+00:00",
   "889f570fbfd8": "2026-12-26T21:52+00:00",
   "2ccd901fe5e8": "2026-12-26T21:52+00:00",
@@ -1444,33 +1430,22 @@
   "e4574589eac1": "2026-12-30T20:43+00:00",
   "d6570b8e1d5b": "2026-12-30T20:43+00:00",
   "ca5bd86a5fbe": "2026-12-30T20:43+00:00",
-  "e69dfbfb8536": "2026-12-30T20:43+00:00"
+  "e69dfbfb8536": "2026-12-30T20:43+00:00",
+  "bbdc7ee22ec0": "2026-12-30T21:23+00:00",
+  "f528827cdd8c": "2026-12-30T21:23+00:00",
+  "fb619e5a1f8f": "2026-12-30T21:23+00:00",
+  "e236a80038d9": "2026-12-30T21:23+00:00",
+  "67cfc01acd87": "2026-12-30T21:23+00:00",
+  "0f78ab2163a3": "2026-12-30T21:23+00:00",
+  "26ad9d81f608": "2026-12-30T21:23+00:00",
+  "1da3d8048520": "2026-12-30T21:23+00:00",
+  "3142ad08e123": "2026-12-30T21:23+00:00",
+  "c920470032ae": "2026-12-30T21:23+00:00",
+  "29458bb45322": "2026-12-30T21:23+00:00",
+  "4bb749bd5eac": "2026-12-30T21:23+00:00",
+  "531026f5c277": "2026-12-30T21:23+00:00"
  },
  "pendientes": [
-  {
-   "id": "ab053c27eb34",
-   "titulo": "El millonario detalle que Delcy Eloina dejó fuera de su anuncio sobre la CAF",
-   "fuente": "LaPatilla.com",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcWtjRkh2RVhrRkk4X3I1NEZMMVdFc3hqUnFOSHByU3dJNXZfOXlJckJ3MkxfekdYSl9TNEwwaVdZNFZzbE1FOXlYa1RTcXVqSm1RcDNsRW1SMzlxZEt5eW1UdkdwMGhzUEUxeE0yNjVENGFrNXVOa0JyZmhIN0x4dGZvbm5WcFhCeVBTb2oxT3c0TV9UWTVNa3JHcWZvUUU3a3oxb1VUVi1ablEwY2Nr?oc=5",
-   "fecha": "2026-12-30T19:56+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Internacional",
-   "relacionados": []
-  },
-  {
-   "id": "e69dfbfb8536",
-   "titulo": "¡APROVECHAMIENTO DE SU POSICIÓN GEOGRÁFICA! Venezuela estudia crear un centro de carga aérea para América Latina",
-   "fuente": "Howl.Link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9iY3BMZ1dmRkhTRmZCZWZib05ERm9fOUJJR1c4SVhyZlZnSDZvUEJnak9ONWJTangyU05z?oc=5",
-   "fecha": "2026-12-29T22:53+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Comercio exterior",
-   "relacionados": []
-  },
   {
    "id": "1408fc88573a",
    "titulo": "Usuarios reportan fallas en bancos de Venezuela este 30 de diciembre",
@@ -1639,27 +1614,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-30",
-  "llamadas": 25,
-  "notas": 72
+  "llamadas": 26,
+  "notas": 77
  },
  "ultima": {
-  "hora": "2026-12-30T20:43+00:00",
-  "titulares": 302,
-  "nuevos": 19,
+  "hora": "2026-12-30T21:23+00:00",
+  "titulares": 301,
+  "nuevos": 13,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "20:43:12 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "20:43:12 302 titulares recientes; 19 nuevos a evaluar; 13 pendientes",
-   "20:43:12 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "20:43:20 Titular (9): Venezuela anuncia que \"se puso al día\" con la CAF y podrá acceder a programas de financiam",
-   "20:43:20 Titular (8): Calendario de pago de Contribución Especial para 2027 publicado en Gaceta Oficial",
-   "20:43:20 Titular (8): Gaceta Oficial Nº 43.530 establece cronograma mensual de aporte empresarial a pensiones se",
-   "20:43:20 Titular (7): Rodrigo Lepervanche: «Hay un inicio en la recomposición de la relación jurídico-tributaria",
-   "20:43:20 Titular (7): IBC cerró en 9.981,13 puntos el 30 de diciembre"
+   "21:23:52 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "21:23:52 301 titulares recientes; 13 nuevos a evaluar; 15 pendientes",
+   "21:23:52 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "21:24:02 Titular (10): CAF aprobó hasta 2.400 millones de dólares para Venezuela: a qué se destinarán los recurso",
+   "21:24:02 Titular (8): Consecomercio estima un crecimiento económico del 6,4 % y prevé mejor desempeño en 2027",
+   "21:24:03 Titular (7): El millonario detalle que Delcy Eloina dejó fuera de su anuncio sobre la CAF",
+   "21:24:03 Titular (7): Fesoca proyecta moler más de 4,8 millones de toneladas de caña en 2027",
+   "21:24:03 Titular (7): ¡APROVECHAMIENTO DE SU POSICIÓN GEOGRÁFICA! Venezuela estudia crear un centro de carga aér"
   ]
  }
 }

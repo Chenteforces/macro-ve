@@ -1,6 +1,36 @@
 {
- "generado": "2026-12-30T20:43+00:00",
+ "generado": "2026-12-30T21:23+00:00",
  "notas": [
+  {
+   "id": "f528827cdd8c",
+   "tipo": "titular",
+   "titular": "Consecomercio estima un crecimiento económico del 6,4 % y prevé mejor desempeño en 2027",
+   "original": "Consecomercio estima un crecimiento económico del 6,4 % y prevé mejor desempeño en 2027",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 8,
+   "fuente": "El Cooperante",
+   "url": "https://elcooperante.com/consecomercio-estima-un-crecimiento-economico-del-64-y-preve-mejor-desempeno-en-2027/",
+   "publicado": "2026-12-30T21:13+00:00",
+   "generado": "2026-12-30T21:23+00:00",
+   "otros": []
+  },
+  {
+   "id": "67cfc01acd87",
+   "tipo": "titular",
+   "titular": "CAF aprobó hasta 2.400 millones de dólares para Venezuela: a qué se destinarán los recursos",
+   "original": "CAF aprobó hasta 2.400 millones de dólares para Venezuela: a qué se destinarán los recursos",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 10,
+   "fuente": "LaPatilla.com",
+   "url": "https://lapatilla.com/2026/12/30/caf-aprobo-hasta-2-400-millones-de-dolares-para-venezuela-a-que-se-destinaran-los-recursos/",
+   "publicado": "2026-12-30T21:01+00:00",
+   "generado": "2026-12-30T21:23+00:00",
+   "otros": [
+    "CAF aprueba hasta 2,4 mil millones de dólares en financiación para Venezuela (Traders Union)"
+   ]
+  },
   {
    "id": "9ac82a9d03f8",
    "tipo": "titular",
@@ -55,6 +85,20 @@
    "url": "https://finanzasdigital.com/aporte-a-pensiones-2027/",
    "publicado": "2026-12-30T20:07+00:00",
    "generado": "2026-12-30T20:43+00:00",
+   "otros": []
+  },
+  {
+   "id": "ab053c27eb34",
+   "tipo": "titular",
+   "titular": "El millonario detalle que Delcy Eloina dejó fuera de su anuncio sobre la CAF",
+   "original": "El millonario detalle que Delcy Eloina dejó fuera de su anuncio sobre la CAF",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 7,
+   "fuente": "LaPatilla.com",
+   "url": "https://lapatilla.com/2026/12/30/el-millonario-detalle-que-delcy-eloina-dejo-fuera-de-su-anuncio-sobre-la-caf/",
+   "publicado": "2026-12-30T19:56+00:00",
+   "generado": "2026-12-30T21:23+00:00",
    "otros": []
   },
   {
@@ -357,6 +401,20 @@
    "url": "https://criptoinforme.com/legal/venezuela-que-cambia-31-diciembre-2026-usdt-bitcoin-codigo-tributario/",
    "publicado": "2026-12-30T15:15+00:00",
    "generado": "2026-12-30T16:29+00:00",
+   "otros": []
+  },
+  {
+   "id": "4bb749bd5eac",
+   "tipo": "titular",
+   "titular": "Fesoca proyecta moler más de 4,8 millones de toneladas de caña en 2027",
+   "original": "Fesoca proyecta moler más de 4,8 millones de toneladas de caña en 2027",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "Radio America",
+   "url": "https://radioamerica.com.ve/proyectan-moler-casi-5-millones-toneladas-cana-2027/",
+   "publicado": "2026-12-30T15:12+00:00",
+   "generado": "2026-12-30T21:23+00:00",
    "otros": []
   },
   {
@@ -883,6 +941,20 @@
    "otros": [
     "Dólar BCV hoy, 29 de diciembre: Bs. 950,05 y USDT a 1.107,00 (Criptoinforme)"
    ]
+  },
+  {
+   "id": "e69dfbfb8536",
+   "tipo": "titular",
+   "titular": "¡APROVECHAMIENTO DE SU POSICIÓN GEOGRÁFICA! Venezuela estudia crear un centro de carga aérea para América Latina",
+   "original": "¡APROVECHAMIENTO DE SU POSICIÓN GEOGRÁFICA! Venezuela estudia crear un centro de carga aérea para América Latina",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "Howl.Link",
+   "url": "https://t.co/MKIDmms18E",
+   "publicado": "2026-12-29T22:53+00:00",
+   "generado": "2026-12-30T21:23+00:00",
+   "otros": []
   },
   {
    "id": "40c9b4c8acc8",
@@ -4183,76 +4255,6 @@
    "url": "https://talcualdigital.com/noticias/eeuu-arresta-a-walid-el-hage-empresario-vinculado-a-alex-saab-y-a-trama-de-los-clap/",
    "publicado": "2026-12-26T17:01+00:00",
    "generado": "2026-12-26T21:52+00:00",
-   "otros": []
-  },
-  {
-   "id": "0dbb7522c8d2",
-   "tipo": "titular",
-   "titular": "Expertos advierten que retorno a Venezuela depende de mejoras en empleo y servicios",
-   "original": "Expertos advierten que retorno a Venezuela depende de mejoras en empleo y servicios",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 6,
-   "fuente": "Diario Versión Final",
-   "url": "https://diarioversionfinal.com/ciudad/expertos-advierten-que-retorno-a-venezuela-depende-de-mejoras-en-empleo-y-servicios/",
-   "publicado": "2026-12-26T16:51+00:00",
-   "generado": "2026-12-26T17:28+00:00",
-   "otros": []
-  },
-  {
-   "id": "4643cd1bb141",
-   "tipo": "titular",
-   "titular": "Nueva Esparta supera las 2.100 toneladas de algas exportadas al cierre de 2026",
-   "original": "Nueva Esparta supera las 2.100 toneladas de algas exportadas al cierre de 2026",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 7,
-   "fuente": "Yvke Mundial",
-   "url": "https://radiomundial.com.ve/nueva-esparta-supera-las-2-100-toneladas-de-algas-exportadas-al-cierre-de-2026/",
-   "publicado": "2026-12-26T16:40+00:00",
-   "generado": "2026-12-26T16:50+00:00",
-   "otros": []
-  },
-  {
-   "id": "f9289f0fd1ad",
-   "tipo": "titular",
-   "titular": "Trump: Venezuela cortó apoyo a Cuba por control de petróleo",
-   "original": "Trump: Venezuela cortó apoyo a Cuba por control de petróleo",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "Howl.link",
-   "url": "https://t.co/n3cGOQdJk6",
-   "publicado": "2026-12-26T15:33+00:00",
-   "generado": "2026-12-26T16:50+00:00",
-   "otros": []
-  },
-  {
-   "id": "05e3959ec910",
-   "tipo": "titular",
-   "titular": "Fedenaga plantea reactivar estaciones de servicio rurales ante sobrecostos y escasez de diésel",
-   "original": "Fedenaga plantea reactivar estaciones de servicio rurales ante sobrecostos y escasez de diésel",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 7,
-   "fuente": "SandyAveledo.Net",
-   "url": "https://sandyaveledo.net/fedenaga-plantea-reactivar-estaciones-de-servicio-rurales-ante-sobrecostos-y-escasez-de-diesel/",
-   "publicado": "2026-12-26T15:33+00:00",
-   "generado": "2026-12-26T16:04+00:00",
-   "otros": []
-  },
-  {
-   "id": "5bf4c5e36e62",
-   "tipo": "titular",
-   "titular": "PulsoEmpresarial Baifa Power Ltd. recibe el premio \"Mejor OEM 2026\" de STAMFORD | Av y distingue a Baifa Power Venezuela como \"Distributor of the Year 2026\"",
-   "original": "PulsoEmpresarial Baifa Power Ltd. recibe el premio \"Mejor OEM 2026\" de STAMFORD | Av y distingue a Baifa Power Venezuela como \"Distributor of the Year 2026\"",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 6,
-   "fuente": "El Impulso",
-   "url": "https://www.elimpulso.com/2026/12/26/pulsoempresarial-baifa-power-ltd-recibe-el-premio-mejor-oem-2026-de-stamford-av-y-distingue-a-baifa-power-venezuela-como-distributor-of-the-year-2026/",
-   "publicado": "2026-12-26T15:24+00:00",
-   "generado": "2026-12-26T16:04+00:00",
    "otros": []
   }
  ]
