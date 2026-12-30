@@ -1,18 +1,5 @@
 {
  "vistos": {
-  "209128641306": "2026-12-26T16:04+00:00",
-  "0a7c94ef586b": "2026-12-26T16:04+00:00",
-  "34de85263cfa": "2026-12-26T16:04+00:00",
-  "1d21e86255d8": "2026-12-26T16:04+00:00",
-  "05e3959ec910": "2026-12-26T16:04+00:00",
-  "d6ea48451b11": "2026-12-26T16:04+00:00",
-  "7c2e3f2bdc25": "2026-12-26T16:04+00:00",
-  "293ae8ba3eb0": "2026-12-26T16:04+00:00",
-  "f746a3d06481": "2026-12-26T16:04+00:00",
-  "16fab06a28eb": "2026-12-26T16:04+00:00",
-  "396a5fadf63f": "2026-12-26T16:04+00:00",
-  "9beef8c78f33": "2026-12-26T16:04+00:00",
-  "401e5eab4b8f": "2026-12-26T16:04+00:00",
   "4643cd1bb141": "2026-12-26T16:50+00:00",
   "59ef3a3500c5": "2026-12-26T16:50+00:00",
   "33651da25443": "2026-12-26T16:50+00:00",
@@ -1431,45 +1418,28 @@
   "956754d245c3": "2026-12-30T15:45+00:00",
   "ec7c0166444c": "2026-12-30T15:45+00:00",
   "6bdeb0ce4e17": "2026-12-30T15:45+00:00",
-  "4d28c2cdd7e4": "2026-12-30T15:45+00:00"
+  "4d28c2cdd7e4": "2026-12-30T15:45+00:00",
+  "9383977636fb": "2026-12-30T16:29+00:00",
+  "5db806c5c103": "2026-12-30T16:29+00:00",
+  "e6a8b68b1b2a": "2026-12-30T16:29+00:00",
+  "c05ee1d6eb91": "2026-12-30T16:29+00:00",
+  "b6c4f3492d74": "2026-12-30T16:29+00:00",
+  "5357dd7a8cb3": "2026-12-30T16:29+00:00",
+  "02668da13b5d": "2026-12-30T16:29+00:00",
+  "92d9ecf81eea": "2026-12-30T16:29+00:00",
+  "1f72f696652d": "2026-12-30T16:29+00:00",
+  "b557c20aea34": "2026-12-30T16:29+00:00",
+  "837dafdacd26": "2026-12-30T16:29+00:00",
+  "e6a8fd367d04": "2026-12-30T16:29+00:00",
+  "8cf8b5b08d9f": "2026-12-30T16:29+00:00",
+  "7a2648a2cc1f": "2026-12-30T16:29+00:00",
+  "74e64d220bf8": "2026-12-30T16:29+00:00",
+  "da6711e5bfc5": "2026-12-30T16:29+00:00",
+  "1b057de86f23": "2026-12-30T16:29+00:00",
+  "cc8ec8adb018": "2026-12-30T16:29+00:00",
+  "f731140414a6": "2026-12-30T16:29+00:00"
  },
  "pendientes": [
-  {
-   "id": "97a9b2294121",
-   "titulo": "Diez hitos que consolidan el crecimiento y liderazgo de Bancamiga en 2026",
-   "fuente": "Yaracuy al Día",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT2c4S3JDWENsX2hwY01zeXYtSkZsMERBYUhOX214VnJPOUFwa2NmdkdIeHRreWlfREZsRFZuODNfUEJSUng2Ungwd3l2Z19Pa2Q3ZGZka0xfUWU4QWY0ZzFyVVFaSVVZTUhCd2VSbnJaQUpuNWxzeDR1Qnp0cDN0dXVnUkUwUEtjblE3LVpLUnlINWgtQ3hDMXNSMzVsREtEUnk5Q0t0X0dKOXZTdVE?oc=5",
-   "fecha": "2026-12-30T15:27+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Finanzas y banca",
-   "relacionados": []
-  },
-  {
-   "id": "6d53a568725f",
-   "titulo": "Venezuela: qué cambia el 31 de diciembre con tu USDT",
-   "fuente": "Criptoinforme",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd3U2aHFqbW03djhlaDRvTEQ3SzFuTDllMjIwbzFPN3o4VERiZzlPeTNPclV5RFZ5d1pmMmZMR0wwcVctYzM4a1ozZGRsR2VnQ2FIcEM1YUJzSUJ4YW80RGl4ZVpEQVhETHhQbjJXWGpqM2hybFhXcXVhT0pEYUtyblVKU0Z5dFVVYmVOUVJwREE1NGFhbWw1UzNSVjRHNXBhakdmYQ?oc=5",
-   "fecha": "2026-12-30T15:15+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Finanzas y banca",
-   "relacionados": []
-  },
-  {
-   "id": "c12352966039",
-   "titulo": "Envíos marítimos y compras en China marcan la tendencia de los puerta a puerta en Zulia",
-   "fuente": "El Nacional",
-   "url": "https://www.elnacional.com/2026/12/envios-maritimos-y-compras-en-china-marcan-la-tendencia-de-los-puerta-a-puerta-en-zulia/",
-   "fecha": "2026-12-30T15:10+00:00",
-   "resumen": "Las importaciones venezolanas desde China superaron los 6.800 millones de dólares entre enero y noviembre de 2026. The post Envíos marítimos y compras en China marcan la tendencia de los puerta a puerta en Zulia appeared first on EL NACIONAL .",
-   "gn": false,
-   "puntaje": 7,
-   "categoria": "Comercio exterior",
-   "relacionados": []
-  },
   {
    "id": "47ef2a5af796",
    "titulo": "Fedecámaras destaca que acuerdo con la UE servirá para estabilizar y modernizar la economía de Venezuela",
@@ -1495,6 +1465,18 @@
    "relacionados": []
   },
   {
+   "id": "f731140414a6",
+   "titulo": "Lo que hay que saber sobre 2026 y 2027, según el economista Manuel Sutherland",
+   "fuente": "Radio Fe y Alegría Noticias",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWmNoRUN0ME5UeXR3elVIRnpMSFNIMUJSTC1XOWJwNkRMN2hRWWVXSW1Jb3BlX3FaLWtJWVNoUFlNSFRuMUxVUmZIWHF2bmFIVlZpNVRSV3UxRDhQQnFWQ0NzaDBJVHFBZnJCYURENHdyVG0yQWhoclNsUkJuNGV1aWtVTmFpR2YwYzVSc2lNVzlwUTFrX3o3RWREZWdWaHItU2E4cnhDYkU5UERHZ0NnRnZNM3BIU2h40gG4AUFVX3lxTE1aY2hFQ3QwTlR5dHd6VUhGekxIU0gxQlJMLVc5YnA2REw3aFFZZVdJbUlvcGVfcVota0lZU2hQWU1IVG4xTFVSZkhYcXZuYUhWVmk1VFJXdTFEOFBCcVZDQ3NoMElUcUFmckJhREQ0d3JUbTJBaGhyU2xSQm40ZXVpa1VOYWlHZjBjNVJzaU1XOXBRMWtfejdFZERlZ1Zoci1TYThyeENiRTlQREdnQ2dGdk0zcEhTaHg?oc=5",
+   "fecha": "2026-12-30T04:11+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 7,
+   "categoria": "Política económica",
+   "relacionados": []
+  },
+  {
    "id": "ec7c0166444c",
    "titulo": "CVG celebra su 66.º aniversario con récords de exportación, reactivación industrial y obras sociales",
    "fuente": "Radio Nacional de Venezuela - RNV",
@@ -1504,6 +1486,18 @@
    "gn": true,
    "puntaje": 7,
    "categoria": "Empresas e inversión",
+   "relacionados": []
+  },
+  {
+   "id": "92d9ecf81eea",
+   "titulo": "Las 10 reglas de seguridad que emite la banca ante riesgos de sufrir fraudes por IA",
+   "fuente": "Descifrado",
+   "url": "https://www.descifrado.com/2026/12/30/las-10-reglas-de-seguridad-que-emite-la-banca-ante-riesgos-de-sufrir-fraudes-por-ia/",
+   "fecha": "2026-12-30T16:07+00:00",
+   "resumen": "Con el objetivo de resguardar el patrimonio de los usuarios, la Asociación Bancaria de Venezuela (ASOBANCA) emitió una alerta preventiva ante el incremento de ataques de ingeniería social diseñados para vulnerar dispositivos móviles y sustraer datos confidenciales. Actualmente, los ciberdelincuentes emplean herramientas de inteligencia artificial para perfeccionar la suplantación de identidad, log",
+   "gn": false,
+   "puntaje": 6,
+   "categoria": "Finanzas y banca",
    "relacionados": []
   },
   {
@@ -1569,27 +1563,28 @@
  ],
  "cuota": {
   "fecha": "2026-12-30",
-  "llamadas": 17,
-  "notas": 42
+  "llamadas": 19,
+  "notas": 47
  },
  "ultima": {
-  "hora": "2026-12-30T15:45+00:00",
-  "titulares": 290,
-  "nuevos": 28,
+  "hora": "2026-12-30T16:29+00:00",
+  "titulares": 286,
+  "nuevos": 19,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "15:45:27 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "15:45:27 290 titulares recientes; 28 nuevos a evaluar; 0 pendientes",
-   "15:45:28 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "15:45:36 Titular (8): Exportaciones no petroleras superarían los $3.000 millones en 2026 mientras repuntan envío",
-   "15:45:36 Titular (8): ¿Cómo beneficia la amnistía tributaria a los contribuyentes y a la formalización?",
-   "15:45:36 Titular (8): Venezuela, un año sin Maduro: el petróleo se abre a Estados Unidos, pero la democracia sig",
-   "15:45:36 Titular (8): Cercanos a Trump se reparten “a escondidas” el petróleo de Venezuela: Reuters",
-   "15:45:36 Titular (8): OIT admite nuevo reclamo de los trabajadores venezolanos por violar el salario"
+   "16:29:47 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "16:29:47 286 titulares recientes; 19 nuevos a evaluar; 11 pendientes",
+   "16:29:47 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "16:29:48 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "16:29:57 Titular (9): Venezuela salda compromisos con el Banco de Desarrollo de América Latina",
+   "16:29:57 Titular (8): Asdrúbal Oliveros proyecta crecimiento económico de 12,8 % para 2027 y advierte siete reto",
+   "16:29:57 Titular (7): Diez hitos que consolidan el crecimiento y liderazgo de Bancamiga en 2026",
+   "16:29:57 Titular (7): Venezuela: qué cambia el 31 de diciembre con tu USDT",
+   "16:29:57 Titular (7): Envíos marítimos y compras en China marcan la tendencia de los puerta a puerta en Zulia"
   ]
  }
 }

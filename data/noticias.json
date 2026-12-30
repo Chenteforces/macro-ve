@@ -1,6 +1,38 @@
 {
- "generado": "2026-12-30T15:45+00:00",
+ "generado": "2026-12-30T16:29+00:00",
  "notas": [
+  {
+   "id": "5db806c5c103",
+   "tipo": "titular",
+   "titular": "Venezuela salda compromisos con el Banco de Desarrollo de América Latina",
+   "original": "Venezuela salda compromisos con el Banco de Desarrollo de América Latina",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 9,
+   "fuente": "teleSUR",
+   "url": "https://www.telesurtv.net/venezuela-salda-compromisos-con-el-caf/",
+   "publicado": "2026-12-30T16:21+00:00",
+   "generado": "2026-12-30T16:29+00:00",
+   "otros": [
+    "Venezuela regulariza compromisos con CAF y abre financiamiento para 2027 (Yvke Mundial)",
+    "Venezuela salda compromisos con la CAF y busca acceder a \"nuevas oportunidades\" de financiamiento (El Cooperante)",
+    "Hoy nos ponemos al día con CAF, Banco de Desarrollo de América Latina y el Caribe, lo que nos permitirá acceder a nuevas oportunidades de financiamiento en el marco del Plan Venezuela Renace. Estos recursos estarán orientados a la recuperación de n (Instagram)"
+   ]
+  },
+  {
+   "id": "8cf8b5b08d9f",
+   "tipo": "titular",
+   "titular": "Asdrúbal Oliveros proyecta crecimiento económico de 12,8 % para 2027 y advierte siete retos para las empresas",
+   "original": "Asdrúbal Oliveros proyecta crecimiento económico de 12,8 % para 2027 y advierte siete retos para las empresas",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 8,
+   "fuente": "EL UNIVERSAL",
+   "url": "https://www.eluniversal.com/economia/248253/asdrubal-oliveros-proyecta-crecimiento-economico-de-128-para-2027-y-advierte-siete-retos-para-las",
+   "publicado": "2026-12-30T16:01+00:00",
+   "generado": "2026-12-30T16:29+00:00",
+   "otros": []
+  },
   {
    "id": "4d305ea0e5d2",
    "tipo": "titular",
@@ -30,6 +62,20 @@
    "otros": []
   },
   {
+   "id": "97a9b2294121",
+   "tipo": "titular",
+   "titular": "Diez hitos que consolidan el crecimiento y liderazgo de Bancamiga en 2026",
+   "original": "Diez hitos que consolidan el crecimiento y liderazgo de Bancamiga en 2026",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "Yaracuy al Día",
+   "url": "https://yaracuyaldia.com/venezuela/diez-hitos-que-consolidan-el-crecimiento-y-liderazgo-de-bancamiga-en-2026/",
+   "publicado": "2026-12-30T15:27+00:00",
+   "generado": "2026-12-30T16:29+00:00",
+   "otros": []
+  },
+  {
    "id": "e4c977e74c1a",
    "tipo": "titular",
    "titular": "Venezuela, un año sin Maduro: el petróleo se abre a Estados Unidos, pero la democracia sigue esperando",
@@ -55,6 +101,34 @@
    "url": "https://lasillarota.com/mundo/2026/12/30/cercanos-a-trump-se-reparten-a-escondidas-el-petroleo-de-venezuela-reuters-543613.html",
    "publicado": "2026-12-30T15:22+00:00",
    "generado": "2026-12-30T15:45+00:00",
+   "otros": []
+  },
+  {
+   "id": "6d53a568725f",
+   "tipo": "titular",
+   "titular": "Venezuela: qué cambia el 31 de diciembre con tu USDT",
+   "original": "Venezuela: qué cambia el 31 de diciembre con tu USDT",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "Criptoinforme",
+   "url": "https://criptoinforme.com/legal/venezuela-que-cambia-31-diciembre-2026-usdt-bitcoin-codigo-tributario/",
+   "publicado": "2026-12-30T15:15+00:00",
+   "generado": "2026-12-30T16:29+00:00",
+   "otros": []
+  },
+  {
+   "id": "c12352966039",
+   "tipo": "titular",
+   "titular": "Envíos marítimos y compras en China marcan la tendencia de los puerta a puerta en Zulia",
+   "original": "Envíos marítimos y compras en China marcan la tendencia de los puerta a puerta en Zulia",
+   "resumen": "Las importaciones venezolanas desde China superaron los 6.800 millones de dólares entre enero y noviembre de 2026. The post Envíos marítimos y compras en China marcan la tendencia de los puerta a puerta en Zulia appeared",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "El Nacional",
+   "url": "https://www.elnacional.com/2026/12/envios-maritimos-y-compras-en-china-marcan-la-tendencia-de-los-puerta-a-puerta-en-zulia/",
+   "publicado": "2026-12-30T15:10+00:00",
+   "generado": "2026-12-30T16:29+00:00",
    "otros": []
   },
   {
@@ -4181,78 +4255,6 @@
    "otros": [
     "Alquilar carro online y sin tarjeta de crédito: el nuevo servicio que proyecta llegar a Venezuela en 2027 (2001 Online)"
    ]
-  },
-  {
-   "id": "e4de9512cf3d",
-   "tipo": "titular",
-   "titular": "El consumo venezolano se desplaza hacia el comercio formal, según Asdrúbal Oliveros",
-   "original": "El consumo venezolano se desplaza hacia el comercio formal, según Asdrúbal Oliveros",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 8,
-   "fuente": "El Informador Venezuela",
-   "url": "https://elinformadorve.com/25/12/2026/actualidad/el-consumo-venezolano-se-desplaza-hacia-el-comercio-formal-segun-asdrubal-oliveros/",
-   "publicado": "2026-12-25T19:04+00:00",
-   "generado": "2026-12-26T08:27+00:00",
-   "otros": []
-  },
-  {
-   "id": "e129877c4b84",
-   "tipo": "titular",
-   "titular": "Shell obtiene licencia de exploración de gas en Venezuela",
-   "original": "Shell obtiene licencia de exploración de gas en Venezuela",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "Inspenet",
-   "url": "https://inspenet.com/noticias/shell-obtiene-licencia-de-exploracion-de-gas/",
-   "publicado": "2026-12-25T18:36+00:00",
-   "generado": "2026-12-25T18:42+00:00",
-   "otros": []
-  },
-  {
-   "id": "6ab118fda6fa",
-   "tipo": "titular",
-   "titular": "Sector aeronáutico venezolano proyecta cerrar diciembre de 2026 con un crecimiento significativo",
-   "original": "Sector aeronáutico venezolano proyecta cerrar diciembre de 2026 con un crecimiento significativo",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 6,
-   "fuente": "Noticias24hrs.com.ve",
-   "url": "https://www.noticias24hrs.com.ve/sector-aeronautico-venezolano-proyecta-cerrar-diciembre-de-2026-con-un-crecimiento-significativo/",
-   "publicado": "2026-12-25T18:05+00:00",
-   "generado": "2026-12-25T18:42+00:00",
-   "otros": [
-    "Avavit destaca el crecimiento del sector aéreo en diciembre de 2026 comparado con 2025 (Globovisión)"
-   ]
-  },
-  {
-   "id": "2390bc883c54",
-   "tipo": "titular",
-   "titular": "Exportaciones petroleras de Venezuela a EE.UU. crecieron 151% y alcanzaron los 588.000 bpd",
-   "original": "Exportaciones petroleras de Venezuela a EE.UU. crecieron 151% y alcanzaron los 588.000 bpd",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "El Informador Venezuela",
-   "url": "https://elinformadorve.com/25/12/2026/actualidad/exportaciones-petroleras-de-venezuela-a-ee-uu-crecieron-151-y-alcanzaron-los-588-000-bpd/",
-   "publicado": "2026-12-25T17:49+00:00",
-   "generado": "2026-12-25T18:42+00:00",
-   "otros": []
-  },
-  {
-   "id": "a0d87b99592b",
-   "tipo": "titular",
-   "titular": "Habitar la libertad: de la reforma tributaria al libre albedrío empresarial en Venezuela",
-   "original": "Habitar la libertad: de la reforma tributaria al libre albedrío empresarial en Venezuela",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 8,
-   "fuente": "El Diario Venezuela",
-   "url": "https://eldiario.com/2026/12/25/libertad-empresarial-venezuela/",
-   "publicado": "2026-12-25T17:30+00:00",
-   "generado": "2026-12-25T17:49+00:00",
-   "otros": []
   }
  ]
 }
