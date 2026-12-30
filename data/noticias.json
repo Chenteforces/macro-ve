@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T12:51+00:00",
+ "generado": "2026-12-30T13:56+00:00",
  "notas": [
   {
    "id": "e90352bbadce",
@@ -97,6 +97,20 @@
    "url": "https://energynews.pro/es/new-stratus-energy-apunta-a-dos-campos-en-venezuela-colombia-se-retrasa",
    "publicado": "2026-12-30T07:32+00:00",
    "generado": "2026-12-30T07:52+00:00",
+   "otros": []
+  },
+  {
+   "id": "1d652b2cda6a",
+   "tipo": "titular",
+   "titular": "Más de 130 nuevos supermercados marcan el cierre comercial de 2026",
+   "original": "Más de 130 nuevos supermercados marcan el cierre comercial de 2026",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "Radio Miraflores",
+   "url": "https://radiomiraflores.net.ve/mas-de-130-nuevos-supermercados-marcan-el-cierre-comercial-de-2026/",
+   "publicado": "2026-12-30T06:06+00:00",
+   "generado": "2026-12-30T13:56+00:00",
    "otros": []
   },
   {
@@ -580,6 +594,20 @@
    "url": "https://simplywall.st/es/stocks/us/energy/nyse-slb/slb/news/como-afectaran-los-nuevos-contratos-energeticos-a-las-accion-1",
    "publicado": "2026-12-29T20:11+00:00",
    "generado": "2026-12-30T11:58+00:00",
+   "otros": []
+  },
+  {
+   "id": "14affd6f42c8",
+   "tipo": "titular",
+   "titular": "Venezuela estudia convertirse en centro regional de carga aérea en Latinoamérica",
+   "original": "Venezuela estudia convertirse en centro regional de carga aérea en Latinoamérica",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "Yvke Mundial",
+   "url": "https://radiomundial.com.ve/venezuela-estudios-hub-regional-carga-aerea-latinoamerica/",
+   "publicado": "2026-12-29T19:52+00:00",
+   "generado": "2026-12-30T13:56+00:00",
    "otros": []
   },
   {
@@ -4224,36 +4252,6 @@
    "url": "https://t.co/xyZ8hR426V",
    "publicado": "2026-12-25T14:09+00:00",
    "generado": "2026-12-25T15:39+00:00",
-   "otros": []
-  },
-  {
-   "id": "30d0a1c4beb5",
-   "tipo": "titular",
-   "titular": "Ex ministro de Petróleos y ex presidente de PDVSA, Pedro Tellechea, con casa por cárcel, pero con grillete electrónico",
-   "original": "Ex ministro de Petróleos y ex presidente de PDVSA, Pedro Tellechea, con casa por cárcel, pero con grillete electrónico",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 8,
-   "fuente": "El Informador Venezuela",
-   "url": "https://elinformadorve.com/25/12/2026/destacada/ex-ministro-de-petroleos-y-ex-presidente-de-pdvsa-pedro-tellechea-con-casa-por-carcel-pero-con-grillete-electronico/",
-   "publicado": "2026-12-25T13:41+00:00",
-   "generado": "2026-12-25T18:42+00:00",
-   "otros": [
-    "Pedro Tellechea sale de El Rodeo I bajo arresto domiciliario (Runrun.es)"
-   ]
-  },
-  {
-   "id": "195b17a3459c",
-   "tipo": "titular",
-   "titular": "Asdrúbal Oliveros propone modernizar regulación de fintech en Venezuela",
-   "original": "Asdrúbal Oliveros propone modernizar regulación de fintech en Venezuela",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 7,
-   "fuente": "Diario Versión Final",
-   "url": "https://diarioversionfinal.com/politica-dinero/asdrubal-oliveros-propone-modernizar-regulacion-de-fintech-en-venezuela/",
-   "publicado": "2026-12-25T13:32+00:00",
-   "generado": "2026-12-25T19:28+00:00",
    "otros": []
   }
  ]

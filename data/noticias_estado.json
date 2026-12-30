@@ -1,19 +1,5 @@
 {
  "vistos": {
-  "14cc9cdc1a4e": "2026-12-26T13:21+00:00",
-  "d89561a1946e": "2026-12-26T13:21+00:00",
-  "435f257e3222": "2026-12-26T13:21+00:00",
-  "d6d52ea9578c": "2026-12-26T13:21+00:00",
-  "aa705535806e": "2026-12-26T13:21+00:00",
-  "8d6ff4c339a7": "2026-12-26T13:21+00:00",
-  "e9d3838307f1": "2026-12-26T13:21+00:00",
-  "290b53b4b2e6": "2026-12-26T13:21+00:00",
-  "1e38b4a520ef": "2026-12-26T13:21+00:00",
-  "39c33ebb5498": "2026-12-26T13:21+00:00",
-  "2f628b94f43d": "2026-12-26T13:21+00:00",
-  "91f623de200d": "2026-12-26T13:21+00:00",
-  "84fda52de626": "2026-12-26T13:21+00:00",
-  "17d9b8c9c2bc": "2026-12-26T13:21+00:00",
   "5848f8c6879c": "2026-12-26T14:06+00:00",
   "9449767654d6": "2026-12-26T14:06+00:00",
   "2a89f4bab8c4": "2026-12-26T14:06+00:00",
@@ -1447,30 +1433,39 @@
   "8ab86447e093": "2026-12-30T12:51+00:00",
   "0bb1a6953bed": "2026-12-30T12:51+00:00",
   "4908c7fe57af": "2026-12-30T12:51+00:00",
-  "ac15ab201ef2": "2026-12-30T12:51+00:00"
+  "ac15ab201ef2": "2026-12-30T12:51+00:00",
+  "d560d2ecade4": "2026-12-30T13:56+00:00",
+  "8f9396abcf4d": "2026-12-30T13:56+00:00",
+  "913f50008e43": "2026-12-30T13:56+00:00",
+  "1eabe3158354": "2026-12-30T13:56+00:00",
+  "1d652b2cda6a": "2026-12-30T13:56+00:00",
+  "14affd6f42c8": "2026-12-30T13:56+00:00",
+  "97f6668c2f69": "2026-12-30T13:56+00:00",
+  "f39091b19f5c": "2026-12-30T13:56+00:00",
+  "879e018c8581": "2026-12-30T13:56+00:00",
+  "352ec2e781a3": "2026-12-30T13:56+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-30",
-  "llamadas": 14,
-  "notas": 32
+  "llamadas": 15,
+  "notas": 34
  },
  "ultima": {
-  "hora": "2026-12-30T12:51+00:00",
-  "titulares": 299,
-  "nuevos": 12,
-  "redactadas": 3,
+  "hora": "2026-12-30T13:56+00:00",
+  "titulares": 297,
+  "nuevos": 10,
+  "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "12:51:12 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "12:51:12 299 titulares recientes; 12 nuevos a evaluar; 0 pendientes",
-   "12:51:13 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "12:51:21 Titular (9): Aarón Olmos: BCV colocó 1,7 veces sus reservas en dólares en 2026 sin cerrar la brecha",
-   "12:51:21 Titular (8): 9 de enero: el primer examen del rollover de la deuda",
-   "12:51:21 Titular (6): Plan «Venezuela Renace» trae «ebullición» económica al Zulia, dice Delcy Rodríguez"
+   "13:56:16 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "13:56:16 297 titulares recientes; 10 nuevos a evaluar; 0 pendientes",
+   "13:56:16 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "13:56:30 Titular (7): Más de 130 nuevos supermercados marcan el cierre comercial de 2026",
+   "13:56:31 Titular (7): Venezuela estudia convertirse en centro regional de carga aérea en Latinoamérica"
   ]
  }
 }
