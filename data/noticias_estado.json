@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "7d160741ccc9": "2026-12-25T23:45+00:00",
-  "3006e17b0748": "2026-12-25T23:45+00:00",
-  "397685970377": "2026-12-25T23:45+00:00",
-  "2b302fc74cd1": "2026-12-25T23:45+00:00",
-  "95f72f7a004e": "2026-12-25T23:45+00:00",
-  "32cf6719370e": "2026-12-25T23:45+00:00",
-  "d97d1b268d26": "2026-12-25T23:45+00:00",
-  "e1873bb37a14": "2026-12-25T23:45+00:00",
   "d75464237792": "2026-12-26T00:19+00:00",
   "1f838ff9a127": "2026-12-26T00:19+00:00",
   "4fbc5b23b6cd": "2026-12-26T00:19+00:00",
@@ -1442,33 +1434,80 @@
   "4c80a8faebc1": "2026-12-29T23:32+00:00",
   "e98ab25e1060": "2026-12-29T23:32+00:00",
   "8fa042f6c166": "2026-12-29T23:32+00:00",
-  "c4c67b9ee526": "2026-12-29T23:32+00:00"
+  "c4c67b9ee526": "2026-12-29T23:32+00:00",
+  "3e0e04e159f8": "2026-12-30T00:17+00:00",
+  "749f1d14d75b": "2026-12-30T00:17+00:00",
+  "ed591a28b829": "2026-12-30T00:17+00:00",
+  "5b8be80b4e12": "2026-12-30T00:17+00:00",
+  "170f6b384ea6": "2026-12-30T00:17+00:00",
+  "9118df36eb19": "2026-12-30T00:17+00:00",
+  "1a70d09abd78": "2026-12-30T00:17+00:00",
+  "fbc32f722a90": "2026-12-30T00:17+00:00",
+  "65cafb8c00df": "2026-12-30T00:17+00:00",
+  "fb2163a4a325": "2026-12-30T00:17+00:00",
+  "e4dd14596c5f": "2026-12-30T00:17+00:00",
+  "84631dd5a20e": "2026-12-30T00:17+00:00",
+  "084265fb0345": "2026-12-30T00:17+00:00",
+  "ad2031c2427b": "2026-12-30T00:17+00:00"
  },
- "pendientes": [],
+ "pendientes": [
+  {
+   "id": "9118df36eb19",
+   "titulo": "Detienen en Miami a empresario venezolano por lavado ligado a PDVSA y CLAP",
+   "fuente": "Panorama Ecuador",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZEZUYXlSMUpTWUwwVFRHM1ZMTy04cVhGZTR0SDY4VzEzNFBYeGpGcVZmY3pxTGxiNGVPUEFpWWtOaXNRMjhiN0d0TnUxNWNTa3J6RXJwSVB2OG9FcGFUX0JHVEs3M09FRGh6Z0pBZDlOTjE5T2U5LTFXOG9kVnJMc2xDRnIwaEYwVDduYlM4ZWxCLU9JbVM0UlZrX3NuTHBEX0NzZkhPcnRxMl92S040?oc=5",
+   "fecha": "2026-12-29T23:48+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Internacional",
+   "relacionados": [
+    "Dólar BCV hoy: 950,65 Bs | Precio del dólar en Venezuela este miércoles 30 de diciembre de 2026 (La Verdad de Monagas)"
+   ],
+   "alternas": [
+    {
+     "titulo": "Dólar BCV hoy: 950,65 Bs | Precio del dólar en Venezuela este miércoles 30 de diciembre de 2026",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVDMtc2d3RjFzeEtHeld0ZExEVzhCaWRzelh2NkJUQXQ5ODh1U0FtYllORnNZOWZlc2FrZVBuZldFWlFKb2Z5bk9GVXBZVVVUS0FVcDlOdHlBX0NuS21DazlINGlaT3M4Yjljc1hCbVJab2hESVFFYWZSa1RvdHM4QmZ30gGzA0FVX3lxTFBscERja0FjYmNtOEEtNXRjN1JRNF9WMHNZS2NRNFRuS2JmSVVqMGJXSEtORGdJMUh6cWxqdFdZSndvc0ZUMGJIb3JwWVFDVFIxNEQxT25FNGR5Nnk1eHY3V2s3YnlocTFvUVhkbi1TbG9PT3ZpNEVzazRRaW9wNGpiNjBGUEJCMm9ZT3cwWVlHa1NhMmNsOUMzTkZOdU1Bd3QwaU10VXRnUUtUM0FhOHNnNUtZY2dDdFh4azJPOTVaZHVQYjJLOWNLUmxlcGU2TkNzeUZYRmRWVF9pMXNHbElRRDJoMXVuNGVSWmZCNXBUYXRUMFVZWjhoZFlMX1pVUHBZUnNuWWJIUEEtOU5UQWg5YTVYLVhWMkJJSTB2cUE5QXBGMFZiTGNkZ2VucmtGUERFbDZZbTVpTWRnazhmSDdZRDVYbmo5RXJTQnkyQXR0VC1sME01SzA4a1k1SmlhVXlDMjIxVTdQaWY2VFJOOFBVSGlqb1pWSVcxRWozQWp1YWF0NzZoaW80SHBYZjlZWUJzdktGckxvc1ZpcDBLMW5Lc0VFSUFhSWhiVEZ1U1p5b3BtNA?oc=5",
+     "fuente": "La Verdad de Monagas"
+    }
+   ]
+  },
+  {
+   "id": "ad2031c2427b",
+   "titulo": "Del programa CLAP al petróleo de Pdvsa: Así operaba la red de Walid Badih El Hage y Alex Saab según EEUU",
+   "fuente": "2001 Online",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPLURaV0xLU1ZHb1VSN3NyZE1ySHJDRzBXWGtUT2hXNzRCMzBVY2hTdG9SNGZqQzRJUGFGLTVRcWg0MXJuSlphUmZPNkoyZ0hNR1FnWWM3Vi1ZZjYyV2xHSFNjaXRwOFMzTnRIdklNWHZsN010dnVBYm0zb0FNQ0RLdm5IMWxDNjB5N01kdVU3SW9hN2tFdHVLUHVkQW9EUGI1STN2cEhlQmpHUm53OHhFNVlGNzJtSzRFRkxyb0JFTnUzNDV3YUdBX3J5YUpLalBvVmttVVozT0xfUkVGN0ZMSWtGYw?oc=5",
+   "fecha": "2026-12-29T21:06+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Internacional",
+   "relacionados": []
+  }
+ ],
  "cuota": {
-  "fecha": "2026-12-29",
-  "llamadas": 28,
-  "notas": 85
+  "fecha": "2026-12-30",
+  "llamadas": 1,
+  "notas": 5
  },
  "ultima": {
-  "hora": "2026-12-29T23:32+00:00",
-  "titulares": 309,
-  "nuevos": 15,
-  "redactadas": 3,
+  "hora": "2026-12-30T00:17+00:00",
+  "titulares": 324,
+  "nuevos": 14,
+  "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "23:32:21 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "23:32:21 Fuente con problema: GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "23:32:21 309 titulares recientes; 15 nuevos a evaluar; 0 pendientes",
-   "23:32:22 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "23:32:22 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "23:32:29 Titular (9): El bolívar pierde 68,64% de su valor frente al dólar en 2026",
-   "23:32:29 Titular (8): Jefa de Estado: en primer cuatrimestre del 2027 se recuperarán 1.100 megavatios más del si",
-   "23:32:30 Titular (7): Pablo Zambrano desestimó que el Gobierno pague un «bono extra» por el momento"
+   "00:17:47 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "00:17:47 324 titulares recientes; 14 nuevos a evaluar; 0 pendientes",
+   "00:17:47 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "00:17:54 Titular (9): Venezuela proyecta alza en la producción petrolera y consolidación como hub energético par",
+   "00:17:54 Titular (7): Plan Venezuela Renace beneficia a más de 20.571 familias con créditos habitacionales",
+   "00:17:54 Titular (7): Delcy Rodríguez afirma que 2027 marcará el crecimiento y la recuperación económica de Vene",
+   "00:17:54 Titular (7): Clientes del BDT denuncian presuntas sustracciones de Bs. 1.000.000, el mismo monto report",
+   "00:17:55 Titular (6): Reducción arancelaria europea ratifica confianza en exportaciones e instituciones venezola"
   ]
  }
 }

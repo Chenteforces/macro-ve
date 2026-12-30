@@ -1,6 +1,62 @@
 {
- "generado": "2026-12-29T23:32+00:00",
+ "generado": "2026-12-30T00:17+00:00",
  "notas": [
+  {
+   "id": "ed591a28b829",
+   "tipo": "titular",
+   "titular": "Reducción arancelaria europea ratifica confianza en exportaciones e instituciones venezolanas",
+   "original": "Reducción arancelaria europea ratifica confianza en exportaciones e instituciones venezolanas",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 6,
+   "fuente": "Yvke Mundial",
+   "url": "https://radiomundial.com.ve/reduccion-arancelaria-europea-ratifica-confianza-en-exportaciones-e-instituciones-venezolanas/",
+   "publicado": "2026-12-30T00:09+00:00",
+   "generado": "2026-12-30T00:17+00:00",
+   "otros": []
+  },
+  {
+   "id": "170f6b384ea6",
+   "tipo": "titular",
+   "titular": "Venezuela proyecta alza en la producción petrolera y consolidación como hub energético para 2027",
+   "original": "Venezuela proyecta alza en la producción petrolera y consolidación como hub energético para 2027",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Yvke Mundial",
+   "url": "https://radiomundial.com.ve/venezuela-proyecta-alza-en-la-produccion-petrolera-y-consolidacion-como-hub-energetico-para-2027/",
+   "publicado": "2026-12-30T00:01+00:00",
+   "generado": "2026-12-30T00:17+00:00",
+   "otros": []
+  },
+  {
+   "id": "fbc32f722a90",
+   "tipo": "titular",
+   "titular": "Plan Venezuela Renace beneficia a más de 20.571 familias con créditos habitacionales",
+   "original": "Plan Venezuela Renace beneficia a más de 20.571 familias con créditos habitacionales",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "Yvke Mundial",
+   "url": "https://radiomundial.com.ve/plan-venezuela-renace-beneficia-a-mas-de-20-571-familias-con-creditos-habitacionales/",
+   "publicado": "2026-12-29T23:33+00:00",
+   "generado": "2026-12-30T00:17+00:00",
+   "otros": []
+  },
+  {
+   "id": "65cafb8c00df",
+   "tipo": "titular",
+   "titular": "Delcy Rodríguez afirma que 2027 marcará el crecimiento y la recuperación económica de Venezuela",
+   "original": "Delcy Rodríguez afirma que 2027 marcará el crecimiento y la recuperación económica de Venezuela",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 7,
+   "fuente": "Noticias24hrs.com.ve",
+   "url": "https://www.noticias24hrs.com.ve/delcy-rodriguez-afirma-que-2027-marcara-el-crecimiento-y-la-recuperacion-economica-de-venezuela/",
+   "publicado": "2026-12-29T23:30+00:00",
+   "generado": "2026-12-30T00:17+00:00",
+   "otros": []
+  },
   {
    "id": "e08eaa8595b3",
    "tipo": "titular",
@@ -71,6 +127,20 @@
    "url": "https://rnv.gob.ve/lara-cierra-2026-1973-toneladas-cafe-exportadas/",
    "publicado": "2026-12-29T22:14+00:00",
    "generado": "2026-12-29T22:49+00:00",
+   "otros": []
+  },
+  {
+   "id": "084265fb0345",
+   "tipo": "titular",
+   "titular": "Clientes del BDT denuncian presuntas sustracciones de Bs. 1.000.000, el mismo monto reportado en Bancaribe",
+   "original": "Clientes del BDT denuncian presuntas sustracciones de Bs. 1.000.000, el mismo monto reportado en Bancaribe",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "Arepa Tecnológica",
+   "url": "https://arepatecnologica.com/bdt-debitos-presunta-sustraccion-clientes/",
+   "publicado": "2026-12-29T21:55+00:00",
+   "generado": "2026-12-30T00:17+00:00",
    "otros": []
   },
   {
@@ -4188,76 +4258,6 @@
    "otros": [
     "Delcy Rodríguez resalta la recuperación económica y llama a la unión en su mensaje navideño (Extra News Mundo)"
    ]
-  },
-  {
-   "id": "1b7e1737b35e",
-   "tipo": "titular",
-   "titular": "EEUU quiere estrechar sus relaciones con Venezuela en 2027 con el petróleo en el centro de las negociaciones",
-   "original": "EEUU quiere estrechar sus relaciones con Venezuela en 2027 con el petróleo en el centro de las negociaciones",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "América Económica",
-   "url": "https://americaeconomica.com/noticia/venezuela/eeuu-quiere-estrechar-sus-relaciones-con-venezuela-en-2027-con-el-petroleo-en-el-centro-de-las-negociaciones.html",
-   "publicado": "2026-12-25T00:41+00:00",
-   "generado": "2026-12-25T00:52+00:00",
-   "otros": []
-  },
-  {
-   "id": "a1df7e036bb2",
-   "tipo": "titular",
-   "titular": "Pedro Tellechea, expresidente de PDVSA y exministro de Maduro, recibe arresto domiciliario",
-   "original": "Pedro Tellechea, expresidente de PDVSA y exministro de Maduro, recibe arresto domiciliario",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 8,
-   "fuente": "El Espectador",
-   "url": "https://www.elespectador.com/mundo/venezuela/pedro-tellechea-expresidente-de-pdvsa-y-exministro-de-maduro-recibe-arresto-domiciliario/",
-   "publicado": "2026-12-25T00:30+00:00",
-   "generado": "2026-12-25T01:57+00:00",
-   "otros": []
-  },
-  {
-   "id": "881bc734ae02",
-   "tipo": "titular",
-   "titular": "Presidenta (E) Delcy Rodríguez afirma que la economía venezolana está en expansión y proyecta duplicar su tamaño en cinco años",
-   "original": "Presidenta (E) Delcy Rodríguez afirma que la economía venezolana está en expansión y proyecta duplicar su tamaño en cinco años",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 8,
-   "fuente": "Noticias Venevisión",
-   "url": "https://noticiasvenevision.com/noticias/politica/presidenta-e-delcy-rodriguez-afirma-que-la-economia-venezolana-esta-en-expansion-y-proyecta-duplicar-su-tamano-en-cinco-anos",
-   "publicado": "2026-12-25T00:09+00:00",
-   "generado": "2026-12-25T00:52+00:00",
-   "otros": []
-  },
-  {
-   "id": "a353bff96b53",
-   "tipo": "titular",
-   "titular": "Mercado de valores del país cierra con balance altamente positivo",
-   "original": "Mercado de valores del país cierra con balance altamente positivo",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 8,
-   "fuente": "CiudadCCS",
-   "url": "http://ciudadccs.info/publicacion/55540",
-   "publicado": "2026-12-25T00:00+00:00",
-   "generado": "2026-12-25T17:11+00:00",
-   "otros": []
-  },
-  {
-   "id": "7a7fc24663e1",
-   "tipo": "titular",
-   "titular": "Comercio electrónico en Venezuela cierra 2026 con cifras récord",
-   "original": "Comercio electrónico en Venezuela cierra 2026 con cifras récord",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "Diario Primicia",
-   "url": "https://primicia.com.ve/economia/comercio-electronico-en-venezuela-cierra-2026-con-cifras-record/",
-   "publicado": "2026-12-24T23:49+00:00",
-   "generado": "2026-12-24T23:51+00:00",
-   "otros": []
   }
  ]
 }
