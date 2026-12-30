@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "c658e34e101a": "2026-12-26T22:29+00:00",
-  "a3728459d895": "2026-12-26T22:29+00:00",
-  "ad44914ef585": "2026-12-26T22:29+00:00",
-  "6bef2d289bd2": "2026-12-26T22:29+00:00",
-  "adfc00eaf335": "2026-12-26T22:29+00:00",
-  "fbbadadcbf6a": "2026-12-26T22:29+00:00",
-  "f97ff0e26223": "2026-12-26T22:29+00:00",
-  "01a30effc234": "2026-12-26T22:29+00:00",
-  "a7ae1d6ef8fd": "2026-12-26T22:29+00:00",
-  "70c43971193e": "2026-12-26T22:29+00:00",
   "fa79953631da": "2026-12-26T23:02+00:00",
   "66963a8b52b3": "2026-12-26T23:02+00:00",
   "693cc4941bc0": "2026-12-26T23:02+00:00",
@@ -1459,66 +1449,25 @@
   "95fc7aa07c25": "2026-12-30T22:13+00:00",
   "1601e335a8a4": "2026-12-30T22:13+00:00",
   "d28e97acbe3d": "2026-12-30T22:13+00:00",
-  "1a8d425e1df2": "2026-12-30T22:13+00:00"
+  "1a8d425e1df2": "2026-12-30T22:13+00:00",
+  "79efee1dbff4": "2026-12-30T22:54+00:00",
+  "9190d8b4a8c5": "2026-12-30T22:54+00:00",
+  "4226936cab4f": "2026-12-30T22:54+00:00",
+  "60d76f11c05d": "2026-12-30T22:54+00:00",
+  "4fad48a87c7f": "2026-12-30T22:54+00:00",
+  "680b78aeeb38": "2026-12-30T22:54+00:00",
+  "7e102a20a5c2": "2026-12-30T22:54+00:00",
+  "4cc1928eccbb": "2026-12-30T22:54+00:00",
+  "bf8462af5c44": "2026-12-30T22:54+00:00",
+  "e73842136a68": "2026-12-30T22:54+00:00",
+  "233579538f69": "2026-12-30T22:54+00:00",
+  "b0bdae4a02bb": "2026-12-30T22:54+00:00",
+  "306ac4808b74": "2026-12-30T22:54+00:00",
+  "6da15eb7db4b": "2026-12-30T22:54+00:00",
+  "cd85681e1a98": "2026-12-30T22:54+00:00",
+  "95786abacebb": "2026-12-30T22:54+00:00"
  },
  "pendientes": [
-  {
-   "id": "1408fc88573a",
-   "titulo": "Usuarios reportan fallas en bancos de Venezuela este 30 de diciembre",
-   "fuente": "Primera Edición Col",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS1FWbGRQaW55TGZhWHQwa2tVS3pIOHl0ZkdXelpkLW9aSHJYSDdmZWtwRG80TEtuWHc4clkyQ2xaVmNWSmRraDhLSkdJV0RlczQ1bXV3ZGx1djFVaUlscEpLRmxST0R0MTBndm5vQ0VON2VIQVNqUWNMT2VSMW54S0lpM1NudkhmWV8tSXZ6ZU5WYmg5R2dTajd6VVdMbjN6?oc=5",
-   "fecha": "2026-12-30T19:57+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Finanzas y banca",
-   "relacionados": []
-  },
-  {
-   "id": "08a8c4bdd723",
-   "titulo": "Planes de los gremios empresariales y productivos del país para el 2027: conozca lo más resaltante",
-   "fuente": "2001 Online",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObHY2bGZXbGtWZXdyb3JLMVJ0X3J5cFl4YkJWV0s0TGg3S3ZZNWlrSWpYT1pUZHItbDh3SXpkcG4xVUY4WTE3aExLcy15QXBfVzdfcFRUb000VkhXMXcyaFlXZmVPOWV5MXZRbXp6dlRYdUZvN1V2UkZteFJKSFdQWWhWRVdCejM4V0VlYmdrc2YtTTlDQlBKWGlpbVJpYy1sdEhaWm5wQnRqdWc2OFpNYVhORzFrYk84SWF4WXlsVzg5eWdoejMyNGl0ci13UmM2VjRDWXFzS0M5Szdnbk5N?oc=5",
-   "fecha": "2026-12-30T18:54+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Empresas e inversión",
-   "relacionados": []
-  },
-  {
-   "id": "6df42ecfe649",
-   "titulo": "CatraCentro denuncia insuficiencia de gasoil para transporte de carga",
-   "fuente": "Diario Versión Final",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV2NDcmJhdHk4U3Fud0lwekd3M2h0TDFhRm9HOWk5MDZPZmQ5N1lPWDJ1UHYyd1JUOVlpUWpVN0hmM2Q0bXNzNjdIdk1HSWtsQl9IZDBVckxRMEFzX19tNURiSWxGaF9JLWRCVlhXVThVQ1JTMFBCalB2bWlDSVpYbkxqbjFjVnYtbjRHMnk2bXliZWU2dHdzWHJ6Skhrd0J0T01RNWlmV2dOVXUyU1l3di1QX256TFpr?oc=5",
-   "fecha": "2026-12-30T18:02+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Petróleo y energía",
-   "relacionados": []
-  },
-  {
-   "id": "79cc5070b560",
-   "titulo": "El dólar BCV supera los 950 bolívares en los últimos días de 2026 | La TV Calle",
-   "fuente": "Howl.Link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA4cEF2LUpUWk1wM1FMRmtGVkFBdnQ5TlNQbFNPYkx5X3VJcHVwZkk4dDRRbW5xaXpUcnln?oc=5",
-   "fecha": "2026-12-30T17:11+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Cambiario",
-   "relacionados": [
-    "Dólar BCV superó nueva barrera y así cerró este 29Dic (Alnavío)"
-   ],
-   "alternas": [
-    {
-     "titulo": "Dólar BCV superó nueva barrera y así cerró este 29Dic",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JOVIzMnotVHRIYkl4OHdETkJLWTNaUTlxOVgyVVAwSjlPU0U3YU1fZ2ZMRVNNZW9WbHAwWHh5NlFQdmE1a2RnbnNYM2owMGVzVk5ITHNkQ1Q5M1c4dnNVelB4ZDFfQXpmbjdpT3JnZW9zNUJqVUlROFRxNTdHQQ?oc=5",
-     "fuente": "Alnavío"
-    }
-   ]
-  },
   {
    "id": "bae77d7ea02f",
    "titulo": "Plataformas de financiamiento e intercambio: el nuevo sostén de la economía cotidiana en Venezuela",
@@ -1642,28 +1591,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-30",
-  "llamadas": 28,
-  "notas": 82
+  "llamadas": 29,
+  "notas": 87
  },
  "ultima": {
-  "hora": "2026-12-30T22:13+00:00",
-  "titulares": 306,
-  "nuevos": 29,
+  "hora": "2026-12-30T22:54+00:00",
+  "titulares": 307,
+  "nuevos": 16,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "22:13:56 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "22:13:56 306 titulares recientes; 29 nuevos a evaluar; 13 pendientes",
-   "22:13:56 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "22:13:57 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "22:14:48 Titular (9): Devaluación sin freno: dólar BCV cierra 2026 en Bs. 950,77 y volverá a cotizar el 4 de ene",
-   "22:14:48 Titular (8): Segunda planta flotante de 120 MW llegará en enero",
-   "22:14:48 Titular (7): Más de 2,4 millones de emprendedores fueron formalizados en 2026",
-   "22:14:49 Titular (6): #EnVideo📹| La presidenta del Fondo Nacional para los Emprendimientos (FONAEM), Maryury Bar",
-   "22:14:49 Titular (6): Sector avícola colombiano abrirá exportaciones a EE.UU. y proyecta entrar a Venezuela en 2"
+   "22:54:57 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "22:54:57 307 titulares recientes; 16 nuevos a evaluar; 14 pendientes",
+   "22:54:57 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "22:55:04 Titular (7): Comercio en Venezuela consolidó su expansión en 18 estados durante 2026 (+Ansa)",
+   "22:55:05 Titular (6): Usuarios reportan fallas en bancos de Venezuela este 30 de diciembre",
+   "22:55:05 Titular (6): Planes de los gremios empresariales y productivos del país para el 2027: conozca lo más re",
+   "22:55:05 Titular (6): CatraCentro denuncia insuficiencia de gasoil para transporte de carga",
+   "22:55:06 Titular (6): El dólar BCV supera los 950 bolívares en los últimos días de 2026 | La TV Calle"
   ]
  }
 }
