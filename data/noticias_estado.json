@@ -1,11 +1,5 @@
 {
  "vistos": {
-  "3ea884a4cdd3": "2026-12-26T04:05+00:00",
-  "e44d449ad4de": "2026-12-26T04:05+00:00",
-  "0f0737534805": "2026-12-26T04:05+00:00",
-  "bcacaeedf959": "2026-12-26T04:05+00:00",
-  "d2d1bf041136": "2026-12-26T04:05+00:00",
-  "94dd309af609": "2026-12-26T04:05+00:00",
   "b7851f83dea4": "2026-12-26T04:58+00:00",
   "1e09c42b4427": "2026-12-26T04:58+00:00",
   "9ba4d446aed5": "2026-12-26T04:58+00:00",
@@ -1452,31 +1446,30 @@
   "f588e2f22a29": "2026-12-30T03:36+00:00",
   "2f0536cb256e": "2026-12-30T03:36+00:00",
   "269569ea1570": "2026-12-30T03:36+00:00",
-  "0b7eb3786506": "2026-12-30T03:36+00:00"
+  "0b7eb3786506": "2026-12-30T03:36+00:00",
+  "467ea624b7e1": "2026-12-30T04:39+00:00",
+  "c924d65bd0ef": "2026-12-30T04:39+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-30",
-  "llamadas": 5,
-  "notas": 18
+  "llamadas": 6,
+  "notas": 19
  },
  "ultima": {
-  "hora": "2026-12-30T03:36+00:00",
-  "titulares": 325,
-  "nuevos": 6,
-  "redactadas": 3,
+  "hora": "2026-12-30T04:39+00:00",
+  "titulares": 324,
+  "nuevos": 2,
+  "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "03:36:51 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "03:36:51 325 titulares recientes; 6 nuevos a evaluar; 2 pendientes",
-   "03:36:51 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "03:36:52 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "03:36:58 Titular (6): Colombia anunció avances para exportar pollo y huevos a EEUU y Venezuela",
-   "03:36:58 Titular (6): Del programa CLAP al petróleo de Pdvsa: Así operaba la red de Walid Badih El Hage y Alex S",
-   "03:36:58 Titular (6): Fedecámaras Monagas propone convertir Zona Industrial de Maturín en planta termoeléctrica"
+   "04:39:34 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "04:39:34 324 titulares recientes; 2 nuevos a evaluar; 0 pendientes",
+   "04:39:34 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "04:39:40 Titular (7): El Renacer Bursátil de Venezuela: Sinergia entre el Mercado Tradicional, la Descentralizac"
   ]
  }
 }

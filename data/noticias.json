@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-30T03:36+00:00",
+ "generado": "2026-12-30T04:39+00:00",
  "notas": [
+  {
+   "id": "467ea624b7e1",
+   "tipo": "titular",
+   "titular": "El Renacer Bursátil de Venezuela: Sinergia entre el Mercado Tradicional, la Descentralización y el Capital Global Rumbo a 2027",
+   "original": "El Renacer Bursátil de Venezuela: Sinergia entre el Mercado Tradicional, la Descentralización y el Capital Global Rumbo a 2027",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "EL UNIVERSAL",
+   "url": "https://www.eluniversal.com/el-universal/248219/el-renacer-bursatil-de-venezuela-sinergia-entre-el-mercado-tradicional-la-descentralizacion-y-el-a",
+   "publicado": "2026-12-30T04:09+00:00",
+   "generado": "2026-12-30T04:39+00:00",
+   "otros": []
+  },
   {
    "id": "d765102d5f18",
    "tipo": "titular",
@@ -4242,20 +4256,6 @@
    "url": "https://lanacionweb.com/opinion/venezuela-ante-2027-crecer-no-es-suficiente-para-recuperar-una-economia/",
    "publicado": "2026-12-25T10:56+00:00",
    "generado": "2026-12-25T11:24+00:00",
-   "otros": []
-  },
-  {
-   "id": "9f7737b37d23",
-   "tipo": "titular",
-   "titular": "Dólar Binance en Venezuela hoy: 1106.9 bolívares y brecha de 16.64%",
-   "original": "Dólar Binance en Venezuela hoy: 1106.9 bolívares y brecha de 16.64%",
-   "resumen": "",
-   "categoria": "Cambiario",
-   "puntaje": 7,
-   "fuente": "Criptotendencias",
-   "url": "https://www.criptotendencias.com/stablecoins/dolar-binance-hoy-venezuela-25-diciembre-2026/",
-   "publicado": "2026-12-25T10:31+00:00",
-   "generado": "2026-12-25T17:11+00:00",
    "otros": []
   }
  ]
