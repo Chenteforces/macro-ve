@@ -1,32 +1,5 @@
 {
  "vistos": {
-  "5848f8c6879c": "2026-12-26T14:06+00:00",
-  "9449767654d6": "2026-12-26T14:06+00:00",
-  "2a89f4bab8c4": "2026-12-26T14:06+00:00",
-  "1a2403062fab": "2026-12-26T14:06+00:00",
-  "08178dc28171": "2026-12-26T14:06+00:00",
-  "9a582b276e78": "2026-12-26T14:06+00:00",
-  "58e0ec09ea2e": "2026-12-26T14:06+00:00",
-  "0e99afdfc42a": "2026-12-26T14:06+00:00",
-  "73bec345cd48": "2026-12-26T14:06+00:00",
-  "5db77769f793": "2026-12-26T14:06+00:00",
-  "372a75231001": "2026-12-26T14:49+00:00",
-  "6dc9d6f03b62": "2026-12-26T14:49+00:00",
-  "91098bf1b510": "2026-12-26T14:49+00:00",
-  "17c160fb1953": "2026-12-26T14:49+00:00",
-  "1bdccaee1b13": "2026-12-26T14:49+00:00",
-  "14ee36adcdbc": "2026-12-26T14:49+00:00",
-  "cdb68fa1d56d": "2026-12-26T14:49+00:00",
-  "649c5917cc7e": "2026-12-26T14:49+00:00",
-  "b3e3ebcc59d7": "2026-12-26T14:49+00:00",
-  "1037289b62cd": "2026-12-26T14:49+00:00",
-  "3de5b3541960": "2026-12-26T14:49+00:00",
-  "477902326220": "2026-12-26T14:49+00:00",
-  "ba56f46f239a": "2026-12-26T14:49+00:00",
-  "6dca3235108c": "2026-12-26T14:49+00:00",
-  "16c7858f87a3": "2026-12-26T14:49+00:00",
-  "04fa6af766c8": "2026-12-26T14:49+00:00",
-  "9b59da422c35": "2026-12-26T14:49+00:00",
   "f011a03887c8": "2026-12-26T15:30+00:00",
   "5bf4c5e36e62": "2026-12-26T15:30+00:00",
   "1a4fce67a1ac": "2026-12-26T15:30+00:00",
@@ -1443,29 +1416,41 @@
   "97f6668c2f69": "2026-12-30T13:56+00:00",
   "f39091b19f5c": "2026-12-30T13:56+00:00",
   "879e018c8581": "2026-12-30T13:56+00:00",
-  "352ec2e781a3": "2026-12-30T13:56+00:00"
+  "352ec2e781a3": "2026-12-30T13:56+00:00",
+  "70ed721b6a39": "2026-12-30T14:49+00:00",
+  "6669d371567f": "2026-12-30T14:49+00:00",
+  "06629c20fd97": "2026-12-30T14:49+00:00",
+  "6308fb41cd27": "2026-12-30T14:49+00:00",
+  "96ea85c97689": "2026-12-30T14:49+00:00",
+  "a7801dc8323c": "2026-12-30T14:49+00:00",
+  "a00e5636b439": "2026-12-30T14:49+00:00",
+  "847feb62d089": "2026-12-30T14:49+00:00",
+  "bbd1e2dcd0c1": "2026-12-30T14:49+00:00",
+  "c7ac64192089": "2026-12-30T14:49+00:00",
+  "9f19fde2c54d": "2026-12-30T14:49+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-30",
-  "llamadas": 15,
-  "notas": 34
+  "llamadas": 16,
+  "notas": 37
  },
  "ultima": {
-  "hora": "2026-12-30T13:56+00:00",
-  "titulares": 297,
-  "nuevos": 10,
-  "redactadas": 2,
+  "hora": "2026-12-30T14:49+00:00",
+  "titulares": 291,
+  "nuevos": 11,
+  "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "13:56:16 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "13:56:16 297 titulares recientes; 10 nuevos a evaluar; 0 pendientes",
-   "13:56:16 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "13:56:30 Titular (7): Más de 130 nuevos supermercados marcan el cierre comercial de 2026",
-   "13:56:31 Titular (7): Venezuela estudia convertirse en centro regional de carga aérea en Latinoamérica"
+   "14:49:39 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "14:49:39 291 titulares recientes; 11 nuevos a evaluar; 0 pendientes",
+   "14:49:39 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "14:49:52 Titular (8): 2027: año del avance político y petrolero",
+   "14:49:52 Titular (7): El dilema de la liquidez en Venezuela: por quÃ© el secado monetario desde 2019 no fue solo",
+   "14:49:52 Titular (7): Comercio de Valencia cierra el año con aumento de 4,8% en las ventas por volumen"
   ]
  }
 }
