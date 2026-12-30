@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "0ea93cd5921e": "2026-12-26T18:40+00:00",
-  "194e9cc110a8": "2026-12-26T18:40+00:00",
-  "e3a1b6ca08b0": "2026-12-26T18:40+00:00",
-  "ec0e4d1e1c9b": "2026-12-26T18:40+00:00",
-  "d6a2e2ece403": "2026-12-26T18:40+00:00",
-  "124054e987d2": "2026-12-26T18:40+00:00",
-  "c43136632a2d": "2026-12-26T18:40+00:00",
-  "30a236f321a6": "2026-12-26T18:40+00:00",
-  "b2e81843dc13": "2026-12-26T18:40+00:00",
-  "01163ca81986": "2026-12-26T18:40+00:00",
-  "a02daab7e971": "2026-12-26T18:40+00:00",
-  "a4db78968e65": "2026-12-26T18:40+00:00",
-  "53085819fa5a": "2026-12-26T18:40+00:00",
-  "acade1b212f2": "2026-12-26T18:40+00:00",
-  "469c97efe090": "2026-12-26T18:40+00:00",
   "3b003df1a6b1": "2026-12-26T19:23+00:00",
   "5c222f8f703d": "2026-12-26T19:23+00:00",
   "674ff40a166b": "2026-12-26T19:23+00:00",
@@ -1446,43 +1431,47 @@
   "9ff75663f501": "2026-12-30T18:10+00:00",
   "95b3edd16d18": "2026-12-30T18:10+00:00",
   "6e3133b8c107": "2026-12-30T18:10+00:00",
-  "518269d20dc7": "2026-12-30T18:10+00:00"
+  "518269d20dc7": "2026-12-30T18:10+00:00",
+  "45f74927dd51": "2026-12-30T19:07+00:00",
+  "08a8c4bdd723": "2026-12-30T19:07+00:00",
+  "b11752921e5e": "2026-12-30T19:07+00:00",
+  "81157d3f2704": "2026-12-30T19:07+00:00",
+  "31ff8b830fd3": "2026-12-30T19:07+00:00",
+  "638647484aaa": "2026-12-30T19:07+00:00",
+  "9b4f81872a5f": "2026-12-30T19:07+00:00",
+  "d6569a4e53c2": "2026-12-30T19:07+00:00",
+  "505e1133f8d6": "2026-12-30T19:07+00:00",
+  "b0aab5d89f3e": "2026-12-30T19:07+00:00",
+  "6df42ecfe649": "2026-12-30T19:07+00:00",
+  "61679d5b0f34": "2026-12-30T19:07+00:00",
+  "1ab703f29b4a": "2026-12-30T19:07+00:00",
+  "298561c1b497": "2026-12-30T19:07+00:00",
+  "5b126903d0e2": "2026-12-30T19:07+00:00",
+  "81194f276b95": "2026-12-30T19:07+00:00"
  },
  "pendientes": [
   {
-   "id": "55ddb719fbcb",
-   "titulo": "#EnVideo📹| Ministro para la Energía Eléctrica, Ricardo Gómez, destacó que las políticas actuales permiten concretar acuerdos con importantes empresas tras un periodo complejo para acceder a repuestos e insumos en el sector. Aseguró que, además del c",
-   "fuente": "Instagram",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GRUVoWW1TWXNjUGVlNjlTWjlJYUUxWHNHV3llT3otM2RTSHNlZEVCclNOSWY5NjlYRm9neENYbU5IdjhHc2pCZ1B1WVBFZklxWGhJTHdn?oc=5",
-   "fecha": "2026-12-30T13:22+00:00",
+   "id": "08a8c4bdd723",
+   "titulo": "Planes de los gremios empresariales y productivos del país para el 2027: conozca lo más resaltante",
+   "fuente": "2001 Online",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObHY2bGZXbGtWZXdyb3JLMVJ0X3J5cFl4YkJWV0s0TGg3S3ZZNWlrSWpYT1pUZHItbDh3SXpkcG4xVUY4WTE3aExLcy15QXBfVzdfcFRUb000VkhXMXcyaFlXZmVPOWV5MXZRbXp6dlRYdUZvN1V2UkZteFJKSFdQWWhWRVdCejM4V0VlYmdrc2YtTTlDQlBKWGlpbVJpYy1sdEhaWm5wQnRqdWc2OFpNYVhORzFrYk84SWF4WXlsVzg5eWdoejMyNGl0ci13UmM2VjRDWXFzS0M5Szdnbk5N?oc=5",
+   "fecha": "2026-12-30T18:54+00:00",
    "resumen": "",
    "gn": true,
-   "puntaje": 7,
-   "categoria": "Petróleo y energía",
-   "relacionados": []
-  },
-  {
-   "id": "f731140414a6",
-   "titulo": "Lo que hay que saber sobre 2026 y 2027, según el economista Manuel Sutherland",
-   "fuente": "Radio Fe y Alegría Noticias",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWmNoRUN0ME5UeXR3elVIRnpMSFNIMUJSTC1XOWJwNkRMN2hRWWVXSW1Jb3BlX3FaLWtJWVNoUFlNSFRuMUxVUmZIWHF2bmFIVlZpNVRSV3UxRDhQQnFWQ0NzaDBJVHFBZnJCYURENHdyVG0yQWhoclNsUkJuNGV1aWtVTmFpR2YwYzVSc2lNVzlwUTFrX3o3RWREZWdWaHItU2E4cnhDYkU5UERHZ0NnRnZNM3BIU2h40gG4AUFVX3lxTE1aY2hFQ3QwTlR5dHd6VUhGekxIU0gxQlJMLVc5YnA2REw3aFFZZVdJbUlvcGVfcVota0lZU2hQWU1IVG4xTFVSZkhYcXZuYUhWVmk1VFJXdTFEOFBCcVZDQ3NoMElUcUFmckJhREQ0d3JUbTJBaGhyU2xSQm40ZXVpa1VOYWlHZjBjNVJzaU1XOXBRMWtfejdFZERlZ1Zoci1TYThyeENiRTlQREdnQ2dGdk0zcEhTaHg?oc=5",
-   "fecha": "2026-12-30T04:11+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Política económica",
-   "relacionados": []
-  },
-  {
-   "id": "ec7c0166444c",
-   "titulo": "CVG celebra su 66.º aniversario con récords de exportación, reactivación industrial y obras sociales",
-   "fuente": "Radio Nacional de Venezuela - RNV",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PbHpuWFU1a3lhY1VIdHF4d3RKYXpkMmNKUmN0eEVuZlZZOFZkVXRmanNOdVd5Uy1YYjhkN3NQWVhLazJuRHNrU0VJbUViMlg2YjdhZkFrMmJNeXBCV0ExVmxyU1lMRmRoSHU0TWg1MjJ4ODdGVVhrZlMwbnd5azg?oc=5",
-   "fecha": "2026-12-29T22:08+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
+   "puntaje": 6,
    "categoria": "Empresas e inversión",
+   "relacionados": []
+  },
+  {
+   "id": "6df42ecfe649",
+   "titulo": "CatraCentro denuncia insuficiencia de gasoil para transporte de carga",
+   "fuente": "Diario Versión Final",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV2NDcmJhdHk4U3Fud0lwekd3M2h0TDFhRm9HOWk5MDZPZmQ5N1lPWDJ1UHYyd1JUOVlpUWpVN0hmM2Q0bXNzNjdIdk1HSWtsQl9IZDBVckxRMEFzX19tNURiSWxGaF9JLWRCVlhXVThVQ1JTMFBCalB2bWlDSVpYbkxqbjFjVnYtbjRHMnk2bXliZWU2dHdzWHJ6Skhrd0J0T01RNWlmV2dOVXUyU1l3di1QX256TFpr?oc=5",
+   "fecha": "2026-12-30T18:02+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Petróleo y energía",
    "relacionados": []
   },
   {
@@ -1605,27 +1594,29 @@
  ],
  "cuota": {
   "fecha": "2026-12-30",
-  "llamadas": 22,
-  "notas": 57
+  "llamadas": 23,
+  "notas": 62
  },
  "ultima": {
-  "hora": "2026-12-30T18:10+00:00",
-  "titulares": 297,
-  "nuevos": 18,
+  "hora": "2026-12-30T19:07+00:00",
+  "titulares": 271,
+  "nuevos": 16,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'Venezuela exportaciones OR importaciones OR aranceles': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "18:10:18 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "18:10:18 297 titulares recientes; 18 nuevos a evaluar; 15 pendientes",
-   "18:10:19 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "18:10:28 Titular (8): Fedecámaras proyecta «mayores oportunidades» en 2027 en Europa tras retorno al SGP",
-   "18:10:28 Titular (8): Ley de Amnistía Tributaria busca incentivar la formalización de contribuyentes y aumentar ",
-   "18:10:28 Titular (7): Sistema Patria paga segunda parte del ingreso integral a trabajadores activos: este es el ",
-   "18:10:28 Titular (7): Fedecámaras destaca que acuerdo con la UE servirá para estabilizar y modernizar la economí",
-   "18:10:29 Titular (7): Venezuela lidera el crecimiento económico de América Latina 2026"
+   "19:07:56 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "19:07:56 Fuente con problema: GN 'Venezuela exportaciones OR importaciones OR aranceles': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "19:07:56 271 titulares recientes; 16 nuevos a evaluar; 12 pendientes",
+   "19:07:56 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "19:08:09 Titular (9): BID anuncia nueva etapa con Venezuela para impulsar inversiones, oportunidades y bienestar",
+   "19:08:09 Titular (9): Trump intervino en Venezuela y tomó el control del país",
+   "19:08:09 Titular (7): #EnVideo📹| Ministro para la Energía Eléctrica, Ricardo Gómez, destacó que las políticas ac",
+   "19:08:09 Titular (7): Lo que hay que saber sobre 2026 y 2027, según el economista Manuel Sutherland",
+   "19:08:09 Titular (7): CVG celebra su 66.º aniversario con récords de exportación, reactivación industrial y obra"
   ]
  }
 }

@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-30T18:10+00:00",
+ "generado": "2026-12-30T19:07+00:00",
  "notas": [
+  {
+   "id": "b11752921e5e",
+   "tipo": "titular",
+   "titular": "BID anuncia nueva etapa con Venezuela para impulsar inversiones, oportunidades y bienestar",
+   "original": "BID anuncia nueva etapa con Venezuela para impulsar inversiones, oportunidades y bienestar",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 9,
+   "fuente": "EL UNIVERSAL",
+   "url": "https://www.eluniversal.com/economia/248270/bid-anuncia-nueva-etapa-con-venezuela-para-impulsar-inversiones-oportunidades-y-bienestar",
+   "publicado": "2026-12-30T18:50+00:00",
+   "generado": "2026-12-30T19:07+00:00",
+   "otros": []
+  },
   {
    "id": "9fa5a5490c08",
    "tipo": "titular",
@@ -318,6 +332,20 @@
    "otros": []
   },
   {
+   "id": "55ddb719fbcb",
+   "tipo": "titular",
+   "titular": "#EnVideo📹| Ministro para la Energía Eléctrica, Ricardo Gómez, destacó que las políticas actuales permiten concretar acuerdos con importantes empresas tras un periodo complejo para acceder a repuestos e insumos en el sector. Aseguró que, además del c",
+   "original": "#EnVideo📹| Ministro para la Energía Eléctrica, Ricardo Gómez, destacó que las políticas actuales permiten concretar acuerdos con importantes empresas tras un periodo complejo para acceder a repuestos e insumos en el sector. Aseguró que, además del c",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 7,
+   "fuente": "Instagram",
+   "url": "https://www.instagram.com/reel/Dhkv3U5y8DU/",
+   "publicado": "2026-12-30T13:22+00:00",
+   "generado": "2026-12-30T19:07+00:00",
+   "otros": []
+  },
+  {
    "id": "e90352bbadce",
    "tipo": "titular",
    "titular": "Aarón Olmos: BCV colocó 1,7 veces sus reservas en dólares en 2026 sin cerrar la brecha",
@@ -472,6 +500,20 @@
    "otros": []
   },
   {
+   "id": "f731140414a6",
+   "tipo": "titular",
+   "titular": "Lo que hay que saber sobre 2026 y 2027, según el economista Manuel Sutherland",
+   "original": "Lo que hay que saber sobre 2026 y 2027, según el economista Manuel Sutherland",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 7,
+   "fuente": "Radio Fe y Alegría Noticias",
+   "url": "https://www.radiofeyalegrianoticias.com/lo-que-hay-que-saber-sobre-2026-y-2027-segun-el-economista-manuel-sutherland/",
+   "publicado": "2026-12-30T04:11+00:00",
+   "generado": "2026-12-30T19:07+00:00",
+   "otros": []
+  },
+  {
    "id": "467ea624b7e1",
    "tipo": "titular",
    "titular": "El Renacer Bursátil de Venezuela: Sinergia entre el Mercado Tradicional, la Descentralización y el Capital Global Rumbo a 2027",
@@ -584,6 +626,20 @@
    "url": "https://radiomundial.com.ve/venezuela-proyecta-alza-en-la-produccion-petrolera-y-consolidacion-como-hub-energetico-para-2027/",
    "publicado": "2026-12-30T00:01+00:00",
    "generado": "2026-12-30T00:17+00:00",
+   "otros": []
+  },
+  {
+   "id": "81194f276b95",
+   "tipo": "titular",
+   "titular": "Trump intervino en Venezuela y tomó el control del país",
+   "original": "Trump intervino en Venezuela y tomó el control del país",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 9,
+   "fuente": "La Razón de México",
+   "url": "https://www.razon.com.mx/mundo/2026/12/30/trump-intervino-en-venezuela-y-tomo-el-control-del-pais/",
+   "publicado": "2026-12-30T00:00+00:00",
+   "generado": "2026-12-30T19:07+00:00",
    "otros": []
   },
   {
@@ -742,6 +798,20 @@
    "url": "https://rnv.gob.ve/lara-cierra-2026-1973-toneladas-cafe-exportadas/",
    "publicado": "2026-12-29T22:14+00:00",
    "generado": "2026-12-29T22:49+00:00",
+   "otros": []
+  },
+  {
+   "id": "ec7c0166444c",
+   "tipo": "titular",
+   "titular": "CVG celebra su 66.º aniversario con récords de exportación, reactivación industrial y obras sociales",
+   "original": "CVG celebra su 66.º aniversario con récords de exportación, reactivación industrial y obras sociales",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "Radio Nacional de Venezuela - RNV",
+   "url": "https://rnv.gob.ve/cvg-celebra-66-anos-records-exportacion-obras-sociales/",
+   "publicado": "2026-12-29T22:08+00:00",
+   "generado": "2026-12-30T19:07+00:00",
    "otros": []
   },
   {
@@ -4183,76 +4253,6 @@
    "url": "https://eldiario.com/2026/12/26/venezuela-economia-2027/",
    "publicado": "2026-12-26T13:30+00:00",
    "generado": "2026-12-26T14:06+00:00",
-   "otros": []
-  },
-  {
-   "id": "aa705535806e",
-   "tipo": "titular",
-   "titular": "Personal del Metro de Caracas recibió bonos por aproximadamente $400",
-   "original": "Personal del Metro de Caracas recibió bonos por aproximadamente $400",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 7,
-   "fuente": "SandyAveledo.Net",
-   "url": "https://sandyaveledo.net/personal-del-metro-de-caracas-recibio-bonos-por-aproximadamente-400/",
-   "publicado": "2026-12-26T13:08+00:00",
-   "generado": "2026-12-26T13:21+00:00",
-   "otros": []
-  },
-  {
-   "id": "e9d3838307f1",
-   "tipo": "titular",
-   "titular": "Arrestan en EE.UU. a Walid Badih El Hage Hage, socio de Alex Saab vinculado al canje de alimentos por petróleo",
-   "original": "Arrestan en EE.UU. a Walid Badih El Hage Hage, socio de Alex Saab vinculado al canje de alimentos por petróleo",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 6,
-   "fuente": "AlbertoNews",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVGN5ZXBMcjRpR2tIcUVTWHo5M3ZHeGJtYldNTDdsLXBvY1NOcGVzQWFaM2JOeGJjZE1kckI2aEEtZzRpUHpKQUQ1Y1llclBfZnMxMFdHOWk1NjA2RVlKSy1XVDBNZWVvb1didk4wSGdkYWstSG9BLVlwMWlaSGoxOGVKVHhSYVYyRFRsb3dySzhDRHVpVkRFX2JrTl9waUNpLUtzYVhmcHJOaVRHdWJZenloNkVxVVh2VjhnS0ZiNXFObXJoYzBURlVqWERvSWFBTDkySmNOOVZZWVk4QTc5cEVBandIa04tdXFMQQ?oc=5",
-   "publicado": "2026-12-26T13:03+00:00",
-   "generado": "2026-12-26T13:21+00:00",
-   "otros": []
-  },
-  {
-   "id": "1037289b62cd",
-   "tipo": "titular",
-   "titular": "Banca venezolana reactivará atención presencial en taquillas este lunes 28 de diciembre",
-   "original": "Banca venezolana reactivará atención presencial en taquillas este lunes 28 de diciembre",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 7,
-   "fuente": "La Otra Versión",
-   "url": "https://laotraversion.net/banca-venezolana-reactivara-atencion-presencial-en-taquillas-este-lunes-28-de-diciembre/",
-   "publicado": "2026-12-26T12:44+00:00",
-   "generado": "2026-12-26T14:49+00:00",
-   "otros": []
-  },
-  {
-   "id": "477902326220",
-   "tipo": "titular",
-   "titular": "Valor del dólar y euro BCV para hoy 26 de diciembre: cotización para los próximos días",
-   "original": "Valor del dólar y euro BCV para hoy 26 de diciembre: cotización para los próximos días",
-   "resumen": "",
-   "categoria": "Cambiario",
-   "puntaje": 9,
-   "fuente": "Venezuela Informa Hoy",
-   "url": "https://venezuelainformahoy.com/valor-del-dolar-y-euro-bcv-para-hoy-26-de-diciembre/",
-   "publicado": "2026-12-26T12:12+00:00",
-   "generado": "2026-12-26T14:49+00:00",
-   "otros": []
-  },
-  {
-   "id": "719c6e56d460",
-   "tipo": "titular",
-   "titular": "El Gobierno Nacional comete peculado con el Fondo de Pensiones de los Jubilados Petroleros",
-   "original": "El Gobierno Nacional comete peculado con el Fondo de Pensiones de los Jubilados Petroleros",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 6,
-   "fuente": "Aporrea",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xZGZnMXlkdnM1bmNmTHpuck9wTXlzUnhDc01qeE85alhhWjczd2xKRlJjWklYVklzbzZVcG5NZU42SV9DOXA5SGFBMHJWTjFDU01PLTM2QXJrbVRIV2fSAWNBVV95cUxNUzA5aEhTaGNUY2xaNW9pY0lMRGNrX3ltLXJ6N0gtZXhKTDQwRy1MZ1kyTGptbHhteWdmWGlXNUE3RUNGLVcxM1hYbldRaWVXeHZHckttTkNQZVlLX040M1U0cVU?oc=5",
-   "publicado": "2026-12-26T10:45+00:00",
-   "generado": "2026-12-26T11:06+00:00",
    "otros": []
   }
  ]
