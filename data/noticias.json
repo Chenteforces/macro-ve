@@ -1,6 +1,37 @@
 {
- "generado": "2026-12-30T01:39+00:00",
+ "generado": "2026-12-30T02:32+00:00",
  "notas": [
+  {
+   "id": "d765102d5f18",
+   "tipo": "titular",
+   "titular": "Empresario venezolano vinculado a Maduro comparece en EE.UU. por presunto lavado de dinero",
+   "original": "Empresario venezolano vinculado a Maduro comparece en EE.UU. por presunto lavado de dinero",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 7,
+   "fuente": "Plaza de Armas | Querétaro",
+   "url": "https://plazadearmas.com.mx/empresario-venezolano-vinculado-a-maduro-comparece-en-ee-uu-por-presunto-lavado-de-dinero/",
+   "publicado": "2026-12-30T01:57+00:00",
+   "generado": "2026-12-30T02:32+00:00",
+   "otros": [
+    "Empresario venezolano vinculado a Maduro comparece en EE.UU. (Soy Nueva Prensa Digital)",
+    "Arrestan en Miami a empresario venezolano vinculado al régimen de Maduro por lavado de dinero (CubitaNOW)"
+   ]
+  },
+  {
+   "id": "b93ea3ef0447",
+   "tipo": "titular",
+   "titular": "Venezuela, Arabia Saudita e Irán lideran las reservas probadas de petróleo mundiales; México se ubica en el lu",
+   "original": "Venezuela, Arabia Saudita e Irán lideran las reservas probadas de petróleo mundiales; México se ubica en el lu",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "Milenio",
+   "url": "https://www.milenio.com/negocios/que-naciones-lideran-reservas-petroleo-que-lugar-ocupa-mexico",
+   "publicado": "2026-12-30T01:38+00:00",
+   "generado": "2026-12-30T02:32+00:00",
+   "otros": []
+  },
   {
    "id": "200daaa6c2ba",
    "tipo": "titular",
@@ -13,6 +44,20 @@
    "url": "https://www.agencianova.com/nota.asp?n=2026_12_29&id=177228&id_tiponota=4",
    "publicado": "2026-12-30T01:07+00:00",
    "generado": "2026-12-30T01:39+00:00",
+   "otros": []
+  },
+  {
+   "id": "2bf2824a0f32",
+   "tipo": "titular",
+   "titular": "Institutos Jurídicos fundamentales en favor de la Eficiencia Económica en Venezuela",
+   "original": "Institutos Jurídicos fundamentales en favor de la Eficiencia Económica en Venezuela",
+   "resumen": "Enrique González analiza la eficiencia económica en Venezuela, la defensa de la competencia y la protección al consumidor ante la apertura económica.",
+   "categoria": "Política económica",
+   "puntaje": 6,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/eficiencia-economica-venezuela/",
+   "publicado": "2026-12-30T00:48+00:00",
+   "generado": "2026-12-30T02:32+00:00",
    "otros": []
   },
   {
@@ -42,6 +87,22 @@
    "publicado": "2026-12-30T00:01+00:00",
    "generado": "2026-12-30T00:17+00:00",
    "otros": []
+  },
+  {
+   "id": "9118df36eb19",
+   "tipo": "titular",
+   "titular": "Detienen en Miami a empresario venezolano por lavado ligado a PDVSA y CLAP",
+   "original": "Detienen en Miami a empresario venezolano por lavado ligado a PDVSA y CLAP",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 6,
+   "fuente": "Panorama Ecuador",
+   "url": "https://panoramaecuador.com/internacional/detienen-miami-empresario-venezolano-lavado-pdvsa-clap-20261229.html",
+   "publicado": "2026-12-29T23:48+00:00",
+   "generado": "2026-12-30T02:32+00:00",
+   "otros": [
+    "Dólar BCV hoy: 950,65 Bs | Precio del dólar en Venezuela este miércoles 30 de diciembre de 2026 (La Verdad de Monagas)"
+   ]
   },
   {
    "id": "fbc32f722a90",
@@ -1143,6 +1204,20 @@
    "url": "https://criptoinforme.com/mercado/dolar-bcv-hoy-29-diciembre-2026/",
    "publicado": "2026-12-28T21:39+00:00",
    "generado": "2026-12-28T22:55+00:00",
+   "otros": []
+  },
+  {
+   "id": "4fbcae24762c",
+   "tipo": "titular",
+   "titular": "El petróleo Brent cae 0,72 % hasta los 90,15 dólares entre dudas sobre el diálogo entre EE UU e Irán",
+   "original": "El petróleo Brent cae 0,72 % hasta los 90,15 dólares entre dudas sobre el diálogo entre EE UU e Irán",
+   "resumen": "El crudo europeo retrocedió en el mercado de futuros de Londres en medio de la incertidumbre sobre las negociaciones entre Washington y Teherán y los ataques contra buques petroleros en el estrecho de Ormuz. La AIE prevé",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "El Nacional",
+   "url": "https://www.elnacional.com/2026/12/el-petroleo-brent-cae-un-072-hasta-los-9015-dolares-entre-dudas-sobre-el-dialogo-entre-ee-uu-e-iran/",
+   "publicado": "2026-12-28T21:35+00:00",
+   "generado": "2026-12-30T02:32+00:00",
    "otros": []
   },
   {
@@ -4181,76 +4256,6 @@
    "url": "https://www.apnoticias.pe/video/venezuela-firma-92-acuerdos-para-reactivar-el-petroleo-venezolano-gestion-mundo-656988",
    "publicado": "2026-12-25T07:29+00:00",
    "generado": "2026-12-25T09:00+00:00",
-   "otros": []
-  },
-  {
-   "id": "1c7c96af7a36",
-   "tipo": "titular",
-   "titular": "Julio César Gil defendió el precio del petróleo venezolano en tres continentes",
-   "original": "Julio César Gil defendió el precio del petróleo venezolano en tres continentes",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 6,
-   "fuente": "Analitica.com",
-   "url": "https://www.analitica.com/opinion/julio-cesar-gil-defendio-el-precio-del-petroleo-venezolano-en-tres-continentes/",
-   "publicado": "2026-12-25T05:49+00:00",
-   "generado": "2026-12-25T23:04+00:00",
-   "otros": []
-  },
-  {
-   "id": "a71db4dbe5bf",
-   "tipo": "titular",
-   "titular": "Dólar BCV hoy: Bs. 948,97 · tasa del lunes 28: 949,22",
-   "original": "Dólar BCV hoy: Bs. 948,97 · tasa del lunes 28: 949,22",
-   "resumen": "",
-   "categoria": "Cambiario",
-   "puntaje": 6,
-   "fuente": "Criptoinforme",
-   "url": "https://criptoinforme.com/dolar-hoy-venezuela/",
-   "publicado": "2026-12-25T05:32+00:00",
-   "generado": "2026-12-25T12:08+00:00",
-   "otros": []
-  },
-  {
-   "id": "951e681b6d81",
-   "tipo": "titular",
-   "titular": "Presidenta detalla crecimiento económico sin paquetazos",
-   "original": "Presidenta detalla crecimiento económico sin paquetazos",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 7,
-   "fuente": "Yvke Mundial",
-   "url": "https://radiomundial.com.ve/jefa-de-estado-detalla-crecimiento-economico-sin-paquetazos-en-plan-venezuela-renace/",
-   "publicado": "2026-12-25T04:46+00:00",
-   "generado": "2026-12-25T09:48+00:00",
-   "otros": []
-  },
-  {
-   "id": "7c8d3bfe59a9",
-   "tipo": "titular",
-   "titular": "Sector juguetero venezolano crecerá 20 % en 2027",
-   "original": "Sector juguetero venezolano crecerá 20 % en 2027",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "Radio Miraflores",
-   "url": "https://radiomiraflores.net.ve/sector-juguetero-venezolano-crecera-20-en-2027/",
-   "publicado": "2026-12-25T03:09+00:00",
-   "generado": "2026-12-25T23:04+00:00",
-   "otros": []
-  },
-  {
-   "id": "5a3c0b9e118b",
-   "tipo": "titular",
-   "titular": "Trump endurece su discurso en Navidad: habla de petróleo en Irán, ingresos por Venezuela y contactos",
-   "original": "Trump endurece su discurso en Navidad: habla de petróleo en Irán, ingresos por Venezuela y contactos",
-   "resumen": "",
-   "categoria": "Internacional",
-   "puntaje": 8,
-   "fuente": "Caracol Radio",
-   "url": "https://caracol.com.co/2026/12/25/trump-endurece-su-discurso-en-navidad-habla-de-petroleo-en-iran-ingresos-por-venezuela-y-contactos/",
-   "publicado": "2026-12-25T02:36+00:00",
-   "generado": "2026-12-25T02:47+00:00",
    "otros": []
   }
  ]

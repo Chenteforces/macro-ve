@@ -1,16 +1,5 @@
 {
  "vistos": {
-  "89aae8795955": "2026-12-26T02:28+00:00",
-  "64bdeb64b839": "2026-12-26T02:28+00:00",
-  "cac2f667046d": "2026-12-26T02:28+00:00",
-  "d1842de79cd1": "2026-12-26T02:28+00:00",
-  "6a40fba599de": "2026-12-26T02:28+00:00",
-  "67ce53e5e8e4": "2026-12-26T02:28+00:00",
-  "e9392233e27c": "2026-12-26T02:28+00:00",
-  "806f5f31ea7c": "2026-12-26T02:28+00:00",
-  "b2b8d0463951": "2026-12-26T02:28+00:00",
-  "e3a3c36ea56f": "2026-12-26T02:28+00:00",
-  "a51be9799383": "2026-12-26T02:28+00:00",
   "3abf3e8297bd": "2026-12-26T03:16+00:00",
   "59931fead038": "2026-12-26T03:16+00:00",
   "2244d58157b3": "2026-12-26T03:16+00:00",
@@ -1450,41 +1439,33 @@
   "21cc7eb17ebd": "2026-12-30T01:39+00:00",
   "037227613ac7": "2026-12-30T01:39+00:00",
   "4c09bfe69688": "2026-12-30T01:39+00:00",
-  "c6b327b02865": "2026-12-30T01:39+00:00"
+  "c6b327b02865": "2026-12-30T01:39+00:00",
+  "aebd84943efa": "2026-12-30T02:32+00:00",
+  "f10999f90f36": "2026-12-30T02:32+00:00",
+  "d765102d5f18": "2026-12-30T02:32+00:00",
+  "b93ea3ef0447": "2026-12-30T02:32+00:00",
+  "835bb94fcd4c": "2026-12-30T02:32+00:00",
+  "ce8b3253a363": "2026-12-30T02:32+00:00",
+  "6c82abbadccb": "2026-12-30T02:32+00:00",
+  "914b6901ec6e": "2026-12-30T02:32+00:00",
+  "534e8bd2f463": "2026-12-30T02:32+00:00",
+  "6d61d867a390": "2026-12-30T02:32+00:00",
+  "c17de73c24e1": "2026-12-30T02:32+00:00",
+  "882b31a2ce1b": "2026-12-30T02:32+00:00",
+  "4fbcae24762c": "2026-12-30T02:32+00:00"
  },
  "pendientes": [
   {
-   "id": "2bf2824a0f32",
-   "titulo": "Institutos Jurídicos fundamentales en favor de la Eficiencia Económica en Venezuela",
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/eficiencia-economica-venezuela/",
-   "fecha": "2026-12-30T00:48+00:00",
-   "resumen": "Enrique González analiza la eficiencia económica en Venezuela, la defensa de la competencia y la protección al consumidor ante la apertura económica.",
-   "gn": false,
-   "puntaje": 6,
-   "categoria": "Política económica",
-   "relacionados": []
-  },
-  {
-   "id": "9118df36eb19",
-   "titulo": "Detienen en Miami a empresario venezolano por lavado ligado a PDVSA y CLAP",
-   "fuente": "Panorama Ecuador",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZEZUYXlSMUpTWUwwVFRHM1ZMTy04cVhGZTR0SDY4VzEzNFBYeGpGcVZmY3pxTGxiNGVPUEFpWWtOaXNRMjhiN0d0TnUxNWNTa3J6RXJwSVB2OG9FcGFUX0JHVEs3M09FRGh6Z0pBZDlOTjE5T2U5LTFXOG9kVnJMc2xDRnIwaEYwVDduYlM4ZWxCLU9JbVM0UlZrX3NuTHBEX0NzZkhPcnRxMl92S040?oc=5",
-   "fecha": "2026-12-29T23:48+00:00",
+   "id": "6c82abbadccb",
+   "titulo": "Colombia anunció avances para exportar pollo y huevos a EEUU y Venezuela",
+   "fuente": "Tenemos Noticias",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRm14MktGMU43aGtXeW1IUnJvVF9tQV9DUmk3T2JVa1VUdjEyQkpPc1hjWVpSZFVzem1xSlVlTU9kRFlXSV9UWk1FeWJQRzdqZENsbkp5RTItZVJHWTA4RjlZN3JsLU5tcjhqeENYYUdyTGRrR2RrZmd1UzZMSUp6SmJhaEJRbmhVQU9JOGpOSzZ1WjRHVlk5cXVqUFdkN3VBT2JBYlRjU1ZlQ3p0RmY2OXFvdDBERE5tUVl5YWZmOGJlZ1FLSzNNZG1xa21qZlIz?oc=5",
+   "fecha": "2026-12-29T23:12+00:00",
    "resumen": "",
    "gn": true,
    "puntaje": 6,
-   "categoria": "Internacional",
-   "relacionados": [
-    "Dólar BCV hoy: 950,65 Bs | Precio del dólar en Venezuela este miércoles 30 de diciembre de 2026 (La Verdad de Monagas)"
-   ],
-   "alternas": [
-    {
-     "titulo": "Dólar BCV hoy: 950,65 Bs | Precio del dólar en Venezuela este miércoles 30 de diciembre de 2026",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVDMtc2d3RjFzeEtHeld0ZExEVzhCaWRzelh2NkJUQXQ5ODh1U0FtYllORnNZOWZlc2FrZVBuZldFWlFKb2Z5bk9GVXBZVVVUS0FVcDlOdHlBX0NuS21DazlINGlaT3M4Yjljc1hCbVJab2hESVFFYWZSa1RvdHM4QmZ30gGzA0FVX3lxTFBscERja0FjYmNtOEEtNXRjN1JRNF9WMHNZS2NRNFRuS2JmSVVqMGJXSEtORGdJMUh6cWxqdFdZSndvc0ZUMGJIb3JwWVFDVFIxNEQxT25FNGR5Nnk1eHY3V2s3YnlocTFvUVhkbi1TbG9PT3ZpNEVzazRRaW9wNGpiNjBGUEJCMm9ZT3cwWVlHa1NhMmNsOUMzTkZOdU1Bd3QwaU10VXRnUUtUM0FhOHNnNUtZY2dDdFh4azJPOTVaZHVQYjJLOWNLUmxlcGU2TkNzeUZYRmRWVF9pMXNHbElRRDJoMXVuNGVSWmZCNXBUYXRUMFVZWjhoZFlMX1pVUHBZUnNuWWJIUEEtOU5UQWg5YTVYLVhWMkJJSTB2cUE5QXBGMFZiTGNkZ2VucmtGUERFbDZZbTVpTWRnazhmSDdZRDVYbmo5RXJTQnkyQXR0VC1sME01SzA4a1k1SmlhVXlDMjIxVTdQaWY2VFJOOFBVSGlqb1pWSVcxRWozQWp1YWF0NzZoaW80SHBYZjlZWUJzdktGckxvc1ZpcDBLMW5Lc0VFSUFhSWhiVEZ1U1p5b3BtNA?oc=5",
-     "fuente": "La Verdad de Monagas"
-    }
-   ]
+   "categoria": "Comercio exterior",
+   "relacionados": []
   },
   {
    "id": "ad2031c2427b",
@@ -1501,27 +1482,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-30",
-  "llamadas": 2,
-  "notas": 10
+  "llamadas": 3,
+  "notas": 15
  },
  "ultima": {
-  "hora": "2026-12-30T01:39+00:00",
-  "titulares": 328,
-  "nuevos": 25,
+  "hora": "2026-12-30T02:32+00:00",
+  "titulares": 326,
+  "nuevos": 13,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "01:39:55 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "01:39:55 328 titulares recientes; 25 nuevos a evaluar; 2 pendientes",
-   "01:39:55 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "01:40:02 Titular (9): Canadiense New Stratus acuerda explotar dos campos petrolíferos en Venezuela",
-   "01:40:02 Titular (9): Delcy Rodríguez firmó reformas para modernizar el sistema tributario",
-   "01:40:02 Titular (7): Ni con garantías: los bancos privados le dieron la espalda a Ca-Puto y el financiamiento p",
-   "01:40:03 Titular (7): Programa Emprender Juntos reporta más de 3,9 millones de créditos e inversión superior a 1",
-   "01:40:03 Titular (7): Venezuela lidera proyección de crecimiento económico en la región"
+   "02:32:34 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "02:32:34 326 titulares recientes; 13 nuevos a evaluar; 3 pendientes",
+   "02:32:35 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "02:32:41 Titular (8): Venezuela, Arabia Saudita e Irán lideran las reservas probadas de petróleo mundiales; Méxi",
+   "02:32:41 Titular (8): El petróleo Brent cae 0,72 % hasta los 90,15 dólares entre dudas sobre el diálogo entre EE",
+   "02:32:41 Titular (7): Empresario venezolano vinculado a Maduro comparece en EE.UU. por presunto lavado de dinero",
+   "02:32:41 Titular (6): Institutos Jurídicos fundamentales en favor de la Eficiencia Económica en Venezuela",
+   "02:32:42 Titular (6): Detienen en Miami a empresario venezolano por lavado ligado a PDVSA y CLAP"
   ]
  }
 }
