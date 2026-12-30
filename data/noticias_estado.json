@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "3b003df1a6b1": "2026-12-26T19:23+00:00",
-  "5c222f8f703d": "2026-12-26T19:23+00:00",
-  "674ff40a166b": "2026-12-26T19:23+00:00",
-  "0c23e72395ed": "2026-12-26T19:23+00:00",
-  "70922bc0c513": "2026-12-26T19:23+00:00",
-  "75a1e4b66303": "2026-12-26T19:23+00:00",
-  "51afa90aabbd": "2026-12-26T19:23+00:00",
-  "9d697d95e675": "2026-12-26T19:23+00:00",
-  "687dd3f90123": "2026-12-26T19:23+00:00",
-  "5abfae4c0849": "2026-12-26T19:23+00:00",
-  "43ff94d6fd01": "2026-12-26T19:23+00:00",
-  "0ea300e5c225": "2026-12-26T19:23+00:00",
-  "bfc27efbc026": "2026-12-26T19:23+00:00",
-  "e88a6b29c21b": "2026-12-26T19:23+00:00",
-  "7b95623cc33b": "2026-12-26T19:23+00:00",
   "5f7b3b0256f4": "2026-12-26T20:00+00:00",
   "c4c275b90d52": "2026-12-26T20:00+00:00",
   "03a41675d6d0": "2026-12-26T20:00+00:00",
@@ -1447,7 +1432,38 @@
   "1ab703f29b4a": "2026-12-30T19:07+00:00",
   "298561c1b497": "2026-12-30T19:07+00:00",
   "5b126903d0e2": "2026-12-30T19:07+00:00",
-  "81194f276b95": "2026-12-30T19:07+00:00"
+  "81194f276b95": "2026-12-30T19:07+00:00",
+  "431d82e4ace9": "2026-12-30T19:59+00:00",
+  "5314a5ba618c": "2026-12-30T19:59+00:00",
+  "f395add483dd": "2026-12-30T19:59+00:00",
+  "7d7113cfe58e": "2026-12-30T19:59+00:00",
+  "1e4ad48c2fa9": "2026-12-30T19:59+00:00",
+  "5b266b84e851": "2026-12-30T19:59+00:00",
+  "9996af9d9cf3": "2026-12-30T19:59+00:00",
+  "c0e9b1a31e1c": "2026-12-30T19:59+00:00",
+  "8235f3c5860f": "2026-12-30T19:59+00:00",
+  "f47505913645": "2026-12-30T19:59+00:00",
+  "f06193ce6bc5": "2026-12-30T19:59+00:00",
+  "6a1421878ef6": "2026-12-30T19:59+00:00",
+  "9eeae4367c50": "2026-12-30T19:59+00:00",
+  "259372aa9582": "2026-12-30T19:59+00:00",
+  "44bea8e5ca1d": "2026-12-30T19:59+00:00",
+  "4fd1d6f336eb": "2026-12-30T19:59+00:00",
+  "4247d6205f66": "2026-12-30T19:59+00:00",
+  "a736a7b190a5": "2026-12-30T19:59+00:00",
+  "f1eb0ca3e1ce": "2026-12-30T19:59+00:00",
+  "a4fa805c76ee": "2026-12-30T19:59+00:00",
+  "d7910234b211": "2026-12-30T19:59+00:00",
+  "aeabeb154903": "2026-12-30T19:59+00:00",
+  "4a8742ff262b": "2026-12-30T19:59+00:00",
+  "3d107d906a98": "2026-12-30T19:59+00:00",
+  "951c78d0ac6b": "2026-12-30T19:59+00:00",
+  "565c96f92bb1": "2026-12-30T19:59+00:00",
+  "fdd30dce441b": "2026-12-30T19:59+00:00",
+  "c17508487141": "2026-12-30T19:59+00:00",
+  "0fc9518f9ee4": "2026-12-30T19:59+00:00",
+  "8146d5082c2c": "2026-12-30T19:59+00:00",
+  "4e2344e749c6": "2026-12-30T19:59+00:00"
  },
  "pendientes": [
   {
@@ -1568,6 +1584,18 @@
    "relacionados": []
   },
   {
+   "id": "4a8742ff262b",
+   "titulo": "Transportistas de Carabobo denuncian fallas en despacho de gasoil e inseguridad vial",
+   "fuente": "Radio America",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVjBOUlJIdFZ3OEVTM2l1UmQ5LWE4cWQ5Xy1NRUlxa1dBRTBUem1SMjRscVlPODhuRnlBQTRsNnEwbXF0UEVfVGVFd0t4bV92V0dheHlsc0otSlRkR2l5a3VLTjhtbHQzWVZGUG9VRWQ2UEV6OUdaNVNHVnpFTVpzYkFGLUYxSjAxZEJoSkxPTGdnN2tyQURzeXhZWm5tbnNCb05LSF9tTTk5dXpSRWxDUW5RQQ?oc=5",
+   "fecha": "2026-12-30T13:42+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Petróleo y energía",
+   "relacionados": []
+  },
+  {
    "id": "744d9952a47c",
    "titulo": "Cooperación entre Irán y Venezuela",
    "fuente": "Energynews.pro",
@@ -1577,6 +1605,18 @@
    "gn": true,
    "puntaje": 6,
    "categoria": "Petróleo y energía",
+   "relacionados": []
+  },
+  {
+   "id": "8146d5082c2c",
+   "titulo": "Denuncian esquema de tres precios en comercios de Barinas sin fiscalización de SUNDDE",
+   "fuente": "La Noticia de Barinas",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORXFpQXhkeEhzMkZEb2N2UWh6THBzTDdVVkJUVWxrckUzdTRhb3pNWjQ1V2JoR09KMjhwdzk4MlNHWkhrS1J1R3lNb01DYUJvYm5rZTZLV0tnN2h6dzhWZVltenFGbFVXNkk1QXJnRVNQX1R2YVl1eUo5cGtOcW1zMVZUVm81T3JsalZ4TGs5dGRwbDRaUi1YenhUc25qNVRlanpBQWRhR0hpZEJVanI2RGJTRUhVLVhndmd5dDJRUVNfUkk?oc=5",
+   "fecha": "2026-12-29T22:14+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Precios",
    "relacionados": []
   },
   {
@@ -1594,29 +1634,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-30",
-  "llamadas": 23,
-  "notas": 62
+  "llamadas": 24,
+  "notas": 67
  },
  "ultima": {
-  "hora": "2026-12-30T19:07+00:00",
-  "titulares": 271,
-  "nuevos": 16,
+  "hora": "2026-12-30T19:59+00:00",
+  "titulares": 304,
+  "nuevos": 31,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'Venezuela exportaciones OR importaciones OR aranceles': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "19:07:56 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "19:07:56 Fuente con problema: GN 'Venezuela exportaciones OR importaciones OR aranceles': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "19:07:56 271 titulares recientes; 16 nuevos a evaluar; 12 pendientes",
-   "19:07:56 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "19:08:09 Titular (9): BID anuncia nueva etapa con Venezuela para impulsar inversiones, oportunidades y bienestar",
-   "19:08:09 Titular (9): Trump intervino en Venezuela y tomó el control del país",
-   "19:08:09 Titular (7): #EnVideo📹| Ministro para la Energía Eléctrica, Ricardo Gómez, destacó que las políticas ac",
-   "19:08:09 Titular (7): Lo que hay que saber sobre 2026 y 2027, según el economista Manuel Sutherland",
-   "19:08:09 Titular (7): CVG celebra su 66.º aniversario con récords de exportación, reactivación industrial y obra"
+   "19:59:26 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "19:59:26 304 titulares recientes; 31 nuevos a evaluar; 11 pendientes",
+   "19:59:26 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "19:59:34 Titular (9): Delcy Rodríguez firmó la reforma del sistema tributario venezolano",
+   "19:59:34 Titular (9): BCV inyectó más de 20 mil 396 millones de dólares al mercado cambiario en 2026",
+   "19:59:35 Titular (8): KEO Energy comercializará crudo producido por PetroUrdaneta",
+   "19:59:35 Titular (7): Venezuela proyecta sumar más de 1.200 megavatios en 2027 mediante alianzas estratégicas in",
+   "19:59:35 Titular (6): Plataforma Patria inicia el pago del Bono Cultores Populares de diciembre de 2026 por 46.7"
   ]
  }
 }
