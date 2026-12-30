@@ -1,18 +1,5 @@
 {
  "vistos": {
-  "d5e0519bd7f7": "2026-12-26T21:52+00:00",
-  "889f570fbfd8": "2026-12-26T21:52+00:00",
-  "2ccd901fe5e8": "2026-12-26T21:52+00:00",
-  "4e13b6df8be1": "2026-12-26T21:52+00:00",
-  "c7e53390ff93": "2026-12-26T21:52+00:00",
-  "5239776769c6": "2026-12-26T21:52+00:00",
-  "5b5990ce101f": "2026-12-26T21:52+00:00",
-  "95f7bef24457": "2026-12-26T21:52+00:00",
-  "63df5dbc66e4": "2026-12-26T21:52+00:00",
-  "313bea1a3e4b": "2026-12-26T21:52+00:00",
-  "5bd8b520347b": "2026-12-26T21:52+00:00",
-  "ca4e9f164890": "2026-12-26T21:52+00:00",
-  "c857662a90a8": "2026-12-26T21:52+00:00",
   "c658e34e101a": "2026-12-26T22:29+00:00",
   "a3728459d895": "2026-12-26T22:29+00:00",
   "ad44914ef585": "2026-12-26T22:29+00:00",
@@ -1443,7 +1430,36 @@
   "c920470032ae": "2026-12-30T21:23+00:00",
   "29458bb45322": "2026-12-30T21:23+00:00",
   "4bb749bd5eac": "2026-12-30T21:23+00:00",
-  "531026f5c277": "2026-12-30T21:23+00:00"
+  "531026f5c277": "2026-12-30T21:23+00:00",
+  "5360af02f153": "2026-12-30T22:13+00:00",
+  "8dac336dfac0": "2026-12-30T22:13+00:00",
+  "b3436e0a790f": "2026-12-30T22:13+00:00",
+  "466eb2b88dd9": "2026-12-30T22:13+00:00",
+  "4c17fb607e36": "2026-12-30T22:13+00:00",
+  "b248a720b1c0": "2026-12-30T22:13+00:00",
+  "dd0409ba76c9": "2026-12-30T22:13+00:00",
+  "761b0e9692eb": "2026-12-30T22:13+00:00",
+  "e95e4b0ca9e5": "2026-12-30T22:13+00:00",
+  "781b8462ec3c": "2026-12-30T22:13+00:00",
+  "6b7ac48e5547": "2026-12-30T22:13+00:00",
+  "50a8fcea640f": "2026-12-30T22:13+00:00",
+  "b5fbc3977aca": "2026-12-30T22:13+00:00",
+  "e373c29dae61": "2026-12-30T22:13+00:00",
+  "5f5d4c4d51d7": "2026-12-30T22:13+00:00",
+  "75ce37b2b59a": "2026-12-30T22:13+00:00",
+  "ce7580cef360": "2026-12-30T22:13+00:00",
+  "e7017cc8677f": "2026-12-30T22:13+00:00",
+  "8dc63a0047ab": "2026-12-30T22:13+00:00",
+  "1a2e070bc3a4": "2026-12-30T22:13+00:00",
+  "fb94f027ef13": "2026-12-30T22:13+00:00",
+  "321d41824fa8": "2026-12-30T22:13+00:00",
+  "7b121c75bad6": "2026-12-30T22:13+00:00",
+  "ddf79f9b386c": "2026-12-30T22:13+00:00",
+  "c7d299b12214": "2026-12-30T22:13+00:00",
+  "95fc7aa07c25": "2026-12-30T22:13+00:00",
+  "1601e335a8a4": "2026-12-30T22:13+00:00",
+  "d28e97acbe3d": "2026-12-30T22:13+00:00",
+  "1a8d425e1df2": "2026-12-30T22:13+00:00"
  },
  "pendientes": [
   {
@@ -1564,6 +1580,18 @@
    "relacionados": []
   },
   {
+   "id": "95fc7aa07c25",
+   "titulo": "Sistema Patria inicia el pago de dos nuevos bonos: sepa los montos y beneficiarios",
+   "fuente": "El Cooperante",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVTZQR0JDcVMwWUgweEx4ejhxWEFSZHhFRnFJX2lPamZrVE5pUkVfTGFPb09KR05mR0pIWDVXY3hnU2EzQVdsQXBuaGs1SkRXYU5VNTRtbTJtdFlrWlA4dG90MXhQaTF2cGV2Sy1aaHBPOU1RS1puZ3FkWGJfX3lnNlp5allvR2FINldKSWdQbkx3RFJtVmZGZ3dpTzNPTy1qWXhYcVc0TzQyNWc?oc=5",
+   "fecha": "2026-12-30T13:58+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Política económica",
+   "relacionados": []
+  },
+  {
    "id": "9c1b9554a15b",
    "titulo": "Ejecutivo nacional prevé proyectos para nuevas líneas de transmisión en 2028-2029 - Venezolana de Televisión",
    "fuente": "Howl.Link",
@@ -1614,27 +1642,28 @@
  ],
  "cuota": {
   "fecha": "2026-12-30",
-  "llamadas": 26,
-  "notas": 77
+  "llamadas": 28,
+  "notas": 82
  },
  "ultima": {
-  "hora": "2026-12-30T21:23+00:00",
-  "titulares": 301,
-  "nuevos": 13,
+  "hora": "2026-12-30T22:13+00:00",
+  "titulares": 306,
+  "nuevos": 29,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "21:23:52 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "21:23:52 301 titulares recientes; 13 nuevos a evaluar; 15 pendientes",
-   "21:23:52 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "21:24:02 Titular (10): CAF aprobó hasta 2.400 millones de dólares para Venezuela: a qué se destinarán los recurso",
-   "21:24:02 Titular (8): Consecomercio estima un crecimiento económico del 6,4 % y prevé mejor desempeño en 2027",
-   "21:24:03 Titular (7): El millonario detalle que Delcy Eloina dejó fuera de su anuncio sobre la CAF",
-   "21:24:03 Titular (7): Fesoca proyecta moler más de 4,8 millones de toneladas de caña en 2027",
-   "21:24:03 Titular (7): ¡APROVECHAMIENTO DE SU POSICIÓN GEOGRÁFICA! Venezuela estudia crear un centro de carga aér"
+   "22:13:56 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "22:13:56 306 titulares recientes; 29 nuevos a evaluar; 13 pendientes",
+   "22:13:56 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "22:13:57 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "22:14:48 Titular (9): Devaluación sin freno: dólar BCV cierra 2026 en Bs. 950,77 y volverá a cotizar el 4 de ene",
+   "22:14:48 Titular (8): Segunda planta flotante de 120 MW llegará en enero",
+   "22:14:48 Titular (7): Más de 2,4 millones de emprendedores fueron formalizados en 2026",
+   "22:14:49 Titular (6): #EnVideo📹| La presidenta del Fondo Nacional para los Emprendimientos (FONAEM), Maryury Bar",
+   "22:14:49 Titular (6): Sector avícola colombiano abrirá exportaciones a EE.UU. y proyecta entrar a Venezuela en 2"
   ]
  }
 }
