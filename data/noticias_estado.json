@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "480396931f36": "2026-12-26T08:27+00:00",
-  "d83bd1623a30": "2026-12-26T08:27+00:00",
-  "1acbc43d3d07": "2026-12-26T08:27+00:00",
-  "e4de9512cf3d": "2026-12-26T08:27+00:00",
-  "65ad7c5ca3e1": "2026-12-26T08:27+00:00",
   "48fa08b28509": "2026-12-26T09:12+00:00",
   "09901a937527": "2026-12-26T09:12+00:00",
   "d42b4fd216d1": "2026-12-26T09:12+00:00",
@@ -1439,29 +1434,33 @@
   "2f90fceb167c": "2026-12-30T07:52+00:00",
   "88b0e6f33b9b": "2026-12-30T07:52+00:00",
   "4b671e6d0812": "2026-12-30T07:52+00:00",
-  "6ca0d8280f4c": "2026-12-30T07:52+00:00"
+  "6ca0d8280f4c": "2026-12-30T07:52+00:00",
+  "3e4e524f6b49": "2026-12-30T08:51+00:00",
+  "d27d1c649973": "2026-12-30T08:51+00:00",
+  "97281e330d01": "2026-12-30T08:51+00:00",
+  "853a2cdd87b3": "2026-12-30T08:51+00:00",
+  "046baef0e3f5": "2026-12-30T08:51+00:00",
+  "f96023f65b27": "2026-12-30T08:51+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-30",
-  "llamadas": 9,
+  "llamadas": 10,
   "notas": 24
  },
  "ultima": {
-  "hora": "2026-12-30T07:52+00:00",
-  "titulares": 319,
+  "hora": "2026-12-30T08:51+00:00",
+  "titulares": 317,
   "nuevos": 6,
-  "redactadas": 2,
-  "avisos": 1,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "07:52:55 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "07:52:55 319 titulares recientes; 6 nuevos a evaluar; 0 pendientes",
-   "07:52:55 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "07:53:14 Titular (8): New Stratus Energy apunta a dos campos en Venezuela; Colombia se retrasa",
-   "07:53:14 Titular (7): El colapso de la economía de Cuba: sin el petróleo de Venezuela, sin industria y sin turis"
+   "08:51:52 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "08:51:52 317 titulares recientes; 6 nuevos a evaluar; 0 pendientes",
+   "08:51:52 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
