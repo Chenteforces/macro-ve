@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "87f7b7072a72": "2026-12-26T11:06+00:00",
-  "719c6e56d460": "2026-12-26T11:06+00:00",
-  "13009d54c37f": "2026-12-26T11:06+00:00",
-  "89eb48d5fa32": "2026-12-26T11:06+00:00",
-  "48cea14a15ff": "2026-12-26T11:06+00:00",
-  "509c350a8a34": "2026-12-26T11:06+00:00",
-  "8ad72dce574a": "2026-12-26T11:06+00:00",
-  "cb80a7e97e42": "2026-12-26T11:06+00:00",
   "3c1158dcb03c": "2026-12-26T11:46+00:00",
   "cb259ff86c26": "2026-12-26T11:46+00:00",
   "8635e5df248a": "2026-12-26T11:46+00:00",
@@ -1432,36 +1424,47 @@
   "a99e6889f47d": "2026-12-30T09:46+00:00",
   "454ef322f84a": "2026-12-30T09:46+00:00",
   "14ac7fcbfae9": "2026-12-30T09:46+00:00",
-  "6d2a0450f82d": "2026-12-30T09:46+00:00"
+  "6d2a0450f82d": "2026-12-30T09:46+00:00",
+  "9605b4a22ccd": "2026-12-30T11:16+00:00",
+  "46f0d30298e2": "2026-12-30T11:16+00:00",
+  "f0e93bfabb4b": "2026-12-30T11:16+00:00",
+  "ff8329783bf4": "2026-12-30T11:16+00:00",
+  "541c9153e612": "2026-12-30T11:16+00:00",
+  "9413a91251a6": "2026-12-30T11:16+00:00",
+  "040d556922d1": "2026-12-30T11:16+00:00",
+  "e7385ca75d54": "2026-12-30T11:16+00:00",
+  "4d87a3dc5f0e": "2026-12-30T11:16+00:00",
+  "e5fb52f97183": "2026-12-30T11:16+00:00",
+  "9f056ad129f5": "2026-12-30T11:16+00:00",
+  "2cec03af65cc": "2026-12-30T11:16+00:00",
+  "82408f41e06f": "2026-12-30T11:16+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-30",
-  "llamadas": 11,
-  "notas": 24
+  "llamadas": 12,
+  "notas": 27
  },
  "ultima": {
-  "hora": "2026-12-30T10:31+00:00",
-  "titulares": 172,
-  "nuevos": 0,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2026-12-30T11:16+00:00",
+  "titulares": 252,
+  "nuevos": 13,
+  "redactadas": 3,
+  "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'economía Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "GN 'Venezuela exportaciones OR importaciones OR aranceles': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "GN 'PDVSA OR petróleo Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "10:31:13 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "10:31:13 Fuente con problema: GN 'economía Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "10:31:13 Fuente con problema: GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "10:31:13 Fuente con problema: GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "10:31:13 Fuente con problema: GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "10:31:13 Fuente con problema: GN 'Venezuela exportaciones OR importaciones OR aranceles': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "10:31:13 172 titulares recientes; 0 nuevos a evaluar; 0 pendientes"
+   "11:16:22 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "11:16:22 Fuente con problema: GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "11:16:22 Fuente con problema: GN 'PDVSA OR petróleo Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "11:16:22 252 titulares recientes; 13 nuevos a evaluar; 0 pendientes",
+   "11:16:22 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "11:16:29 Titular (8): Trump reivindica la captura de Maduro: «La operación en Venezuela incrementó la seguridad ",
+   "11:16:29 Titular (8): Reuters sitúa a NABEP, la petrolera de Alejandro Betancourt, como pieza central de la polí",
+   "11:16:29 Titular (7): ¿Quién deberá declarar criptomonedas en Venezuela y desde cuánto?"
   ]
  }
 }
