@@ -1,28 +1,5 @@
 {
  "vistos": {
-  "d75464237792": "2026-12-26T00:19+00:00",
-  "1f838ff9a127": "2026-12-26T00:19+00:00",
-  "4fbc5b23b6cd": "2026-12-26T00:19+00:00",
-  "de8b03fb5e04": "2026-12-26T00:19+00:00",
-  "59e81a4104cc": "2026-12-26T01:35+00:00",
-  "f494ebf7dded": "2026-12-26T01:35+00:00",
-  "99b81c4188b5": "2026-12-26T01:35+00:00",
-  "9b27d9c184ac": "2026-12-26T01:35+00:00",
-  "a084a46eaa40": "2026-12-26T01:35+00:00",
-  "b4754132b3cc": "2026-12-26T01:35+00:00",
-  "57dcdace1438": "2026-12-26T01:35+00:00",
-  "aacda5272bcf": "2026-12-26T01:35+00:00",
-  "aee44954f6a6": "2026-12-26T01:35+00:00",
-  "89a49fc14cc7": "2026-12-26T01:35+00:00",
-  "c242e9a0399b": "2026-12-26T01:35+00:00",
-  "f9016b656e01": "2026-12-26T01:35+00:00",
-  "60f09d172fe3": "2026-12-26T01:35+00:00",
-  "d095203545bb": "2026-12-26T01:35+00:00",
-  "b833e2ccd12e": "2026-12-26T01:35+00:00",
-  "0218f2350c1a": "2026-12-26T01:35+00:00",
-  "09c140d03bfe": "2026-12-26T01:35+00:00",
-  "1db0482867f2": "2026-12-26T01:35+00:00",
-  "894e70e529d7": "2026-12-26T01:35+00:00",
   "89aae8795955": "2026-12-26T02:28+00:00",
   "64bdeb64b839": "2026-12-26T02:28+00:00",
   "cac2f667046d": "2026-12-26T02:28+00:00",
@@ -1448,9 +1425,46 @@
   "e4dd14596c5f": "2026-12-30T00:17+00:00",
   "84631dd5a20e": "2026-12-30T00:17+00:00",
   "084265fb0345": "2026-12-30T00:17+00:00",
-  "ad2031c2427b": "2026-12-30T00:17+00:00"
+  "ad2031c2427b": "2026-12-30T00:17+00:00",
+  "7aa627427976": "2026-12-30T01:39+00:00",
+  "e42a3ff05084": "2026-12-30T01:39+00:00",
+  "200daaa6c2ba": "2026-12-30T01:39+00:00",
+  "2a8c68caf5cb": "2026-12-30T01:39+00:00",
+  "c3efa956f10d": "2026-12-30T01:39+00:00",
+  "519737808517": "2026-12-30T01:39+00:00",
+  "2bf2824a0f32": "2026-12-30T01:39+00:00",
+  "3dbc4b15a385": "2026-12-30T01:39+00:00",
+  "517aa53344df": "2026-12-30T01:39+00:00",
+  "68364f5aabd3": "2026-12-30T01:39+00:00",
+  "27a554b3fe32": "2026-12-30T01:39+00:00",
+  "c78da7c46968": "2026-12-30T01:39+00:00",
+  "e777d1ff2cb5": "2026-12-30T01:39+00:00",
+  "95f949c63fc4": "2026-12-30T01:39+00:00",
+  "a148659303ab": "2026-12-30T01:39+00:00",
+  "03a44fe44eb8": "2026-12-30T01:39+00:00",
+  "017380c8ac9a": "2026-12-30T01:39+00:00",
+  "53d310363e59": "2026-12-30T01:39+00:00",
+  "d5737e8ac36b": "2026-12-30T01:39+00:00",
+  "3c8d1d6adf97": "2026-12-30T01:39+00:00",
+  "792e4b629247": "2026-12-30T01:39+00:00",
+  "21cc7eb17ebd": "2026-12-30T01:39+00:00",
+  "037227613ac7": "2026-12-30T01:39+00:00",
+  "4c09bfe69688": "2026-12-30T01:39+00:00",
+  "c6b327b02865": "2026-12-30T01:39+00:00"
  },
  "pendientes": [
+  {
+   "id": "2bf2824a0f32",
+   "titulo": "Institutos Jurídicos fundamentales en favor de la Eficiencia Económica en Venezuela",
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/eficiencia-economica-venezuela/",
+   "fecha": "2026-12-30T00:48+00:00",
+   "resumen": "Enrique González analiza la eficiencia económica en Venezuela, la defensa de la competencia y la protección al consumidor ante la apertura económica.",
+   "gn": false,
+   "puntaje": 6,
+   "categoria": "Política económica",
+   "relacionados": []
+  },
   {
    "id": "9118df36eb19",
    "titulo": "Detienen en Miami a empresario venezolano por lavado ligado a PDVSA y CLAP",
@@ -1487,27 +1501,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-30",
-  "llamadas": 1,
-  "notas": 5
+  "llamadas": 2,
+  "notas": 10
  },
  "ultima": {
-  "hora": "2026-12-30T00:17+00:00",
-  "titulares": 324,
-  "nuevos": 14,
+  "hora": "2026-12-30T01:39+00:00",
+  "titulares": 328,
+  "nuevos": 25,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "00:17:47 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "00:17:47 324 titulares recientes; 14 nuevos a evaluar; 0 pendientes",
-   "00:17:47 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "00:17:54 Titular (9): Venezuela proyecta alza en la producción petrolera y consolidación como hub energético par",
-   "00:17:54 Titular (7): Plan Venezuela Renace beneficia a más de 20.571 familias con créditos habitacionales",
-   "00:17:54 Titular (7): Delcy Rodríguez afirma que 2027 marcará el crecimiento y la recuperación económica de Vene",
-   "00:17:54 Titular (7): Clientes del BDT denuncian presuntas sustracciones de Bs. 1.000.000, el mismo monto report",
-   "00:17:55 Titular (6): Reducción arancelaria europea ratifica confianza en exportaciones e instituciones venezola"
+   "01:39:55 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "01:39:55 328 titulares recientes; 25 nuevos a evaluar; 2 pendientes",
+   "01:39:55 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "01:40:02 Titular (9): Canadiense New Stratus acuerda explotar dos campos petrolíferos en Venezuela",
+   "01:40:02 Titular (9): Delcy Rodríguez firmó reformas para modernizar el sistema tributario",
+   "01:40:02 Titular (7): Ni con garantías: los bancos privados le dieron la espalda a Ca-Puto y el financiamiento p",
+   "01:40:03 Titular (7): Programa Emprender Juntos reporta más de 3,9 millones de créditos e inversión superior a 1",
+   "01:40:03 Titular (7): Venezuela lidera proyección de crecimiento económico en la región"
   ]
  }
 }

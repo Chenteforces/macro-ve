@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-30T00:17+00:00",
+ "generado": "2026-12-30T01:39+00:00",
  "notas": [
+  {
+   "id": "200daaa6c2ba",
+   "tipo": "titular",
+   "titular": "Ni con garantías: los bancos privados le dieron la espalda a Ca-Puto y el financiamiento previsto quedó a la mitad",
+   "original": "Ni con garantías: los bancos privados le dieron la espalda a Ca-Puto y el financiamiento previsto quedó a la mitad",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "Agencia NOVA",
+   "url": "https://www.agencianova.com/nota.asp?n=2026_12_29&id=177228&id_tiponota=4",
+   "publicado": "2026-12-30T01:07+00:00",
+   "generado": "2026-12-30T01:39+00:00",
+   "otros": []
+  },
   {
    "id": "ed591a28b829",
    "tipo": "titular",
@@ -69,6 +83,20 @@
    "url": "https://finanzasdigital.com/el-bolivar-pierde-valor-frente-al-dolar-2026/",
    "publicado": "2026-12-29T23:08+00:00",
    "generado": "2026-12-29T23:32+00:00",
+   "otros": []
+  },
+  {
+   "id": "95f949c63fc4",
+   "tipo": "titular",
+   "titular": "Canadiense New Stratus acuerda explotar dos campos petrolíferos en Venezuela",
+   "original": "Canadiense New Stratus acuerda explotar dos campos petrolíferos en Venezuela",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Soy Nueva Prensa Digital",
+   "url": "https://soynuevaprensadigital.com/npd/canadiense-new-stratus-acuerda-explotar-dos-campos-petroliferos-en-venezuela/",
+   "publicado": "2026-12-29T23:02+00:00",
+   "generado": "2026-12-30T01:39+00:00",
    "otros": []
   },
   {
@@ -312,6 +340,20 @@
    "url": "https://t.co/Wtz2hXp75Q",
    "publicado": "2026-12-29T19:38+00:00",
    "generado": "2026-12-29T20:00+00:00",
+   "otros": []
+  },
+  {
+   "id": "03a44fe44eb8",
+   "tipo": "titular",
+   "titular": "Programa Emprender Juntos reporta más de 3,9 millones de créditos e inversión superior a 1.113 millones de dólares",
+   "original": "Programa Emprender Juntos reporta más de 3,9 millones de créditos e inversión superior a 1.113 millones de dólares",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "La iguana TV",
+   "url": "https://www.laiguana.tv/articulos/1677746-balance-programa-emprender-juntos/",
+   "publicado": "2026-12-29T19:35+00:00",
+   "generado": "2026-12-30T01:39+00:00",
    "otros": []
   },
   {
@@ -628,6 +670,20 @@
    "otros": []
   },
   {
+   "id": "792e4b629247",
+   "tipo": "titular",
+   "titular": "Venezuela lidera proyección de crecimiento económico en la región",
+   "original": "Venezuela lidera proyección de crecimiento económico en la región",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 7,
+   "fuente": "CiudadCCS",
+   "url": "https://www.ciudadccs.info/publicacion/55641",
+   "publicado": "2026-12-29T14:17+00:00",
+   "generado": "2026-12-30T01:39+00:00",
+   "otros": []
+  },
+  {
    "id": "63ddb090058d",
    "tipo": "titular",
    "titular": "Sistema Patria inicia pago hasta por $1000 a nóminas especiales: 29 de diciembre",
@@ -709,6 +765,20 @@
    "url": "https://diarioversionfinal.com/politica-dinero/oliveros-advierte-que-venezuela-podria-crecer-en-2027-sin-recuperar-rapidamente-el-poder-adquisitivo/",
    "publicado": "2026-12-29T13:21+00:00",
    "generado": "2026-12-29T13:40+00:00",
+   "otros": []
+  },
+  {
+   "id": "037227613ac7",
+   "tipo": "titular",
+   "titular": "Delcy Rodríguez firmó reformas para modernizar el sistema tributario",
+   "original": "Delcy Rodríguez firmó reformas para modernizar el sistema tributario",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 9,
+   "fuente": "www.quepasa.com.ve",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORHJ3b2xlM0tOaWk2RnozZHBrSWhtaVlEcl9ueTNmQjNRazRSUmVkS0dyRVJkR3lWdEJOelNkU3FjcGJXR1czRVlfRkRYaWh1eVpZT2VzVFh0blpfSVlVTXF3c0xtYzNwYVR5NXcyUVR2NkJjaWtKMi0tRzlid1Jta3Y2NDZTUlEzQWxKanI2VEVTU21KTGh3aXZ1Tm1DdGx4eGFyZ3hUUXVtRUU?oc=5",
+   "publicado": "2026-12-29T12:45+00:00",
+   "generado": "2026-12-30T01:39+00:00",
    "otros": []
   },
   {
@@ -4182,82 +4252,6 @@
    "publicado": "2026-12-25T02:36+00:00",
    "generado": "2026-12-25T02:47+00:00",
    "otros": []
-  },
-  {
-   "id": "dc08bbc8ff5b",
-   "tipo": "titular",
-   "titular": "Trump comparó a Cuba con Venezuela y destacó la falta de petróleo",
-   "original": "Trump comparó a Cuba con Venezuela y destacó la falta de petróleo",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "Impacto Castex",
-   "url": "https://impactocastex.com.ar/internacionales/23423/trump-comparo-a-cuba-con-venezuela-y-destaco-la-falta-de-petroleo",
-   "publicado": "2026-12-25T02:00+00:00",
-   "generado": "2026-12-25T02:47+00:00",
-   "otros": [
-    "Trump rebaja expectativas sobre una intervención en Cuba: «No tiene petróleo» (Soy Nueva Prensa Digital)"
-   ]
-  },
-  {
-   "id": "e788116018a7",
-   "tipo": "titular",
-   "titular": "Venezuela presenta ante la FAO el Plan Venezuela Alimenta para erradicar el hambre",
-   "original": "Venezuela presenta ante la FAO el Plan Venezuela Alimenta para erradicar el hambre",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 6,
-   "fuente": "Yvke Mundial",
-   "url": "https://radiomundial.com.ve/venezuela-presenta-ante-la-fao-plan-venezuela-alimenta/",
-   "publicado": "2026-12-25T01:33+00:00",
-   "generado": "2026-12-25T06:58+00:00",
-   "otros": []
-  },
-  {
-   "id": "e89f036fd4ef",
-   "tipo": "titular",
-   "titular": "Trump afirmó que Estados Unidos gana miles de millones con el petróleo venezolano",
-   "original": "Trump afirmó que Estados Unidos gana miles de millones con el petróleo venezolano",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "LaRepublica.co",
-   "url": "https://www.larepublica.co/globoeconomia/trump-afirmo-que-estados-unidos-gana-miles-de-millones-con-el-petroleo-venezolano-4554486",
-   "publicado": "2026-12-25T01:17+00:00",
-   "generado": "2026-12-25T01:57+00:00",
-   "otros": []
-  },
-  {
-   "id": "3709af87e75d",
-   "tipo": "titular",
-   "titular": "Delcy Rodríguez envía mensaje de Navidad centrado en crecimiento económico y bienestar de Venezuela",
-   "original": "Delcy Rodríguez envía mensaje de Navidad centrado en crecimiento económico y bienestar de Venezuela",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 6,
-   "fuente": "La Radio del Sur",
-   "url": "https://www.laradiodelsur.com.ve/delcy-rodriguez-envia-mensaje-de-navidad-centrado-en-crecimiento-economico-y-bienestar-de-venezuela/",
-   "publicado": "2026-12-25T01:08+00:00",
-   "generado": "2026-12-25T02:47+00:00",
-   "otros": [
-    "Presidenta Delcy Rodríguez dirige mensaje navideño de esperanza, reencuentro y crecimiento para Venezuela (MPPS)"
-   ]
-  },
-  {
-   "id": "d8211f32916b",
-   "tipo": "titular",
-   "titular": "Delcy Rodríguez apuesta a duplicar la economía en cinco años y pide ser juzgada por sus hechos",
-   "original": "Delcy Rodríguez apuesta a duplicar la economía en cinco años y pide ser juzgada por sus hechos",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 8,
-   "fuente": "2001 Online",
-   "url": "https://2001online.com/nacionales/delcy-rodriguez-apuesta-a-duplicar-la-economia-en-cinco-anos-y-pide-ser-juzgada-por-sus-hechos-20261224202700",
-   "publicado": "2026-12-25T00:43+00:00",
-   "generado": "2026-12-25T03:48+00:00",
-   "otros": [
-    "Delcy Rodríguez resalta la recuperación económica y llama a la unión en su mensaje navideño (Extra News Mundo)"
-   ]
   }
  ]
 }
