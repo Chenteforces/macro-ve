@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "fa79953631da": "2026-12-26T23:02+00:00",
-  "66963a8b52b3": "2026-12-26T23:02+00:00",
-  "693cc4941bc0": "2026-12-26T23:02+00:00",
-  "d03a9af06dc4": "2026-12-26T23:02+00:00",
-  "277856bdd7d0": "2026-12-26T23:02+00:00",
   "fa61aa6e389b": "2026-12-26T23:45+00:00",
   "822bc0981413": "2026-12-26T23:45+00:00",
   "d8ece04080a1": "2026-12-26T23:45+00:00",
@@ -1465,21 +1460,22 @@
   "306ac4808b74": "2026-12-30T22:54+00:00",
   "6da15eb7db4b": "2026-12-30T22:54+00:00",
   "cd85681e1a98": "2026-12-30T22:54+00:00",
-  "95786abacebb": "2026-12-30T22:54+00:00"
+  "95786abacebb": "2026-12-30T22:54+00:00",
+  "5f5869c4b777": "2026-12-30T23:33+00:00",
+  "1980729c84b3": "2026-12-30T23:33+00:00",
+  "f4845438f889": "2026-12-30T23:33+00:00",
+  "114537aca20e": "2026-12-30T23:33+00:00",
+  "e73926ebc6cb": "2026-12-30T23:33+00:00",
+  "fe22e3dfe6ce": "2026-12-30T23:33+00:00",
+  "13440219084c": "2026-12-30T23:33+00:00",
+  "43a238f9ae70": "2026-12-30T23:33+00:00",
+  "d971f4d0e57d": "2026-12-30T23:33+00:00",
+  "215143126d3a": "2026-12-30T23:33+00:00",
+  "898393d451a0": "2026-12-30T23:33+00:00",
+  "95cd6bd36a5d": "2026-12-30T23:33+00:00",
+  "fcf2a2c3fb7c": "2026-12-30T23:33+00:00"
  },
  "pendientes": [
-  {
-   "id": "bae77d7ea02f",
-   "titulo": "Plataformas de financiamiento e intercambio: el nuevo sostén de la economía cotidiana en Venezuela",
-   "fuente": "El Tiempo - Informando al pueblo oriental",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUU42YjhVR0VhSTZuY2N5NUJ0RzcxWVVqbHlTUV90eXRQZUNnUFctV2NTMmxseTlHQTZScUJHYWpsVkNNVHN1cWoxaEVpeUZTWXJsckVseHRUdl8yV001cG9TVWxhV203TkJjbGtDRk9ick5aS1BtSFJYU1M2bnhqd1h6NE92WXQ3M0UtSmRFZVprZTdWLXdRS2ZaaXBadVJxd2p4amNxcjVfUnRMeFZnSzVVWEFOMjlZUXRmMDRR?oc=5",
-   "fecha": "2026-12-30T16:27+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Finanzas y banca",
-   "relacionados": []
-  },
   {
    "id": "64dbe22a54ea",
    "titulo": "¿Cuándo decretará Delcy Rodríguez el aumento del salario mínimo en Venezuela 2027?",
@@ -1591,27 +1587,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-30",
-  "llamadas": 29,
-  "notas": 87
+  "llamadas": 30,
+  "notas": 92
  },
  "ultima": {
-  "hora": "2026-12-30T22:54+00:00",
-  "titulares": 307,
-  "nuevos": 16,
+  "hora": "2026-12-30T23:33+00:00",
+  "titulares": 306,
+  "nuevos": 13,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "22:54:57 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "22:54:57 307 titulares recientes; 16 nuevos a evaluar; 14 pendientes",
-   "22:54:57 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "22:55:04 Titular (7): Comercio en Venezuela consolidó su expansión en 18 estados durante 2026 (+Ansa)",
-   "22:55:05 Titular (6): Usuarios reportan fallas en bancos de Venezuela este 30 de diciembre",
-   "22:55:05 Titular (6): Planes de los gremios empresariales y productivos del país para el 2027: conozca lo más re",
-   "22:55:05 Titular (6): CatraCentro denuncia insuficiencia de gasoil para transporte de carga",
-   "22:55:06 Titular (6): El dólar BCV supera los 950 bolívares en los últimos días de 2026 | La TV Calle"
+   "23:33:35 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "23:33:35 306 titulares recientes; 13 nuevos a evaluar; 10 pendientes",
+   "23:33:35 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "23:33:44 Titular (8): El bolívar cierra 2026 con una caída del 68,64 % frente al dólar",
+   "23:33:44 Titular (7): José Guerra ve transformación económica por nuevas leyes aunque frenada por cortes eléctri",
+   "23:33:45 Titular (6): Loyo: Venezuela busca ampliar mercados de exportación pesquera con el atún, el cangrejo az",
+   "23:33:45 Titular (6): ESPECIAL | Plan Venezuela Renace: Así se perfila la economía para 2027",
+   "23:33:45 Titular (6): Plataformas de financiamiento e intercambio: el nuevo sostén de la economía cotidiana en V"
   ]
  }
 }
