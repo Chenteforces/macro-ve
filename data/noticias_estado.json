@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "e9dfddc75e83": "2026-12-26T09:51+00:00",
-  "60be3ceec8e3": "2026-12-26T09:51+00:00",
-  "cd6b42dfd4d9": "2026-12-26T10:31+00:00",
-  "c3172533c64c": "2026-12-26T10:31+00:00",
-  "774438526815": "2026-12-26T10:31+00:00",
-  "97c9e0ae8deb": "2026-12-26T10:31+00:00",
-  "fd12123623f9": "2026-12-26T10:31+00:00",
-  "0b6d5bdc7cbc": "2026-12-26T10:31+00:00",
   "87f7b7072a72": "2026-12-26T11:06+00:00",
   "719c6e56d460": "2026-12-26T11:06+00:00",
   "13009d54c37f": "2026-12-26T11:06+00:00",
@@ -1449,18 +1441,27 @@
   "notas": 24
  },
  "ultima": {
-  "hora": "2026-12-30T09:46+00:00",
-  "titulares": 316,
-  "nuevos": 4,
+  "hora": "2026-12-30T10:31+00:00",
+  "titulares": 172,
+  "nuevos": 0,
   "redactadas": 0,
   "avisos": 0,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'economía Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "GN 'Venezuela exportaciones OR importaciones OR aranceles': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "09:46:51 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "09:46:51 316 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
-   "09:46:51 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "10:31:13 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "10:31:13 Fuente con problema: GN 'economía Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "10:31:13 Fuente con problema: GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "10:31:13 Fuente con problema: GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "10:31:13 Fuente con problema: GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "10:31:13 Fuente con problema: GN 'Venezuela exportaciones OR importaciones OR aranceles': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "10:31:13 172 titulares recientes; 0 nuevos a evaluar; 0 pendientes"
   ]
  }
 }
