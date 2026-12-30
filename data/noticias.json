@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T02:32+00:00",
+ "generado": "2026-12-30T03:36+00:00",
  "notas": [
   {
    "id": "d765102d5f18",
@@ -130,6 +130,20 @@
    "url": "https://www.noticias24hrs.com.ve/delcy-rodriguez-afirma-que-2027-marcara-el-crecimiento-y-la-recuperacion-economica-de-venezuela/",
    "publicado": "2026-12-29T23:30+00:00",
    "generado": "2026-12-30T00:17+00:00",
+   "otros": []
+  },
+  {
+   "id": "6c82abbadccb",
+   "tipo": "titular",
+   "titular": "Colombia anunció avances para exportar pollo y huevos a EEUU y Venezuela",
+   "original": "Colombia anunció avances para exportar pollo y huevos a EEUU y Venezuela",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 6,
+   "fuente": "Tenemos Noticias",
+   "url": "https://tenemosnoticias.com/economia-y-finanzas/lapatilla-com/colombia-anuncio-avances-para-exportar-pollo-y-huevos-a-eeuu-y-venezuela/",
+   "publicado": "2026-12-29T23:12+00:00",
+   "generado": "2026-12-30T03:36+00:00",
    "otros": []
   },
   {
@@ -300,6 +314,20 @@
    "url": "https://rnv.gob.ve/reforma-tributaria-automatizacion-fiscal-2027-seniat/",
    "publicado": "2026-12-29T21:11+00:00",
    "generado": "2026-12-29T21:25+00:00",
+   "otros": []
+  },
+  {
+   "id": "ad2031c2427b",
+   "tipo": "titular",
+   "titular": "Del programa CLAP al petróleo de Pdvsa: Así operaba la red de Walid Badih El Hage y Alex Saab según EEUU",
+   "original": "Del programa CLAP al petróleo de Pdvsa: Así operaba la red de Walid Badih El Hage y Alex Saab según EEUU",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 6,
+   "fuente": "2001 Online",
+   "url": "https://2001online.com/sucesos/del-programa-clap-al-petroleo-de-pdvsa-asi-operaba-la-red-de-walid-badih-el-hage-y-alex-saab-segun-eeuu-20261229170200",
+   "publicado": "2026-12-29T21:06+00:00",
+   "generado": "2026-12-30T03:36+00:00",
    "otros": []
   },
   {
@@ -560,6 +588,20 @@
    "url": "https://www.ciudadvalencia.com.ve/reduccion-aranceles-europeos/",
    "publicado": "2026-12-29T15:45+00:00",
    "generado": "2026-12-29T16:21+00:00",
+   "otros": []
+  },
+  {
+   "id": "269569ea1570",
+   "tipo": "titular",
+   "titular": "Fedecámaras Monagas propone convertir Zona Industrial de Maturín en planta termoeléctrica",
+   "original": "Fedecámaras Monagas propone convertir Zona Industrial de Maturín en planta termoeléctrica",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 6,
+   "fuente": "Mundo UR",
+   "url": "https://mundour.com/2026/12/29/fedecamaras-monagas-propone-convertir-zona-industrial-de-maturin-en-planta-termoelectrica/",
+   "publicado": "2026-12-29T15:37+00:00",
+   "generado": "2026-12-30T03:36+00:00",
    "otros": []
   },
   {
@@ -4214,48 +4256,6 @@
    "url": "https://www.criptotendencias.com/stablecoins/dolar-binance-hoy-venezuela-25-diciembre-2026/",
    "publicado": "2026-12-25T10:31+00:00",
    "generado": "2026-12-25T17:11+00:00",
-   "otros": []
-  },
-  {
-   "id": "1db0482867f2",
-   "tipo": "titular",
-   "titular": "El objetivo es sustituir importación con rubros nacionales. Foto Archivo",
-   "original": "El objetivo es sustituir importación con rubros nacionales. Foto Archivo",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 6,
-   "fuente": "El Periodiquito",
-   "url": "https://elperiodiquito.com/venezuela/96645/refuerzan-produccion-nacional-y-control-sobre-importaciones/attachment/el-objetivo-es-sustituir-importacion-con-rubros-nacionales-foto-archivo/",
-   "publicado": "2026-12-25T08:47+00:00",
-   "generado": "2026-12-26T01:35+00:00",
-   "otros": []
-  },
-  {
-   "id": "f297177a2eec",
-   "tipo": "titular",
-   "titular": "Comisión de Habitabilidad aclara rol ante el plan de créditos",
-   "original": "Comisión de Habitabilidad aclara rol ante el plan de créditos",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 6,
-   "fuente": "Yvke Mundial",
-   "url": "https://radiomundial.com.ve/comision-de-habitabilidad-aclara-sus-competencias-sobre-creditos-del-plan-venezuela-renace/",
-   "publicado": "2026-12-25T08:39+00:00",
-   "generado": "2026-12-25T19:28+00:00",
-   "otros": []
-  },
-  {
-   "id": "6c84ed41c3c5",
-   "tipo": "titular",
-   "titular": "VENEZUELA firma 92 acuerdos para reactivar el PETRÓLEO VENEZOLANO | Gestión Mundo",
-   "original": "VENEZUELA firma 92 acuerdos para reactivar el PETRÓLEO VENEZOLANO | Gestión Mundo",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "www.apnoticias.pe",
-   "url": "https://www.apnoticias.pe/video/venezuela-firma-92-acuerdos-para-reactivar-el-petroleo-venezolano-gestion-mundo-656988",
-   "publicado": "2026-12-25T07:29+00:00",
-   "generado": "2026-12-25T09:00+00:00",
    "otros": []
   }
  ]

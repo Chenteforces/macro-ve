@@ -1,11 +1,5 @@
 {
  "vistos": {
-  "3abf3e8297bd": "2026-12-26T03:16+00:00",
-  "59931fead038": "2026-12-26T03:16+00:00",
-  "2244d58157b3": "2026-12-26T03:16+00:00",
-  "1362745fe207": "2026-12-26T03:16+00:00",
-  "0c4e6eabffd4": "2026-12-26T03:16+00:00",
-  "7036d3bd7841": "2026-12-26T03:16+00:00",
   "3ea884a4cdd3": "2026-12-26T04:05+00:00",
   "e44d449ad4de": "2026-12-26T04:05+00:00",
   "0f0737534805": "2026-12-26T04:05+00:00",
@@ -1452,57 +1446,37 @@
   "6d61d867a390": "2026-12-30T02:32+00:00",
   "c17de73c24e1": "2026-12-30T02:32+00:00",
   "882b31a2ce1b": "2026-12-30T02:32+00:00",
-  "4fbcae24762c": "2026-12-30T02:32+00:00"
+  "4fbcae24762c": "2026-12-30T02:32+00:00",
+  "63f87986e220": "2026-12-30T03:36+00:00",
+  "91b4392f4496": "2026-12-30T03:36+00:00",
+  "f588e2f22a29": "2026-12-30T03:36+00:00",
+  "2f0536cb256e": "2026-12-30T03:36+00:00",
+  "269569ea1570": "2026-12-30T03:36+00:00",
+  "0b7eb3786506": "2026-12-30T03:36+00:00"
  },
- "pendientes": [
-  {
-   "id": "6c82abbadccb",
-   "titulo": "Colombia anunció avances para exportar pollo y huevos a EEUU y Venezuela",
-   "fuente": "Tenemos Noticias",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRm14MktGMU43aGtXeW1IUnJvVF9tQV9DUmk3T2JVa1VUdjEyQkpPc1hjWVpSZFVzem1xSlVlTU9kRFlXSV9UWk1FeWJQRzdqZENsbkp5RTItZVJHWTA4RjlZN3JsLU5tcjhqeENYYUdyTGRrR2RrZmd1UzZMSUp6SmJhaEJRbmhVQU9JOGpOSzZ1WjRHVlk5cXVqUFdkN3VBT2JBYlRjU1ZlQ3p0RmY2OXFvdDBERE5tUVl5YWZmOGJlZ1FLSzNNZG1xa21qZlIz?oc=5",
-   "fecha": "2026-12-29T23:12+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Comercio exterior",
-   "relacionados": []
-  },
-  {
-   "id": "ad2031c2427b",
-   "titulo": "Del programa CLAP al petróleo de Pdvsa: Así operaba la red de Walid Badih El Hage y Alex Saab según EEUU",
-   "fuente": "2001 Online",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPLURaV0xLU1ZHb1VSN3NyZE1ySHJDRzBXWGtUT2hXNzRCMzBVY2hTdG9SNGZqQzRJUGFGLTVRcWg0MXJuSlphUmZPNkoyZ0hNR1FnWWM3Vi1ZZjYyV2xHSFNjaXRwOFMzTnRIdklNWHZsN010dnVBYm0zb0FNQ0RLdm5IMWxDNjB5N01kdVU3SW9hN2tFdHVLUHVkQW9EUGI1STN2cEhlQmpHUm53OHhFNVlGNzJtSzRFRkxyb0JFTnUzNDV3YUdBX3J5YUpLalBvVmttVVozT0xfUkVGN0ZMSWtGYw?oc=5",
-   "fecha": "2026-12-29T21:06+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Internacional",
-   "relacionados": []
-  }
- ],
+ "pendientes": [],
  "cuota": {
   "fecha": "2026-12-30",
-  "llamadas": 3,
-  "notas": 15
+  "llamadas": 5,
+  "notas": 18
  },
  "ultima": {
-  "hora": "2026-12-30T02:32+00:00",
-  "titulares": 326,
-  "nuevos": 13,
-  "redactadas": 5,
+  "hora": "2026-12-30T03:36+00:00",
+  "titulares": 325,
+  "nuevos": 6,
+  "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "02:32:34 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "02:32:34 326 titulares recientes; 13 nuevos a evaluar; 3 pendientes",
-   "02:32:35 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "02:32:41 Titular (8): Venezuela, Arabia Saudita e Irán lideran las reservas probadas de petróleo mundiales; Méxi",
-   "02:32:41 Titular (8): El petróleo Brent cae 0,72 % hasta los 90,15 dólares entre dudas sobre el diálogo entre EE",
-   "02:32:41 Titular (7): Empresario venezolano vinculado a Maduro comparece en EE.UU. por presunto lavado de dinero",
-   "02:32:41 Titular (6): Institutos Jurídicos fundamentales en favor de la Eficiencia Económica en Venezuela",
-   "02:32:42 Titular (6): Detienen en Miami a empresario venezolano por lavado ligado a PDVSA y CLAP"
+   "03:36:51 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "03:36:51 325 titulares recientes; 6 nuevos a evaluar; 2 pendientes",
+   "03:36:51 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "03:36:52 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "03:36:58 Titular (6): Colombia anunció avances para exportar pollo y huevos a EEUU y Venezuela",
+   "03:36:58 Titular (6): Del programa CLAP al petróleo de Pdvsa: Así operaba la red de Walid Badih El Hage y Alex S",
+   "03:36:58 Titular (6): Fedecámaras Monagas propone convertir Zona Industrial de Maturín en planta termoeléctrica"
   ]
  }
 }
