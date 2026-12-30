@@ -1,27 +1,5 @@
 {
  "vistos": {
-  "4643cd1bb141": "2026-12-26T16:50+00:00",
-  "59ef3a3500c5": "2026-12-26T16:50+00:00",
-  "33651da25443": "2026-12-26T16:50+00:00",
-  "5bc37803783c": "2026-12-26T16:50+00:00",
-  "4f142a1ab0c5": "2026-12-26T16:50+00:00",
-  "6e76e108ddb3": "2026-12-26T16:50+00:00",
-  "d3d903ddc696": "2026-12-26T16:50+00:00",
-  "8658185a56d9": "2026-12-26T16:50+00:00",
-  "6b5377f49bd9": "2026-12-26T16:50+00:00",
-  "edde85d02660": "2026-12-26T16:50+00:00",
-  "3ff05b5fa19c": "2026-12-26T16:50+00:00",
-  "21b8a662560f": "2026-12-26T16:50+00:00",
-  "0316dcdb3e42": "2026-12-26T16:50+00:00",
-  "605f934a776f": "2026-12-26T16:50+00:00",
-  "a86d9498b0ea": "2026-12-26T16:50+00:00",
-  "dfeda13260b1": "2026-12-26T16:50+00:00",
-  "f9289f0fd1ad": "2026-12-26T16:50+00:00",
-  "3f33cc614630": "2026-12-26T16:50+00:00",
-  "a3f1b10cbad4": "2026-12-26T16:50+00:00",
-  "11fcc9236d9b": "2026-12-26T16:50+00:00",
-  "397a186f1778": "2026-12-26T16:50+00:00",
-  "b7d2792f9ffa": "2026-12-26T16:50+00:00",
   "778d1974a4c3": "2026-12-26T17:28+00:00",
   "7fc79f71d840": "2026-12-26T17:28+00:00",
   "c85ee292b7ac": "2026-12-26T17:28+00:00",
@@ -1437,9 +1415,71 @@
   "da6711e5bfc5": "2026-12-30T16:29+00:00",
   "1b057de86f23": "2026-12-30T16:29+00:00",
   "cc8ec8adb018": "2026-12-30T16:29+00:00",
-  "f731140414a6": "2026-12-30T16:29+00:00"
+  "f731140414a6": "2026-12-30T16:29+00:00",
+  "fa2430fac82c": "2026-12-30T17:18+00:00",
+  "79cc5070b560": "2026-12-30T17:18+00:00",
+  "757c5587b013": "2026-12-30T17:18+00:00",
+  "a8c41dfd1ccc": "2026-12-30T17:18+00:00",
+  "09e61fd3ea49": "2026-12-30T17:18+00:00",
+  "2e8ed0eb52c4": "2026-12-30T17:18+00:00",
+  "e9f1f45641e3": "2026-12-30T17:18+00:00",
+  "81c86c2500c9": "2026-12-30T17:18+00:00",
+  "527a57609417": "2026-12-30T17:18+00:00",
+  "d2cf8d856f6b": "2026-12-30T17:18+00:00",
+  "9f728860b364": "2026-12-30T17:18+00:00",
+  "fe9fb52cc889": "2026-12-30T17:18+00:00",
+  "92316cc1c368": "2026-12-30T17:18+00:00",
+  "ac76acb7dcd9": "2026-12-30T17:18+00:00",
+  "99dbde074804": "2026-12-30T17:18+00:00",
+  "72a7347b757d": "2026-12-30T17:18+00:00",
+  "31077008253a": "2026-12-30T17:18+00:00",
+  "3ee751ffceba": "2026-12-30T17:18+00:00",
+  "3545470eab4a": "2026-12-30T17:18+00:00",
+  "d8b2cdd672ae": "2026-12-30T17:18+00:00",
+  "e7f0e6bfb735": "2026-12-30T17:18+00:00",
+  "bae77d7ea02f": "2026-12-30T17:18+00:00",
+  "64dbe22a54ea": "2026-12-30T17:18+00:00",
+  "5e67474eaf36": "2026-12-30T17:18+00:00",
+  "c58b1e4d24ed": "2026-12-30T17:18+00:00",
+  "3dce4c99a1c2": "2026-12-30T17:18+00:00",
+  "f0db394513f0": "2026-12-30T17:18+00:00",
+  "eb799017204a": "2026-12-30T17:18+00:00",
+  "8dd9e4eafd10": "2026-12-30T17:18+00:00",
+  "21a6408b83c9": "2026-12-30T17:18+00:00",
+  "744d9952a47c": "2026-12-30T17:18+00:00",
+  "0d153eacd94c": "2026-12-30T17:18+00:00",
+  "a9b1708384dd": "2026-12-30T17:18+00:00",
+  "bb02fd91bbc6": "2026-12-30T17:18+00:00",
+  "a2df127bdd7b": "2026-12-30T17:18+00:00",
+  "4d98e2bb871a": "2026-12-30T17:18+00:00",
+  "ae70c4bdd924": "2026-12-30T17:18+00:00",
+  "569377591c3c": "2026-12-30T17:18+00:00",
+  "0ecb12002feb": "2026-12-30T17:18+00:00",
+  "adf91db7375d": "2026-12-30T17:18+00:00",
+  "3c564f197601": "2026-12-30T17:18+00:00"
  },
  "pendientes": [
+  {
+   "id": "d8b2cdd672ae",
+   "titulo": "Sistema Patria paga segunda parte del ingreso integral a trabajadores activos: este es el monto",
+   "fuente": "El Pitazo",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcjgxSGJZanFFSTVsM1hYcmVVWGJhbTdLUkw1LW92SzJYdmk0dHR4alJFWlE2dE13RkxuVndacVg4MVdvOWZBb2MyXzFoaE5IRnlwY2RkZVM1SS1FUlRDRW1KRWdqSlFmenp6QVJ2ajFXZVM3WTkxTWdJT2Y2djN0bDcxclFzQTBsakFRQUlNSmI3REhhWGx5SHFjY3FZTEljcmxHV05qSk1McTcxeTE0SXVjcW1iTHAwSWVGTEpMMmxwOEk?oc=5",
+   "fecha": "2026-12-30T16:33+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 7,
+   "categoria": "Política económica",
+   "relacionados": [
+    "¡Revisa tu monedero! Así quedaron los montos de la segunda parte del Ingreso Integral de diciembre en Patria (Cactus24)"
+   ],
+   "alternas": [
+    {
+     "titulo": "¡Revisa tu monedero! Así quedaron los montos de la segunda parte del Ingreso Integral de diciembre en Patria",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeUZTeVQxX0F5VVhUR2NGbXZyeFI0WjJXRFZ0YzFPWXR1ZTdabUQzei1ZZVdZWlJfaWd5NlFNdG5TZE96d1NRTGVtb3lZZ2o1VzhMZnZ5czFOOFhCckkzd0JTY3hBWkYzZVhfYUN2RHRHZ0VGb2piMUpsYjhOMGt2R2tzVVMwdVhsVVlJVi1zcHVEZTlfMEtaNUcwanFSUWVvVWR2VHRoYkYwalNwc2RHaW9wa2pmMksxaUxoRllKT09RbXVzR0Z0aHBPYw?oc=5",
+     "fuente": "Cactus24"
+    }
+   ]
+  },
   {
    "id": "47ef2a5af796",
    "titulo": "Fedecámaras destaca que acuerdo con la UE servirá para estabilizar y modernizar la economía de Venezuela",
@@ -1450,6 +1490,18 @@
    "gn": true,
    "puntaje": 7,
    "categoria": "Comercio exterior",
+   "relacionados": []
+  },
+  {
+   "id": "8dd9e4eafd10",
+   "titulo": "Venezuela lidera el crecimiento económico de América Latina 2026",
+   "fuente": "Ciudad Valencia",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HTTM0TUpFcEE0aDhzclBuZEFfM2FtTXBseEZOcTBfU2ZBaHo3SzNKUUI4MGdWQjR1OVo5cDEzMVBfNi1JTV84WFVOUkpvTV9Gdm5rOUhMc3Y4VW16WU1iOVhQdk05VFRPYndKVFRBYjBxN2RlM3c?oc=5",
+   "fecha": "2026-12-30T13:41+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 7,
+   "categoria": "Política económica",
    "relacionados": []
   },
   {
@@ -1486,6 +1538,51 @@
    "gn": true,
    "puntaje": 7,
    "categoria": "Empresas e inversión",
+   "relacionados": []
+  },
+  {
+   "id": "79cc5070b560",
+   "titulo": "El dólar BCV supera los 950 bolívares en los últimos días de 2026 | La TV Calle",
+   "fuente": "Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA4cEF2LUpUWk1wM1FMRmtGVkFBdnQ5TlNQbFNPYkx5X3VJcHVwZkk4dDRRbW5xaXpUcnln?oc=5",
+   "fecha": "2026-12-30T17:11+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Cambiario",
+   "relacionados": [
+    "Dólar BCV superó nueva barrera y así cerró este 29Dic (Alnavío)"
+   ],
+   "alternas": [
+    {
+     "titulo": "Dólar BCV superó nueva barrera y así cerró este 29Dic",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JOVIzMnotVHRIYkl4OHdETkJLWTNaUTlxOVgyVVAwSjlPU0U3YU1fZ2ZMRVNNZW9WbHAwWHh5NlFQdmE1a2RnbnNYM2owMGVzVk5ITHNkQ1Q5M1c4dnNVelB4ZDFfQXpmbjdpT3JnZW9zNUJqVUlROFRxNTdHQQ?oc=5",
+     "fuente": "Alnavío"
+    }
+   ]
+  },
+  {
+   "id": "bae77d7ea02f",
+   "titulo": "Plataformas de financiamiento e intercambio: el nuevo sostén de la economía cotidiana en Venezuela",
+   "fuente": "El Tiempo - Informando al pueblo oriental",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUU42YjhVR0VhSTZuY2N5NUJ0RzcxWVVqbHlTUV90eXRQZUNnUFctV2NTMmxseTlHQTZScUJHYWpsVkNNVHN1cWoxaEVpeUZTWXJsckVseHRUdl8yV001cG9TVWxhV203TkJjbGtDRk9ick5aS1BtSFJYU1M2bnhqd1h6NE92WXQ3M0UtSmRFZVprZTdWLXdRS2ZaaXBadVJxd2p4amNxcjVfUnRMeFZnSzVVWEFOMjlZUXRmMDRR?oc=5",
+   "fecha": "2026-12-30T16:27+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Finanzas y banca",
+   "relacionados": []
+  },
+  {
+   "id": "64dbe22a54ea",
+   "titulo": "¿Cuándo decretará Delcy Rodríguez el aumento del salario mínimo en Venezuela 2027?",
+   "fuente": "Minuto60",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdzFFZ21WZG0yX2ZIdUNtbDRqNEdMOEdhMUtMOXZIMzFkOGRBVWxiMV9QUGxhYTZNa18wUnpZWl9UUlIwcXhKVThXRkVtME5CZzV4ZkxnZzVBdUprOU9vMlN2a2V0Tzk2N0xzZ1hYNVVzTnFKNEV4bnhZLUNHRFBsWkpIcU9IdGhPWEdOQTByZV9KTFZnUURJOA?oc=5",
+   "fecha": "2026-12-30T16:27+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Política económica",
    "relacionados": []
   },
   {
@@ -1537,15 +1634,15 @@
    "relacionados": []
   },
   {
-   "id": "6bdeb0ce4e17",
-   "titulo": "Consorcio Frameca evalúa modernización de la Línea 1 del Metro de Caracas",
-   "fuente": "Radio Nacional de Venezuela - RNV",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TWV9LMUg5endaY2syMnNMQ1h3QnR3emlDdmZmN2h6dzJhUVdQQTlnaUw5cS15UkV1Z2FWaUc1N2VIaXJZN213cUQ3b19HcTZmSkplclFETTBUWmRaekUxdkMxSHkxa2ZUOXctWDU0V3kzbDFjNjRCZmd3?oc=5",
-   "fecha": "2026-12-29T20:40+00:00",
+   "id": "744d9952a47c",
+   "titulo": "Cooperación entre Irán y Venezuela",
+   "fuente": "Energynews.pro",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yVGVhSHNDelVkQm9Ia0lZS0s3NnpDcTB2c2JheGtRR21meXdUMC1aV2tWOGNzam84WHpNaURiekZlSk0zMUxsbm01dXEzQ0NRaDB3bHRwOXJQVHRQTjNIeFBiRG14cFBVZjNhbQ?oc=5",
+   "fecha": "2026-12-30T12:09+00:00",
    "resumen": "",
    "gn": true,
    "puntaje": 6,
-   "categoria": "Empresas e inversión",
+   "categoria": "Petróleo y energía",
    "relacionados": []
   },
   {
@@ -1563,28 +1660,28 @@
  ],
  "cuota": {
   "fecha": "2026-12-30",
-  "llamadas": 19,
-  "notas": 47
+  "llamadas": 21,
+  "notas": 52
  },
  "ultima": {
-  "hora": "2026-12-30T16:29+00:00",
-  "titulares": 286,
-  "nuevos": 19,
+  "hora": "2026-12-30T17:18+00:00",
+  "titulares": 303,
+  "nuevos": 41,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "16:29:47 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "16:29:47 286 titulares recientes; 19 nuevos a evaluar; 11 pendientes",
-   "16:29:47 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "16:29:48 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "16:29:57 Titular (9): Venezuela salda compromisos con el Banco de Desarrollo de América Latina",
-   "16:29:57 Titular (8): Asdrúbal Oliveros proyecta crecimiento económico de 12,8 % para 2027 y advierte siete reto",
-   "16:29:57 Titular (7): Diez hitos que consolidan el crecimiento y liderazgo de Bancamiga en 2026",
-   "16:29:57 Titular (7): Venezuela: qué cambia el 31 de diciembre con tu USDT",
-   "16:29:57 Titular (7): Envíos marítimos y compras en China marcan la tendencia de los puerta a puerta en Zulia"
+   "17:18:59 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "17:18:59 303 titulares recientes; 41 nuevos a evaluar; 10 pendientes",
+   "17:18:59 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "17:19:00 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "17:19:52 Titular (9): Impuestos en Venezuela: eliminan cinco aportes parafiscales y modifican las multas desde e",
+   "17:19:52 Titular (9): Keo Energy comercializará crudo venezolano tras acuerdo de canje con PDVSA",
+   "17:19:52 Titular (9): Claves: Los cambios más relevantes del Código Orgánico Tributario publicado en Gaceta Ofic",
+   "17:19:52 Titular (8): SENIAT publica calendario tributario 2027: estas son las fechas clave para los contribuyen",
+   "17:19:52 Titular (7): Consorcio francés que construyó el Metro de Caracas evalúa modernizar la Línea 1"
   ]
  }
 }
