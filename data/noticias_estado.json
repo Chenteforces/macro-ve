@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "19a8de8d41ac": "2026-12-26T12:20+00:00",
-  "1b4f297e12f0": "2026-12-26T12:20+00:00",
-  "9c5bdc0b5f71": "2026-12-26T12:20+00:00",
-  "50468ce98f54": "2026-12-26T12:20+00:00",
-  "5660c87b8633": "2026-12-26T12:20+00:00",
   "14cc9cdc1a4e": "2026-12-26T13:21+00:00",
   "d89561a1946e": "2026-12-26T13:21+00:00",
   "435f257e3222": "2026-12-26T13:21+00:00",
@@ -1440,29 +1435,42 @@
   "962971c6d35c": "2026-12-30T11:58+00:00",
   "7b61cc6fe46a": "2026-12-30T11:58+00:00",
   "0efce5f1fb7d": "2026-12-30T11:58+00:00",
-  "bec39cd18486": "2026-12-30T11:58+00:00"
+  "bec39cd18486": "2026-12-30T11:58+00:00",
+  "189c362fb44f": "2026-12-30T12:51+00:00",
+  "e90352bbadce": "2026-12-30T12:51+00:00",
+  "c26cfbff82c7": "2026-12-30T12:51+00:00",
+  "133fdbe13196": "2026-12-30T12:51+00:00",
+  "3537e7d27cda": "2026-12-30T12:51+00:00",
+  "84562b77d66b": "2026-12-30T12:51+00:00",
+  "a6b6cb12f555": "2026-12-30T12:51+00:00",
+  "fb084b31b2cb": "2026-12-30T12:51+00:00",
+  "8ab86447e093": "2026-12-30T12:51+00:00",
+  "0bb1a6953bed": "2026-12-30T12:51+00:00",
+  "4908c7fe57af": "2026-12-30T12:51+00:00",
+  "ac15ab201ef2": "2026-12-30T12:51+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-30",
-  "llamadas": 13,
-  "notas": 29
+  "llamadas": 14,
+  "notas": 32
  },
  "ultima": {
-  "hora": "2026-12-30T11:58+00:00",
-  "titulares": 302,
-  "nuevos": 9,
-  "redactadas": 2,
+  "hora": "2026-12-30T12:51+00:00",
+  "titulares": 299,
+  "nuevos": 12,
+  "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "11:58:17 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "11:58:17 302 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
-   "11:58:17 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "11:58:23 Titular (8): Trump afirma que EE.UU. maneja el negocio petrolero de Venezuela",
-   "11:58:24 Titular (7): Cómo afectarán los nuevos contratos energéticos a las acciones de SLB (SLB)"
+   "12:51:12 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "12:51:12 299 titulares recientes; 12 nuevos a evaluar; 0 pendientes",
+   "12:51:13 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "12:51:21 Titular (9): Aarón Olmos: BCV colocó 1,7 veces sus reservas en dólares en 2026 sin cerrar la brecha",
+   "12:51:21 Titular (8): 9 de enero: el primer examen del rollover de la deuda",
+   "12:51:21 Titular (6): Plan «Venezuela Renace» trae «ebullición» económica al Zulia, dice Delcy Rodríguez"
   ]
  }
 }
