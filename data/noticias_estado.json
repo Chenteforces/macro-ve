@@ -1,12 +1,5 @@
 {
  "vistos": {
-  "53350e26945a": "2026-12-26T07:33+00:00",
-  "5a47dfae85e0": "2026-12-26T07:33+00:00",
-  "8af535bd2103": "2026-12-26T07:33+00:00",
-  "a4af74d32678": "2026-12-26T07:33+00:00",
-  "c3a39996eeda": "2026-12-26T07:33+00:00",
-  "af238b33ebfa": "2026-12-26T07:33+00:00",
-  "62a82a3e50c1": "2026-12-26T07:33+00:00",
   "480396931f36": "2026-12-26T08:27+00:00",
   "d83bd1623a30": "2026-12-26T08:27+00:00",
   "1acbc43d3d07": "2026-12-26T08:27+00:00",
@@ -1440,45 +1433,35 @@
   "22db6098b7e9": "2026-12-30T05:38+00:00",
   "6a5b572e6c63": "2026-12-30T05:38+00:00",
   "1e75b2d5b784": "2026-12-30T05:38+00:00",
-  "e1e29e1e2f16": "2026-12-30T06:37+00:00"
+  "e1e29e1e2f16": "2026-12-30T06:37+00:00",
+  "99056d86ade9": "2026-12-30T07:52+00:00",
+  "40a7d84ec7dd": "2026-12-30T07:52+00:00",
+  "2f90fceb167c": "2026-12-30T07:52+00:00",
+  "88b0e6f33b9b": "2026-12-30T07:52+00:00",
+  "4b671e6d0812": "2026-12-30T07:52+00:00",
+  "6ca0d8280f4c": "2026-12-30T07:52+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-30",
-  "llamadas": 8,
-  "notas": 22
+  "llamadas": 9,
+  "notas": 24
  },
  "ultima": {
-  "hora": "2026-12-30T06:37+00:00",
-  "titulares": 25,
-  "nuevos": 1,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2026-12-30T07:52+00:00",
+  "titulares": 319,
+  "nuevos": 6,
+  "redactadas": 2,
+  "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'economía Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN 'BCV Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN 'PDVSA OR petróleo Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN 'inflación Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN 'Venezuela bancos OR crédito OR encaje': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN 'Venezuela exportaciones OR importaciones OR aranceles': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN 'Venezuela inversión OR empresas OR SENIAT': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "06:38:59 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "06:38:59 Fuente con problema: GN 'economía Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "06:38:59 Fuente con problema: GN 'BCV Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "06:38:59 Fuente con problema: GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "06:38:59 Fuente con problema: GN 'PDVSA OR petróleo Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "06:38:59 Fuente con problema: GN 'inflación Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "06:38:59 Fuente con problema: GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "06:38:59 Fuente con problema: GN 'Venezuela bancos OR crédito OR encaje': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "06:38:59 Fuente con problema: GN 'Venezuela exportaciones OR importaciones OR aranceles': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "06:38:59 Fuente con problema: GN 'Venezuela inversión OR empresas OR SENIAT': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "06:38:59 25 titulares recientes; 1 nuevos a evaluar; 0 pendientes",
-   "06:39:00 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "07:52:55 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "07:52:55 319 titulares recientes; 6 nuevos a evaluar; 0 pendientes",
+   "07:52:55 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "07:53:14 Titular (8): New Stratus Energy apunta a dos campos en Venezuela; Colombia se retrasa",
+   "07:53:14 Titular (7): El colapso de la economía de Cuba: sin el petróleo de Venezuela, sin industria y sin turis"
   ]
  }
 }
