@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T11:16+00:00",
+ "generado": "2026-12-30T11:58+00:00",
  "notas": [
   {
    "id": "f0e93bfabb4b",
@@ -69,6 +69,20 @@
    "url": "https://www.rtve.es/noticias/20261230/colapso-economia-cuba-petroleo-venezuela-industria-sin-turistas/17377863.shtml",
    "publicado": "2026-12-30T06:02+00:00",
    "generado": "2026-12-30T07:52+00:00",
+   "otros": []
+  },
+  {
+   "id": "7b61cc6fe46a",
+   "tipo": "titular",
+   "titular": "Trump afirma que EE.UU. maneja el negocio petrolero de Venezuela",
+   "original": "Trump afirma que EE.UU. maneja el negocio petrolero de Venezuela",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "Abya Yala Tv",
+   "url": "https://abyayala.tv.bo/trump-afirma-que-ee-uu-maneja-el-negocio-petrolero-de-venezuela/",
+   "publicado": "2026-12-30T04:26+00:00",
+   "generado": "2026-12-30T11:58+00:00",
    "otros": []
   },
   {
@@ -510,6 +524,20 @@
    "url": "https://www.eluniversal.com/venezuela/248224/camcaroni-proyecta-alianzas-empresariales-y-nuevas-oportunidades-de-inversion-para-ciudad-guayana",
    "publicado": "2026-12-29T20:21+00:00",
    "generado": "2026-12-30T05:38+00:00",
+   "otros": []
+  },
+  {
+   "id": "0efce5f1fb7d",
+   "tipo": "titular",
+   "titular": "Cómo afectarán los nuevos contratos energéticos a las acciones de SLB (SLB)",
+   "original": "Cómo afectarán los nuevos contratos energéticos a las acciones de SLB (SLB)",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 7,
+   "fuente": "Simply Wall St",
+   "url": "https://simplywall.st/es/stocks/us/energy/nyse-slb/slb/news/como-afectaran-los-nuevos-contratos-energeticos-a-las-accion-1",
+   "publicado": "2026-12-29T20:11+00:00",
+   "generado": "2026-12-30T11:58+00:00",
    "otros": []
   },
   {
@@ -4226,34 +4254,6 @@
    "url": "https://www.elnacional.com/2026/12/iran-amenaza-con-paralizar-la-produccion-regional-de-petroleo-y-gas-si-es-atacado-de-nuevo/",
    "publicado": "2026-12-25T13:23+00:00",
    "generado": "2026-12-25T22:21+00:00",
-   "otros": []
-  },
-  {
-   "id": "85d5518aa381",
-   "tipo": "titular",
-   "titular": "Están pagando bono Corresponsabilidad y Formación",
-   "original": "Están pagando bono Corresponsabilidad y Formación",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 6,
-   "fuente": "SandyAveledo.Net",
-   "url": "https://sandyaveledo.net/estan-pagando-bono-corresponsabilidad-y-formacion/",
-   "publicado": "2026-12-25T13:13+00:00",
-   "generado": "2026-12-25T14:02+00:00",
-   "otros": []
-  },
-  {
-   "id": "38c82e6a63f4",
-   "tipo": "titular",
-   "titular": "Presupuesto 2027: así se reparte la caja entre Presidencia y VP",
-   "original": "Presupuesto 2027: así se reparte la caja entre Presidencia y VP",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 8,
-   "fuente": "Curadas.com",
-   "url": "https://curadas.com/2026/12/25/presupuesto-presidencia-vicepresidencia-2027/",
-   "publicado": "2026-12-25T13:12+00:00",
-   "generado": "2026-12-26T04:58+00:00",
    "otros": []
   }
  ]

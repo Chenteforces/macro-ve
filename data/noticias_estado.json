@@ -1,11 +1,5 @@
 {
  "vistos": {
-  "3c1158dcb03c": "2026-12-26T11:46+00:00",
-  "cb259ff86c26": "2026-12-26T11:46+00:00",
-  "8635e5df248a": "2026-12-26T11:46+00:00",
-  "fbf54f309e40": "2026-12-26T11:46+00:00",
-  "179b5295f2dc": "2026-12-26T11:46+00:00",
-  "5cbeed216ef4": "2026-12-26T11:46+00:00",
   "19a8de8d41ac": "2026-12-26T12:20+00:00",
   "1b4f297e12f0": "2026-12-26T12:20+00:00",
   "9c5bdc0b5f71": "2026-12-26T12:20+00:00",
@@ -1437,34 +1431,38 @@
   "e5fb52f97183": "2026-12-30T11:16+00:00",
   "9f056ad129f5": "2026-12-30T11:16+00:00",
   "2cec03af65cc": "2026-12-30T11:16+00:00",
-  "82408f41e06f": "2026-12-30T11:16+00:00"
+  "82408f41e06f": "2026-12-30T11:16+00:00",
+  "236bf5ad6751": "2026-12-30T11:58+00:00",
+  "9bb329e19dab": "2026-12-30T11:58+00:00",
+  "8dc6702b936c": "2026-12-30T11:58+00:00",
+  "3a1eca023ccb": "2026-12-30T11:58+00:00",
+  "037e05fd1b15": "2026-12-30T11:58+00:00",
+  "962971c6d35c": "2026-12-30T11:58+00:00",
+  "7b61cc6fe46a": "2026-12-30T11:58+00:00",
+  "0efce5f1fb7d": "2026-12-30T11:58+00:00",
+  "bec39cd18486": "2026-12-30T11:58+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-30",
-  "llamadas": 12,
-  "notas": 27
+  "llamadas": 13,
+  "notas": 29
  },
  "ultima": {
-  "hora": "2026-12-30T11:16+00:00",
-  "titulares": 252,
-  "nuevos": 13,
-  "redactadas": 3,
+  "hora": "2026-12-30T11:58+00:00",
+  "titulares": 302,
+  "nuevos": 9,
+  "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "GN 'PDVSA OR petróleo Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "11:16:22 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "11:16:22 Fuente con problema: GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "11:16:22 Fuente con problema: GN 'PDVSA OR petróleo Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "11:16:22 252 titulares recientes; 13 nuevos a evaluar; 0 pendientes",
-   "11:16:22 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "11:16:29 Titular (8): Trump reivindica la captura de Maduro: «La operación en Venezuela incrementó la seguridad ",
-   "11:16:29 Titular (8): Reuters sitúa a NABEP, la petrolera de Alejandro Betancourt, como pieza central de la polí",
-   "11:16:29 Titular (7): ¿Quién deberá declarar criptomonedas en Venezuela y desde cuánto?"
+   "11:58:17 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "11:58:17 302 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
+   "11:58:17 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "11:58:23 Titular (8): Trump afirma que EE.UU. maneja el negocio petrolero de Venezuela",
+   "11:58:24 Titular (7): Cómo afectarán los nuevos contratos energéticos a las acciones de SLB (SLB)"
   ]
  }
 }
