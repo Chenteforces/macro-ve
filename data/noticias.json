@@ -1,6 +1,22 @@
 {
- "generado": "2026-12-31T17:17+00:00",
+ "generado": "2026-12-31T18:10+00:00",
  "notas": [
+  {
+   "id": "583000df3b9a",
+   "tipo": "titular",
+   "titular": "Asdrúbal Oliveros prevé que el poder adquisitivo de los venezolanos mejorará en el segundo semestre de 2027",
+   "original": "Asdrúbal Oliveros prevé que el poder adquisitivo de los venezolanos mejorará en el segundo semestre de 2027",
+   "resumen": "El economista proyecta que la economía venezolana crecerá 12,8% en 2027, impulsada por el petróleo y una mayor disponibilidad de divisas, pero advierte que elevar los ingresos hasta cubrir 80% de la canasta alimentaria, ",
+   "categoria": "Política económica",
+   "puntaje": 8,
+   "fuente": "El Nacional",
+   "url": "https://www.elnacional.com/2026/12/asdrubal-oliveros-preve-que-el-poder-adquisitivo-de-los-venezolanos-mejorara-en-el-segundo-semestre-de-2027/",
+   "publicado": "2026-12-31T17:53+00:00",
+   "generado": "2026-12-31T18:10+00:00",
+   "otros": [
+    "Miguel Rojas: Economía venezolana proyecta crecimiento de hasta 12 % para 2027 (Radio Fe y Alegría Noticias)"
+   ]
+  },
   {
    "id": "a35088e73269",
    "tipo": "titular",
@@ -158,6 +174,22 @@
    "otros": []
   },
   {
+   "id": "874e682e364a",
+   "tipo": "titular",
+   "titular": "José Campos: Anaqueles están abastecidos, lo que permite la tranquilidad en el venezolano El presidente de la Confederación Nacional de Agricultores y Ganaderos de Venezuela (Confagan), José Agustín Campos, destacó que los anaqueles venezolanos",
+   "original": "José Campos: Anaqueles están abastecidos, lo que permite la tranquilidad en el venezolano El presidente de la Confederación Nacional de Agricultores y Ganaderos de Venezuela (Confagan), José Agustín Campos, destacó que los anaqueles venezolanos",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 6,
+   "fuente": "Instagram",
+   "url": "https://www.instagram.com/p/DhncSHOxPWv/",
+   "publicado": "2026-12-31T14:28+00:00",
+   "generado": "2026-12-31T18:10+00:00",
+   "otros": [
+    "Venezuela regulariza su estatus en CAF y accede a financiamiento por USD 2.400 millones (EL UNIVERSAL)"
+   ]
+  },
+  {
    "id": "5414d5dc0ad7",
    "tipo": "titular",
    "titular": "Declarar criptomonedas en Venezuela: qué exige el nuevo ISLR",
@@ -267,6 +299,20 @@
    "url": "https://www.eloriente.com/articulo/new-stratus-energy-amplia-sus-operaciones-petroleras-en-venezuela-y-busca-ingresar-a-colombia/61015",
    "publicado": "2026-12-31T12:45+00:00",
    "generado": "2026-12-31T13:20+00:00",
+   "otros": []
+  },
+  {
+   "id": "e15280d98254",
+   "tipo": "titular",
+   "titular": "¿Qué ha pasado con el petróleo venezolano a un año de la extracción de Nicolás Maduro?",
+   "original": "¿Qué ha pasado con el petróleo venezolano a un año de la extracción de Nicolás Maduro?",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 6,
+   "fuente": "Emisora Costa del Sol 93.1 FM",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT1NkckdOOGpCbTFhZFdCQTdGRVd6X0dWLVo0SEdaR2ZhR1I2b0trZWQzaFF4X1RJbVdGWldtajV6ZzVtRWN4bDNoSWFWejNkTzJvNWJKQ2IyMjR1Qnk1RFFIbmg5d0ZzamdJNXIwZEhsUEFhTnFuQmNTc3dJVG4ta0t1VUFsV25PUXlFdElXZ3NlSnBXSXlCRnF2UFVFa1RLZnpVYUlNNkM5aVdCa3c5a2pxYnJJWnF1Qld3amJHUm4?oc=5",
+   "publicado": "2026-12-31T12:03+00:00",
+   "generado": "2026-12-31T18:10+00:00",
    "otros": []
   },
   {
@@ -4216,48 +4262,6 @@
    "url": "https://www.redimin.cl/ee-uu-cerro-una-via-arancelaria-por-el-petroleo-para-cuba-pero-amplio-las-sanciones",
    "publicado": "2026-12-28T12:53+00:00",
    "generado": "2026-12-28T13:48+00:00",
-   "otros": []
-  },
-  {
-   "id": "e0ed4cfe34b8",
-   "tipo": "titular",
-   "titular": "OKX en Venezuela: los titulares de su tarjeta casi se triplican y los dólares digitales pasan del ahorro al gasto",
-   "original": "OKX en Venezuela: los titulares de su tarjeta casi se triplican y los dólares digitales pasan del ahorro al gasto",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 7,
-   "fuente": "Criptotendencias",
-   "url": "https://www.criptotendencias.com/actualidad/okx-venezuela-entrevista/",
-   "publicado": "2026-12-28T12:45+00:00",
-   "generado": "2026-12-28T14:50+00:00",
-   "otros": []
-  },
-  {
-   "id": "5b9b3a3b74f5",
-   "tipo": "titular",
-   "titular": "El fenómeno Cashea, por Noel Álvarez",
-   "original": "El fenómeno Cashea, por Noel Álvarez",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "LaPatilla.com",
-   "url": "https://lapatilla.com/2026/12/28/el-fenomeno-cashea-por-noel-alvarez/",
-   "publicado": "2026-12-28T12:40+00:00",
-   "generado": "2026-12-29T02:58+00:00",
-   "otros": []
-  },
-  {
-   "id": "e71708a0c828",
-   "tipo": "titular",
-   "titular": "1.650 hectáreas productivas impulsan economía en Sucre",
-   "original": "1.650 hectáreas productivas impulsan economía en Sucre",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "Industrias y Comercio Nacional",
-   "url": "https://industriasycomercio.gob.ve/?p=30470",
-   "publicado": "2026-12-28T11:19+00:00",
-   "generado": "2026-12-29T04:58+00:00",
    "otros": []
   }
  ]

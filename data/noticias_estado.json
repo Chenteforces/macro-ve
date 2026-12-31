@@ -1,21 +1,5 @@
 {
  "vistos": {
-  "4e1de93072d6": "2026-12-27T17:49+00:00",
-  "7e367fa83ce8": "2026-12-27T17:49+00:00",
-  "ffe8a925b229": "2026-12-27T17:49+00:00",
-  "7a6a4176bbb9": "2026-12-27T17:49+00:00",
-  "83cd71c8bad0": "2026-12-27T17:49+00:00",
-  "efc284f66918": "2026-12-27T17:49+00:00",
-  "6c8f9ed0161e": "2026-12-27T17:49+00:00",
-  "94d479832e3d": "2026-12-27T17:49+00:00",
-  "e5b7ececeff3": "2026-12-27T17:49+00:00",
-  "1847de104017": "2026-12-27T17:49+00:00",
-  "12b982cd911d": "2026-12-27T17:49+00:00",
-  "b15afa529863": "2026-12-27T17:49+00:00",
-  "fdeec875b92d": "2026-12-27T17:49+00:00",
-  "14d45ab6bbbb": "2026-12-27T17:49+00:00",
-  "3c20fab54ad8": "2026-12-27T17:49+00:00",
-  "59faa36b9475": "2026-12-27T17:49+00:00",
   "ca4600d81950": "2026-12-27T18:37+00:00",
   "41fe3a545dc4": "2026-12-27T18:37+00:00",
   "a8b6dceb029f": "2026-12-27T18:37+00:00",
@@ -1509,66 +1493,37 @@
   "a29bde3ef5cb": "2026-12-31T17:17+00:00",
   "23985ab3fd08": "2026-12-31T17:17+00:00",
   "4f985728a12d": "2026-12-31T17:17+00:00",
-  "077a0e8fd3f8": "2026-12-31T17:17+00:00"
+  "077a0e8fd3f8": "2026-12-31T17:17+00:00",
+  "583000df3b9a": "2026-12-31T18:10+00:00",
+  "02ccac2b902e": "2026-12-31T18:10+00:00",
+  "c014dee997bd": "2026-12-31T18:10+00:00",
+  "0c1f084a7d56": "2026-12-31T18:10+00:00",
+  "7a696666c705": "2026-12-31T18:10+00:00",
+  "460cc17ad450": "2026-12-31T18:10+00:00",
+  "7cbb38ac609e": "2026-12-31T18:10+00:00"
  },
- "pendientes": [
-  {
-   "id": "874e682e364a",
-   "titulo": "José Campos: Anaqueles están abastecidos, lo que permite la tranquilidad en el venezolano El presidente de la Confederación Nacional de Agricultores y Ganaderos de Venezuela (Confagan), José Agustín Campos, destacó que los anaqueles venezolanos",
-   "fuente": "Instagram",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yV2puMFJyMmFLUlVBX0hiaHJNeWhzQTVHVm01R09QMHd0cTFmX2x6cnVZRXNFTWtSaVR1QjhwdXBFdDBHczloTldBZ1dLMlF5RVE?oc=5",
-   "fecha": "2026-12-31T14:28+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Empresas e inversión",
-   "relacionados": [
-    "Venezuela regulariza su estatus en CAF y accede a financiamiento por USD 2.400 millones (EL UNIVERSAL)"
-   ],
-   "alternas": [
-    {
-     "titulo": "Venezuela regulariza su estatus en CAF y accede a financiamiento por USD 2.400 millones",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcWZFUGU1NWU1TzBvZjB5cEZCajA5Z0dycnJyV3ZuZHBfam9teExBeUw2TFNRSHgyeWh1dENDY2VVUmZIblhsNDFKZlhtWGJCOWx1T19jQXFPUVhFdVNieldydlRvRFlDak9YcDlJbXdQZnNmek9CbXFsbmtDeWRvQ2hnNG9zVm5BVDRhTnBwdkczOWotMTUxVDl2ai1OalpVLVZ1YThIZGNTS1l0ZFh4YllzWWRXUmtuYjdab1NYUDM0Ym1aY3FnU2h3?oc=5",
-     "fuente": "EL UNIVERSAL"
-    }
-   ]
-  },
-  {
-   "id": "e15280d98254",
-   "titulo": "¿Qué ha pasado con el petróleo venezolano a un año de la extracción de Nicolás Maduro?",
-   "fuente": "Emisora Costa del Sol 93.1 FM",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT1NkckdOOGpCbTFhZFdCQTdGRVd6X0dWLVo0SEdaR2ZhR1I2b0trZWQzaFF4X1RJbVdGWldtajV6ZzVtRWN4bDNoSWFWejNkTzJvNWJKQ2IyMjR1Qnk1RFFIbmg5d0ZzamdJNXIwZEhsUEFhTnFuQmNTc3dJVG4ta0t1VUFsV25PUXlFdElXZ3NlSnBXSXlCRnF2UFVFa1RLZnpVYUlNNkM5aVdCa3c5a2pxYnJJWnF1Qld3amJHUm4?oc=5",
-   "fecha": "2026-12-31T12:03+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Petróleo y energía",
-   "relacionados": []
-  }
- ],
+ "pendientes": [],
  "cuota": {
   "fecha": "2026-12-31",
-  "llamadas": 21,
-  "notas": 70
+  "llamadas": 22,
+  "notas": 73
  },
  "ultima": {
-  "hora": "2026-12-31T17:17+00:00",
-  "titulares": 275,
-  "nuevos": 14,
-  "redactadas": 5,
+  "hora": "2026-12-31T18:10+00:00",
+  "titulares": 265,
+  "nuevos": 7,
+  "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "17:17:15 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "17:17:15 275 titulares recientes; 14 nuevos a evaluar; 5 pendientes",
-   "17:17:15 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "17:17:22 Titular (9): Exportaciones petroleras venezolanas a EEUU cayeron 41% en la penúltima semana del año",
-   "17:17:22 Titular (7): Gobierno Nacional ampliará incentivo tributario para exportadores colombianos",
-   "17:17:23 Titular (7): Producción pesquera y acuícola alcanzó 298.193 toneladas",
-   "17:17:23 Titular (7): Anaqueles venezolanos cierran 2026 abastecidos con producción nacional: Confagan",
-   "17:17:24 Titular (6): Colombia planea exportar carne de pollo y huevos a EE. UU. y Venezuela en 2027"
+   "18:10:46 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "18:10:46 265 titulares recientes; 7 nuevos a evaluar; 2 pendientes",
+   "18:10:46 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "18:10:55 Titular (8): Asdrúbal Oliveros prevé que el poder adquisitivo de los venezolanos mejorará en el segundo",
+   "18:10:55 Titular (6): José Campos: Anaqueles están abastecidos, lo que permite la tranquilidad en el venezolano ",
+   "18:10:55 Titular (6): ¿Qué ha pasado con el petróleo venezolano a un año de la extracción de Nicolás Maduro?"
   ]
  }
 }
