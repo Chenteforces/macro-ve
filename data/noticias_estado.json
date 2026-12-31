@@ -1,14 +1,5 @@
 {
  "vistos": {
-  "56d94bdf9d59": "2026-12-27T04:23+00:00",
-  "123cd611bd7b": "2026-12-27T04:23+00:00",
-  "f093aa581739": "2026-12-27T04:23+00:00",
-  "e3215df58cfd": "2026-12-27T04:23+00:00",
-  "3460b22bc4b4": "2026-12-27T04:23+00:00",
-  "47b9f876dcf4": "2026-12-27T04:23+00:00",
-  "2acf07017090": "2026-12-27T04:23+00:00",
-  "3150b400593c": "2026-12-27T04:23+00:00",
-  "2a57e3096b5f": "2026-12-27T04:23+00:00",
   "870ba2da6c41": "2026-12-27T05:19+00:00",
   "9bbec169a867": "2026-12-27T05:19+00:00",
   "30db2ca65426": "2026-12-27T05:19+00:00",
@@ -1496,33 +1487,24 @@
   "6be53eab50ae": "2026-12-31T03:26+00:00",
   "8c7febd62dd3": "2026-12-31T03:26+00:00",
   "725511f8d08e": "2026-12-31T03:26+00:00",
-  "c617490a9ef2": "2026-12-31T03:26+00:00"
+  "c617490a9ef2": "2026-12-31T03:26+00:00",
+  "3c60d0e9b26d": "2026-12-31T04:27+00:00",
+  "1965cb819c65": "2026-12-31T04:27+00:00",
+  "0cf3a8dd6435": "2026-12-31T04:27+00:00",
+  "fc124fac2783": "2026-12-31T04:27+00:00",
+  "75f5235b868f": "2026-12-31T04:27+00:00",
+  "6e9f03c7a284": "2026-12-31T04:27+00:00",
+  "78abe8a4ed4a": "2026-12-31T04:27+00:00",
+  "b63d2c8af51c": "2026-12-31T04:27+00:00",
+  "db2258375c75": "2026-12-31T04:27+00:00",
+  "0c189534dc33": "2026-12-31T04:27+00:00",
+  "b291e583fdbb": "2026-12-31T04:27+00:00",
+  "0bb5c23ada2c": "2026-12-31T04:27+00:00",
+  "8dfc3ad07e65": "2026-12-31T04:27+00:00",
+  "1935073126d2": "2026-12-31T04:27+00:00",
+  "5ea849e98833": "2026-12-31T04:27+00:00"
  },
  "pendientes": [
-  {
-   "id": "95fc7aa07c25",
-   "titulo": "Sistema Patria inicia el pago de dos nuevos bonos: sepa los montos y beneficiarios",
-   "fuente": "El Cooperante",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVTZQR0JDcVMwWUgweEx4ejhxWEFSZHhFRnFJX2lPamZrVE5pUkVfTGFPb09KR05mR0pIWDVXY3hnU2EzQVdsQXBuaGs1SkRXYU5VNTRtbTJtdFlrWlA4dG90MXhQaTF2cGV2Sy1aaHBPOU1RS1puZ3FkWGJfX3lnNlp5allvR2FINldKSWdQbkx3RFJtVmZGZ3dpTzNPTy1qWXhYcVc0TzQyNWc?oc=5",
-   "fecha": "2026-12-30T13:58+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Política económica",
-   "relacionados": []
-  },
-  {
-   "id": "9c1b9554a15b",
-   "titulo": "Ejecutivo nacional prevé proyectos para nuevas líneas de transmisión en 2028-2029 - Venezolana de Televisión",
-   "fuente": "Howl.Link",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBnYkFhWlpXU2ZVT0VjVkxzU3J6aUs4ZW5yUUNTV0xwNDlDakI2UC12YzlmWHRDNlRyTU5n?oc=5",
-   "fecha": "2026-12-30T13:55+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Petróleo y energía",
-   "relacionados": []
-  },
   {
    "id": "4a8742ff262b",
    "titulo": "Transportistas de Carabobo denuncian fallas en despacho de gasoil e inseguridad vial",
@@ -1574,27 +1556,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-31",
-  "llamadas": 4,
-  "notas": 20
+  "llamadas": 5,
+  "notas": 25
  },
  "ultima": {
-  "hora": "2026-12-31T03:26+00:00",
-  "titulares": 312,
-  "nuevos": 6,
+  "hora": "2026-12-31T04:27+00:00",
+  "titulares": 316,
+  "nuevos": 15,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "03:26:45 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "03:26:45 312 titulares recientes; 6 nuevos a evaluar; 9 pendientes",
-   "03:26:45 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "03:26:59 Titular (8): Arrestan en EE. UU. al empresario venezolano Walid Badih El Hage por presunto lavado de di",
-   "03:26:59 Titular (7): Afirman que Venezuela vive una transformación económica tras el 3 de enero: ¿Qué advierten",
-   "03:26:59 Titular (6): Colombia busca exportar pollo y huevos a EE. UU. y Venezuela",
-   "03:27:00 Titular (6): Venezuela, un año sin Maduro: los negocios avanzan, pero la transición democrática sigue e",
-   "03:27:00 Titular (6): Federación Nacional de Hoteles de Venezuela reporta gran dinamismo en la ocupación hoteler"
+   "04:27:36 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "04:27:36 316 titulares recientes; 15 nuevos a evaluar; 6 pendientes",
+   "04:27:36 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "04:27:43 Titular (9): CAF aprueba USD 2.400 millones a Venezuela para pagar préstamo a Catar y dice que el país ",
+   "04:27:43 Titular (6): Conozca el precio con el que cerrará el dólar este 2026",
+   "04:27:43 Titular (6): Así abrirán 2027 el dólar y euro BCV",
+   "04:27:43 Titular (6): Sistema Patria inicia el pago de dos nuevos bonos: sepa los montos y beneficiarios",
+   "04:27:44 Titular (6): Ejecutivo nacional prevé proyectos para nuevas líneas de transmisión en 2028-2029 - Venezo"
   ]
  }
 }
