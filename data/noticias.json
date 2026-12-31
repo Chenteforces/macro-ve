@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-31T00:18+00:00",
+ "generado": "2026-12-31T01:35+00:00",
  "notas": [
+  {
+   "id": "2aacd72afdee",
+   "tipo": "titular",
+   "titular": "Ítalo Atencio: Modalidad de «compra ahora y paga después» alcanzó el 40% de las ventas en supermercados durante diciembre",
+   "original": "Ítalo Atencio: Modalidad de «compra ahora y paga después» alcanzó el 40% de las ventas en supermercados durante diciembre",
+   "resumen": "Ítalo Atencio informó que en 2026 se abrieron 134 supermercados en Venezuela, mientras las ventas crecieron 19% en unidades hasta noviembre.",
+   "categoria": "Empresas e inversión",
+   "puntaje": 8,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/ansa-ventas-supermercados-venezuela/",
+   "publicado": "2026-12-31T01:14+00:00",
+   "generado": "2026-12-31T01:35+00:00",
+   "otros": []
+  },
   {
    "id": "3f529cacc67d",
    "tipo": "titular",
@@ -192,6 +206,20 @@
    "otros": [
     "CAF aprueba hasta 2,4 mil millones de dólares en financiación para Venezuela (Traders Union)"
    ]
+  },
+  {
+   "id": "24d36ea8ed7a",
+   "tipo": "titular",
+   "titular": "CAF asegura que nueva etapa de cooperación con Venezuela impulsará inversiones",
+   "original": "CAF asegura que nueva etapa de cooperación con Venezuela impulsará inversiones",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 7,
+   "fuente": "Ciudad Valencia",
+   "url": "https://www.ciudadvalencia.com.ve/caf-nueva-etapa-cooperacion-venezuela/",
+   "publicado": "2026-12-30T20:55+00:00",
+   "generado": "2026-12-31T01:35+00:00",
+   "otros": []
   },
   {
    "id": "9ac82a9d03f8",
@@ -624,6 +652,20 @@
    "otros": []
   },
   {
+   "id": "f9dffaec2749",
+   "tipo": "titular",
+   "titular": "La canadiense New Stratus acordó explotar dos campos petrolíferos en Venezuela",
+   "original": "La canadiense New Stratus acordó explotar dos campos petrolíferos en Venezuela",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "El Diario Venezuela",
+   "url": "https://eldiario.com/2026/12/30/new-stratus-venezuela/",
+   "publicado": "2026-12-30T15:38+00:00",
+   "generado": "2026-12-31T01:35+00:00",
+   "otros": []
+  },
+  {
    "id": "477d3ab94d7a",
    "tipo": "titular",
    "titular": "¿Cómo beneficia la amnistía tributaria a los contribuyentes y a la formalización?",
@@ -792,6 +834,20 @@
    "otros": []
   },
   {
+   "id": "cd4d9c1347b6",
+   "tipo": "titular",
+   "titular": "Delcy Rodríguez: gira petrolera de 2026 sin reconocimiento pleno",
+   "original": "Delcy Rodríguez: gira petrolera de 2026 sin reconocimiento pleno",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 7,
+   "fuente": "CURADAS",
+   "url": "https://curadas.com/2026/12/30/delcy-rodriguez-viajes-petroleo-reconocimiento-2026/",
+   "publicado": "2026-12-30T13:47+00:00",
+   "generado": "2026-12-31T01:35+00:00",
+   "otros": []
+  },
+  {
    "id": "8dd9e4eafd10",
    "tipo": "titular",
    "titular": "Venezuela lidera el crecimiento económico de América Latina 2026",
@@ -817,6 +873,20 @@
    "url": "https://www.instagram.com/reel/Dhkv3U5y8DU/",
    "publicado": "2026-12-30T13:22+00:00",
    "generado": "2026-12-30T19:07+00:00",
+   "otros": []
+  },
+  {
+   "id": "e9be8fd2fb2d",
+   "tipo": "titular",
+   "titular": "Profranquicias prevé llegada de empresas y marcas extranjeras a Venezuela en 2027 – Noticias de Barquisimeto",
+   "original": "Profranquicias prevé llegada de empresas y marcas extranjeras a Venezuela en 2027 – Noticias de Barquisimeto",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "Promar TV",
+   "url": "https://www.promar.tv/2026/12/09/profranquicias-preve-llegada-de-empresas-y-marcas-extranjeras-a-venezuela-en-2027/",
+   "publicado": "2026-12-30T13:15+00:00",
+   "generado": "2026-12-31T01:35+00:00",
    "otros": []
   },
   {
@@ -4190,76 +4260,6 @@
    "url": "https://www.eltiempo.com/economia/empresas/hay-que-equilibrar-la-cancha-para-la-produccion-nacional-de-calzado-william-parrado-presidente-de-acicam-3612090",
    "publicado": "2026-12-27T11:35+00:00",
    "generado": "2026-12-27T13:33+00:00",
-   "otros": []
-  },
-  {
-   "id": "3ff5c10795cb",
-   "tipo": "titular",
-   "titular": "Dólar Binance hoy: 1117.7 Bs, brecha de 17.78% con el BCV",
-   "original": "Dólar Binance hoy: 1117.7 Bs, brecha de 17.78% con el BCV",
-   "resumen": "",
-   "categoria": "Cambiario",
-   "puntaje": 6,
-   "fuente": "Criptotendencias",
-   "url": "https://www.criptotendencias.com/stablecoins/dolar-binance-hoy-venezuela-27-diciembre-2026/",
-   "publicado": "2026-12-27T10:31+00:00",
-   "generado": "2026-12-27T13:33+00:00",
-   "otros": []
-  },
-  {
-   "id": "f71355f1a1fc",
-   "tipo": "titular",
-   "titular": "Comercio binacional alista nuevas alianzas empresariales con Venezuela en 2027",
-   "original": "Comercio binacional alista nuevas alianzas empresariales con Venezuela en 2027",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 7,
-   "fuente": "La Opinión Cúcuta",
-   "url": "https://laopinion.co/economia/comercio-binacional-alista-nuevas-alianzas-empresariales-con-venezuela-en-2027",
-   "publicado": "2026-12-27T09:00+00:00",
-   "generado": "2026-12-27T18:37+00:00",
-   "otros": []
-  },
-  {
-   "id": "2d5210d20cc4",
-   "tipo": "titular",
-   "titular": "José Vival: La reforma fiscal en Venezuela a partir del 1 de enero del 2027",
-   "original": "José Vival: La reforma fiscal en Venezuela a partir del 1 de enero del 2027",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 8,
-   "fuente": "Emisora Costa del Sol 93.1 FM",
-   "url": "https://www.costadelsolfm.org/2026/12/jose-vival-la-reforma-fiscal-en-venezuela-a-partir-del-1-de-enero-del-2027/",
-   "publicado": "2026-12-27T08:40+00:00",
-   "generado": "2026-12-27T08:56+00:00",
-   "otros": []
-  },
-  {
-   "id": "59204b4aa541",
-   "tipo": "titular",
-   "titular": "Qué esperar en el 2027",
-   "original": "Qué esperar en el 2027",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 7,
-   "fuente": "El Nacional",
-   "url": "https://www.elnacional.com/columnas/2026/12/que-esperar-en-el-2027/",
-   "publicado": "2026-12-27T05:21+00:00",
-   "generado": "2026-12-27T06:11+00:00",
-   "otros": []
-  },
-  {
-   "id": "123cd611bd7b",
-   "tipo": "titular",
-   "titular": "Reestructurar PDVSA es urgente",
-   "original": "Reestructurar PDVSA es urgente",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "EL UNIVERSAL",
-   "url": "https://www.eluniversal.com/el-universal/248063/reestructurar-pdvsa-es-urgente",
-   "publicado": "2026-12-27T04:02+00:00",
-   "generado": "2026-12-27T04:23+00:00",
    "otros": []
   }
  ]

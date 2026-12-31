@@ -1,16 +1,5 @@
 {
  "vistos": {
-  "eb06482182b6": "2026-12-27T01:26+00:00",
-  "0a05acf24758": "2026-12-27T01:26+00:00",
-  "254d75c1096f": "2026-12-27T01:26+00:00",
-  "3717fa9a5665": "2026-12-27T01:26+00:00",
-  "ae4d72647329": "2026-12-27T01:26+00:00",
-  "b01fabf40b23": "2026-12-27T01:26+00:00",
-  "3f404cab23d0": "2026-12-27T01:26+00:00",
-  "43c03af534c7": "2026-12-27T01:26+00:00",
-  "b8b3c1ecf085": "2026-12-27T01:26+00:00",
-  "6909e1756bf8": "2026-12-27T01:26+00:00",
-  "eab38e8f6b3a": "2026-12-27T01:26+00:00",
   "22826f1de52f": "2026-12-27T02:17+00:00",
   "33b3b9a3cb2a": "2026-12-27T02:17+00:00",
   "bc9aec244d57": "2026-12-27T02:17+00:00",
@@ -1469,9 +1458,56 @@
   "496f495dc90b": "2026-12-31T00:18+00:00",
   "c217ba21c92b": "2026-12-31T00:18+00:00",
   "7402b7335dc9": "2026-12-31T00:18+00:00",
-  "9c96904fa055": "2026-12-31T00:18+00:00"
+  "9c96904fa055": "2026-12-31T00:18+00:00",
+  "2aacd72afdee": "2026-12-31T01:35+00:00",
+  "9eae57cfaae9": "2026-12-31T01:35+00:00",
+  "41f686dd723a": "2026-12-31T01:35+00:00",
+  "3a29a49d974f": "2026-12-31T01:35+00:00",
+  "d9a2aa4dc128": "2026-12-31T01:35+00:00",
+  "7de23a3d56ed": "2026-12-31T01:35+00:00",
+  "71eb52a682a0": "2026-12-31T01:35+00:00",
+  "13bbbefa1f31": "2026-12-31T01:35+00:00",
+  "02398bf8effb": "2026-12-31T01:35+00:00",
+  "84779000c1b6": "2026-12-31T01:35+00:00",
+  "16c1b748a6fe": "2026-12-31T01:35+00:00",
+  "24d36ea8ed7a": "2026-12-31T01:35+00:00",
+  "cb9bfe6b121d": "2026-12-31T01:35+00:00",
+  "4b5ba750b692": "2026-12-31T01:35+00:00",
+  "eb54d1dc2228": "2026-12-31T01:35+00:00",
+  "f9dffaec2749": "2026-12-31T01:35+00:00",
+  "cd4d9c1347b6": "2026-12-31T01:35+00:00",
+  "42f893870433": "2026-12-31T01:35+00:00",
+  "e9be8fd2fb2d": "2026-12-31T01:35+00:00",
+  "b32d55b702d3": "2026-12-31T01:35+00:00",
+  "04753541bbf2": "2026-12-31T01:35+00:00",
+  "f56892bf6569": "2026-12-31T01:35+00:00",
+  "db5231970c4f": "2026-12-31T01:35+00:00"
  },
  "pendientes": [
+  {
+   "id": "7de23a3d56ed",
+   "titulo": "#EnVideo📹| El economista Agustín Berríos sostuvo que la economía creció con fuerza durante 2026, pese al doble terremoto del pasado #24Jun y al ruido político. Berríos proyectó una expansión mucho mayor para el próximo año gracias a las bases sentad",
+   "fuente": "Instagram",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9majQweGhTT1pqMTA2R2tsenMybUkzeVJzOGZUQnFlM1JWcnM2N191a3pKZm5OZHhVUEtSVmlPVDNFc0x4c0Q2R0ZhWFhhWGE5Z0htYXl3?oc=5",
+   "fecha": "2026-12-31T00:03+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Política económica",
+   "relacionados": []
+  },
+  {
+   "id": "4b5ba750b692",
+   "titulo": "Colombia busca exportar pollo y huevos a EE. UU. y Venezuela",
+   "fuente": "El Periódico de Monagas",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYzNZVjdCdUtCdmtqd2R2X1FmZzhZVlA3Z0luUkV1bERkV0lkT05OOXMxR3VrM1ZtaWxKRDdUemQ5SWZTVGtYckFhQXlFR2tzUko5TnRaLUtTSjQ1Nno3NEc5aGhCeWlFczlKdmhXTWttNHdTMlVNX2VtQmxEN1lKUXBJbTctTTFXNDJ3UGFuMmNYOC16VXBMUWk1Wkczd2h1S0Fv?oc=5",
+   "fecha": "2026-12-30T15:50+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Comercio exterior",
+   "relacionados": []
+  },
   {
    "id": "69274c6b0e46",
    "titulo": "Venezuela, un año sin Maduro: los negocios avanzan, pero la transición democrática sigue estancada",
@@ -1545,6 +1581,18 @@
    "relacionados": []
   },
   {
+   "id": "04753541bbf2",
+   "titulo": "Cae en Florida empresario señalado por operar negocios ilícitos vinculados a Maduro",
+   "fuente": "Línea Directa Portal",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTEJRR2JwRmFyY2ZndFBaSEVBcjFXMXh0SWZzaXZ0S2JWdUtrNmR6RXFveFhCak9tVkZBcXNudEtpRUZOUmNGY3VkUnZvdkRxWUVJUHNid2sxSHhyc1dIY0JlRjd1T0NTSlBIdjRDYzJESk5qUllvdVM2Y2ItbE9lV2pPS1E1M2Z4ZnRIQnBUN3llZ3paSGZwbnJROWtPcEhwa2tFLV95UXNZNlJwa2tBMFAwMi1hZ18wNnBqM191QnBnSzh6ekpaUGppR0J4cG0xWHJqcXNPWkdKeDR6SGEzc25R?oc=5",
+   "fecha": "2026-12-30T07:39+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Internacional",
+   "relacionados": []
+  },
+  {
    "id": "8146d5082c2c",
    "titulo": "Denuncian esquema de tres precios en comercios de Barinas sin fiscalización de SUNDDE",
    "fuente": "La Noticia de Barinas",
@@ -1559,27 +1607,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-31",
-  "llamadas": 1,
-  "notas": 5
+  "llamadas": 2,
+  "notas": 10
  },
  "ultima": {
-  "hora": "2026-12-31T00:18+00:00",
-  "titulares": 309,
-  "nuevos": 18,
+  "hora": "2026-12-31T01:35+00:00",
+  "titulares": 314,
+  "nuevos": 23,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "00:18:52 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "00:18:52 309 titulares recientes; 18 nuevos a evaluar; 9 pendientes",
-   "00:18:52 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "00:19:01 Titular (9): Tasa de Cambio BCV 04 de enero de 2027: 950,7704 Bs/USD (+0,013%)",
-   "00:19:02 Titular (8): Maracaibo reforma ordenanza tributaria: más del 70 % de las actividades económicas tendrá ",
-   "00:19:02 Titular (6): Plataforma Patria activa el complemento de diciembre del Ingreso Integral para jubilados p",
-   "00:19:02 Titular (6): ¿Cuándo decretará Delcy Rodríguez el aumento del salario mínimo en Venezuela 2027?",
-   "00:19:02 Titular (6): Las 10 reglas de seguridad que emite la banca ante riesgos de sufrir fraudes por IA"
+   "01:35:34 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "01:35:34 314 titulares recientes; 23 nuevos a evaluar; 7 pendientes",
+   "01:35:34 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "01:35:41 Titular (9): La canadiense New Stratus acordó explotar dos campos petrolíferos en Venezuela",
+   "01:35:41 Titular (8): Ítalo Atencio: Modalidad de «compra ahora y paga después» alcanzó el 40% de las ventas en ",
+   "01:35:42 Titular (7): CAF asegura que nueva etapa de cooperación con Venezuela impulsará inversiones",
+   "01:35:42 Titular (7): Delcy Rodríguez: gira petrolera de 2026 sin reconocimiento pleno",
+   "01:35:42 Titular (7): Profranquicias prevé llegada de empresas y marcas extranjeras a Venezuela en 2027 – Notici"
   ]
  }
 }
