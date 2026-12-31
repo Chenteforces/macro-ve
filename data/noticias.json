@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-31T04:27+00:00",
+ "generado": "2026-12-31T05:27+00:00",
  "notas": [
+  {
+   "id": "c90cf215038a",
+   "tipo": "titular",
+   "titular": "Venezuela en 2027: Petróleo, electricidad y salario real",
+   "original": "Venezuela en 2027: Petróleo, electricidad y salario real",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 8,
+   "fuente": "El Nacional",
+   "url": "https://www.elnacional.com/columnas/2026/12/venezuela-en-2027-petroleo-electricidad-y-salario-real/",
+   "publicado": "2026-12-31T05:16+00:00",
+   "generado": "2026-12-31T05:27+00:00",
+   "otros": []
+  },
   {
    "id": "1965cb819c65",
    "tipo": "titular",
@@ -244,6 +258,20 @@
    "url": "https://www.ciudadccs.info/index.php/publicacion/55678",
    "publicado": "2026-12-30T22:22+00:00",
    "generado": "2026-12-30T23:33+00:00",
+   "otros": []
+  },
+  {
+   "id": "e17d824ce2d5",
+   "tipo": "titular",
+   "titular": "BCV cierra 2026 con oferta récord de 20.396 millones de dólares en el mercado cambiario",
+   "original": "BCV cierra 2026 con oferta récord de 20.396 millones de dólares en el mercado cambiario",
+   "resumen": "",
+   "categoria": "Cambiario",
+   "puntaje": 10,
+   "fuente": "Analitica.com",
+   "url": "https://www.analitica.com/economia/bcv-cierra-2026-con-oferta-record-de-20-396-millones-de-dolares-en-el-mercado-cambiario/",
+   "publicado": "2026-12-30T22:12+00:00",
+   "generado": "2026-12-31T05:27+00:00",
    "otros": []
   },
   {
@@ -629,6 +657,20 @@
    "url": "https://finanzasdigital.com/consorcio-frances-frameca-evalua-modernizar-la-linea-1/",
    "publicado": "2026-12-30T16:38+00:00",
    "generado": "2026-12-30T17:18+00:00",
+   "otros": []
+  },
+  {
+   "id": "331f95c47e7c",
+   "tipo": "titular",
+   "titular": "Nabep, la petrolera de Alejandro Betancourt, es pieza central en las relaciones entre Venezuela y EE.UU., según Reuters",
+   "original": "Nabep, la petrolera de Alejandro Betancourt, es pieza central en las relaciones entre Venezuela y EE.UU., según Reuters",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Notitarde",
+   "url": "https://www.notitarde.com.ve/economia/112789/nabep-la-petrolera-de-alejandro-betancourt-es-pieza-central-en-las-relaciones-entre-venezuela-y",
+   "publicado": "2026-12-30T16:37+00:00",
+   "generado": "2026-12-31T05:27+00:00",
    "otros": []
   },
   {
@@ -1060,6 +1102,20 @@
    "otros": []
   },
   {
+   "id": "4a8742ff262b",
+   "tipo": "titular",
+   "titular": "Transportistas de Carabobo denuncian fallas en despacho de gasoil e inseguridad vial",
+   "original": "Transportistas de Carabobo denuncian fallas en despacho de gasoil e inseguridad vial",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 6,
+   "fuente": "Radio America",
+   "url": "https://radioamerica.com.ve/transportistas-de-carabobo-denuncian-fallas-en-despacho-de-gasoil-e-inseguridad-vial/",
+   "publicado": "2026-12-30T13:42+00:00",
+   "generado": "2026-12-31T05:27+00:00",
+   "otros": []
+  },
+  {
    "id": "8dd9e4eafd10",
    "tipo": "titular",
    "titular": "Venezuela lidera el crecimiento económico de América Latina 2026",
@@ -1071,6 +1127,20 @@
    "url": "https://www.ciudadvalencia.com.ve/venezuela-lidera-crecimiento-pib/",
    "publicado": "2026-12-30T13:41+00:00",
    "generado": "2026-12-30T18:10+00:00",
+   "otros": []
+  },
+  {
+   "id": "8f1ee4e3cd69",
+   "tipo": "titular",
+   "titular": "Delcy Rodríguez destaca el impacto del plan «Venezuela Renace» en Zulia",
+   "original": "Delcy Rodríguez destaca el impacto del plan «Venezuela Renace» en Zulia",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 6,
+   "fuente": "Diario Versión Final",
+   "url": "https://diarioversionfinal.com/politica-dinero/delcy-rodriguez-destaca-el-impacto-del-plan-venezuela-renace-en-zulia/",
+   "publicado": "2026-12-30T13:23+00:00",
+   "generado": "2026-12-31T05:27+00:00",
    "otros": []
   },
   {
@@ -4192,76 +4262,6 @@
    "url": "https://www.ciudadvalencia.com.ve/venezuela-brics-cooperacion/",
    "publicado": "2026-12-27T17:18+00:00",
    "generado": "2026-12-27T17:49+00:00",
-   "otros": []
-  },
-  {
-   "id": "56a1889d9c72",
-   "tipo": "titular",
-   "titular": "Plan crediticio venezolano beneficia a más de 20.500 familias tras doblete sísmico de junio",
-   "original": "Plan crediticio venezolano beneficia a más de 20.500 familias tras doblete sísmico de junio",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 6,
-   "fuente": "teleSUR",
-   "url": "https://www.telesurtv.net/plan-crediticio-venezuela-beneficio-familias/",
-   "publicado": "2026-12-27T17:11+00:00",
-   "generado": "2026-12-27T21:52+00:00",
-   "otros": []
-  },
-  {
-   "id": "30ee25297784",
-   "tipo": "titular",
-   "titular": "Venezuela gestiona nuevas rutas aéreas con Italia, México y EEUU para inicios de 2027",
-   "original": "Venezuela gestiona nuevas rutas aéreas con Italia, México y EEUU para inicios de 2027",
-   "resumen": "El Ministerio de Transporte trabaja en la activación de nuevas conexiones aéreas internacionales con Italia, México y Estados Unidos, previstas para iniciar operaciones durante el primer trimestre de 2027. Así lo adelant",
-   "categoria": "Internacional",
-   "puntaje": 6,
-   "fuente": "Descifrado",
-   "url": "https://www.descifrado.com/2026/12/27/venezuela-gestiona-nuevas-rutas-aereas-con-italia-mexico-y-eeuu-para-inicios-de-2027/",
-   "publicado": "2026-12-27T17:01+00:00",
-   "generado": "2026-12-27T17:15+00:00",
-   "otros": []
-  },
-  {
-   "id": "0e5c7d6585ec",
-   "tipo": "titular",
-   "titular": "SLB inicia un programa de tres años para intervenir pozos para Shell en Venezuela",
-   "original": "SLB inicia un programa de tres años para intervenir pozos para Shell en Venezuela",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "Revista Digital Minera REDIMIN",
-   "url": "https://www.redimin.cl/slb-inicia-un-programa-de-tres-anos-para-intervenir-pozos-para-shell-en-venezuela",
-   "publicado": "2026-12-27T16:43+00:00",
-   "generado": "2026-12-27T17:15+00:00",
-   "otros": []
-  },
-  {
-   "id": "6a67d28da5fe",
-   "tipo": "titular",
-   "titular": "Militares venezolanos manejan 25 empresas sin ninguna fiscalización",
-   "original": "Militares venezolanos manejan 25 empresas sin ninguna fiscalización",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 7,
-   "fuente": "Diario Versión Final",
-   "url": "https://diarioversionfinal.com/politica-dinero/militares-venezolanos-manejan-25-empresas-sin-ninguna-fiscalizacion/",
-   "publicado": "2026-12-27T15:49+00:00",
-   "generado": "2026-12-27T16:33+00:00",
-   "otros": []
-  },
-  {
-   "id": "9ef782816480",
-   "tipo": "titular",
-   "titular": "LATAM y United Airlines retoman operaciones en Venezuela en enero y American Airlines suma vuelo a Barcelona",
-   "original": "LATAM y United Airlines retoman operaciones en Venezuela en enero y American Airlines suma vuelo a Barcelona",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 8,
-   "fuente": "Notitarde",
-   "url": "https://www.notitarde.com.ve/economia/112653/latam-y-united-airlines-retoman-operaciones-en-venezuela-en-enero-y-american-airlines-suma-vuelo-a",
-   "publicado": "2026-12-27T15:27+00:00",
-   "generado": "2026-12-27T15:47+00:00",
    "otros": []
   }
  ]

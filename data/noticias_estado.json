@@ -1,9 +1,5 @@
 {
  "vistos": {
-  "870ba2da6c41": "2026-12-27T05:19+00:00",
-  "9bbec169a867": "2026-12-27T05:19+00:00",
-  "30db2ca65426": "2026-12-27T05:19+00:00",
-  "9f040eda38f1": "2026-12-27T05:19+00:00",
   "59204b4aa541": "2026-12-27T06:11+00:00",
   "d4008992fd08": "2026-12-27T06:11+00:00",
   "dcf280557a92": "2026-12-27T06:11+00:00",
@@ -1502,21 +1498,19 @@
   "0bb5c23ada2c": "2026-12-31T04:27+00:00",
   "8dfc3ad07e65": "2026-12-31T04:27+00:00",
   "1935073126d2": "2026-12-31T04:27+00:00",
-  "5ea849e98833": "2026-12-31T04:27+00:00"
+  "5ea849e98833": "2026-12-31T04:27+00:00",
+  "c90cf215038a": "2026-12-31T05:27+00:00",
+  "04a102f29a7f": "2026-12-31T05:27+00:00",
+  "2c836aebb02d": "2026-12-31T05:27+00:00",
+  "ebcb76a05e3e": "2026-12-31T05:27+00:00",
+  "e17d824ce2d5": "2026-12-31T05:27+00:00",
+  "28d6a179bf40": "2026-12-31T05:27+00:00",
+  "363dce0cd25c": "2026-12-31T05:27+00:00",
+  "331f95c47e7c": "2026-12-31T05:27+00:00",
+  "06d15dccc96e": "2026-12-31T05:27+00:00",
+  "8f1ee4e3cd69": "2026-12-31T05:27+00:00"
  },
  "pendientes": [
-  {
-   "id": "4a8742ff262b",
-   "titulo": "Transportistas de Carabobo denuncian fallas en despacho de gasoil e inseguridad vial",
-   "fuente": "Radio America",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVjBOUlJIdFZ3OEVTM2l1UmQ5LWE4cWQ5Xy1NRUlxa1dBRTBUem1SMjRscVlPODhuRnlBQTRsNnEwbXF0UEVfVGVFd0t4bV92V0dheHlsc0otSlRkR2l5a3VLTjhtbHQzWVZGUG9VRWQ2UEV6OUdaNVNHVnpFTVpzYkFGLUYxSjAxZEJoSkxPTGdnN2tyQURzeXhZWm5tbnNCb05LSF9tTTk5dXpSRWxDUW5RQQ?oc=5",
-   "fecha": "2026-12-30T13:42+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Petróleo y energía",
-   "relacionados": []
-  },
   {
    "id": "744d9952a47c",
    "titulo": "Cooperación entre Irán y Venezuela",
@@ -1556,27 +1550,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-31",
-  "llamadas": 5,
-  "notas": 25
+  "llamadas": 6,
+  "notas": 30
  },
  "ultima": {
-  "hora": "2026-12-31T04:27+00:00",
-  "titulares": 316,
-  "nuevos": 15,
+  "hora": "2026-12-31T05:27+00:00",
+  "titulares": 313,
+  "nuevos": 10,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "04:27:36 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "04:27:36 316 titulares recientes; 15 nuevos a evaluar; 6 pendientes",
-   "04:27:36 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "04:27:43 Titular (9): CAF aprueba USD 2.400 millones a Venezuela para pagar préstamo a Catar y dice que el país ",
-   "04:27:43 Titular (6): Conozca el precio con el que cerrará el dólar este 2026",
-   "04:27:43 Titular (6): Así abrirán 2027 el dólar y euro BCV",
-   "04:27:43 Titular (6): Sistema Patria inicia el pago de dos nuevos bonos: sepa los montos y beneficiarios",
-   "04:27:44 Titular (6): Ejecutivo nacional prevé proyectos para nuevas líneas de transmisión en 2028-2029 - Venezo"
+   "05:27:36 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "05:27:36 313 titulares recientes; 10 nuevos a evaluar; 4 pendientes",
+   "05:27:36 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "05:27:42 Titular (10): BCV cierra 2026 con oferta récord de 20.396 millones de dólares en el mercado cambiario",
+   "05:27:43 Titular (9): Nabep, la petrolera de Alejandro Betancourt, es pieza central en las relaciones entre Vene",
+   "05:27:43 Titular (8): Venezuela en 2027: Petróleo, electricidad y salario real",
+   "05:27:43 Titular (6): Transportistas de Carabobo denuncian fallas en despacho de gasoil e inseguridad vial",
+   "05:27:43 Titular (6): Delcy Rodríguez destaca el impacto del plan «Venezuela Renace» en Zulia"
   ]
  }
 }
