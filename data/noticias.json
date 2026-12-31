@@ -1,6 +1,34 @@
 {
- "generado": "2026-12-31T22:36+00:00",
+ "generado": "2026-12-31T23:17+00:00",
  "notas": [
+  {
+   "id": "553ea9ec3fdb",
+   "tipo": "titular",
+   "titular": "Abastecimiento| “Venezuela alcanzó el mayor crecimiento de América Latina con un 6.5%”: Presidenta Delcy",
+   "original": "Abastecimiento| “Venezuela alcanzó el mayor crecimiento de América Latina con un 6.5%”: Presidenta Delcy",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 8,
+   "fuente": "La iguana TV",
+   "url": "https://www.laiguana.tv/articulos/1679910-abastecimiento-venezuela-6-5-delcy/",
+   "publicado": "2026-12-31T23:06+00:00",
+   "generado": "2026-12-31T23:17+00:00",
+   "otros": []
+  },
+  {
+   "id": "cf4fc7caf1ad",
+   "tipo": "titular",
+   "titular": "ÚLTIMA HORA | Economía, electricidad, vivienda, salarios y regreso de venezolanos: Presidenta Delcy Rodríguez envió mensaje de Fin de Año",
+   "original": "ÚLTIMA HORA | Economía, electricidad, vivienda, salarios y regreso de venezolanos: Presidenta Delcy Rodríguez envió mensaje de Fin de Año",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 6,
+   "fuente": "La iguana TV",
+   "url": "https://www.laiguana.tv/articulos/1679827-vivienda-salarios-regreso-venezolanos-delcy-rodriguez-mensaje-de-fin-de-ano/",
+   "publicado": "2026-12-31T23:02+00:00",
+   "generado": "2026-12-31T23:17+00:00",
+   "otros": []
+  },
   {
    "id": "180e723d9acb",
    "tipo": "titular",
@@ -321,6 +349,20 @@
    "otros": []
   },
   {
+   "id": "ee213d3692d0",
+   "tipo": "titular",
+   "titular": "#Claves: Los aspectos más relevantes de la reforma del ISLR publicada en Gaceta Oficial",
+   "original": "#Claves: Los aspectos más relevantes de la reforma del ISLR publicada en Gaceta Oficial",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 9,
+   "fuente": "Banca y Negocios",
+   "url": "https://www.bancaynegocios.com/claves-los-aspectos-mas-relevantes-de-la-reforma-del-islr-publicada-en-gaceta-oficial/",
+   "publicado": "2026-12-31T17:35+00:00",
+   "generado": "2026-12-31T23:17+00:00",
+   "otros": []
+  },
+  {
    "id": "a35088e73269",
    "tipo": "titular",
    "titular": "Gobierno Nacional ampliará incentivo tributario para exportadores colombianos",
@@ -546,6 +588,20 @@
    "url": "https://elperiodicodemonagas.com.ve/venezuela/venezuela-supera-13-millones-de-barriles-y-100-acuerdos-al-cierre-de-2026/",
    "publicado": "2026-12-31T13:53+00:00",
    "generado": "2026-12-31T14:24+00:00",
+   "otros": []
+  },
+  {
+   "id": "2160fd65b26a",
+   "tipo": "titular",
+   "titular": "La inseguridad golpea al crecimiento económico, consumo e inflación",
+   "original": "La inseguridad golpea al crecimiento económico, consumo e inflación",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 6,
+   "fuente": "IMPACTO - El Diario",
+   "url": "https://impacto.mx/opinion/textual-es/la-inseguridad-golpea-al-crecimiento-economico-consumo-e-inflacion-31122026/",
+   "publicado": "2026-12-31T13:47+00:00",
+   "generado": "2026-12-31T23:17+00:00",
    "otros": []
   },
   {
@@ -938,6 +994,20 @@
    "url": "https://venezuelainformahoy.com/asi-abriran-2027-el-dolar-y-euro-bcv/",
    "publicado": "2026-12-31T02:04+00:00",
    "generado": "2026-12-31T04:27+00:00",
+   "otros": []
+  },
+  {
+   "id": "915f6ac80940",
+   "tipo": "titular",
+   "titular": "Gobierno anuncia incorporación de 200 MW de generación eléctrica para enero de 2027",
+   "original": "Gobierno anuncia incorporación de 200 MW de generación eléctrica para enero de 2027",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 6,
+   "fuente": "Prensa Oriente",
+   "url": "https://prensaoriente.com.ve/2026/12/31/gobierno-anuncia-incorporacion-de-200-mw-de-generacion-electrica-para-enero-de-2027",
+   "publicado": "2026-12-31T01:58+00:00",
+   "generado": "2026-12-31T23:17+00:00",
    "otros": []
   },
   {
@@ -4196,76 +4266,6 @@
    "url": "https://elinformadorve.com/28/12/2026/actualidad/venezuela-puede-crecer-mas-del-10-en-2027-si-se-devuelve-la-autonomia-al-bcv-afirma-pedro-palma/",
    "publicado": "2026-12-28T17:53+00:00",
    "generado": "2026-12-28T19:09+00:00",
-   "otros": []
-  },
-  {
-   "id": "36e7d8245668",
-   "tipo": "titular",
-   "titular": "Importaciones de Venezuela hacia la UE podrían registrar reducción de aranceles",
-   "original": "Importaciones de Venezuela hacia la UE podrían registrar reducción de aranceles",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 7,
-   "fuente": "Unionradio.net",
-   "url": "https://unionradio.net/importaciones-de-venezuela-hacia-la-ue-podrian-registrar-reduccion-de-aranceles/",
-   "publicado": "2026-12-28T17:48+00:00",
-   "generado": "2026-12-28T18:12+00:00",
-   "otros": []
-  },
-  {
-   "id": "117b8757e2ad",
-   "tipo": "titular",
-   "titular": "La Colonia Tovar registra 100 % de ocupación hotelera y supera los 28.000 visitantes en diciembre",
-   "original": "La Colonia Tovar registra 100 % de ocupación hotelera y supera los 28.000 visitantes en diciembre",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 6,
-   "fuente": "El Cooperante",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaGpqSEt2cUNYSGdCZGxIeV9BcTA0S0RIaG1Ya0d0c2JtN293MlVUamNPeUc4Mlp2cGhoeDVxWnduQjhub05zYVo3TjJyZU9lV1FOd1FRbFJNamJWQmljUWRtcmVUN1RGVUsyTGcteHJneEh0LWgwdWNLTjhtS2kyei1lUjFQMUVlaDZIRkZiQUpGTW12MVJXMlJuZm10NVZmQ2VSNWFlTno5OElJdjVkTUJoWXh3TGMydGJGWTlB?oc=5",
-   "publicado": "2026-12-28T17:43+00:00",
-   "generado": "2026-12-28T21:22+00:00",
-   "otros": []
-  },
-  {
-   "id": "d942a6338aec",
-   "tipo": "titular",
-   "titular": "Inicia el depósito del bono Corresponsabilidad y Formación para trabajadores estatales",
-   "original": "Inicia el depósito del bono Corresponsabilidad y Formación para trabajadores estatales",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 7,
-   "fuente": "Diario Versión Final",
-   "url": "https://diarioversionfinal.com/politica-dinero/inicia-el-deposito-del-bono-corresponsabilidad-y-formacion-para-trabajadores-estatales/",
-   "publicado": "2026-12-28T17:43+00:00",
-   "generado": "2026-12-28T18:12+00:00",
-   "otros": []
-  },
-  {
-   "id": "a01d09f7def2",
-   "tipo": "titular",
-   "titular": "Experto prevé que Venezuela mantendrá la tendencia alcista en sus exportaciones petroleras",
-   "original": "Experto prevé que Venezuela mantendrá la tendencia alcista en sus exportaciones petroleras",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "Notitarde",
-   "url": "https://www.notitarde.com.ve/economia/112706/experto-preve-que-venezuela-mantendra-la-tendencia-alcista-en-sus-exportaciones-petroleras",
-   "publicado": "2026-12-28T17:40+00:00",
-   "generado": "2026-12-28T18:12+00:00",
-   "otros": []
-  },
-  {
-   "id": "7d7aa6c09c3f",
-   "tipo": "titular",
-   "titular": "EEUU bombardeó Cuba y Trump anticipó cómo seguirá la ofensiva: \"Como hicimos con Venezuela\"",
-   "original": "EEUU bombardeó Cuba y Trump anticipó cómo seguirá la ofensiva: \"Como hicimos con Venezuela\"",
-   "resumen": "",
-   "categoria": "Internacional",
-   "puntaje": 6,
-   "fuente": "BAE Negocios",
-   "url": "https://www.baenegocios.com/mundo/eeuu-bombardeo-cuba-y-trump-anticipo-como-seguira-la-ofensiva-como-hicimos-con-venezuela-2848/",
-   "publicado": "2026-12-28T17:37+00:00",
-   "generado": "2026-12-29T04:58+00:00",
    "otros": []
   }
  ]

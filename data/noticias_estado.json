@@ -1,14 +1,5 @@
 {
  "vistos": {
-  "c4b601e43b3f": "2026-12-27T23:14+00:00",
-  "df360f9f7fdb": "2026-12-27T23:14+00:00",
-  "12f43ddbab24": "2026-12-27T23:14+00:00",
-  "eb7fb83e4484": "2026-12-27T23:14+00:00",
-  "bedee5e1c562": "2026-12-27T23:14+00:00",
-  "140e9223ff1f": "2026-12-27T23:14+00:00",
-  "379dbc0ed61f": "2026-12-27T23:14+00:00",
-  "5014d87a7dc6": "2026-12-27T23:14+00:00",
-  "6f4aecd202d2": "2026-12-27T23:14+00:00",
   "d56c60d2fb46": "2026-12-27T23:49+00:00",
   "974f8726c45c": "2026-12-27T23:49+00:00",
   "45d3512e5be5": "2026-12-27T23:49+00:00",
@@ -1509,57 +1500,54 @@
   "00ad1173b675": "2026-12-31T22:36+00:00",
   "86d8889b8fc7": "2026-12-31T22:36+00:00",
   "ac75c52d8d35": "2026-12-31T22:36+00:00",
-  "69737270403d": "2026-12-31T22:36+00:00"
+  "69737270403d": "2026-12-31T22:36+00:00",
+  "a1e034cdcc04": "2026-12-31T23:17+00:00",
+  "ce13f0c94380": "2026-12-31T23:17+00:00",
+  "553ea9ec3fdb": "2026-12-31T23:17+00:00",
+  "a31a6c50ce58": "2026-12-31T23:17+00:00",
+  "c8330609e93b": "2026-12-31T23:17+00:00",
+  "a1b6b48c5998": "2026-12-31T23:17+00:00",
+  "cf4fc7caf1ad": "2026-12-31T23:17+00:00",
+  "0f30f89de331": "2026-12-31T23:17+00:00",
+  "35f6ad439581": "2026-12-31T23:17+00:00",
+  "e53c3adb26bf": "2026-12-31T23:17+00:00",
+  "a27571c11b95": "2026-12-31T23:17+00:00",
+  "d5533d1e7fc3": "2026-12-31T23:17+00:00",
+  "12c8d93d8ad7": "2026-12-31T23:17+00:00",
+  "b17f26187da2": "2026-12-31T23:17+00:00",
+  "ee213d3692d0": "2026-12-31T23:17+00:00",
+  "8e97da3c2bc4": "2026-12-31T23:17+00:00",
+  "9b02903cb913": "2026-12-31T23:17+00:00",
+  "d858685935ce": "2026-12-31T23:17+00:00",
+  "bf5d62fd1aa7": "2026-12-31T23:17+00:00",
+  "5dcedb2b390c": "2026-12-31T23:17+00:00",
+  "ec7f004a04b6": "2026-12-31T23:17+00:00",
+  "1a441e4a61f7": "2026-12-31T23:17+00:00"
  },
- "pendientes": [
-  {
-   "id": "2160fd65b26a",
-   "titulo": "La inseguridad golpea al crecimiento económico, consumo e inflación",
-   "fuente": "IMPACTO - El Diario",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVVlWay1Id3ZrTDFDR3hxTUVNZGtEU01oQUtMdWFzemJiOGItN3hrLWNoRzByWnVDMF9NV3pmZ2NIR1doVjdyUmpybG5ReUE3cnhVd3Q5M0ZSeW1aclB4NzFYYmhXWmMzTHRhbDVxNFpqM2x2SktJN0Rvb0p5MVoyTUpzQks2Y2c1dWdEWTllSFdBZDlRSEhJTHFMa2FTWmpxSVZOTFh5alJFQkluRTNaQzMwSmE?oc=5",
-   "fecha": "2026-12-31T13:47+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Política económica",
-   "relacionados": []
-  },
-  {
-   "id": "915f6ac80940",
-   "titulo": "Gobierno anuncia incorporación de 200 MW de generación eléctrica para enero de 2027",
-   "fuente": "Prensa Oriente",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaS1LbHpCUGJpMXhRaFRNX0tieGxJRGE1TE03MUx6d055VnU4MUVrNHcwXzh4OG5SeDhFNkh0cHgzYzhqbHBEVHktekhvNmllcGdYdW5lTTF6dTVaTmI0bFBaeFFOdnFDQ1RtNXJ6LVNEdTdGYmYwVFBqTF9xaWtJa0hWd2NBdVA3WXdtbWZlUFhaUGlUNU9ObTRWOEVIdVpQdGxtTjNGWFVzTzN2b1ZSa3htQ2hobkxpSU5TT2c1OTk?oc=5",
-   "fecha": "2026-12-31T01:58+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Petróleo y energía",
-   "relacionados": []
-  }
- ],
+ "pendientes": [],
  "cuota": {
   "fecha": "2026-12-31",
-  "llamadas": 28,
-  "notas": 103
+  "llamadas": 29,
+  "notas": 108
  },
  "ultima": {
-  "hora": "2026-12-31T22:36+00:00",
-  "titulares": 271,
-  "nuevos": 24,
+  "hora": "2026-12-31T23:17+00:00",
+  "titulares": 277,
+  "nuevos": 22,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "22:36:28 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "22:36:28 271 titulares recientes; 24 nuevos a evaluar; 1 pendientes",
-   "22:36:28 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "22:36:37 Titular (9): CAF confirma préstamo de US$2.400 millones a Venezuela para pagar deuda a Qatar",
-   "22:36:37 Titular (9): PDVSA cierra 2026 con una producción de 1,3 millones de barriles diarios y más de 90 acuer",
-   "22:36:38 Titular (9): BID inicia nueva etapa con Venezuela",
-   "22:36:38 Titular (8): A casi un año de la captura de Maduro: Estados Unidos consolida el control del petróleo ve",
-   "22:36:38 Titular (7): Venezuela, reabierta al mundo y con retos económicos tras un año de la captura de Maduro"
+   "23:17:40 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "23:17:40 277 titulares recientes; 22 nuevos a evaluar; 2 pendientes",
+   "23:17:40 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "23:17:47 Titular (9): #Claves: Los aspectos más relevantes de la reforma del ISLR publicada en Gaceta Oficial",
+   "23:17:47 Titular (8): Abastecimiento| “Venezuela alcanzó el mayor crecimiento de América Latina con un 6.5%”: Pr",
+   "23:17:47 Titular (6): ÚLTIMA HORA | Economía, electricidad, vivienda, salarios y regreso de venezolanos: Preside",
+   "23:17:48 Titular (6): La inseguridad golpea al crecimiento económico, consumo e inflación",
+   "23:17:48 Titular (6): Gobierno anuncia incorporación de 200 MW de generación eléctrica para enero de 2027"
   ]
  }
 }
