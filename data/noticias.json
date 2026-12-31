@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T02:31+00:00",
+ "generado": "2026-12-31T03:26+00:00",
  "notas": [
   {
    "id": "f0af8af23515",
@@ -13,6 +13,20 @@
    "url": "https://finanzasdigital.com/reforma-del-islr-elimina-el-impuesto-a-los-grandes-patrimonios/",
    "publicado": "2026-12-31T02:21+00:00",
    "generado": "2026-12-31T02:31+00:00",
+   "otros": []
+  },
+  {
+   "id": "8c7febd62dd3",
+   "tipo": "titular",
+   "titular": "Afirman que Venezuela vive una transformación económica tras el 3 de enero: ¿Qué advierten al respecto?",
+   "original": "Afirman que Venezuela vive una transformación económica tras el 3 de enero: ¿Qué advierten al respecto?",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 7,
+   "fuente": "2001 Online",
+   "url": "https://2001online.com/nacionales/afirman-que-venezuela-vive-una-transformacion-economica-tras-el-3-de-enero-que-advierten-al-respecto-20261230204400",
+   "publicado": "2026-12-31T01:40+00:00",
+   "generado": "2026-12-31T03:26+00:00",
    "otros": []
   },
   {
@@ -710,6 +724,20 @@
    ]
   },
   {
+   "id": "4b5ba750b692",
+   "tipo": "titular",
+   "titular": "Colombia busca exportar pollo y huevos a EE. UU. y Venezuela",
+   "original": "Colombia busca exportar pollo y huevos a EE. UU. y Venezuela",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 6,
+   "fuente": "El Periódico de Monagas",
+   "url": "https://elperiodicodemonagas.com.ve/mundo/colombia-busca-exportar-pollo-y-huevos-a-ee-uu-y-venezuela/",
+   "publicado": "2026-12-30T15:50+00:00",
+   "generado": "2026-12-31T03:26+00:00",
+   "otros": []
+  },
+  {
    "id": "4d305ea0e5d2",
    "tipo": "titular",
    "titular": "Exportaciones no petroleras superarían los $3.000 millones en 2026 mientras repuntan envíos de crudo a EEUU",
@@ -749,6 +777,20 @@
    "url": "https://finanzasdigital.com/como-beneficia-la-amnistia-tributaria-a-los-contribuyentes/",
    "publicado": "2026-12-30T15:34+00:00",
    "generado": "2026-12-30T15:45+00:00",
+   "otros": []
+  },
+  {
+   "id": "69274c6b0e46",
+   "tipo": "titular",
+   "titular": "Venezuela, un año sin Maduro: los negocios avanzan, pero la transición democrática sigue estancada",
+   "original": "Venezuela, un año sin Maduro: los negocios avanzan, pero la transición democrática sigue estancada",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 6,
+   "fuente": "DW.com",
+   "url": "https://www.dw.com/es/venezuela-un-a%C3%B1o-de-transici%C3%B3n-tutelada-sin-fecha-electoral/a-80321051",
+   "publicado": "2026-12-30T15:27+00:00",
+   "generado": "2026-12-31T03:26+00:00",
    "otros": []
   },
   {
@@ -864,6 +906,20 @@
    "otros": []
   },
   {
+   "id": "b91485e8180a",
+   "tipo": "titular",
+   "titular": "Federación Nacional de Hoteles de Venezuela reporta gran dinamismo en la ocupación hotelera durante el mes de diciembre",
+   "original": "Federación Nacional de Hoteles de Venezuela reporta gran dinamismo en la ocupación hotelera durante el mes de diciembre",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 6,
+   "fuente": "Noticias Venevisión",
+   "url": "https://noticiasvenevision.com/noticias/economia/federacion-nacional-de-hoteles-de-venezuela-reporta-gran-dinamismo-en-la-ocupacion-hotelera-durante-el-mes-de-diciembre",
+   "publicado": "2026-12-30T14:55+00:00",
+   "generado": "2026-12-31T03:26+00:00",
+   "otros": []
+  },
+  {
    "id": "f0db394513f0",
    "tipo": "titular",
    "titular": "Claves: Los cambios más relevantes del Código Orgánico Tributario publicado en Gaceta Oficial",
@@ -875,6 +931,20 @@
    "url": "https://www.bancaynegocios.com/claves-los-cambios-mas-relevantes-del-codigo-organico-tributario-publicado-en-gaceta-oficial/",
    "publicado": "2026-12-30T14:32+00:00",
    "generado": "2026-12-30T17:18+00:00",
+   "otros": []
+  },
+  {
+   "id": "c617490a9ef2",
+   "tipo": "titular",
+   "titular": "Arrestan en EE. UU. al empresario venezolano Walid Badih El Hage por presunto lavado de dinero vinculado a los CLAP y Pdvsa",
+   "original": "Arrestan en EE. UU. al empresario venezolano Walid Badih El Hage por presunto lavado de dinero vinculado a los CLAP y Pdvsa",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 8,
+   "fuente": "Confirmado",
+   "url": "https://confirmado.com.ve/arrestan-en-ee-uu-al-empresario-venezolano-walid-badih-el-hage-por-presunto-lavado-de-dinero-vinculado-a-los-clap-y-pdvsa/",
+   "publicado": "2026-12-30T14:03+00:00",
+   "generado": "2026-12-31T03:26+00:00",
    "otros": []
   },
   {
@@ -4192,76 +4262,6 @@
    "url": "https://www.correodelorinoco.gob.ve/logros-2026-programa-emprender-juntos-supera-los-1-113-millones-en-financiamiento-y-registra-mas-de-23-millones-de-emprendedores/",
    "publicado": "2026-12-27T14:42+00:00",
    "generado": "2026-12-27T15:03+00:00",
-   "otros": []
-  },
-  {
-   "id": "7ee6d2ad823a",
-   "tipo": "titular",
-   "titular": "Proyectan sustituir 30% de importaciones agrícolas con comunas",
-   "original": "Proyectan sustituir 30% de importaciones agrícolas con comunas",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 7,
-   "fuente": "Últimas Noticias",
-   "url": "https://ultimasnoticias.com.ve/economia/proyectan-sustituir-30-de-importaciones-agricolas-con-comunas/",
-   "publicado": "2026-12-27T14:35+00:00",
-   "generado": "2026-12-27T16:33+00:00",
-   "otros": []
-  },
-  {
-   "id": "6d9379645498",
-   "tipo": "titular",
-   "titular": "¿Cuánto podría crecer la economía de Venezuela en 2027?",
-   "original": "¿Cuánto podría crecer la economía de Venezuela en 2027?",
-   "resumen": "Cuánto podría crecer la economía Venezuela en 2027: estimaciones oscilan entre 6,5% de la Cepal y 12,8% de Summa.",
-   "categoria": "Política económica",
-   "puntaje": 8,
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/cuanto-podria-crecer-la-economia-de-venezuela-en-2027/",
-   "publicado": "2026-12-27T14:20+00:00",
-   "generado": "2026-12-27T15:03+00:00",
-   "otros": []
-  },
-  {
-   "id": "a377b6fcd1e8",
-   "tipo": "titular",
-   "titular": "Plataforma colombiana de alquiler de autos proyecta operar en Venezuela en 2027",
-   "original": "Plataforma colombiana de alquiler de autos proyecta operar en Venezuela en 2027",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "diarioeltiempo.com.ve",
-   "url": "https://diarioeltiempo.com.ve/plataforma-colombiana-de-alquiler-de-autos-proyecta-operar-en-venezuela-en-2027/",
-   "publicado": "2026-12-27T14:04+00:00",
-   "generado": "2026-12-28T06:13+00:00",
-   "otros": []
-  },
-  {
-   "id": "fb54201966fb",
-   "tipo": "titular",
-   "titular": "La SUNDDE, discriminación de precios y CASHEA",
-   "original": "La SUNDDE, discriminación de precios y CASHEA",
-   "resumen": "Enrique González Porras analiza la discriminación de precios, las actuaciones de la Sundde y el financiamiento mediante Cashea en Venezuela.",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/sundde-cashea-discriminacion-de-precios/",
-   "publicado": "2026-12-27T13:52+00:00",
-   "generado": "2026-12-27T14:19+00:00",
-   "otros": []
-  },
-  {
-   "id": "ed283c0b4f34",
-   "tipo": "titular",
-   "titular": "Usuarios denunciaron débitos no autorizados de sus cuentas en Bancaribe",
-   "original": "Usuarios denunciaron débitos no autorizados de sus cuentas en Bancaribe",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 6,
-   "fuente": "El Diario Venezuela",
-   "url": "https://eldiario.com/2026/12/27/debitos-no-autorizados-bancaribe/",
-   "publicado": "2026-12-27T13:48+00:00",
-   "generado": "2026-12-27T14:19+00:00",
    "otros": []
   }
  ]

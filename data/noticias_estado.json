@@ -1,8 +1,5 @@
 {
  "vistos": {
-  "8525c16e3a52": "2026-12-27T03:19+00:00",
-  "bbdf15c0f6f5": "2026-12-27T03:19+00:00",
-  "5e90532cb0c2": "2026-12-27T03:19+00:00",
   "56d94bdf9d59": "2026-12-27T04:23+00:00",
   "123cd611bd7b": "2026-12-27T04:23+00:00",
   "f093aa581739": "2026-12-27T04:23+00:00",
@@ -1493,45 +1490,15 @@
   "e2758dc9ed25": "2026-12-31T02:31+00:00",
   "5546176cda27": "2026-12-31T02:31+00:00",
   "460d8eba2c1d": "2026-12-31T02:31+00:00",
-  "dd13cadbdab3": "2026-12-31T02:31+00:00"
+  "dd13cadbdab3": "2026-12-31T02:31+00:00",
+  "82b11bc49460": "2026-12-31T03:26+00:00",
+  "dec7860624ed": "2026-12-31T03:26+00:00",
+  "6be53eab50ae": "2026-12-31T03:26+00:00",
+  "8c7febd62dd3": "2026-12-31T03:26+00:00",
+  "725511f8d08e": "2026-12-31T03:26+00:00",
+  "c617490a9ef2": "2026-12-31T03:26+00:00"
  },
  "pendientes": [
-  {
-   "id": "4b5ba750b692",
-   "titulo": "Colombia busca exportar pollo y huevos a EE. UU. y Venezuela",
-   "fuente": "El Periódico de Monagas",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYzNZVjdCdUtCdmtqd2R2X1FmZzhZVlA3Z0luUkV1bERkV0lkT05OOXMxR3VrM1ZtaWxKRDdUemQ5SWZTVGtYckFhQXlFR2tzUko5TnRaLUtTSjQ1Nno3NEc5aGhCeWlFczlKdmhXTWttNHdTMlVNX2VtQmxEN1lKUXBJbTctTTFXNDJ3UGFuMmNYOC16VXBMUWk1Wkczd2h1S0Fv?oc=5",
-   "fecha": "2026-12-30T15:50+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Comercio exterior",
-   "relacionados": []
-  },
-  {
-   "id": "69274c6b0e46",
-   "titulo": "Venezuela, un año sin Maduro: los negocios avanzan, pero la transición democrática sigue estancada",
-   "fuente": "DW.com",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNenRtbHc5OXViekNuQW5qVFZfME9RLTZibG1aM0FXWXp5SlNhRjJEOFVOZU1vUGFTQkZpZ3pSZ3l6YS15Sm1STmM5TGRZLUlQNnJ5cFhDYmtZRG4yemdhdE5qQkUtWkwxXzY5bzkxTTN1VkVKeGVIRmFwWms5ZFpWV0oyS2UwcVd0N3Y1MjRCU2ZJYXhuUDZqQVJUZnlud1lvaUtBbNIBpAFBVV95cUxPeWo0VGNXVjVfdnZ6eHVoS09qZnMwWWhUbEhsVGRKTHpzd25yNGNZUHhFaEZiNGVxN1V0TDhIRHphc0Myc0RNYm43Q09RRU05QlRlUE82ZldSZV9hRktwMWM4SnJJeTA3MWR3R0I1NTZ1ZmQ2d0JmMTNNaFlfamlFVDhhM3dnem0xV184QmgxX1JoWHZ4MUItWjJLRHJYeGg4LVd0YQ?oc=5",
-   "fecha": "2026-12-30T15:27+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Política económica",
-   "relacionados": []
-  },
-  {
-   "id": "b91485e8180a",
-   "titulo": "Federación Nacional de Hoteles de Venezuela reporta gran dinamismo en la ocupación hotelera durante el mes de diciembre",
-   "fuente": "Noticias Venevisión",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQOW44UXlFWnNoc0ZEQm9NcTlwZXBScXNhaUlBS2dzZF9iZ3dfT0FxdlowX21NT056WkZobThkTWNVLTJyTC0tWS16T3ZDVzJWSkJHV2JzeGtBT0tuUlJTR3pFRTNsVmNpME9vbGU2QVNyWmJXWTFUeFJsdDlRMzRQMVRmN01vWDctRnZwbWs0bVI2bWFYby1veTlsSTh0SHZicGkwQ2FydE0yeF9ZZTBuQWVQUzVvWW43YnZxQWx6SjRQM1ZER3c1YVM1YmNUZmhRYmlrZzdvSVY2RVlJRXB4elZDdHN6dkQtMmZxNkZxcEpyQkJXV2Z2RW9FMUU?oc=5",
-   "fecha": "2026-12-30T14:55+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Empresas e inversión",
-   "relacionados": []
-  },
   {
    "id": "95fc7aa07c25",
    "titulo": "Sistema Patria inicia el pago de dos nuevos bonos: sepa los montos y beneficiarios",
@@ -1607,29 +1574,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-31",
-  "llamadas": 3,
-  "notas": 15
+  "llamadas": 4,
+  "notas": 20
  },
  "ultima": {
-  "hora": "2026-12-31T02:31+00:00",
-  "titulares": 316,
-  "nuevos": 16,
+  "hora": "2026-12-31T03:26+00:00",
+  "titulares": 312,
+  "nuevos": 6,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "02:31:35 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "02:31:35 Fuente con problema: GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "02:31:35 316 titulares recientes; 16 nuevos a evaluar; 10 pendientes",
-   "02:31:35 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "02:31:42 Titular (9): Reforma del ISLR elimina el impuesto a los grandes patrimonios",
-   "02:31:42 Titular (7): Petróleo tendría exceso de oferta en 2027, pero la tensión geopolítica amenaza con elevar ",
-   "02:31:42 Titular (7): Venezuela supera las 33 mil toneladas en exportaciones pesqueras durante 2026",
-   "02:31:43 Titular (6): Venezuela marca distancia de Cuba tras años de alianza política y económica",
-   "02:31:43 Titular (6): #EnVideo📹| El economista Agustín Berríos sostuvo que la economía creció con fuerza durante"
+   "03:26:45 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "03:26:45 312 titulares recientes; 6 nuevos a evaluar; 9 pendientes",
+   "03:26:45 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "03:26:59 Titular (8): Arrestan en EE. UU. al empresario venezolano Walid Badih El Hage por presunto lavado de di",
+   "03:26:59 Titular (7): Afirman que Venezuela vive una transformación económica tras el 3 de enero: ¿Qué advierten",
+   "03:26:59 Titular (6): Colombia busca exportar pollo y huevos a EE. UU. y Venezuela",
+   "03:27:00 Titular (6): Venezuela, un año sin Maduro: los negocios avanzan, pero la transición democrática sigue e",
+   "03:27:00 Titular (6): Federación Nacional de Hoteles de Venezuela reporta gran dinamismo en la ocupación hoteler"
   ]
  }
 }
