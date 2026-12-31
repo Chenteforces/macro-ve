@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "686413ecfa52": "2026-12-27T21:15+00:00",
-  "8b08badf4495": "2026-12-27T21:15+00:00",
-  "7c49ade1bbd2": "2026-12-27T21:15+00:00",
-  "c8aef2e10290": "2026-12-27T21:15+00:00",
-  "df45695711a5": "2026-12-27T21:15+00:00",
-  "863f79037c5d": "2026-12-27T21:15+00:00",
-  "8d5f2849e575": "2026-12-27T21:15+00:00",
-  "9f24b20770c2": "2026-12-27T21:15+00:00",
   "ff81d7d4f3ed": "2026-12-27T21:52+00:00",
   "5edc2c14d537": "2026-12-27T21:52+00:00",
   "b32551d12256": "2026-12-27T21:52+00:00",
@@ -1505,7 +1497,13 @@
   "d10c5e8e6cd8": "2026-12-31T21:11+00:00",
   "4e70ebc9e12a": "2026-12-31T21:11+00:00",
   "dd29e02e85b4": "2026-12-31T21:11+00:00",
-  "452b215381cc": "2026-12-31T21:11+00:00"
+  "452b215381cc": "2026-12-31T21:11+00:00",
+  "fded2900a28f": "2026-12-31T21:50+00:00",
+  "dec2d878ea2e": "2026-12-31T21:50+00:00",
+  "599733bbff97": "2026-12-31T21:50+00:00",
+  "5a62f3483bef": "2026-12-31T21:50+00:00",
+  "be0aa90204ce": "2026-12-31T21:50+00:00",
+  "613373f8d247": "2026-12-31T21:50+00:00"
  },
  "pendientes": [
   {
@@ -1523,27 +1521,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-31",
-  "llamadas": 26,
-  "notas": 93
+  "llamadas": 27,
+  "notas": 98
  },
  "ultima": {
-  "hora": "2026-12-31T21:11+00:00",
-  "titulares": 260,
-  "nuevos": 11,
+  "hora": "2026-12-31T21:50+00:00",
+  "titulares": 264,
+  "nuevos": 6,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "21:11:11 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "21:11:11 260 titulares recientes; 11 nuevos a evaluar; 2 pendientes",
-   "21:11:11 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "21:11:17 Titular (9): Gaceta Oficial Nº 43.530 establece cronograma mensual para el pago del aporte de Ley de Pr",
-   "21:11:18 Titular (7): Fedecámaras Lara estima un crecimiento en las distintas empresas afiliadas en 2027",
-   "21:11:18 Titular (7): ANSA: consumo per cápita de alimentos se aceleró durante 2026",
-   "21:11:18 Titular (7): Chile enviará su primera misión empresarial oficial a Venezuela el 25 y 26 de enero de 202",
-   "21:11:19 Titular (6): Venezuela estudia convertirse en uno de los principales centros de carga aérea de América "
+   "21:51:01 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "21:51:01 264 titulares recientes; 6 nuevos a evaluar; 1 pendientes",
+   "21:51:01 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "21:51:07 Titular (9): CAF aprueba hasta US$2.400 millones para normalizar su relación financiera con Venezuela",
+   "21:51:07 Titular (8): Petróleo cierra 2026 con alzas superiores al 40 % por tensiones militares entre EE. UU. e ",
+   "21:51:07 Titular (8): Venezuela prevé sumar 660 MW térmicos en el primer trimestre de 2027",
+   "21:51:07 Titular (7): Cashea: escalabilidad, efectos de red y una oportunidad de mercado",
+   "21:51:08 Titular (6): Fontur fija en 265 bolívares la tarifa máxima del pasaje urbano desde el #1Ene"
   ]
  }
 }
