@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "2648ca277826": "2026-12-27T20:37+00:00",
-  "1887239fb1d9": "2026-12-27T20:37+00:00",
-  "515b65f5a8c6": "2026-12-27T20:37+00:00",
-  "decc2cd4e80e": "2026-12-27T20:37+00:00",
-  "1a5407b7ed6a": "2026-12-27T20:37+00:00",
-  "90f858c84dd4": "2026-12-27T20:37+00:00",
-  "0f7a6a42c0f4": "2026-12-27T20:37+00:00",
-  "886469b93512": "2026-12-27T20:37+00:00",
-  "c0e3338f51cd": "2026-12-27T20:37+00:00",
-  "225e86eea9dd": "2026-12-27T20:37+00:00",
   "686413ecfa52": "2026-12-27T21:15+00:00",
   "8b08badf4495": "2026-12-27T21:15+00:00",
   "7c49ade1bbd2": "2026-12-27T21:15+00:00",
@@ -1504,21 +1494,20 @@
   "1a592c29ec25": "2026-12-31T20:23+00:00",
   "66799365ace8": "2026-12-31T20:23+00:00",
   "2160fd65b26a": "2026-12-31T20:23+00:00",
-  "1586ef3e8478": "2026-12-31T20:23+00:00"
+  "1586ef3e8478": "2026-12-31T20:23+00:00",
+  "882d38e93bcf": "2026-12-31T21:11+00:00",
+  "4fef7f347703": "2026-12-31T21:11+00:00",
+  "2acfa9ac3fe1": "2026-12-31T21:11+00:00",
+  "43050200ab3c": "2026-12-31T21:11+00:00",
+  "66d9ef8343c3": "2026-12-31T21:11+00:00",
+  "98d49660e43a": "2026-12-31T21:11+00:00",
+  "62b801fd8017": "2026-12-31T21:11+00:00",
+  "d10c5e8e6cd8": "2026-12-31T21:11+00:00",
+  "4e70ebc9e12a": "2026-12-31T21:11+00:00",
+  "dd29e02e85b4": "2026-12-31T21:11+00:00",
+  "452b215381cc": "2026-12-31T21:11+00:00"
  },
  "pendientes": [
-  {
-   "id": "2581932a2234",
-   "titulo": "Venezuela estudia convertirse en uno de los principales centros de carga aérea de América Latina",
-   "fuente": "diarioeltiempo.com.ve",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRjNPWDNoX2oxcHBma1dtV2pVakFQc1VZQVk1NEdLU1BvaUFhajZhRko3S1lIZTFxUjRzR0FEeFBRa0ZUYWdBeHZ5Z3dOS3FSSi1UN0F6RUpGNmo5bG91QlF0Z2VmenhNYlc1QXZnb1VRWHVNeVpQdXdJb0RYRzNLU3pYcHRvcWxjb2dwdDNTRFhwRUhTRVdOUVRNZTllaHR3ZkNmaVZpMVlsMWt1U3RtY3k5Y1Q3QnNGcktMdWRTOW1STUViQXc?oc=5",
-   "fecha": "2026-12-31T15:25+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Comercio exterior",
-   "relacionados": []
-  },
   {
    "id": "2160fd65b26a",
    "titulo": "La inseguridad golpea al crecimiento económico, consumo e inflación",
@@ -1534,27 +1523,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-31",
-  "llamadas": 25,
-  "notas": 88
+  "llamadas": 26,
+  "notas": 93
  },
  "ultima": {
-  "hora": "2026-12-31T20:23+00:00",
-  "titulares": 265,
-  "nuevos": 15,
+  "hora": "2026-12-31T21:11+00:00",
+  "titulares": 260,
+  "nuevos": 11,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "20:23:30 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "20:23:30 265 titulares recientes; 15 nuevos a evaluar; 0 pendientes",
-   "20:23:31 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "20:23:40 Titular (9): Dólar a Bs. 950 y 41% de inflación en divisas: el saldo real de la devaluación en el prime",
-   "20:23:40 Titular (7): Luis Oliveros: El 2027 puede ser un buen año si cuidamos la estabilidad, invertimos y comp",
-   "20:23:40 Titular (7): OIT admitió nueva denuncia sindical contra Estado venezolano por desprotección del salario",
-   "20:23:41 Titular (7): Salario mínimo 2027 en Venezuela: lo que está confirmado y lo que falta saber",
-   "20:23:41 Titular (7): Venezuela cierra 2026 con más de 1.300 megavatios incorporados al Sistema Eléctrico Nacion"
+   "21:11:11 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "21:11:11 260 titulares recientes; 11 nuevos a evaluar; 2 pendientes",
+   "21:11:11 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "21:11:17 Titular (9): Gaceta Oficial Nº 43.530 establece cronograma mensual para el pago del aporte de Ley de Pr",
+   "21:11:18 Titular (7): Fedecámaras Lara estima un crecimiento en las distintas empresas afiliadas en 2027",
+   "21:11:18 Titular (7): ANSA: consumo per cápita de alimentos se aceleró durante 2026",
+   "21:11:18 Titular (7): Chile enviará su primera misión empresarial oficial a Venezuela el 25 y 26 de enero de 202",
+   "21:11:19 Titular (6): Venezuela estudia convertirse en uno de los principales centros de carga aérea de América "
   ]
  }
 }
