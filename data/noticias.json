@@ -1,6 +1,48 @@
 {
- "generado": "2026-12-31T10:33+00:00",
+ "generado": "2026-12-31T11:29+00:00",
  "notas": [
+  {
+   "id": "6a9d2de13c33",
+   "tipo": "titular",
+   "titular": "Un año de tutela de Trump en Venezuela: control del petróleo pero sin fecha de elecciones",
+   "original": "Un año de tutela de Trump en Venezuela: control del petróleo pero sin fecha de elecciones",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/america/agencias/2026/12/31/un-ano-de-tutela-de-trump-en-venezuela-control-del-petroleo-pero-sin-fecha-de-elecciones/",
+   "publicado": "2026-12-31T11:17+00:00",
+   "generado": "2026-12-31T11:29+00:00",
+   "otros": []
+  },
+  {
+   "id": "23bed5eb0488",
+   "tipo": "titular",
+   "titular": "Daniel Lacalle, economista, niega que Estados Unidos se quede con el petróleo de Venezuela: \"Los que se quedaban con el dinero eran los líderes chavistas\"",
+   "original": "Daniel Lacalle, economista, niega que Estados Unidos se quede con el petróleo de Venezuela: \"Los que se quedaban con el dinero eran los líderes chavistas\"",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 6,
+   "fuente": "La Razón",
+   "url": "https://www.larazon.es/economia/daniel-lacalle-economista-niega-que-estados-unidos-se-quede-con-el-petroleo-de-venezuela-los-que-se-quedaban-con-el-dinero-eran-los-lideres-chavistas-b50m_202612316b360008ca3ee244ee10f95d.html",
+   "publicado": "2026-12-31T11:11+00:00",
+   "generado": "2026-12-31T11:29+00:00",
+   "otros": []
+  },
+  {
+   "id": "d54c33256a85",
+   "tipo": "titular",
+   "titular": "Venezuela se reinserta al mundo tras un año sin Nicolás Maduro, pero con serios problemas socio-económicos, y también políticos/Análisis",
+   "original": "Venezuela se reinserta al mundo tras un año sin Nicolás Maduro, pero con serios problemas socio-económicos, y también políticos/Análisis",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 6,
+   "fuente": "El Informador Venezuela",
+   "url": "https://elinformadorve.com/31/12/2026/destacada/venezuela-se-reinserta-al-mundo-tras-un-ano-sin-nicolas-maduro-pero-con-serios-problemas-socio-economicos-y-tambien-politicos-analisis/",
+   "publicado": "2026-12-31T10:41+00:00",
+   "generado": "2026-12-31T11:29+00:00",
+   "otros": []
+  },
   {
    "id": "d64f9e4d3318",
    "tipo": "titular",
@@ -4214,52 +4256,6 @@
    "url": "https://lapatilla.com/2026/12/27/edmundo-gonzalez-presupuesto-2027-venezuela/",
    "publicado": "2026-12-27T18:48+00:00",
    "generado": "2026-12-27T19:24+00:00",
-   "otros": []
-  },
-  {
-   "id": "ca4600d81950",
-   "tipo": "titular",
-   "titular": "#EnVideo 📹 | Barcaza eléctrica de 80 megavatios zarpó de Curazao rumbo al Zulia para reforzar el suministro energético Una central eléctrica flotante de 80 megavatios (MW) zarpó este domingo 27 de diciembre desde Curazao con destino al estado Zulia, como parte de un proyecto del Gobierno venezolano para incrementar la capacidad de generación y fortalecer el Sistema Eléctrico Nacional (SEN). La embarcación, conocida como Powership, pertenece a la empresa turca Karpowership y forma parte de un acuerdo suscrito con la Corporación Eléctrica Nacional (Corpoelec) para incorporar generación adicional al sistema eléctrico del occidente del país. 📹: Ministerio de Comunicación 📌 Para más información, ingresa a nuestra página web: https://tinyurl.com/mcnfyksm | #EUVzla |",
-   "original": "#EnVideo 📹 | Barcaza eléctrica de 80 megavatios zarpó de Curazao rumbo al Zulia para reforzar el suministro energético Una central eléctrica flotante de 80 megavatios (MW) zarpó este domingo 27 de diciembre desde Curazao con destino al estado Zulia, como parte de un proyecto del Gobierno venezolano para incrementar la capacidad de generación y fortalecer el Sistema Eléctrico Nacional (SEN). La embarcación, conocida como Powership, pertenece a la empresa turca Karpowership y forma parte de un acuerdo suscrito con la Corporación Eléctrica Nacional (Corpoelec) para incorporar generación adicional al sistema eléctrico del occidente del país. 📹: Ministerio de Comunicación 📌 Para más información, ingresa a nuestra página web: https://tinyurl.com/mcnfyksm | #EUVzla |",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 6,
-   "fuente": "Facebook",
-   "url": "https://www.facebook.com/eluniversal/posts/envideo-barcaza-el%C3%A9ctrica-de-80-megavatios-zarp%C3%B3-de-curazao-rumbo-al-zulia-para/1655642269940241/",
-   "publicado": "2026-12-27T18:28+00:00",
-   "generado": "2026-12-27T19:24+00:00",
-   "otros": [
-    "Zarpa desde Curazao hacia el Zulia barcaza de generación eléctrica de 75 MW (Descifrado)"
-   ]
-  },
-  {
-   "id": "41fe3a545dc4",
-   "tipo": "titular",
-   "titular": "Venezuela incorporó 2.079 MW al Sistema Eléctrico Nacional durante 2026",
-   "original": "Venezuela incorporó 2.079 MW al Sistema Eléctrico Nacional durante 2026",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 7,
-   "fuente": "La Radio del Sur",
-   "url": "https://www.laradiodelsur.com.ve/venezuela-incorporo-2-079-mw-al-sistema-electrico-nacional-durante-2026/",
-   "publicado": "2026-12-27T18:25+00:00",
-   "generado": "2026-12-27T18:37+00:00",
-   "otros": [
-    "Gobierno reporta reincorporación de 2.408 MW al SEN y mantiene 17.116 MW operativos (AlbertoNews)"
-   ]
-  },
-  {
-   "id": "a4f14f229bcb",
-   "tipo": "titular",
-   "titular": "El fenómeno Cashea",
-   "original": "El fenómeno Cashea",
-   "resumen": "Noel Álvarez analiza el crecimiento de Cashea, el crédito al consumo en Venezuela y sus implicaciones para la banca, los comercios y las familias.",
-   "categoria": "Finanzas y banca",
-   "puntaje": 7,
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/cashea-venezuela-credito-consumo-sistema-bancario/",
-   "publicado": "2026-12-27T18:15+00:00",
-   "generado": "2026-12-27T18:37+00:00",
    "otros": []
   }
  ]

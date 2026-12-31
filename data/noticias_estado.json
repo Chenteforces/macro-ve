@@ -1,8 +1,5 @@
 {
  "vistos": {
-  "fca064bb7af8": "2026-12-27T11:02+00:00",
-  "ebd9e81ef050": "2026-12-27T11:02+00:00",
-  "1763bab0c4bb": "2026-12-27T11:02+00:00",
   "8783bbd00fa0": "2026-12-27T11:50+00:00",
   "409798ac69b0": "2026-12-27T11:50+00:00",
   "4e5640cab582": "2026-12-27T11:50+00:00",
@@ -1517,30 +1514,42 @@
   "6425b2e9c850": "2026-12-31T10:33+00:00",
   "b593fbc8fd3b": "2026-12-31T10:33+00:00",
   "3642c4d285da": "2026-12-31T10:33+00:00",
-  "b85fd687226d": "2026-12-31T10:33+00:00"
+  "b85fd687226d": "2026-12-31T10:33+00:00",
+  "af5e625f9b0e": "2026-12-31T11:29+00:00",
+  "6a9d2de13c33": "2026-12-31T11:29+00:00",
+  "23bed5eb0488": "2026-12-31T11:29+00:00",
+  "aa62c3c7fdf8": "2026-12-31T11:29+00:00",
+  "ca7e86842d53": "2026-12-31T11:29+00:00",
+  "6f8c36f58308": "2026-12-31T11:29+00:00",
+  "c0ef16f38c1f": "2026-12-31T11:29+00:00",
+  "d54c33256a85": "2026-12-31T11:29+00:00",
+  "0c5ee2ddcacd": "2026-12-31T11:29+00:00",
+  "123793cad63d": "2026-12-31T11:29+00:00",
+  "2e3705350cba": "2026-12-31T11:29+00:00",
+  "09302b13e33e": "2026-12-31T11:29+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-31",
-  "llamadas": 13,
-  "notas": 40
+  "llamadas": 14,
+  "notas": 43
  },
  "ultima": {
-  "hora": "2026-12-31T10:33+00:00",
-  "titulares": 307,
-  "nuevos": 5,
-  "redactadas": 2,
+  "hora": "2026-12-31T11:29+00:00",
+  "titulares": 306,
+  "nuevos": 12,
+  "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "10:33:40 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "10:33:40 307 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
-   "10:33:40 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "10:33:40 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "10:33:47 Titular (8): NABEP gestiona más de una quinta parte de las reservas del país con más petróleo del mundo",
-   "10:33:47 Titular (8): 120 MW más en camino: segunda barcaza eléctrica llegará al occidente de Venezuela en enero"
+   "11:29:51 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "11:29:51 306 titulares recientes; 12 nuevos a evaluar; 0 pendientes",
+   "11:29:51 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "11:30:00 Titular (8): Un año de tutela de Trump en Venezuela: control del petróleo pero sin fecha de elecciones",
+   "11:30:01 Titular (6): Daniel Lacalle, economista, niega que Estados Unidos se quede con el petróleo de Venezuela",
+   "11:30:01 Titular (6): Venezuela se reinserta al mundo tras un año sin Nicolás Maduro, pero con serios problemas "
   ]
  }
 }
