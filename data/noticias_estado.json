@@ -1,9 +1,5 @@
 {
  "vistos": {
-  "b6e56e32fb93": "2026-12-27T07:14+00:00",
-  "d0bbde614050": "2026-12-27T07:14+00:00",
-  "b75c6b8b58b7": "2026-12-27T07:14+00:00",
-  "a1716bf08631": "2026-12-27T07:14+00:00",
   "2ad4d0a0800a": "2026-12-27T08:06+00:00",
   "f76288fad9a7": "2026-12-27T08:06+00:00",
   "a71e703e5d2c": "2026-12-27T08:06+00:00",
@@ -1508,32 +1504,39 @@
   "57b16c5db3c9": "2026-12-31T06:22+00:00",
   "d9da2b3daaf5": "2026-12-31T06:22+00:00",
   "162c063d385f": "2026-12-31T06:22+00:00",
-  "37834357052a": "2026-12-31T06:22+00:00"
+  "37834357052a": "2026-12-31T06:22+00:00",
+  "2074d752e57f": "2026-12-31T07:45+00:00",
+  "0850d8ef0f35": "2026-12-31T07:45+00:00",
+  "fd2c4ac950fc": "2026-12-31T07:45+00:00",
+  "ea7c1cc6c966": "2026-12-31T07:45+00:00",
+  "0355a7b73ccd": "2026-12-31T07:45+00:00",
+  "0255e0007cf1": "2026-12-31T07:45+00:00",
+  "709cd191aaa8": "2026-12-31T07:45+00:00",
+  "4c0413c59795": "2026-12-31T07:45+00:00",
+  "7fab1c9ea476": "2026-12-31T07:45+00:00",
+  "7396315c1fab": "2026-12-31T07:45+00:00",
+  "9022df9932d6": "2026-12-31T07:45+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-31",
-  "llamadas": 7,
+  "llamadas": 9,
   "notas": 35
  },
  "ultima": {
-  "hora": "2026-12-31T06:22+00:00",
-  "titulares": 309,
-  "nuevos": 5,
-  "redactadas": 5,
-  "avisos": 1,
+  "hora": "2026-12-31T07:45+00:00",
+  "titulares": 307,
+  "nuevos": 11,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "06:23:00 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "06:23:00 309 titulares recientes; 5 nuevos a evaluar; 3 pendientes",
-   "06:23:00 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "06:23:11 Titular (8): Felipe Capozzolo destaca reingreso de Venezuela al SPG Europeo en enero 2027 con rebajas a",
-   "06:23:11 Titular (7): Venezuela cierra 2026 con casi 2.000 toneladas de café exportadas y abre una nueva ruta ha",
-   "06:23:11 Titular (6): Cooperación entre Irán y Venezuela",
-   "06:23:12 Titular (6): Cae en Florida empresario señalado por operar negocios ilícitos vinculados a Maduro",
-   "06:23:12 Titular (6): Denuncian esquema de tres precios en comercios de Barinas sin fiscalización de SUNDDE"
+   "07:45:23 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "07:45:23 307 titulares recientes; 11 nuevos a evaluar; 0 pendientes",
+   "07:45:23 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "07:45:24 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try "
   ]
  }
 }
