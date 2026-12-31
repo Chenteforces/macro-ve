@@ -1,6 +1,48 @@
 {
- "generado": "2026-12-31T11:29+00:00",
+ "generado": "2026-12-31T12:15+00:00",
  "notas": [
+  {
+   "id": "c1f1b9125adf",
+   "tipo": "titular",
+   "titular": "José Guerra: \"Crecimiento económico de Venezuela se frenó por bloqueos y cortes eléctricos\"",
+   "original": "José Guerra: \"Crecimiento económico de Venezuela se frenó por bloqueos y cortes eléctricos\"",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 7,
+   "fuente": "Diario Versión Final",
+   "url": "https://diarioversionfinal.com/politica-dinero/jose-guerra-crecimiento-economico-de-venezuela-se-freno-por-bloqueos-y-cortes-electricos/",
+   "publicado": "2026-12-31T11:38+00:00",
+   "generado": "2026-12-31T12:15+00:00",
+   "otros": []
+  },
+  {
+   "id": "309c0741fae2",
+   "tipo": "titular",
+   "titular": "Primer aumento salarial de 2027 en Venezuela se perfila entre 40 y 50 dólares",
+   "original": "Primer aumento salarial de 2027 en Venezuela se perfila entre 40 y 50 dólares",
+   "resumen": "",
+   "categoria": "Precios",
+   "puntaje": 8,
+   "fuente": "Cactus24",
+   "url": "https://cactus24.com.ve/primer-aumento-salarial-de-2027-en-venezuela-se-perfila-entre-40-y-50-dolares/",
+   "publicado": "2026-12-31T11:36+00:00",
+   "generado": "2026-12-31T12:15+00:00",
+   "otros": []
+  },
+  {
+   "id": "60c092433538",
+   "tipo": "titular",
+   "titular": "Venezuela regulariza sus compromisos con CAF y retoma la cooperación",
+   "original": "Venezuela regulariza sus compromisos con CAF y retoma la cooperación",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 8,
+   "fuente": "Notimérica",
+   "url": "https://www.notimerica.com/economia/noticia-venezuela-regulariza-compromisos-caf-retoma-cooperacion-20261231122621.html",
+   "publicado": "2026-12-31T11:26+00:00",
+   "generado": "2026-12-31T12:15+00:00",
+   "otros": []
+  },
   {
    "id": "6a9d2de13c33",
    "tipo": "titular",
@@ -139,6 +181,20 @@
    "url": "https://finanzasdigital.com/reforma-del-islr-elimina-el-impuesto-a-los-grandes-patrimonios/",
    "publicado": "2026-12-31T02:21+00:00",
    "generado": "2026-12-31T02:31+00:00",
+   "otros": []
+  },
+  {
+   "id": "f11393f64d4d",
+   "tipo": "titular",
+   "titular": "Publicada en Gaceta Oficial la reforma del Código Orgánico Tributario",
+   "original": "Publicada en Gaceta Oficial la reforma del Código Orgánico Tributario",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 9,
+   "fuente": "Diario Primicia",
+   "url": "https://primicia.com.ve/economia/publicada-en-gaceta-oficial-la-reforma-del-codigo-organico-tributario/",
+   "publicado": "2026-12-31T02:16+00:00",
+   "generado": "2026-12-31T12:15+00:00",
    "otros": []
   },
   {
@@ -4200,62 +4256,6 @@
    "url": "https://www.bancaynegocios.com/financiera-teucrium-lanza-fondo-etf-en-eeuu-para-invertir-en-activos-venezolanos/",
    "publicado": "2026-12-27T20:16+00:00",
    "generado": "2026-12-27T20:37+00:00",
-   "otros": []
-  },
-  {
-   "id": "164567d00cce",
-   "tipo": "titular",
-   "titular": "Venezolanos cierran el 2026 con una profunda crisis del poder adquisitivo",
-   "original": "Venezolanos cierran el 2026 con una profunda crisis del poder adquisitivo",
-   "resumen": "",
-   "categoria": "Precios",
-   "puntaje": 7,
-   "fuente": "El Regional del Zulia",
-   "url": "https://diarioelregionaldelzulia.com/venezolanos-cierran-el-2026-con-una-profunda-crisis-del-poder-adquisitivo/",
-   "publicado": "2026-12-27T20:13+00:00",
-   "generado": "2026-12-28T07:47+00:00",
-   "otros": []
-  },
-  {
-   "id": "530a0bfef595",
-   "tipo": "titular",
-   "titular": "Edmundo González cuestionó el presupuesto 2027 de Venezuela",
-   "original": "Edmundo González cuestionó el presupuesto 2027 de Venezuela",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 7,
-   "fuente": "Tenemos Noticias",
-   "url": "https://tenemosnoticias.com/nacionales/lapatilla-com/edmundo-gonzalez-cuestiono-el-presupuesto-2027-de-venezuela/",
-   "publicado": "2026-12-27T19:16+00:00",
-   "generado": "2026-12-28T11:45+00:00",
-   "otros": []
-  },
-  {
-   "id": "27397e05bbf6",
-   "tipo": "titular",
-   "titular": "Pagos Sistema Patria: bonos activos entre el 28 de diciembre y el 2 de enero",
-   "original": "Pagos Sistema Patria: bonos activos entre el 28 de diciembre y el 2 de enero",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 6,
-   "fuente": "2001 Online",
-   "url": "https://2001online.com/servicios/pagos-sistema-patria-bonos-activos-entre-el-28-de-diciembre-y-el-2-de-enero-20261227150000",
-   "publicado": "2026-12-27T19:03+00:00",
-   "generado": "2026-12-27T19:24+00:00",
-   "otros": []
-  },
-  {
-   "id": "c349761a8f98",
-   "tipo": "titular",
-   "titular": "Edmundo González alertó que el presupuesto de 2027 está desconectado de las necesidades de los venezolanos",
-   "original": "Edmundo González alertó que el presupuesto de 2027 está desconectado de las necesidades de los venezolanos",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 7,
-   "fuente": "LaPatilla.com",
-   "url": "https://lapatilla.com/2026/12/27/edmundo-gonzalez-presupuesto-2027-venezuela/",
-   "publicado": "2026-12-27T18:48+00:00",
-   "generado": "2026-12-27T19:24+00:00",
    "otros": []
   }
  ]

@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "8783bbd00fa0": "2026-12-27T11:50+00:00",
-  "409798ac69b0": "2026-12-27T11:50+00:00",
-  "4e5640cab582": "2026-12-27T11:50+00:00",
-  "7762d788984d": "2026-12-27T11:50+00:00",
-  "6f792b9c5709": "2026-12-27T11:50+00:00",
-  "0f1a7ddc13c6": "2026-12-27T11:50+00:00",
-  "e6aaa7cde82b": "2026-12-27T11:50+00:00",
-  "227206b18cff": "2026-12-27T11:50+00:00",
   "76480233a540": "2026-12-27T12:44+00:00",
   "0e849d86de58": "2026-12-27T12:44+00:00",
   "bd7d242a929b": "2026-12-27T12:44+00:00",
@@ -1526,30 +1518,38 @@
   "0c5ee2ddcacd": "2026-12-31T11:29+00:00",
   "123793cad63d": "2026-12-31T11:29+00:00",
   "2e3705350cba": "2026-12-31T11:29+00:00",
-  "09302b13e33e": "2026-12-31T11:29+00:00"
+  "09302b13e33e": "2026-12-31T11:29+00:00",
+  "151ed6a4e2a9": "2026-12-31T12:15+00:00",
+  "c1f1b9125adf": "2026-12-31T12:15+00:00",
+  "309c0741fae2": "2026-12-31T12:15+00:00",
+  "aabd152e9616": "2026-12-31T12:15+00:00",
+  "60c092433538": "2026-12-31T12:15+00:00",
+  "f11393f64d4d": "2026-12-31T12:15+00:00",
+  "4dffe83af4cb": "2026-12-31T12:15+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-31",
-  "llamadas": 14,
-  "notas": 43
+  "llamadas": 15,
+  "notas": 47
  },
  "ultima": {
-  "hora": "2026-12-31T11:29+00:00",
-  "titulares": 306,
-  "nuevos": 12,
-  "redactadas": 3,
+  "hora": "2026-12-31T12:15+00:00",
+  "titulares": 303,
+  "nuevos": 7,
+  "redactadas": 4,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "11:29:51 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "11:29:51 306 titulares recientes; 12 nuevos a evaluar; 0 pendientes",
-   "11:29:51 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "11:30:00 Titular (8): Un año de tutela de Trump en Venezuela: control del petróleo pero sin fecha de elecciones",
-   "11:30:01 Titular (6): Daniel Lacalle, economista, niega que Estados Unidos se quede con el petróleo de Venezuela",
-   "11:30:01 Titular (6): Venezuela se reinserta al mundo tras un año sin Nicolás Maduro, pero con serios problemas "
+   "12:15:52 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "12:15:52 303 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
+   "12:15:52 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "12:15:58 Titular (9): Publicada en Gaceta Oficial la reforma del Código Orgánico Tributario",
+   "12:15:59 Titular (8): Primer aumento salarial de 2027 en Venezuela se perfila entre 40 y 50 dólares",
+   "12:15:59 Titular (8): Venezuela regulariza sus compromisos con CAF y retoma la cooperación",
+   "12:15:59 Titular (7): José Guerra: \"Crecimiento económico de Venezuela se frenó por bloqueos y cortes eléctricos"
   ]
  }
 }
