@@ -1,19 +1,5 @@
 {
  "vistos": {
-  "ca4600d81950": "2026-12-27T18:37+00:00",
-  "41fe3a545dc4": "2026-12-27T18:37+00:00",
-  "a8b6dceb029f": "2026-12-27T18:37+00:00",
-  "a4f14f229bcb": "2026-12-27T18:37+00:00",
-  "37242d729d79": "2026-12-27T18:37+00:00",
-  "b197fd472cee": "2026-12-27T18:37+00:00",
-  "7137a21b6d5c": "2026-12-27T18:37+00:00",
-  "bd8d825f868c": "2026-12-27T18:37+00:00",
-  "e2172c095a35": "2026-12-27T18:37+00:00",
-  "bb0b04c12dd7": "2026-12-27T18:37+00:00",
-  "0f308847b725": "2026-12-27T18:37+00:00",
-  "885be3088b69": "2026-12-27T18:37+00:00",
-  "679f7dae1f8e": "2026-12-27T18:37+00:00",
-  "f71355f1a1fc": "2026-12-27T18:37+00:00",
   "fc0653da1dd3": "2026-12-27T19:24+00:00",
   "49cb9d8859fc": "2026-12-27T19:24+00:00",
   "27397e05bbf6": "2026-12-27T19:24+00:00",
@@ -1500,30 +1486,62 @@
   "0c1f084a7d56": "2026-12-31T18:10+00:00",
   "7a696666c705": "2026-12-31T18:10+00:00",
   "460cc17ad450": "2026-12-31T18:10+00:00",
-  "7cbb38ac609e": "2026-12-31T18:10+00:00"
+  "7cbb38ac609e": "2026-12-31T18:10+00:00",
+  "09b54941f804": "2026-12-31T18:59+00:00",
+  "3974746dc987": "2026-12-31T18:59+00:00",
+  "77898c57e80c": "2026-12-31T18:59+00:00",
+  "77495a08f9b2": "2026-12-31T18:59+00:00",
+  "642c20fd7425": "2026-12-31T18:59+00:00",
+  "6bc6a725060c": "2026-12-31T18:59+00:00",
+  "dec4d83f16ae": "2026-12-31T18:59+00:00",
+  "474da2aeba7e": "2026-12-31T18:59+00:00",
+  "ce1e5121cdb8": "2026-12-31T18:59+00:00",
+  "2ef865a411c1": "2026-12-31T18:59+00:00",
+  "0596dcba90d8": "2026-12-31T18:59+00:00",
+  "3028bc44478c": "2026-12-31T18:59+00:00",
+  "4a256cd0487d": "2026-12-31T18:59+00:00",
+  "91699cdabaab": "2026-12-31T18:59+00:00",
+  "2b867d612ba3": "2026-12-31T18:59+00:00",
+  "83d01b87d068": "2026-12-31T18:59+00:00",
+  "cde8dc7655b7": "2026-12-31T18:59+00:00"
  },
- "pendientes": [],
+ "pendientes": [
+  {
+   "id": "91699cdabaab",
+   "titulo": "Hay un exceso de oferta Petróleo para el 2027, pero las guerras amenazan con elevar su precio",
+   "fuente": "Emisora Costa del Sol 93.1 FM",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYlpiV1dwZzFsbzQybmltV0pUZ3Z5TXpvRjE3QTFTcXo3RnNIYlNjUXBPQy01d0FueHJEX2VabGVPMGRlSl9tcGpSNmRqR2ZqTXRHX3g4YUtRTDExUWlOWGpiNWlyajZ2Mk9VdEtVXzREN3lYV21HNFRPYzhtb2prQjRkN09feV9OTHJ3YldlUmdoQWEtN1JhMkRYREFWUy1zRUhmQy1GS0hrUEZpYzh3ZHU2Z1RFczh6YVRpbE92TC1xWXQ2UU1OZ0F4Yw?oc=5",
+   "fecha": "2026-12-31T10:38+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Petróleo y energía",
+   "relacionados": []
+  }
+ ],
  "cuota": {
   "fecha": "2026-12-31",
-  "llamadas": 22,
-  "notas": 73
+  "llamadas": 23,
+  "notas": 78
  },
  "ultima": {
-  "hora": "2026-12-31T18:10+00:00",
-  "titulares": 265,
-  "nuevos": 7,
-  "redactadas": 3,
+  "hora": "2026-12-31T18:59+00:00",
+  "titulares": 261,
+  "nuevos": 17,
+  "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "18:10:46 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "18:10:46 265 titulares recientes; 7 nuevos a evaluar; 2 pendientes",
-   "18:10:46 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "18:10:55 Titular (8): Asdrúbal Oliveros prevé que el poder adquisitivo de los venezolanos mejorará en el segundo",
-   "18:10:55 Titular (6): José Campos: Anaqueles están abastecidos, lo que permite la tranquilidad en el venezolano ",
-   "18:10:55 Titular (6): ¿Qué ha pasado con el petróleo venezolano a un año de la extracción de Nicolás Maduro?"
+   "18:59:46 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "18:59:46 261 titulares recientes; 17 nuevos a evaluar; 0 pendientes",
+   "18:59:47 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "18:59:56 Titular (9): Venezuela otorga a Shell una licencia de gas de más de 2.500 km²",
+   "18:59:56 Titular (8): José Guerra: Para el 2027 la tasa de cambio se va a devaluar menos",
+   "18:59:56 Titular (7): Así cierra la jornada en el mercado de valores en la última semana de 2026",
+   "18:59:56 Titular (7): Venezuela busca cupo en los mercados internacionales tras un año sin Maduro",
+   "18:59:57 Titular (7): Exportaciones agrícolas crecen 10.8 % contra aranceles y costos logísticos"
   ]
  }
 }
