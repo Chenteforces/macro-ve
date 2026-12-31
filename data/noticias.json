@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T06:22+00:00",
+ "generado": "2026-12-31T09:35+00:00",
  "notas": [
   {
    "id": "c90cf215038a",
@@ -27,6 +27,20 @@
    "url": "https://noticiasvenevision.com/noticias/economia/felipe-capozzolo-destaca-reingreso-de-venezuela-al-spg-europeo-en-enero-2027-con-rebajas-arancelarias",
    "publicado": "2026-12-31T04:33+00:00",
    "generado": "2026-12-31T06:22+00:00",
+   "otros": []
+  },
+  {
+   "id": "b2070eee386d",
+   "tipo": "titular",
+   "titular": "Dólar BCV hoy jueves 31 de diciembre: Bs. 950,65, la última tasa de 2026 y la del lunes 4 de enero",
+   "original": "Dólar BCV hoy jueves 31 de diciembre: Bs. 950,65, la última tasa de 2026 y la del lunes 4 de enero",
+   "resumen": "",
+   "categoria": "Cambiario",
+   "puntaje": 9,
+   "fuente": "Criptoinforme",
+   "url": "https://criptoinforme.com/mercado/dolar-bcv-hoy-31-diciembre-2026/",
+   "publicado": "2026-12-31T04:21+00:00",
+   "generado": "2026-12-31T09:35+00:00",
    "otros": []
   },
   {
@@ -97,6 +111,20 @@
    "url": "https://2001online.com/nacionales/afirman-que-venezuela-vive-una-transformacion-economica-tras-el-3-de-enero-que-advierten-al-respecto-20261230204400",
    "publicado": "2026-12-31T01:40+00:00",
    "generado": "2026-12-31T03:26+00:00",
+   "otros": []
+  },
+  {
+   "id": "8640a0f15b9b",
+   "tipo": "titular",
+   "titular": "Venezuela proyecta incorporar más de dos mil megavatios al Sistema Eléctrico Nacional tras plan de recuperación",
+   "original": "Venezuela proyecta incorporar más de dos mil megavatios al Sistema Eléctrico Nacional tras plan de recuperación",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "Extra News Mundo",
+   "url": "https://extranewsmundo.com/venezuela-suma-mas-de-dos-mil-megavatios-al-sen/",
+   "publicado": "2026-12-31T01:30+00:00",
+   "generado": "2026-12-31T09:35+00:00",
    "otros": []
   },
   {
@@ -571,6 +599,20 @@
    "url": "https://www.elimpulso.com/2026/12/30/venezuela-anuncia-que-se-puso-al-dia-con-la-caf-y-podra-acceder-a-programas-de-financiamiento-en-2027-30dic/",
    "publicado": "2026-12-30T18:33+00:00",
    "generado": "2026-12-30T20:43+00:00",
+   "otros": []
+  },
+  {
+   "id": "b72e88a77372",
+   "tipo": "titular",
+   "titular": "Venezuela activa un frente interministerial contra El Niño para blindar el agua, la energía y la producción",
+   "original": "Venezuela activa un frente interministerial contra El Niño para blindar el agua, la energía y la producción",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 7,
+   "fuente": "Extra News Mundo",
+   "url": "https://extranewsmundo.com/venezuela-frente-interministerial-por-el-nino/",
+   "publicado": "2026-12-30T18:25+00:00",
+   "generado": "2026-12-31T09:35+00:00",
    "otros": []
   },
   {
@@ -4218,50 +4260,6 @@
    "url": "https://www.descifrado.com/2026/12/27/alav-confirma-cronograma-de-reaperturas-aereas-para-la-primera-quincena-de-enero-de-2027/",
    "publicado": "2026-12-27T17:48+00:00",
    "generado": "2026-12-27T19:24+00:00",
-   "otros": []
-  },
-  {
-   "id": "4e1de93072d6",
-   "tipo": "titular",
-   "titular": "Con aporte de Venezuela: Morgan Stanley prevé un superávit petrolero de 2,8 millones de barriles en 2027",
-   "original": "Con aporte de Venezuela: Morgan Stanley prevé un superávit petrolero de 2,8 millones de barriles en 2027",
-   "resumen": "La firma Morgan Stanley proyecta un importante exceso de oferta en el mercado petrolero global durante 2027, un escenario que llevaría al crudo de referencia estadounidense WTI a promediar 79 dólares por barril y al Bren",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "Descifrado",
-   "url": "https://www.descifrado.com/2026/12/27/con-aporte-de-venezuela-morgan-stanley-preve-un-superavit-petrolero-de-28-millones-de-barriles-en-2027/",
-   "publicado": "2026-12-27T17:47+00:00",
-   "generado": "2026-12-27T17:49+00:00",
-   "otros": []
-  },
-  {
-   "id": "7e367fa83ce8",
-   "tipo": "titular",
-   "titular": "Gobierno reporta la reincorporación de 2.408 MW al Sistema Eléctrico Nacional",
-   "original": "Gobierno reporta la reincorporación de 2.408 MW al Sistema Eléctrico Nacional",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 7,
-   "fuente": "El Cooperante",
-   "url": "https://elcooperante.com/gobierno-reporta-la-reincorporacion-de-2-408-mw-al-sistema-electrico-nacional/",
-   "publicado": "2026-12-27T17:47+00:00",
-   "generado": "2026-12-27T17:49+00:00",
-   "otros": [
-    "Venezuela añade 2.079 MW a su red eléctrica nacional en 2026, según autoridades (El Informador Venezuela)"
-   ]
-  },
-  {
-   "id": "7a6a4176bbb9",
-   "tipo": "titular",
-   "titular": "Economista Pedro Palma propone avanzar hacia la libertad cambiaria y descarta la dolarización plena en Venezuela",
-   "original": "Economista Pedro Palma propone avanzar hacia la libertad cambiaria y descarta la dolarización plena en Venezuela",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 8,
-   "fuente": "EL UNIVERSAL",
-   "url": "https://www.eluniversal.com/economia/248094/economista-pedro-palma-propone-avanzar-hacia-la-libertad-cambiaria-y-descarta-la-dolarizacion-plena",
-   "publicado": "2026-12-27T17:35+00:00",
-   "generado": "2026-12-27T17:49+00:00",
    "otros": []
   }
  ]
