@@ -1,6 +1,48 @@
 {
- "generado": "2026-12-31T16:18+00:00",
+ "generado": "2026-12-31T17:17+00:00",
  "notas": [
+  {
+   "id": "a35088e73269",
+   "tipo": "titular",
+   "titular": "Gobierno Nacional ampliará incentivo tributario para exportadores colombianos",
+   "original": "Gobierno Nacional ampliará incentivo tributario para exportadores colombianos",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "La FM",
+   "url": "https://www.lafm.com.co/economia/gobierno-ampliara-cert-incentivo-tributario-exportaciones-pymes-421794",
+   "publicado": "2026-12-31T17:07+00:00",
+   "generado": "2026-12-31T17:17+00:00",
+   "otros": []
+  },
+  {
+   "id": "f4fb3a259f46",
+   "tipo": "titular",
+   "titular": "Exportaciones petroleras venezolanas a EEUU cayeron 41% en la penúltima semana del año",
+   "original": "Exportaciones petroleras venezolanas a EEUU cayeron 41% en la penúltima semana del año",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Banca y Negocios",
+   "url": "https://www.bancaynegocios.com/exportaciones-petroleras-venezolanas-a-eeuu-cayeron-41-porciento-en-la-penultima-semana-de-2026/",
+   "publicado": "2026-12-31T17:01+00:00",
+   "generado": "2026-12-31T17:17+00:00",
+   "otros": []
+  },
+  {
+   "id": "8898464f5b71",
+   "tipo": "titular",
+   "titular": "Producción pesquera y acuícola alcanzó 298.193 toneladas",
+   "original": "Producción pesquera y acuícola alcanzó 298.193 toneladas",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "Radio Nacional de Venezuela - RNV",
+   "url": "https://rnv.gob.ve/produccion-pesquera-y-acuicola-alcanzo-298193-toneladas/",
+   "publicado": "2026-12-31T16:44+00:00",
+   "generado": "2026-12-31T17:17+00:00",
+   "otros": []
+  },
   {
    "id": "0041608da71e",
    "tipo": "titular",
@@ -46,6 +88,20 @@
    "otros": []
   },
   {
+   "id": "a10b4738581b",
+   "tipo": "titular",
+   "titular": "Anaqueles venezolanos cierran 2026 abastecidos con producción nacional: Confagan",
+   "original": "Anaqueles venezolanos cierran 2026 abastecidos con producción nacional: Confagan",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "La iguana TV",
+   "url": "https://www.laiguana.tv/articulos/1679425-anaqueles-venezolanos-cierran-2026-abastecidos-con-produccion-nacional-confagan/",
+   "publicado": "2026-12-31T15:45+00:00",
+   "generado": "2026-12-31T17:17+00:00",
+   "otros": []
+  },
+  {
    "id": "c1500438181f",
    "tipo": "titular",
    "titular": "Balance Económico 2026: las cifras que marcaron a Venezuela",
@@ -71,6 +127,20 @@
    "url": "https://www.eluniversal.com/economia/248302/consecomercio-proyecta-crecimiento-economico-de-64-en-2026-y-anticipa-mayor-desaceleracion-en-2027",
    "publicado": "2026-12-31T14:53+00:00",
    "generado": "2026-12-31T15:18+00:00",
+   "otros": []
+  },
+  {
+   "id": "ab80b3da1c4b",
+   "tipo": "titular",
+   "titular": "Colombia planea exportar carne de pollo y huevos a EE. UU. y Venezuela en 2027",
+   "original": "Colombia planea exportar carne de pollo y huevos a EE. UU. y Venezuela en 2027",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 6,
+   "fuente": "Diario Versión Final",
+   "url": "https://diarioversionfinal.com/politica-dinero/colombia-planea-exportar-carne-de-pollo-y-huevos-a-ee-uu-y-venezuela-en-2027/",
+   "publicado": "2026-12-31T14:40+00:00",
+   "generado": "2026-12-31T17:17+00:00",
    "otros": []
   },
   {
@@ -4188,76 +4258,6 @@
    "url": "https://industriasycomercio.gob.ve/?p=30470",
    "publicado": "2026-12-28T11:19+00:00",
    "generado": "2026-12-29T04:58+00:00",
-   "otros": []
-  },
-  {
-   "id": "586d2adceba5",
-   "tipo": "titular",
-   "titular": "Costo del dólar y euro BCV para hoy 28 de diciembre",
-   "original": "Costo del dólar y euro BCV para hoy 28 de diciembre",
-   "resumen": "",
-   "categoria": "Cambiario",
-   "puntaje": 6,
-   "fuente": "Venezuela Informa Hoy",
-   "url": "https://venezuelainformahoy.com/costo-del-dolar-y-euro-bcv-para-hoy-28-de-diciembre/",
-   "publicado": "2026-12-28T11:12+00:00",
-   "generado": "2026-12-28T16:34+00:00",
-   "otros": []
-  },
-  {
-   "id": "aa84ee6eb220",
-   "tipo": "titular",
-   "titular": "Asitillero busca destrabar el conflicto por los buques de Venezuela",
-   "original": "Asitillero busca destrabar el conflicto por los buques de Venezuela",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 7,
-   "fuente": "Fuerte Barragán",
-   "url": "https://www.fuertebarragan.com/2026/12/28/asitillero-busca-destrabar-el-conflicto-por-los-buques-de-venezuela/",
-   "publicado": "2026-12-28T11:05+00:00",
-   "generado": "2026-12-28T13:48+00:00",
-   "otros": []
-  },
-  {
-   "id": "0240247579b3",
-   "tipo": "titular",
-   "titular": "De María Corina Machado a Delcy Rodríguez: el giro de Estados Unidos en su relación con Venezuela",
-   "original": "De María Corina Machado a Delcy Rodríguez: el giro de Estados Unidos en su relación con Venezuela",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 7,
-   "fuente": "Bloomberg Línea",
-   "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/de-maria-corina-machado-a-delcy-rodriguez-el-giro-de-estados-unidos-en-su-relacion-con-venezuela/",
-   "publicado": "2026-12-28T11:00+00:00",
-   "generado": "2026-12-28T11:45+00:00",
-   "otros": []
-  },
-  {
-   "id": "f1639155742e",
-   "tipo": "titular",
-   "titular": "Alejandro Grisanti señala al control de cambio como el origen de la inflación en Venezuela",
-   "original": "Alejandro Grisanti señala al control de cambio como el origen de la inflación en Venezuela",
-   "resumen": "Control de cambio explica la inflación en Venezuela, asegura Alejandro Grisanti, quien propone desmontar los dólares subsidiados.",
-   "categoria": "Precios",
-   "puntaje": 8,
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/control-de-cambio-explica-la-inflacion-en-venezuela/",
-   "publicado": "2026-12-28T10:48+00:00",
-   "generado": "2026-12-28T11:45+00:00",
-   "otros": []
-  },
-  {
-   "id": "1ee35723b4cd",
-   "tipo": "titular",
-   "titular": "Dólar Binance hoy: 1098 Bs y brecha de 15.67% con el BCV",
-   "original": "Dólar Binance hoy: 1098 Bs y brecha de 15.67% con el BCV",
-   "resumen": "",
-   "categoria": "Cambiario",
-   "puntaje": 7,
-   "fuente": "Criptotendencias",
-   "url": "https://www.criptotendencias.com/stablecoins/dolar-binance-hoy-venezuela-28-diciembre-2026/",
-   "publicado": "2026-12-28T10:31+00:00",
-   "generado": "2026-12-28T19:57+00:00",
    "otros": []
   }
  ]
