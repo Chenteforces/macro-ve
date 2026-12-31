@@ -1,6 +1,50 @@
 {
- "generado": "2026-12-31T18:59+00:00",
+ "generado": "2026-12-31T19:44+00:00",
  "notas": [
+  {
+   "id": "97734ed303b7",
+   "tipo": "titular",
+   "titular": "Venezuela reporta más de 100 convenios petroleros y un acuerdo con EE. UU. ligado a reservas de 65.000 millones de barriles",
+   "original": "Venezuela reporta más de 100 convenios petroleros y un acuerdo con EE. UU. ligado a reservas de 65.000 millones de barriles",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Noticia al Dia",
+   "url": "https://noticialdia.com/al-dia/venezuela-reporta-mas-de-100-convenios-petroleros-y-un-acuerdo-con-ee-uu-ligado-a-reservas-de-65-000-millones-de-barriles/",
+   "publicado": "2026-12-31T19:37+00:00",
+   "generado": "2026-12-31T19:44+00:00",
+   "otros": [
+    "Venezuela cierra 2026 con más de 100 acuerdos petroleros (Diario Primicia)"
+   ]
+  },
+  {
+   "id": "b01b504de1b1",
+   "tipo": "titular",
+   "titular": "Advierten que Venezuela podría tener un crecimiento económico del 12,8% en 2027, pero con una elevada conflictividad social",
+   "original": "Advierten que Venezuela podría tener un crecimiento económico del 12,8% en 2027, pero con una elevada conflictividad social",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 8,
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/venezuela/2026/12/31/advierten-que-venezuela-podria-tener-un-crecimiento-economico-del-128-en-2027-pero-con-una-elevada-conflictividad-social/",
+   "publicado": "2026-12-31T19:28+00:00",
+   "generado": "2026-12-31T19:44+00:00",
+   "otros": []
+  },
+  {
+   "id": "9b6b41d59b32",
+   "tipo": "titular",
+   "titular": "El 60 % de los venezolanos afirma que compra y utiliza Cashea.",
+   "original": "El 60 % de los venezolanos afirma que compra y utiliza Cashea.",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "Diario La Calle",
+   "url": "https://lacalle.com.ve/el-60-de-los-venezolanos-afirma-que-compra-y-utiliza-cashea/",
+   "publicado": "2026-12-31T19:23+00:00",
+   "generado": "2026-12-31T19:44+00:00",
+   "otros": []
+  },
   {
    "id": "3974746dc987",
    "tipo": "titular",
@@ -467,6 +511,20 @@
    "url": "https://elinformadorve.com/31/12/2026/destacada/venezuela-se-reinserta-al-mundo-tras-un-ano-sin-nicolas-maduro-pero-con-serios-problemas-socio-economicos-y-tambien-politicos-analisis/",
    "publicado": "2026-12-31T10:41+00:00",
    "generado": "2026-12-31T11:29+00:00",
+   "otros": []
+  },
+  {
+   "id": "91699cdabaab",
+   "tipo": "titular",
+   "titular": "Hay un exceso de oferta Petróleo para el 2027, pero las guerras amenazan con elevar su precio",
+   "original": "Hay un exceso de oferta Petróleo para el 2027, pero las guerras amenazan con elevar su precio",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 6,
+   "fuente": "Emisora Costa del Sol 93.1 FM",
+   "url": "https://www.costadelsolfm.org/2026/12/hay-un-exceso-de-oferta-petroleo-para-el-2027-pero-las-guerras-amenazan-con-elevar-su-precio/",
+   "publicado": "2026-12-31T10:38+00:00",
+   "generado": "2026-12-31T19:44+00:00",
    "otros": []
   },
   {
@@ -997,6 +1055,20 @@
    "url": "https://www.descifrado.com/2026/12/30/rodrigo-lepervanche-hay-un-inicio-en-la-recomposicion-de-la-relacion-juridico-tributaria/",
    "publicado": "2026-12-30T20:24+00:00",
    "generado": "2026-12-30T20:43+00:00",
+   "otros": []
+  },
+  {
+   "id": "919e80810388",
+   "tipo": "titular",
+   "titular": "Fedecámaras proyecta mayores oportunidades en 2027 en Europa tras retorno al SPG",
+   "original": "Fedecámaras proyecta mayores oportunidades en 2027 en Europa tras retorno al SPG",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 8,
+   "fuente": ".: El Sol de Margarita :.",
+   "url": "https://elsoldemargarita.com.ve/posts/post/id:259601/Fedec%C3%A1maras-proyecta-mayores-oportunidades-en-2027-en-Europa-tras-retorno-al-SPG",
+   "publicado": "2026-12-30T20:17+00:00",
+   "generado": "2026-12-31T19:44+00:00",
    "otros": []
   },
   {
@@ -4190,76 +4262,6 @@
    "url": "https://notiprensadigital.com/plataforma-colombiana-reizen-connections-alista-su-desembarco-en-venezuela-para-2027-sin-exigir-tarjeta-de-credito/",
    "publicado": "2026-12-28T15:06+00:00",
    "generado": "2026-12-28T15:46+00:00",
-   "otros": []
-  },
-  {
-   "id": "a6df886824e1",
-   "tipo": "titular",
-   "titular": "Refinerías asiáticas buscan mayores garantías en sus contratos de suministro de petróleo para el 2027",
-   "original": "Refinerías asiáticas buscan mayores garantías en sus contratos de suministro de petróleo para el 2027",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 7,
-   "fuente": "Rumbo Minero",
-   "url": "https://www.rumbominero.com/otros-paises/refinerias-asiaticas-buscan-mayores-garantias-en-sus-contratos-de-suministro-de-petroleo-para-el-2027/",
-   "publicado": "2026-12-28T15:04+00:00",
-   "generado": "2026-12-29T02:58+00:00",
-   "otros": []
-  },
-  {
-   "id": "3831db06dae8",
-   "tipo": "titular",
-   "titular": "Cuba, sin petróleo y bajo ataque: así está su economía y estos son sus socios comerciales",
-   "original": "Cuba, sin petróleo y bajo ataque: así está su economía y estos son sus socios comerciales",
-   "resumen": "",
-   "categoria": "Internacional",
-   "puntaje": 7,
-   "fuente": "El Espectador",
-   "url": "https://www.elespectador.com/economia/cuba-sin-petroleo-y-bajo-ataque-asi-esta-su-economia-y-estos-son-sus-socios-comerciales/?outputType=amp",
-   "publicado": "2026-12-28T15:01+00:00",
-   "generado": "2026-12-28T17:29+00:00",
-   "otros": []
-  },
-  {
-   "id": "0ea5298ad3f4",
-   "tipo": "titular",
-   "titular": "Bonos activos desde el 28 de diciembre y el 2 de enero",
-   "original": "Bonos activos desde el 28 de diciembre y el 2 de enero",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 6,
-   "fuente": "Noticias Barquisimeto",
-   "url": "https://www.noticiasbarquisimeto.com/bonos-activos-desde-el-28-de-diciembre-y-el-2-de-enero/",
-   "publicado": "2026-12-28T14:51+00:00",
-   "generado": "2026-12-29T07:50+00:00",
-   "otros": []
-  },
-  {
-   "id": "0e53951953c9",
-   "tipo": "titular",
-   "titular": "¿Ecuador vuelve a mirar a Venezuela? Empresarios vendrán a explorar opciones",
-   "original": "¿Ecuador vuelve a mirar a Venezuela? Empresarios vendrán a explorar opciones",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 7,
-   "fuente": "El Estímulo",
-   "url": "https://elestimulo.com/elinteres/empresas/2026-12-28/ecuador-vuelve-a-mirar-a-venezuela-empresarios-vendran-a-explorar-opciones/",
-   "publicado": "2026-12-28T13:56+00:00",
-   "generado": "2026-12-28T14:50+00:00",
-   "otros": []
-  },
-  {
-   "id": "954b1f91141d",
-   "tipo": "titular",
-   "titular": "Venezuela establecerá rutas aéreas con Italia, México y EE UU",
-   "original": "Venezuela establecerá rutas aéreas con Italia, México y EE UU",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 7,
-   "fuente": "Radio America",
-   "url": "https://radioamerica.com.ve/ministerio-de-transporte-gestiona-nuevas-conexiones-aereas-con-italia-mexico-y-eeuu-para-el-inicio-de-2027/",
-   "publicado": "2026-12-28T13:44+00:00",
-   "generado": "2026-12-29T02:58+00:00",
    "otros": []
   }
  ]

@@ -1,22 +1,5 @@
 {
  "vistos": {
-  "fc0653da1dd3": "2026-12-27T19:24+00:00",
-  "49cb9d8859fc": "2026-12-27T19:24+00:00",
-  "27397e05bbf6": "2026-12-27T19:24+00:00",
-  "a1d7e3363857": "2026-12-27T19:24+00:00",
-  "34c907030f66": "2026-12-27T19:24+00:00",
-  "13542b3103e5": "2026-12-27T19:24+00:00",
-  "c349761a8f98": "2026-12-27T19:24+00:00",
-  "6bf0f7914514": "2026-12-27T19:24+00:00",
-  "5015f9247e6a": "2026-12-27T19:24+00:00",
-  "0d3266731ca0": "2026-12-27T19:24+00:00",
-  "334149502f53": "2026-12-27T19:24+00:00",
-  "e73f87425a2d": "2026-12-27T19:24+00:00",
-  "782903d3625b": "2026-12-27T19:24+00:00",
-  "024dc8859d88": "2026-12-27T19:24+00:00",
-  "8523467a2cae": "2026-12-27T19:24+00:00",
-  "7e8e67e22656": "2026-12-27T19:24+00:00",
-  "afc16a41efc2": "2026-12-27T19:24+00:00",
   "ba371bd8b911": "2026-12-27T20:01+00:00",
   "4caab60fda43": "2026-12-27T20:01+00:00",
   "4e3473596c63": "2026-12-27T20:01+00:00",
@@ -1503,45 +1486,43 @@
   "91699cdabaab": "2026-12-31T18:59+00:00",
   "2b867d612ba3": "2026-12-31T18:59+00:00",
   "83d01b87d068": "2026-12-31T18:59+00:00",
-  "cde8dc7655b7": "2026-12-31T18:59+00:00"
+  "cde8dc7655b7": "2026-12-31T18:59+00:00",
+  "f0545e5ee03a": "2026-12-31T19:44+00:00",
+  "97734ed303b7": "2026-12-31T19:44+00:00",
+  "b01b504de1b1": "2026-12-31T19:44+00:00",
+  "9b6b41d59b32": "2026-12-31T19:44+00:00",
+  "0cf11d62c5a9": "2026-12-31T19:44+00:00",
+  "b51891f949d1": "2026-12-31T19:44+00:00",
+  "205931cdb6a7": "2026-12-31T19:44+00:00",
+  "9694b093b283": "2026-12-31T19:44+00:00",
+  "345facf2ad55": "2026-12-31T19:44+00:00",
+  "bf96ab972a19": "2026-12-31T19:44+00:00",
+  "919e80810388": "2026-12-31T19:44+00:00"
  },
- "pendientes": [
-  {
-   "id": "91699cdabaab",
-   "titulo": "Hay un exceso de oferta Petróleo para el 2027, pero las guerras amenazan con elevar su precio",
-   "fuente": "Emisora Costa del Sol 93.1 FM",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYlpiV1dwZzFsbzQybmltV0pUZ3Z5TXpvRjE3QTFTcXo3RnNIYlNjUXBPQy01d0FueHJEX2VabGVPMGRlSl9tcGpSNmRqR2ZqTXRHX3g4YUtRTDExUWlOWGpiNWlyajZ2Mk9VdEtVXzREN3lYV21HNFRPYzhtb2prQjRkN09feV9OTHJ3YldlUmdoQWEtN1JhMkRYREFWUy1zRUhmQy1GS0hrUEZpYzh3ZHU2Z1RFczh6YVRpbE92TC1xWXQ2UU1OZ0F4Yw?oc=5",
-   "fecha": "2026-12-31T10:38+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Petróleo y energía",
-   "relacionados": []
-  }
- ],
+ "pendientes": [],
  "cuota": {
   "fecha": "2026-12-31",
-  "llamadas": 23,
-  "notas": 78
+  "llamadas": 24,
+  "notas": 83
  },
  "ultima": {
-  "hora": "2026-12-31T18:59+00:00",
-  "titulares": 261,
-  "nuevos": 17,
+  "hora": "2026-12-31T19:44+00:00",
+  "titulares": 259,
+  "nuevos": 11,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "18:59:46 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "18:59:46 261 titulares recientes; 17 nuevos a evaluar; 0 pendientes",
-   "18:59:47 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "18:59:56 Titular (9): Venezuela otorga a Shell una licencia de gas de más de 2.500 km²",
-   "18:59:56 Titular (8): José Guerra: Para el 2027 la tasa de cambio se va a devaluar menos",
-   "18:59:56 Titular (7): Así cierra la jornada en el mercado de valores en la última semana de 2026",
-   "18:59:56 Titular (7): Venezuela busca cupo en los mercados internacionales tras un año sin Maduro",
-   "18:59:57 Titular (7): Exportaciones agrícolas crecen 10.8 % contra aranceles y costos logísticos"
+   "19:44:22 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "19:44:22 259 titulares recientes; 11 nuevos a evaluar; 1 pendientes",
+   "19:44:22 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "19:44:29 Titular (9): Venezuela reporta más de 100 convenios petroleros y un acuerdo con EE. UU. ligado a reserv",
+   "19:44:29 Titular (8): Advierten que Venezuela podría tener un crecimiento económico del 12,8% en 2027, pero con ",
+   "19:44:30 Titular (8): Fedecámaras proyecta mayores oportunidades en 2027 en Europa tras retorno al SPG",
+   "19:44:30 Titular (7): El 60 % de los venezolanos afirma que compra y utiliza Cashea.",
+   "19:44:30 Titular (6): Hay un exceso de oferta Petróleo para el 2027, pero las guerras amenazan con elevar su pre"
   ]
  }
 }
