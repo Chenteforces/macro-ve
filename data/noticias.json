@@ -1,6 +1,53 @@
 {
- "generado": "2026-12-31T21:50+00:00",
+ "generado": "2026-12-31T22:36+00:00",
  "notas": [
+  {
+   "id": "180e723d9acb",
+   "tipo": "titular",
+   "titular": "A casi un año de la captura de Maduro: Estados Unidos consolida el control del petróleo venezolano mientras la transición democrática sigue pendiente",
+   "original": "A casi un año de la captura de Maduro: Estados Unidos consolida el control del petróleo venezolano mientras la transición democrática sigue pendiente",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "laconexion.cl",
+   "url": "https://laconexion.cl/a-casi-un-ano-de-la-captura-de-maduro-estados-unidos-consolida-el-control-del-petroleo-venezolano-mientras-la-transicion-democratica-sigue-pendiente/",
+   "publicado": "2026-12-31T22:24+00:00",
+   "generado": "2026-12-31T22:36+00:00",
+   "otros": [
+    "El petróleo venezolano, casi un año después de la captura de Maduro durante la operación de EE. UU. (Canal 9 Bío Bío Televisión)",
+    "Qué pasó con el petróleo de Venezuela tras la operación de EEUU, a casi un año de la captura de Maduro (BioBioChile)"
+   ]
+  },
+  {
+   "id": "93b126ac2050",
+   "tipo": "titular",
+   "titular": "CAF confirma préstamo de US$2.400 millones a Venezuela para pagar deuda a Qatar",
+   "original": "CAF confirma préstamo de US$2.400 millones a Venezuela para pagar deuda a Qatar",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 9,
+   "fuente": "Banca y Negocios",
+   "url": "https://www.bancaynegocios.com/caf-confirma-prestamo-de-us2-400-millones-a-venezuela-para-pagar-deuda-a-qatar/",
+   "publicado": "2026-12-31T22:01+00:00",
+   "generado": "2026-12-31T22:36+00:00",
+   "otros": [
+    "CAF inicia una nueva etapa de cooperación con Venezuela para impulsar inversiones y oportunidades (Notitarde)"
+   ]
+  },
+  {
+   "id": "c8e8e959a2a0",
+   "tipo": "titular",
+   "titular": "PDVSA cierra 2026 con una producción de 1,3 millones de barriles diarios y más de 90 acuerdos internacionales.",
+   "original": "PDVSA cierra 2026 con una producción de 1,3 millones de barriles diarios y más de 90 acuerdos internacionales.",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Radio Nacional de Venezuela - RNV",
+   "url": "https://rnv.gob.ve/pdvsa-cierra-2026-con-1-3-millones-de-barriles-diarios/",
+   "publicado": "2026-12-31T22:00+00:00",
+   "generado": "2026-12-31T22:36+00:00",
+   "otros": []
+  },
   {
    "id": "fded2900a28f",
    "tipo": "titular",
@@ -530,6 +577,20 @@
    "otros": []
   },
   {
+   "id": "f886d63293be",
+   "tipo": "titular",
+   "titular": "Venezuela, reabierta al mundo y con retos económicos tras un año de la captura de Maduro",
+   "original": "Venezuela, reabierta al mundo y con retos económicos tras un año de la captura de Maduro",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 7,
+   "fuente": "EFE - Agencia de noticias",
+   "url": "https://efe.com/economia/2026-12-31/venezuela-reabierta-mundo-retos-economicos-ano-captura-de-maduro/",
+   "publicado": "2026-12-31T13:03+00:00",
+   "generado": "2026-12-31T22:36+00:00",
+   "otros": []
+  },
+  {
    "id": "8b72c1eb49b5",
    "tipo": "titular",
    "titular": "2026: año de modernización fiscal, reforma tributaria y renacer económico de Venezuela",
@@ -920,6 +981,22 @@
    "publicado": "2026-12-31T01:27+00:00",
    "generado": "2026-12-31T02:31+00:00",
    "otros": []
+  },
+  {
+   "id": "0e3e2a2e6337",
+   "tipo": "titular",
+   "titular": "BID inicia nueva etapa con Venezuela",
+   "original": "BID inicia nueva etapa con Venezuela",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 9,
+   "fuente": "Diario Primicia",
+   "url": "https://primicia.com.ve/economia/bid-anuncia-nueva-etapa-con-venezuela-para-impulsar-inversiones/",
+   "publicado": "2026-12-31T01:16+00:00",
+   "generado": "2026-12-31T22:36+00:00",
+   "otros": [
+    "BID inicia una nueva etapa de cooperación con Venezuela para impulsar inversiones y oportunidades (Notitarde)"
+   ]
   },
   {
    "id": "2aacd72afdee",
@@ -4189,76 +4266,6 @@
    "url": "https://www.baenegocios.com/mundo/eeuu-bombardeo-cuba-y-trump-anticipo-como-seguira-la-ofensiva-como-hicimos-con-venezuela-2848/",
    "publicado": "2026-12-28T17:37+00:00",
    "generado": "2026-12-29T04:58+00:00",
-   "otros": []
-  },
-  {
-   "id": "cd98d5ec9275",
-   "tipo": "titular",
-   "titular": "Comienza el pago del bono Corresponsabilidad y Formación: Bs. 74.400",
-   "original": "Comienza el pago del bono Corresponsabilidad y Formación: Bs. 74.400",
-   "resumen": "Comienza el pago del bono Corresponsabilidad y Formación bs 74400 (US$78,37 al BCV) a través del Sistema Patria.",
-   "categoria": "Fiscal",
-   "puntaje": 8,
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/comienza-el-pago-del-bono-corresponsabilidad-y-formacion-diciembre/",
-   "publicado": "2026-12-28T17:37+00:00",
-   "generado": "2026-12-28T18:12+00:00",
-   "otros": []
-  },
-  {
-   "id": "23c80b869de2",
-   "tipo": "titular",
-   "titular": "Plataforma Patria inicia pago de Ingreso Integral",
-   "original": "Plataforma Patria inicia pago de Ingreso Integral",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 8,
-   "fuente": "Radio Miraflores",
-   "url": "https://radiomiraflores.net.ve/plataforma-patria-inicia-pago-de-ingreso-integral/",
-   "publicado": "2026-12-28T17:26+00:00",
-   "generado": "2026-12-28T22:55+00:00",
-   "otros": []
-  },
-  {
-   "id": "ffcad3f23137",
-   "tipo": "titular",
-   "titular": "Compradores decembrinos buscan sus estrenos entre descuentos y liquidación que mueve el comercio al cierre del año",
-   "original": "Compradores decembrinos buscan sus estrenos entre descuentos y liquidación que mueve el comercio al cierre del año",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "Noticia al Dia",
-   "url": "https://noticialdia.com/economia/compradores-decembrinos-buscan-sus-estrenos-entre-descuentos-y-liquidacion-que-mueve-el-comercio-al-cierre-del-ano/",
-   "publicado": "2026-12-28T17:15+00:00",
-   "generado": "2026-12-28T19:09+00:00",
-   "otros": []
-  },
-  {
-   "id": "1af217f7df07",
-   "tipo": "titular",
-   "titular": "United y LATAM reiniciarán operaciones en Venezuela a partir de enero",
-   "original": "United y LATAM reiniciarán operaciones en Venezuela a partir de enero",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 7,
-   "fuente": "Soy Nueva Prensa Digital",
-   "url": "https://soynuevaprensadigital.com/npd/united-y-latam-reiniciaran-operaciones-en-venezuela-a-partir-de-enero/",
-   "publicado": "2026-12-28T16:56+00:00",
-   "generado": "2026-12-29T00:33+00:00",
-   "otros": []
-  },
-  {
-   "id": "451dc22c09bf",
-   "tipo": "titular",
-   "titular": "El petróleo cae a mínimos de mediados de diciembre tras asegurar Trump que EEUU controla el estrecho de Ormuz",
-   "original": "El petróleo cae a mínimos de mediados de diciembre tras asegurar Trump que EEUU controla el estrecho de Ormuz",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "El Boletín",
-   "url": "https://www.elboletin.com/el-petroleo-cae-a-minimos-de-mediados-de-diciembre-tras-asegurar-trump-que-eeuu-controla-el-estrecho-de-ormuz/",
-   "publicado": "2026-12-28T16:46+00:00",
-   "generado": "2026-12-28T17:29+00:00",
    "otros": []
   }
  ]
