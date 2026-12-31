@@ -1,27 +1,5 @@
 {
  "vistos": {
-  "fa61aa6e389b": "2026-12-26T23:45+00:00",
-  "822bc0981413": "2026-12-26T23:45+00:00",
-  "d8ece04080a1": "2026-12-26T23:45+00:00",
-  "57e3b436f692": "2026-12-26T23:45+00:00",
-  "ee7f67e131e1": "2026-12-26T23:45+00:00",
-  "4009be67fe84": "2026-12-26T23:45+00:00",
-  "09d86c3ad9f2": "2026-12-26T23:45+00:00",
-  "9c2ebdb0e6fa": "2026-12-26T23:45+00:00",
-  "532c3e445d52": "2026-12-26T23:45+00:00",
-  "346d22c94ff2": "2026-12-26T23:45+00:00",
-  "77c82d9bd105": "2026-12-26T23:45+00:00",
-  "a6769bfb47c3": "2026-12-27T00:15+00:00",
-  "3170eabbca13": "2026-12-27T00:15+00:00",
-  "331dcf865599": "2026-12-27T00:15+00:00",
-  "76f80d417e9e": "2026-12-27T00:15+00:00",
-  "1d1994fa22b5": "2026-12-27T00:15+00:00",
-  "646ec275ea41": "2026-12-27T00:15+00:00",
-  "0493d8825b8f": "2026-12-27T00:15+00:00",
-  "a84dbf1f295a": "2026-12-27T00:15+00:00",
-  "6e4b83967717": "2026-12-27T00:15+00:00",
-  "c74aca8e4376": "2026-12-27T00:15+00:00",
-  "236ca6980684": "2026-12-27T00:15+00:00",
   "eb06482182b6": "2026-12-27T01:26+00:00",
   "0a05acf24758": "2026-12-27T01:26+00:00",
   "254d75c1096f": "2026-12-27T01:26+00:00",
@@ -1473,33 +1451,27 @@
   "215143126d3a": "2026-12-30T23:33+00:00",
   "898393d451a0": "2026-12-30T23:33+00:00",
   "95cd6bd36a5d": "2026-12-30T23:33+00:00",
-  "fcf2a2c3fb7c": "2026-12-30T23:33+00:00"
+  "fcf2a2c3fb7c": "2026-12-30T23:33+00:00",
+  "3f529cacc67d": "2026-12-31T00:18+00:00",
+  "a019362b2f38": "2026-12-31T00:18+00:00",
+  "34d6ff2af68f": "2026-12-31T00:18+00:00",
+  "b126ca6c8f57": "2026-12-31T00:18+00:00",
+  "42972f2827ef": "2026-12-31T00:18+00:00",
+  "27f2419d5d3a": "2026-12-31T00:18+00:00",
+  "9e803e77a046": "2026-12-31T00:18+00:00",
+  "7d8f9ad88cd0": "2026-12-31T00:18+00:00",
+  "afe19ceae489": "2026-12-31T00:18+00:00",
+  "b596fcf43e81": "2026-12-31T00:18+00:00",
+  "9c3269b8cd9a": "2026-12-31T00:18+00:00",
+  "ce3d5a9af115": "2026-12-31T00:18+00:00",
+  "fca9eb05851a": "2026-12-31T00:18+00:00",
+  "8ba4fde6e8fe": "2026-12-31T00:18+00:00",
+  "496f495dc90b": "2026-12-31T00:18+00:00",
+  "c217ba21c92b": "2026-12-31T00:18+00:00",
+  "7402b7335dc9": "2026-12-31T00:18+00:00",
+  "9c96904fa055": "2026-12-31T00:18+00:00"
  },
  "pendientes": [
-  {
-   "id": "64dbe22a54ea",
-   "titulo": "¿Cuándo decretará Delcy Rodríguez el aumento del salario mínimo en Venezuela 2027?",
-   "fuente": "Minuto60",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdzFFZ21WZG0yX2ZIdUNtbDRqNEdMOEdhMUtMOXZIMzFkOGRBVWxiMV9QUGxhYTZNa18wUnpZWl9UUlIwcXhKVThXRkVtME5CZzV4ZkxnZzVBdUprOU9vMlN2a2V0Tzk2N0xzZ1hYNVVzTnFKNEV4bnhZLUNHRFBsWkpIcU9IdGhPWEdOQTByZV9KTFZnUURJOA?oc=5",
-   "fecha": "2026-12-30T16:27+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Política económica",
-   "relacionados": []
-  },
-  {
-   "id": "92d9ecf81eea",
-   "titulo": "Las 10 reglas de seguridad que emite la banca ante riesgos de sufrir fraudes por IA",
-   "fuente": "Descifrado",
-   "url": "https://www.descifrado.com/2026/12/30/las-10-reglas-de-seguridad-que-emite-la-banca-ante-riesgos-de-sufrir-fraudes-por-ia/",
-   "fecha": "2026-12-30T16:07+00:00",
-   "resumen": "Con el objetivo de resguardar el patrimonio de los usuarios, la Asociación Bancaria de Venezuela (ASOBANCA) emitió una alerta preventiva ante el incremento de ataques de ingeniería social diseñados para vulnerar dispositivos móviles y sustraer datos confidenciales. Actualmente, los ciberdelincuentes emplean herramientas de inteligencia artificial para perfeccionar la suplantación de identidad, log",
-   "gn": false,
-   "puntaje": 6,
-   "categoria": "Finanzas y banca",
-   "relacionados": []
-  },
   {
    "id": "69274c6b0e46",
    "titulo": "Venezuela, un año sin Maduro: los negocios avanzan, pero la transición democrática sigue estancada",
@@ -1586,28 +1558,28 @@
   }
  ],
  "cuota": {
-  "fecha": "2026-12-30",
-  "llamadas": 30,
-  "notas": 92
+  "fecha": "2026-12-31",
+  "llamadas": 1,
+  "notas": 5
  },
  "ultima": {
-  "hora": "2026-12-30T23:33+00:00",
-  "titulares": 306,
-  "nuevos": 13,
+  "hora": "2026-12-31T00:18+00:00",
+  "titulares": 309,
+  "nuevos": 18,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "23:33:35 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "23:33:35 306 titulares recientes; 13 nuevos a evaluar; 10 pendientes",
-   "23:33:35 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "23:33:44 Titular (8): El bolívar cierra 2026 con una caída del 68,64 % frente al dólar",
-   "23:33:44 Titular (7): José Guerra ve transformación económica por nuevas leyes aunque frenada por cortes eléctri",
-   "23:33:45 Titular (6): Loyo: Venezuela busca ampliar mercados de exportación pesquera con el atún, el cangrejo az",
-   "23:33:45 Titular (6): ESPECIAL | Plan Venezuela Renace: Así se perfila la economía para 2027",
-   "23:33:45 Titular (6): Plataformas de financiamiento e intercambio: el nuevo sostén de la economía cotidiana en V"
+   "00:18:52 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "00:18:52 309 titulares recientes; 18 nuevos a evaluar; 9 pendientes",
+   "00:18:52 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "00:19:01 Titular (9): Tasa de Cambio BCV 04 de enero de 2027: 950,7704 Bs/USD (+0,013%)",
+   "00:19:02 Titular (8): Maracaibo reforma ordenanza tributaria: más del 70 % de las actividades económicas tendrá ",
+   "00:19:02 Titular (6): Plataforma Patria activa el complemento de diciembre del Ingreso Integral para jubilados p",
+   "00:19:02 Titular (6): ¿Cuándo decretará Delcy Rodríguez el aumento del salario mínimo en Venezuela 2027?",
+   "00:19:02 Titular (6): Las 10 reglas de seguridad que emite la banca ante riesgos de sufrir fraudes por IA"
   ]
  }
 }
