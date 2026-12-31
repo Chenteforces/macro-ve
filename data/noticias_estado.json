@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "cd4c9dcff54a": "2026-12-27T15:03+00:00",
-  "d4bb5fc569d0": "2026-12-27T15:03+00:00",
-  "660145b7af16": "2026-12-27T15:03+00:00",
-  "235046203a0b": "2026-12-27T15:03+00:00",
-  "caee1eaf38b8": "2026-12-27T15:03+00:00",
-  "78aea3e48a44": "2026-12-27T15:03+00:00",
-  "6d9379645498": "2026-12-27T15:03+00:00",
-  "3b50519b5717": "2026-12-27T15:03+00:00",
-  "ad2a0e6e0b7a": "2026-12-27T15:03+00:00",
-  "0de34d2c6f0d": "2026-12-27T15:03+00:00",
   "d97ff0c68944": "2026-12-27T15:47+00:00",
   "08a05f31f969": "2026-12-27T15:47+00:00",
   "6c7742acc750": "2026-12-27T15:47+00:00",
@@ -1512,32 +1502,47 @@
   "64c867105ada": "2026-12-31T14:24+00:00",
   "7a63719e0266": "2026-12-31T14:24+00:00",
   "c9070573121d": "2026-12-31T14:24+00:00",
-  "5bf6af12fced": "2026-12-31T14:24+00:00"
+  "5bf6af12fced": "2026-12-31T14:24+00:00",
+  "296aa4b838b9": "2026-12-31T15:18+00:00",
+  "8e6c679b6f8e": "2026-12-31T15:18+00:00",
+  "2539271d67fe": "2026-12-31T15:18+00:00",
+  "582dda0da1b8": "2026-12-31T15:18+00:00",
+  "bc17bef65ca8": "2026-12-31T15:18+00:00",
+  "943e13998ece": "2026-12-31T15:18+00:00",
+  "6f5e3713880b": "2026-12-31T15:18+00:00",
+  "7a76f0e17d2b": "2026-12-31T15:18+00:00",
+  "26e154ce193c": "2026-12-31T15:18+00:00",
+  "874e682e364a": "2026-12-31T15:18+00:00",
+  "87b38767588e": "2026-12-31T15:18+00:00",
+  "227e640c8190": "2026-12-31T15:18+00:00",
+  "5414d5dc0ad7": "2026-12-31T15:18+00:00",
+  "69a409628c3c": "2026-12-31T15:18+00:00",
+  "256be1252372": "2026-12-31T15:18+00:00",
+  "252d60ba7e46": "2026-12-31T15:18+00:00",
+  "05e955f50009": "2026-12-31T15:18+00:00",
+  "2534678a6b27": "2026-12-31T15:18+00:00"
  },
  "pendientes": [
   {
-   "id": "4b6e8d2ad20f",
-   "titulo": "Manuel Sutherland y lo que hay que saber sobre la economía del 2026 y 2027",
-   "fuente": "Emisora Costa del Sol 93.1 FM",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT08xTEoxVnFIaF9aVHhScmVObHdpUFI2bDRZT1RJNDB4RGhzVktfcEFKTGNNWFJaR2RwNU0tMGFRdGU0WXF0cTlWc19NZWRQMXFpTllEaFByUHExaEU0Sm80WHA4OVB6cHJrT0JYSFhQQXYtMnYwRU1xOWpNcWRBOHgwODFfcUY5TVhIbmlPSWJKcmE0cmFJRXdzcWNnSzJFMHBxVExfdF92VExDYUhTaFBQQQ?oc=5",
-   "fecha": "2026-12-31T08:58+00:00",
+   "id": "874e682e364a",
+   "titulo": "José Campos: Anaqueles están abastecidos, lo que permite la tranquilidad en el venezolano El presidente de la Confederación Nacional de Agricultores y Ganaderos de Venezuela (Confagan), José Agustín Campos, destacó que los anaqueles venezolanos",
+   "fuente": "Instagram",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yV2puMFJyMmFLUlVBX0hiaHJNeWhzQTVHVm01R09QMHd0cTFmX2x6cnVZRXNFTWtSaVR1QjhwdXBFdDBHczloTldBZ1dLMlF5RVE?oc=5",
+   "fecha": "2026-12-31T14:28+00:00",
    "resumen": "",
    "gn": true,
-   "puntaje": 7,
-   "categoria": "Política económica",
-   "relacionados": []
-  },
-  {
-   "id": "64c867105ada",
-   "titulo": "Venezuela posicionó 47 especies marinas en mercados de 29 países durante 2026: Ministro Juan Carlos Loyo",
-   "fuente": "La iguana TV",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQenBWaDRHUE84OTUxZThhMkdqazI1VFY0ZXdsNmdnRUVZdHBHLWxpV2F5ckRleHdYOVR0bFZyS2dZYWRRUW4tUkt6MWVTSHllZHBwVFZuOE1kNnFuaHFXVWpkQk03dzVkaFVkNGpzMFVaWXZXYU81Rl9IV1FSZ0NjVjdCTDdONzRjWW55VEctbkUxbGRWTnhvZ2w2c1NqRlFzZEt4ajNnUnJCbEk?oc=5",
-   "fecha": "2026-12-31T00:03+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Comercio exterior",
-   "relacionados": []
+   "puntaje": 6,
+   "categoria": "Empresas e inversión",
+   "relacionados": [
+    "Venezuela regulariza su estatus en CAF y accede a financiamiento por USD 2.400 millones (EL UNIVERSAL)"
+   ],
+   "alternas": [
+    {
+     "titulo": "Venezuela regulariza su estatus en CAF y accede a financiamiento por USD 2.400 millones",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcWZFUGU1NWU1TzBvZjB5cEZCajA5Z0dycnJyV3ZuZHBfam9teExBeUw2TFNRSHgyeWh1dENDY2VVUmZIblhsNDFKZlhtWGJCOWx1T19jQXFPUVhFdVNieldydlRvRFlDak9YcDlJbXdQZnNmek9CbXFsbmtDeWRvQ2hnNG9zVm5BVDRhTnBwdkczOWotMTUxVDl2ai1OalpVLVZ1YThIZGNTS1l0ZFh4YllzWWRXUmtuYjdab1NYUDM0Ym1aY3FnU2h3?oc=5",
+     "fuente": "EL UNIVERSAL"
+    }
+   ]
   },
   {
    "id": "e15280d98254",
@@ -1554,27 +1559,27 @@
  ],
  "cuota": {
   "fecha": "2026-12-31",
-  "llamadas": 17,
-  "notas": 55
+  "llamadas": 18,
+  "notas": 60
  },
  "ultima": {
-  "hora": "2026-12-31T14:24+00:00",
-  "titulares": 298,
-  "nuevos": 19,
+  "hora": "2026-12-31T15:18+00:00",
+  "titulares": 294,
+  "nuevos": 18,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "14:24:20 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "14:24:20 298 titulares recientes; 19 nuevos a evaluar; 0 pendientes",
-   "14:24:20 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "14:24:27 Titular (9): Chevron, Eni, GeoPark y Ecopetrol mueven sus fichas en Venezuela para reactivar el negocio",
-   "14:24:27 Titular (9): Venezuela supera 1,3 millones de barriles y 100 acuerdos al cierre de 2026",
-   "14:24:28 Titular (8): Conozca el nuevo monto de la Unidad Tributaria en Venezuela: ya vigente",
-   "14:24:28 Titular (7): Los BRICS analizan oportunidades de cooperación con Venezuela en petróleo, agricultura, ga",
-   "14:24:28 Titular (7): Crédito y expansión comercial dinamizan supermercados en 2026"
+   "15:18:27 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "15:18:27 294 titulares recientes; 18 nuevos a evaluar; 3 pendientes",
+   "15:18:27 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "15:18:36 Titular (9): El hombre más rico de Asia apuesta por el desarrollar un yacimiento petrolífero en Venezue",
+   "15:18:36 Titular (8): Consecomercio proyecta crecimiento económico de 6,4% en 2026 y anticipa mayor desaceleraci",
+   "15:18:37 Titular (7): Declarar criptomonedas en Venezuela: qué exige el nuevo ISLR",
+   "15:18:37 Titular (7): Manuel Sutherland y lo que hay que saber sobre la economía del 2026 y 2027",
+   "15:18:37 Titular (7): Venezuela posicionó 47 especies marinas en mercados de 29 países durante 2026: Ministro Ju"
   ]
  }
 }

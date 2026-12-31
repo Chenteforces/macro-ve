@@ -1,6 +1,48 @@
 {
- "generado": "2026-12-31T14:24+00:00",
+ "generado": "2026-12-31T15:18+00:00",
  "notas": [
+  {
+   "id": "bc17bef65ca8",
+   "tipo": "titular",
+   "titular": "Consecomercio proyecta crecimiento económico de 6,4% en 2026 y anticipa mayor desaceleración inflacionaria en 2027",
+   "original": "Consecomercio proyecta crecimiento económico de 6,4% en 2026 y anticipa mayor desaceleración inflacionaria en 2027",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 8,
+   "fuente": "EL UNIVERSAL",
+   "url": "https://www.eluniversal.com/economia/248302/consecomercio-proyecta-crecimiento-economico-de-64-en-2026-y-anticipa-mayor-desaceleracion-en-2027",
+   "publicado": "2026-12-31T14:53+00:00",
+   "generado": "2026-12-31T15:18+00:00",
+   "otros": []
+  },
+  {
+   "id": "26e154ce193c",
+   "tipo": "titular",
+   "titular": "El hombre más rico de Asia apuesta por el desarrollar un yacimiento petrolífero en Venezuela de 7.500 millones de dólares",
+   "original": "El hombre más rico de Asia apuesta por el desarrollar un yacimiento petrolífero en Venezuela de 7.500 millones de dólares",
+   "resumen": "Con este proyecto se busca aumentar la producción petrolera de 7.000 a 210.000 barriles diarios. The post El hombre más rico de Asia apuesta por el desarrollar un yacimiento petrolífero en Venezuela de 7.500 millones de ",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "El Nacional",
+   "url": "https://www.elnacional.com/2026/12/el-hombre-mas-rico-de-asia-apuesta-por-el-desarrollar-un-yacimiento-petrolifero-en-venezuela-de-7-500-millones-de-dolares/",
+   "publicado": "2026-12-31T14:30+00:00",
+   "generado": "2026-12-31T15:18+00:00",
+   "otros": []
+  },
+  {
+   "id": "5414d5dc0ad7",
+   "tipo": "titular",
+   "titular": "Declarar criptomonedas en Venezuela: qué exige el nuevo ISLR",
+   "original": "Declarar criptomonedas en Venezuela: qué exige el nuevo ISLR",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 7,
+   "fuente": "Criptotendencias",
+   "url": "https://www.criptotendencias.com/regulacion/declarar-criptomonedas-en-venezuela-que-exige-el-nuevo-islr/",
+   "publicado": "2026-12-31T14:23+00:00",
+   "generado": "2026-12-31T15:18+00:00",
+   "otros": []
+  },
   {
    "id": "147d302d54bd",
    "tipo": "titular",
@@ -209,6 +251,20 @@
    "url": "https://www.vozpopuli.com/economia/empresas/nabep-gestiona-mas-de-una-quinta-parte-de-las-reservas-del-pais-con-mas-petroleo-del-mundo.html",
    "publicado": "2026-12-31T10:12+00:00",
    "generado": "2026-12-31T10:33+00:00",
+   "otros": []
+  },
+  {
+   "id": "4b6e8d2ad20f",
+   "tipo": "titular",
+   "titular": "Manuel Sutherland y lo que hay que saber sobre la economía del 2026 y 2027",
+   "original": "Manuel Sutherland y lo que hay que saber sobre la economía del 2026 y 2027",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 7,
+   "fuente": "Emisora Costa del Sol 93.1 FM",
+   "url": "https://www.costadelsolfm.org/2026/12/manuel-sutherland-y-lo-que-hay-que-saber-sobre-la-economia-del-2026-y-2027/",
+   "publicado": "2026-12-31T08:58+00:00",
+   "generado": "2026-12-31T15:18+00:00",
    "otros": []
   },
   {
@@ -424,6 +480,20 @@
    "otros": [
     "Concejo Municipal de Maracaibo aprueba reforma a la ordenanza de actividades económicas (Noticiascol.com)"
    ]
+  },
+  {
+   "id": "64c867105ada",
+   "tipo": "titular",
+   "titular": "Venezuela posicionó 47 especies marinas en mercados de 29 países durante 2026: Ministro Juan Carlos Loyo",
+   "original": "Venezuela posicionó 47 especies marinas en mercados de 29 países durante 2026: Ministro Juan Carlos Loyo",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "La iguana TV",
+   "url": "https://www.laiguana.tv/articulos/1679137-venezuela-especies-marinas-mercados-paises-2026-juan-carlos-loyo/",
+   "publicado": "2026-12-31T00:03+00:00",
+   "generado": "2026-12-31T15:18+00:00",
+   "otros": []
   },
   {
    "id": "7de23a3d56ed",
@@ -4186,76 +4256,6 @@
    "url": "https://www.bloomberglinea.com/mercados/el-petroleo-se-estabiliza-mientras-ataques-a-buques-elevan-la-tension-en-medio-oriente/",
    "publicado": "2026-12-28T06:13+00:00",
    "generado": "2026-12-28T07:47+00:00",
-   "otros": []
-  },
-  {
-   "id": "8d7d43174f51",
-   "tipo": "titular",
-   "titular": "Euro BCV hoy lunes 28 de diciembre: baja a Bs. 1.012,83 mientras el dólar sube",
-   "original": "Euro BCV hoy lunes 28 de diciembre: baja a Bs. 1.012,83 mientras el dólar sube",
-   "resumen": "",
-   "categoria": "Cambiario",
-   "puntaje": 9,
-   "fuente": "Criptoinforme",
-   "url": "https://criptoinforme.com/mercado/euro-bcv-hoy-28-diciembre-2026/",
-   "publicado": "2026-12-28T05:10+00:00",
-   "generado": "2026-12-28T06:13+00:00",
-   "otros": []
-  },
-  {
-   "id": "cdbc362646c2",
-   "tipo": "titular",
-   "titular": "La guerra de Irán mueve el dominio petrolero hacia América",
-   "original": "La guerra de Irán mueve el dominio petrolero hacia América",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 6,
-   "fuente": "Cinco Días",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-28/la-guerra-de-iran-mueve-el-dominio-petrolero-hacia-america.html",
-   "publicado": "2026-12-28T04:45+00:00",
-   "generado": "2026-12-28T05:03+00:00",
-   "otros": []
-  },
-  {
-   "id": "2cbe058be37e",
-   "tipo": "titular",
-   "titular": "Así blindó Trump el control del petróleo venezolano junto a un oligarca bajo sospecha",
-   "original": "Así blindó Trump el control del petróleo venezolano junto a un oligarca bajo sospecha",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "Diario Sabemos",
-   "url": "https://diariosabemos.com/internacional/asi-blindo-trump-el-control-del-petroleo-venezolano-junto-a-un-oligarca-bajo-sospecha_520631_102.html",
-   "publicado": "2026-12-28T04:30+00:00",
-   "generado": "2026-12-28T05:03+00:00",
-   "otros": []
-  },
-  {
-   "id": "e96e0ae5e4f8",
-   "tipo": "titular",
-   "titular": "(VENEZUELA) CENTRAL FLOTANTE ZARPÓ DE CURAZAO CON DESTINO AL ESTADO ZULIA",
-   "original": "(VENEZUELA) CENTRAL FLOTANTE ZARPÓ DE CURAZAO CON DESTINO AL ESTADO ZULIA",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "Venezolana de Información",
-   "url": "https://venezolanadeinformacion.com/2026/12/venezuela-central-flotante-zarpo-de-curazao-con-destino-al-estado-zulia/",
-   "publicado": "2026-12-28T02:21+00:00",
-   "generado": "2026-12-29T00:33+00:00",
-   "otros": []
-  },
-  {
-   "id": "e8eae454aea1",
-   "tipo": "titular",
-   "titular": "Venezuela lidera el crecimiento en América Latina este 2026. Según las proyecciones de la CEPAL, el país encabeza el ranking regional con una expansión estimada del 6,5 % en su PIB real, superando ampliamente el promedio proyectado para América L",
-   "original": "Venezuela lidera el crecimiento en América Latina este 2026. Según las proyecciones de la CEPAL, el país encabeza el ranking regional con una expansión estimada del 6,5 % en su PIB real, superando ampliamente el promedio proyectado para América L",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 8,
-   "fuente": "Instagram",
-   "url": "https://www.instagram.com/p/DheU6N0M5P_/",
-   "publicado": "2026-12-28T01:30+00:00",
-   "generado": "2026-12-28T02:01+00:00",
    "otros": []
   }
  ]
