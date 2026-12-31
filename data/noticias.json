@@ -1,6 +1,34 @@
 {
- "generado": "2026-12-31T12:15+00:00",
+ "generado": "2026-12-31T13:20+00:00",
  "notas": [
+  {
+   "id": "8b72c1eb49b5",
+   "tipo": "titular",
+   "titular": "2026: año de modernización fiscal, reforma tributaria y renacer económico de Venezuela",
+   "original": "2026: año de modernización fiscal, reforma tributaria y renacer económico de Venezuela",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 7,
+   "fuente": "Ciudad Valencia",
+   "url": "https://www.ciudadvalencia.com.ve/2026-renacer-economico-venezuela/",
+   "publicado": "2026-12-31T13:00+00:00",
+   "generado": "2026-12-31T13:20+00:00",
+   "otros": []
+  },
+  {
+   "id": "45c7af1365ef",
+   "tipo": "titular",
+   "titular": "New Stratus Energy amplía sus operaciones petroleras en Venezuela y busca ingresar a Colombia",
+   "original": "New Stratus Energy amplía sus operaciones petroleras en Venezuela y busca ingresar a Colombia",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "ElOriente.com",
+   "url": "https://www.eloriente.com/articulo/new-stratus-energy-amplia-sus-operaciones-petroleras-en-venezuela-y-busca-ingresar-a-colombia/61015",
+   "publicado": "2026-12-31T12:45+00:00",
+   "generado": "2026-12-31T13:20+00:00",
+   "otros": []
+  },
   {
    "id": "c1f1b9125adf",
    "tipo": "titular",
@@ -69,6 +97,20 @@
    "url": "https://www.larazon.es/economia/daniel-lacalle-economista-niega-que-estados-unidos-se-quede-con-el-petroleo-de-venezuela-los-que-se-quedaban-con-el-dinero-eran-los-lideres-chavistas-b50m_202612316b360008ca3ee244ee10f95d.html",
    "publicado": "2026-12-31T11:11+00:00",
    "generado": "2026-12-31T11:29+00:00",
+   "otros": []
+  },
+  {
+   "id": "9aea16055c23",
+   "tipo": "titular",
+   "titular": "CAF aprueba financiamiento de hasta USD 2.400 millones para Venezuela tras regularizar sus compromisos",
+   "original": "CAF aprueba financiamiento de hasta USD 2.400 millones para Venezuela tras regularizar sus compromisos",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 9,
+   "fuente": "Aporrea",
+   "url": "https://www.aporrea.org/economia/n428025.html",
+   "publicado": "2026-12-31T10:43+00:00",
+   "generado": "2026-12-31T13:20+00:00",
    "otros": []
   },
   {
@@ -4214,48 +4256,6 @@
    "url": "https://soynuevaprensadigital.com/npd/economista-grisanti-la-ley-del-trabajo-impide-mejorar-los-salarios/",
    "publicado": "2026-12-27T21:19+00:00",
    "generado": "2026-12-27T23:14+00:00",
-   "otros": []
-  },
-  {
-   "id": "737f9a754aa7",
-   "tipo": "titular",
-   "titular": "Rendimiento por hectárea de la cosecha de arroz se reduce a menos de 5.000 kilos en el ciclo invierno",
-   "original": "Rendimiento por hectárea de la cosecha de arroz se reduce a menos de 5.000 kilos en el ciclo invierno",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "Banca y Negocios",
-   "url": "https://www.bancaynegocios.com/rendimiento-por-hectarea-de-la-cosecha-de-arroz-se-reduce-a-menos-de-5-000-kilos-en-el-ciclo-invierno/",
-   "publicado": "2026-12-27T20:46+00:00",
-   "generado": "2026-12-27T22:33+00:00",
-   "otros": []
-  },
-  {
-   "id": "2648ca277826",
-   "tipo": "titular",
-   "titular": "CRS plantea al Congreso de EE. UU. opciones para modificar o cerrar la cuenta que administra ingresos de Venezuela",
-   "original": "CRS plantea al Congreso de EE. UU. opciones para modificar o cerrar la cuenta que administra ingresos de Venezuela",
-   "resumen": "",
-   "categoria": "Internacional",
-   "puntaje": 8,
-   "fuente": "El Cooperante",
-   "url": "https://elcooperante.com/crs-plantea-al-congreso-de-ee-uu-opciones-para-modificar-o-cerrar-la-cuenta-que-administra-ingresos-de-venezuela/",
-   "publicado": "2026-12-27T20:33+00:00",
-   "generado": "2026-12-27T20:37+00:00",
-   "otros": []
-  },
-  {
-   "id": "515b65f5a8c6",
-   "tipo": "titular",
-   "titular": "Financiera Teucrium lanza fondo ETF en EEUU para invertir en activos venezolanos",
-   "original": "Financiera Teucrium lanza fondo ETF en EEUU para invertir en activos venezolanos",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 8,
-   "fuente": "Banca y Negocios",
-   "url": "https://www.bancaynegocios.com/financiera-teucrium-lanza-fondo-etf-en-eeuu-para-invertir-en-activos-venezolanos/",
-   "publicado": "2026-12-27T20:16+00:00",
-   "generado": "2026-12-27T20:37+00:00",
    "otros": []
   }
  ]

@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "76480233a540": "2026-12-27T12:44+00:00",
-  "0e849d86de58": "2026-12-27T12:44+00:00",
-  "bd7d242a929b": "2026-12-27T12:44+00:00",
-  "edbc79e3f521": "2026-12-27T12:44+00:00",
-  "0ff2df1685b6": "2026-12-27T12:44+00:00",
-  "39fa958841a1": "2026-12-27T12:44+00:00",
-  "641ecd2a2466": "2026-12-27T12:44+00:00",
-  "43a5a823e407": "2026-12-27T12:44+00:00",
-  "b12ac54d2fb7": "2026-12-27T12:44+00:00",
-  "a87c6c6444af": "2026-12-27T12:44+00:00",
   "5b2f733bd526": "2026-12-27T13:33+00:00",
   "fe1cdb9c8546": "2026-12-27T13:33+00:00",
   "fc9e34c765d9": "2026-12-27T13:33+00:00",
@@ -1525,31 +1515,43 @@
   "aabd152e9616": "2026-12-31T12:15+00:00",
   "60c092433538": "2026-12-31T12:15+00:00",
   "f11393f64d4d": "2026-12-31T12:15+00:00",
-  "4dffe83af4cb": "2026-12-31T12:15+00:00"
+  "4dffe83af4cb": "2026-12-31T12:15+00:00",
+  "b4a274aa5d74": "2026-12-31T13:20+00:00",
+  "8b72c1eb49b5": "2026-12-31T13:20+00:00",
+  "45c7af1365ef": "2026-12-31T13:20+00:00",
+  "cb49b32ccdab": "2026-12-31T13:20+00:00",
+  "9aea16055c23": "2026-12-31T13:20+00:00",
+  "ec3ec4cf2964": "2026-12-31T13:20+00:00",
+  "979d263a73a1": "2026-12-31T13:20+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-31",
-  "llamadas": 15,
-  "notas": 47
+  "llamadas": 16,
+  "notas": 50
  },
  "ultima": {
-  "hora": "2026-12-31T12:15+00:00",
-  "titulares": 303,
+  "hora": "2026-12-31T13:20+00:00",
+  "titulares": 224,
   "nuevos": 7,
-  "redactadas": 4,
+  "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'economía Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "12:15:52 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "12:15:52 303 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
-   "12:15:52 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "12:15:58 Titular (9): Publicada en Gaceta Oficial la reforma del Código Orgánico Tributario",
-   "12:15:59 Titular (8): Primer aumento salarial de 2027 en Venezuela se perfila entre 40 y 50 dólares",
-   "12:15:59 Titular (8): Venezuela regulariza sus compromisos con CAF y retoma la cooperación",
-   "12:15:59 Titular (7): José Guerra: \"Crecimiento económico de Venezuela se frenó por bloqueos y cortes eléctricos"
+   "13:20:10 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "13:20:10 Fuente con problema: GN 'economía Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "13:20:10 Fuente con problema: GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "13:20:10 Fuente con problema: GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "13:20:10 224 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
+   "13:20:10 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "13:20:17 Titular (9): CAF aprueba financiamiento de hasta USD 2.400 millones para Venezuela tras regularizar sus",
+   "13:20:17 Titular (8): New Stratus Energy amplía sus operaciones petroleras en Venezuela y busca ingresar a Colom",
+   "13:20:17 Titular (7): 2026: año de modernización fiscal, reforma tributaria y renacer económico de Venezuela"
   ]
  }
 }
