@@ -1,8 +1,5 @@
 {
  "vistos": {
-  "2ad4d0a0800a": "2026-12-27T08:06+00:00",
-  "f76288fad9a7": "2026-12-27T08:06+00:00",
-  "a71e703e5d2c": "2026-12-27T08:06+00:00",
   "2d5210d20cc4": "2026-12-27T08:56+00:00",
   "2c1255795c5e": "2026-12-27T08:56+00:00",
   "037bb3d4616d": "2026-12-27T08:56+00:00",
@@ -1515,28 +1512,32 @@
   "4c0413c59795": "2026-12-31T07:45+00:00",
   "7fab1c9ea476": "2026-12-31T07:45+00:00",
   "7396315c1fab": "2026-12-31T07:45+00:00",
-  "9022df9932d6": "2026-12-31T07:45+00:00"
+  "9022df9932d6": "2026-12-31T07:45+00:00",
+  "5022736206a4": "2026-12-31T08:38+00:00",
+  "5158d1eb3ae4": "2026-12-31T08:38+00:00",
+  "6d5acd1623a3": "2026-12-31T08:38+00:00",
+  "7811374505a1": "2026-12-31T08:38+00:00",
+  "ce6f39b6218a": "2026-12-31T08:38+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-31",
-  "llamadas": 9,
+  "llamadas": 10,
   "notas": 35
  },
  "ultima": {
-  "hora": "2026-12-31T07:45+00:00",
-  "titulares": 307,
-  "nuevos": 11,
+  "hora": "2026-12-31T08:38+00:00",
+  "titulares": 310,
+  "nuevos": 5,
   "redactadas": 0,
   "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "07:45:23 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "07:45:23 307 titulares recientes; 11 nuevos a evaluar; 0 pendientes",
-   "07:45:23 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "07:45:24 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try "
+   "08:38:35 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "08:38:35 310 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
+   "08:38:35 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
