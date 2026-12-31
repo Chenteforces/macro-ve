@@ -1,29 +1,5 @@
 {
  "vistos": {
-  "d97ff0c68944": "2026-12-27T15:47+00:00",
-  "08a05f31f969": "2026-12-27T15:47+00:00",
-  "6c7742acc750": "2026-12-27T15:47+00:00",
-  "9ef782816480": "2026-12-27T15:47+00:00",
-  "a9625b43ba90": "2026-12-27T15:47+00:00",
-  "579ff158d4e2": "2026-12-27T15:47+00:00",
-  "fb82ff13b2a3": "2026-12-27T15:47+00:00",
-  "47d7b2c0b3a8": "2026-12-27T15:47+00:00",
-  "bfcafeae6faf": "2026-12-27T15:47+00:00",
-  "df99257ec073": "2026-12-27T15:47+00:00",
-  "6b9de1c3fd72": "2026-12-27T15:47+00:00",
-  "0458760c181f": "2026-12-27T15:47+00:00",
-  "c74367771ca7": "2026-12-27T15:47+00:00",
-  "1c1d1f1ee68b": "2026-12-27T15:47+00:00",
-  "0e49c67de262": "2026-12-27T15:47+00:00",
-  "056699db00c3": "2026-12-27T15:47+00:00",
-  "70e004f391d4": "2026-12-27T15:47+00:00",
-  "a29bde3ef5cb": "2026-12-27T15:47+00:00",
-  "77a51f358a08": "2026-12-27T15:47+00:00",
-  "21ec59f7b27f": "2026-12-27T15:47+00:00",
-  "92332b1ab0d0": "2026-12-27T15:47+00:00",
-  "aaa31b163143": "2026-12-27T15:47+00:00",
-  "33d3eb545716": "2026-12-27T15:47+00:00",
-  "b644f265eea0": "2026-12-27T15:47+00:00",
   "9ce6989c6a8c": "2026-12-27T16:33+00:00",
   "04f025323efe": "2026-12-27T16:33+00:00",
   "d4a141f776e2": "2026-12-27T16:33+00:00",
@@ -1520,9 +1496,54 @@
   "256be1252372": "2026-12-31T15:18+00:00",
   "252d60ba7e46": "2026-12-31T15:18+00:00",
   "05e955f50009": "2026-12-31T15:18+00:00",
-  "2534678a6b27": "2026-12-31T15:18+00:00"
+  "2534678a6b27": "2026-12-31T15:18+00:00",
+  "d52af2eee5b6": "2026-12-31T16:18+00:00",
+  "7cd9f280d5db": "2026-12-31T16:18+00:00",
+  "7369a20ac5ef": "2026-12-31T16:18+00:00",
+  "77912066a373": "2026-12-31T16:18+00:00",
+  "0041608da71e": "2026-12-31T16:18+00:00",
+  "a20a05773d4c": "2026-12-31T16:18+00:00",
+  "18a310e4c0e4": "2026-12-31T16:18+00:00",
+  "a10b4738581b": "2026-12-31T16:18+00:00",
+  "ec6c3e11fa23": "2026-12-31T16:18+00:00",
+  "25173a2b7ea1": "2026-12-31T16:18+00:00",
+  "04d46dd86c9a": "2026-12-31T16:18+00:00",
+  "1a1f871dea0b": "2026-12-31T16:18+00:00",
+  "c1500438181f": "2026-12-31T16:18+00:00",
+  "0e69dbbecced": "2026-12-31T16:18+00:00",
+  "ab80b3da1c4b": "2026-12-31T16:18+00:00",
+  "888531712f50": "2026-12-31T16:18+00:00",
+  "333cc633b015": "2026-12-31T16:18+00:00",
+  "3a1b98cf5806": "2026-12-31T16:18+00:00",
+  "322e1964f2e3": "2026-12-31T16:18+00:00",
+  "4a4bd8edfd87": "2026-12-31T16:18+00:00",
+  "73cfd1e7e9c3": "2026-12-31T16:18+00:00"
  },
  "pendientes": [
+  {
+   "id": "a10b4738581b",
+   "titulo": "Anaqueles venezolanos cierran 2026 abastecidos con producción nacional: Confagan",
+   "fuente": "La iguana TV",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUGF3bll1ajh4LTk5V282VmxrQ3NiaERQU0RKV25vd1p4VVlxMS00Rkx2QzNLNTFOOVRFUzYxcjgydF9TNXhraEQ0ZEM1dmlWRUhVbmtjSVFCeENhMDRQLUEzenI1U1l4c1BiSlItZ2Z1bEZTdGN3ejJlRGp0ODBqRlpEZkx6ZDFVRmJfWkhldFo2WnZkY0lMQ2R1aGx4T3BTZ3YyV0pvMHVVTEEzRTlYcjR4Vm8zMUpfSlNROWw3VQ?oc=5",
+   "fecha": "2026-12-31T15:45+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 7,
+   "categoria": "Comercio exterior",
+   "relacionados": []
+  },
+  {
+   "id": "ab80b3da1c4b",
+   "titulo": "Colombia planea exportar carne de pollo y huevos a EE. UU. y Venezuela en 2027",
+   "fuente": "Diario Versión Final",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORjJBWGJ4a1ZaRjV4OEpLbHd1WWV0NF9yc0w3RVBGWXlMS1d6ZU8tZ2d6NmlZWUJzYmFnalJ0M0tjRUdwckpELXZ4UE0tVk56cTFLOTB0MWJGbDNsem1FZHlTOUhqSGtRS3VtMmc2Z2JKR0NsSzRGb0tNdWt4UlNvMlRCejdncXFOY1ktNG00R2xoaEZYb3hkQVk0empDRTZuWGxqby1RNkNxZUdlMEhLdzRCR0FCdmRhMUxtRFVGa2NNZw?oc=5",
+   "fecha": "2026-12-31T14:40+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Comercio exterior",
+   "relacionados": []
+  },
   {
    "id": "874e682e364a",
    "titulo": "José Campos: Anaqueles están abastecidos, lo que permite la tranquilidad en el venezolano El presidente de la Confederación Nacional de Agricultores y Ganaderos de Venezuela (Confagan), José Agustín Campos, destacó que los anaqueles venezolanos",
@@ -1545,6 +1566,18 @@
    ]
   },
   {
+   "id": "888531712f50",
+   "titulo": "Colombia planifica exportar pollo y huevos a Venezuela en 2027",
+   "fuente": "Diario Primicia",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbWR2ODFFYjNaTFc4N2ZLcmtBT2p5WjViNkNucXlacDEyN2l4TlZvcWFfWnZxMko3ZTJlODdiVUZTc1JqYlhJaWloWkNmTDh2NllicnFELXJGOFRkWmwyNzBwb2J5czR3cExtVE1jWXF3eGVTdW1mU1l0R3JXRDR0WlJpREstci1Ob1VBa2pxbWU4SGIxNXNHQmNRbWY?oc=5",
+   "fecha": "2026-12-31T14:27+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Comercio exterior",
+   "relacionados": []
+  },
+  {
    "id": "e15280d98254",
    "titulo": "¿Qué ha pasado con el petróleo venezolano a un año de la extracción de Nicolás Maduro?",
    "fuente": "Emisora Costa del Sol 93.1 FM",
@@ -1559,27 +1592,28 @@
  ],
  "cuota": {
   "fecha": "2026-12-31",
-  "llamadas": 18,
-  "notas": 60
+  "llamadas": 20,
+  "notas": 65
  },
  "ultima": {
-  "hora": "2026-12-31T15:18+00:00",
-  "titulares": 294,
-  "nuevos": 18,
+  "hora": "2026-12-31T16:18+00:00",
+  "titulares": 288,
+  "nuevos": 21,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "15:18:27 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "15:18:27 294 titulares recientes; 18 nuevos a evaluar; 3 pendientes",
-   "15:18:27 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "15:18:36 Titular (9): El hombre más rico de Asia apuesta por el desarrollar un yacimiento petrolífero en Venezue",
-   "15:18:36 Titular (8): Consecomercio proyecta crecimiento económico de 6,4% en 2026 y anticipa mayor desaceleraci",
-   "15:18:37 Titular (7): Declarar criptomonedas en Venezuela: qué exige el nuevo ISLR",
-   "15:18:37 Titular (7): Manuel Sutherland y lo que hay que saber sobre la economía del 2026 y 2027",
-   "15:18:37 Titular (7): Venezuela posicionó 47 especies marinas en mercados de 29 países durante 2026: Ministro Ju"
+   "16:18:42 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "16:18:42 288 titulares recientes; 21 nuevos a evaluar; 2 pendientes",
+   "16:18:42 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "16:18:43 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "16:18:49 Titular (8): Empresarios y aliados de Trump se disputan los negocios petroleros en Venezuela tras la sa",
+   "16:18:50 Titular (8): Balance Económico 2026: las cifras que marcaron a Venezuela",
+   "16:18:50 Titular (8): OIT admite nueva reclamación contra Venezuela por desprotección del salario mínimo",
+   "16:18:50 Titular (7): Banco del Tesoro otorga más de un millón de dólares para viviendas",
+   "16:18:50 Titular (7): Venezuela cierra el 2026 con más de 2.4 millones de emprendimientos formalizados"
   ]
  }
 }
