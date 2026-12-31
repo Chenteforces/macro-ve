@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "ba371bd8b911": "2026-12-27T20:01+00:00",
-  "4caab60fda43": "2026-12-27T20:01+00:00",
-  "4e3473596c63": "2026-12-27T20:01+00:00",
-  "9ee892361d12": "2026-12-27T20:01+00:00",
-  "63c9101fe99c": "2026-12-27T20:01+00:00",
-  "91e1b4671f6a": "2026-12-27T20:01+00:00",
-  "8c99817d842e": "2026-12-27T20:01+00:00",
-  "05146d3a2c61": "2026-12-27T20:01+00:00",
   "2648ca277826": "2026-12-27T20:37+00:00",
   "1887239fb1d9": "2026-12-27T20:37+00:00",
   "515b65f5a8c6": "2026-12-27T20:37+00:00",
@@ -1497,32 +1489,72 @@
   "9694b093b283": "2026-12-31T19:44+00:00",
   "345facf2ad55": "2026-12-31T19:44+00:00",
   "bf96ab972a19": "2026-12-31T19:44+00:00",
-  "919e80810388": "2026-12-31T19:44+00:00"
+  "919e80810388": "2026-12-31T19:44+00:00",
+  "1c322dfe2e20": "2026-12-31T20:23+00:00",
+  "2080df61c71a": "2026-12-31T20:23+00:00",
+  "26fa8cb4100a": "2026-12-31T20:23+00:00",
+  "c02b4dd0acbc": "2026-12-31T20:23+00:00",
+  "ef18d79ef5b6": "2026-12-31T20:23+00:00",
+  "46587006d4bb": "2026-12-31T20:23+00:00",
+  "36029fef3129": "2026-12-31T20:23+00:00",
+  "aa9897fe8651": "2026-12-31T20:23+00:00",
+  "46c4df6ad3fd": "2026-12-31T20:23+00:00",
+  "9b8ff971b89c": "2026-12-31T20:23+00:00",
+  "2581932a2234": "2026-12-31T20:23+00:00",
+  "1a592c29ec25": "2026-12-31T20:23+00:00",
+  "66799365ace8": "2026-12-31T20:23+00:00",
+  "2160fd65b26a": "2026-12-31T20:23+00:00",
+  "1586ef3e8478": "2026-12-31T20:23+00:00"
  },
- "pendientes": [],
+ "pendientes": [
+  {
+   "id": "2581932a2234",
+   "titulo": "Venezuela estudia convertirse en uno de los principales centros de carga aérea de América Latina",
+   "fuente": "diarioeltiempo.com.ve",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRjNPWDNoX2oxcHBma1dtV2pVakFQc1VZQVk1NEdLU1BvaUFhajZhRko3S1lIZTFxUjRzR0FEeFBRa0ZUYWdBeHZ5Z3dOS3FSSi1UN0F6RUpGNmo5bG91QlF0Z2VmenhNYlc1QXZnb1VRWHVNeVpQdXdJb0RYRzNLU3pYcHRvcWxjb2dwdDNTRFhwRUhTRVdOUVRNZTllaHR3ZkNmaVZpMVlsMWt1U3RtY3k5Y1Q3QnNGcktMdWRTOW1STUViQXc?oc=5",
+   "fecha": "2026-12-31T15:25+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Comercio exterior",
+   "relacionados": []
+  },
+  {
+   "id": "2160fd65b26a",
+   "titulo": "La inseguridad golpea al crecimiento económico, consumo e inflación",
+   "fuente": "IMPACTO - El Diario",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVVlWay1Id3ZrTDFDR3hxTUVNZGtEU01oQUtMdWFzemJiOGItN3hrLWNoRzByWnVDMF9NV3pmZ2NIR1doVjdyUmpybG5ReUE3cnhVd3Q5M0ZSeW1aclB4NzFYYmhXWmMzTHRhbDVxNFpqM2x2SktJN0Rvb0p5MVoyTUpzQks2Y2c1dWdEWTllSFdBZDlRSEhJTHFMa2FTWmpxSVZOTFh5alJFQkluRTNaQzMwSmE?oc=5",
+   "fecha": "2026-12-31T13:47+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Política económica",
+   "relacionados": []
+  }
+ ],
  "cuota": {
   "fecha": "2026-12-31",
-  "llamadas": 24,
-  "notas": 83
+  "llamadas": 25,
+  "notas": 88
  },
  "ultima": {
-  "hora": "2026-12-31T19:44+00:00",
-  "titulares": 259,
-  "nuevos": 11,
+  "hora": "2026-12-31T20:23+00:00",
+  "titulares": 265,
+  "nuevos": 15,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "19:44:22 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "19:44:22 259 titulares recientes; 11 nuevos a evaluar; 1 pendientes",
-   "19:44:22 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "19:44:29 Titular (9): Venezuela reporta más de 100 convenios petroleros y un acuerdo con EE. UU. ligado a reserv",
-   "19:44:29 Titular (8): Advierten que Venezuela podría tener un crecimiento económico del 12,8% en 2027, pero con ",
-   "19:44:30 Titular (8): Fedecámaras proyecta mayores oportunidades en 2027 en Europa tras retorno al SPG",
-   "19:44:30 Titular (7): El 60 % de los venezolanos afirma que compra y utiliza Cashea.",
-   "19:44:30 Titular (6): Hay un exceso de oferta Petróleo para el 2027, pero las guerras amenazan con elevar su pre"
+   "20:23:30 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "20:23:30 265 titulares recientes; 15 nuevos a evaluar; 0 pendientes",
+   "20:23:31 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "20:23:40 Titular (9): Dólar a Bs. 950 y 41% de inflación en divisas: el saldo real de la devaluación en el prime",
+   "20:23:40 Titular (7): Luis Oliveros: El 2027 puede ser un buen año si cuidamos la estabilidad, invertimos y comp",
+   "20:23:40 Titular (7): OIT admitió nueva denuncia sindical contra Estado venezolano por desprotección del salario",
+   "20:23:41 Titular (7): Salario mínimo 2027 en Venezuela: lo que está confirmado y lo que falta saber",
+   "20:23:41 Titular (7): Venezuela cierra 2026 con más de 1.300 megavatios incorporados al Sistema Eléctrico Nacion"
   ]
  }
 }
