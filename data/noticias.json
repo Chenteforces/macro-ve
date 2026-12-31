@@ -1,6 +1,20 @@
 {
- "generado": "2026-12-31T09:35+00:00",
+ "generado": "2026-12-31T10:33+00:00",
  "notas": [
+  {
+   "id": "d64f9e4d3318",
+   "tipo": "titular",
+   "titular": "NABEP gestiona más de una quinta parte de las reservas del país con más petróleo del mundo",
+   "original": "NABEP gestiona más de una quinta parte de las reservas del país con más petróleo del mundo",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 8,
+   "fuente": "Vozpopuli",
+   "url": "https://www.vozpopuli.com/economia/empresas/nabep-gestiona-mas-de-una-quinta-parte-de-las-reservas-del-pais-con-mas-petroleo-del-mundo.html",
+   "publicado": "2026-12-31T10:12+00:00",
+   "generado": "2026-12-31T10:33+00:00",
+   "otros": []
+  },
   {
    "id": "c90cf215038a",
    "tipo": "titular",
@@ -417,6 +431,20 @@
    "url": "https://www.ciudadvalencia.com.ve/caf-nueva-etapa-cooperacion-venezuela/",
    "publicado": "2026-12-30T20:55+00:00",
    "generado": "2026-12-31T01:35+00:00",
+   "otros": []
+  },
+  {
+   "id": "3642c4d285da",
+   "tipo": "titular",
+   "titular": "120 MW más en camino: segunda barcaza eléctrica llegará al occidente de Venezuela en enero",
+   "original": "120 MW más en camino: segunda barcaza eléctrica llegará al occidente de Venezuela en enero",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "Extra News Mundo",
+   "url": "https://extranewsmundo.com/120-mw-barcaza-electrica-occidente-venezuela/",
+   "publicado": "2026-12-30T20:24+00:00",
+   "generado": "2026-12-31T10:33+00:00",
    "otros": []
   },
   {
@@ -4232,34 +4260,6 @@
    "url": "https://finanzasdigital.com/cashea-venezuela-credito-consumo-sistema-bancario/",
    "publicado": "2026-12-27T18:15+00:00",
    "generado": "2026-12-27T18:37+00:00",
-   "otros": []
-  },
-  {
-   "id": "37242d729d79",
-   "tipo": "titular",
-   "titular": "PulsoEmpresarial CAF abre una nueva vía de financiamiento para las empresas venezolanas por USD 20 millones a través de Bancaribe",
-   "original": "PulsoEmpresarial CAF abre una nueva vía de financiamiento para las empresas venezolanas por USD 20 millones a través de Bancaribe",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 8,
-   "fuente": "El Impulso",
-   "url": "https://www.elimpulso.com/2026/12/27/pulsoempresarial-caf-abre-una-nueva-via-de-financiamiento-para-las-empresas-venezolanas-por-usd-20-millones-a-traves-de-bancaribe/",
-   "publicado": "2026-12-27T18:10+00:00",
-   "generado": "2026-12-27T18:37+00:00",
-   "otros": []
-  },
-  {
-   "id": "e2172c095a35",
-   "tipo": "titular",
-   "titular": "ALAV confirma cronograma de reaperturas aéreas para la primera quincena de enero de 2027",
-   "original": "ALAV confirma cronograma de reaperturas aéreas para la primera quincena de enero de 2027",
-   "resumen": "La recuperación de la conectividad aérea en el país tomará impulso durante la primera quincena de enero de 2027, cuando regresen dos aerolíneas internacionales tras casi una década de ausencia y se sumen nuevas rutas tan",
-   "categoria": "Comercio exterior",
-   "puntaje": 6,
-   "fuente": "Descifrado",
-   "url": "https://www.descifrado.com/2026/12/27/alav-confirma-cronograma-de-reaperturas-aereas-para-la-primera-quincena-de-enero-de-2027/",
-   "publicado": "2026-12-27T17:48+00:00",
-   "generado": "2026-12-27T19:24+00:00",
    "otros": []
   }
  ]

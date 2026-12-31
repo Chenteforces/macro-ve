@@ -1,7 +1,5 @@
 {
  "vistos": {
-  "1143ce7d4b67": "2026-12-27T10:19+00:00",
-  "81d428673636": "2026-12-27T10:19+00:00",
   "fca064bb7af8": "2026-12-27T11:02+00:00",
   "ebd9e81ef050": "2026-12-27T11:02+00:00",
   "1763bab0c4bb": "2026-12-27T11:02+00:00",
@@ -1514,30 +1512,35 @@
   "b2070eee386d": "2026-12-31T09:35+00:00",
   "8640a0f15b9b": "2026-12-31T09:35+00:00",
   "00d95c867d89": "2026-12-31T09:35+00:00",
-  "b72e88a77372": "2026-12-31T09:35+00:00"
+  "b72e88a77372": "2026-12-31T09:35+00:00",
+  "d64f9e4d3318": "2026-12-31T10:33+00:00",
+  "6425b2e9c850": "2026-12-31T10:33+00:00",
+  "b593fbc8fd3b": "2026-12-31T10:33+00:00",
+  "3642c4d285da": "2026-12-31T10:33+00:00",
+  "b85fd687226d": "2026-12-31T10:33+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2026-12-31",
-  "llamadas": 11,
-  "notas": 38
+  "llamadas": 13,
+  "notas": 40
  },
  "ultima": {
-  "hora": "2026-12-31T09:35+00:00",
+  "hora": "2026-12-31T10:33+00:00",
   "titulares": 307,
   "nuevos": 5,
-  "redactadas": 3,
+  "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "09:35:47 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "09:35:47 307 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
-   "09:35:47 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "09:35:58 Titular (9): Dólar BCV hoy jueves 31 de diciembre: Bs. 950,65, la última tasa de 2026 y la del lunes 4 ",
-   "09:35:58 Titular (8): Venezuela proyecta incorporar más de dos mil megavatios al Sistema Eléctrico Nacional tras",
-   "09:35:59 Titular (7): Venezuela activa un frente interministerial contra El Niño para blindar el agua, la energí"
+   "10:33:40 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "10:33:40 307 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
+   "10:33:40 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "10:33:40 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "10:33:47 Titular (8): NABEP gestiona más de una quinta parte de las reservas del país con más petróleo del mundo",
+   "10:33:47 Titular (8): 120 MW más en camino: segunda barcaza eléctrica llegará al occidente de Venezuela en enero"
   ]
  }
 }
