@@ -1,10 +1,5 @@
 {
  "vistos": {
-  "59204b4aa541": "2026-12-27T06:11+00:00",
-  "d4008992fd08": "2026-12-27T06:11+00:00",
-  "dcf280557a92": "2026-12-27T06:11+00:00",
-  "6233d1405130": "2026-12-27T06:11+00:00",
-  "bfeebdab6510": "2026-12-27T06:11+00:00",
   "b6e56e32fb93": "2026-12-27T07:14+00:00",
   "d0bbde614050": "2026-12-27T07:14+00:00",
   "b75c6b8b58b7": "2026-12-27T07:14+00:00",
@@ -1508,69 +1503,37 @@
   "363dce0cd25c": "2026-12-31T05:27+00:00",
   "331f95c47e7c": "2026-12-31T05:27+00:00",
   "06d15dccc96e": "2026-12-31T05:27+00:00",
-  "8f1ee4e3cd69": "2026-12-31T05:27+00:00"
+  "8f1ee4e3cd69": "2026-12-31T05:27+00:00",
+  "57274dc3050c": "2026-12-31T06:22+00:00",
+  "57b16c5db3c9": "2026-12-31T06:22+00:00",
+  "d9da2b3daaf5": "2026-12-31T06:22+00:00",
+  "162c063d385f": "2026-12-31T06:22+00:00",
+  "37834357052a": "2026-12-31T06:22+00:00"
  },
- "pendientes": [
-  {
-   "id": "744d9952a47c",
-   "titulo": "Cooperación entre Irán y Venezuela",
-   "fuente": "Energynews.pro",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yVGVhSHNDelVkQm9Ia0lZS0s3NnpDcTB2c2JheGtRR21meXdUMC1aV2tWOGNzam84WHpNaURiekZlSk0zMUxsbm01dXEzQ0NRaDB3bHRwOXJQVHRQTjNIeFBiRG14cFBVZjNhbQ?oc=5",
-   "fecha": "2026-12-30T12:09+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Petróleo y energía",
-   "relacionados": []
-  },
-  {
-   "id": "04753541bbf2",
-   "titulo": "Cae en Florida empresario señalado por operar negocios ilícitos vinculados a Maduro",
-   "fuente": "Línea Directa Portal",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTEJRR2JwRmFyY2ZndFBaSEVBcjFXMXh0SWZzaXZ0S2JWdUtrNmR6RXFveFhCak9tVkZBcXNudEtpRUZOUmNGY3VkUnZvdkRxWUVJUHNid2sxSHhyc1dIY0JlRjd1T0NTSlBIdjRDYzJESk5qUllvdVM2Y2ItbE9lV2pPS1E1M2Z4ZnRIQnBUN3llZ3paSGZwbnJROWtPcEhwa2tFLV95UXNZNlJwa2tBMFAwMi1hZ18wNnBqM191QnBnSzh6ekpaUGppR0J4cG0xWHJqcXNPWkdKeDR6SGEzc25R?oc=5",
-   "fecha": "2026-12-30T07:39+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Internacional",
-   "relacionados": []
-  },
-  {
-   "id": "8146d5082c2c",
-   "titulo": "Denuncian esquema de tres precios en comercios de Barinas sin fiscalización de SUNDDE",
-   "fuente": "La Noticia de Barinas",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORXFpQXhkeEhzMkZEb2N2UWh6THBzTDdVVkJUVWxrckUzdTRhb3pNWjQ1V2JoR09KMjhwdzk4MlNHWkhrS1J1R3lNb01DYUJvYm5rZTZLV0tnN2h6dzhWZVltenFGbFVXNkk1QXJnRVNQX1R2YVl1eUo5cGtOcW1zMVZUVm81T3JsalZ4TGs5dGRwbDRaUi1YenhUc25qNVRlanpBQWRhR0hpZEJVanI2RGJTRUhVLVhndmd5dDJRUVNfUkk?oc=5",
-   "fecha": "2026-12-29T22:14+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Precios",
-   "relacionados": []
-  }
- ],
+ "pendientes": [],
  "cuota": {
   "fecha": "2026-12-31",
-  "llamadas": 6,
-  "notas": 30
+  "llamadas": 7,
+  "notas": 35
  },
  "ultima": {
-  "hora": "2026-12-31T05:27+00:00",
-  "titulares": 313,
-  "nuevos": 10,
+  "hora": "2026-12-31T06:22+00:00",
+  "titulares": 309,
+  "nuevos": 5,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "05:27:36 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "05:27:36 313 titulares recientes; 10 nuevos a evaluar; 4 pendientes",
-   "05:27:36 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "05:27:42 Titular (10): BCV cierra 2026 con oferta récord de 20.396 millones de dólares en el mercado cambiario",
-   "05:27:43 Titular (9): Nabep, la petrolera de Alejandro Betancourt, es pieza central en las relaciones entre Vene",
-   "05:27:43 Titular (8): Venezuela en 2027: Petróleo, electricidad y salario real",
-   "05:27:43 Titular (6): Transportistas de Carabobo denuncian fallas en despacho de gasoil e inseguridad vial",
-   "05:27:43 Titular (6): Delcy Rodríguez destaca el impacto del plan «Venezuela Renace» en Zulia"
+   "06:23:00 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "06:23:00 309 titulares recientes; 5 nuevos a evaluar; 3 pendientes",
+   "06:23:00 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "06:23:11 Titular (8): Felipe Capozzolo destaca reingreso de Venezuela al SPG Europeo en enero 2027 con rebajas a",
+   "06:23:11 Titular (7): Venezuela cierra 2026 con casi 2.000 toneladas de café exportadas y abre una nueva ruta ha",
+   "06:23:11 Titular (6): Cooperación entre Irán y Venezuela",
+   "06:23:12 Titular (6): Cae en Florida empresario señalado por operar negocios ilícitos vinculados a Maduro",
+   "06:23:12 Titular (6): Denuncian esquema de tres precios en comercios de Barinas sin fiscalización de SUNDDE"
   ]
  }
 }
