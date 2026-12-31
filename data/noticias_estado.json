@@ -1,9 +1,5 @@
 {
  "vistos": {
-  "22826f1de52f": "2026-12-27T02:17+00:00",
-  "33b3b9a3cb2a": "2026-12-27T02:17+00:00",
-  "bc9aec244d57": "2026-12-27T02:17+00:00",
-  "305db494859e": "2026-12-27T02:17+00:00",
   "8525c16e3a52": "2026-12-27T03:19+00:00",
   "bbdf15c0f6f5": "2026-12-27T03:19+00:00",
   "5e90532cb0c2": "2026-12-27T03:19+00:00",
@@ -1481,21 +1477,25 @@
   "b32d55b702d3": "2026-12-31T01:35+00:00",
   "04753541bbf2": "2026-12-31T01:35+00:00",
   "f56892bf6569": "2026-12-31T01:35+00:00",
-  "db5231970c4f": "2026-12-31T01:35+00:00"
+  "db5231970c4f": "2026-12-31T01:35+00:00",
+  "f0af8af23515": "2026-12-31T02:31+00:00",
+  "095f2061620b": "2026-12-31T02:31+00:00",
+  "e0d810e93a36": "2026-12-31T02:31+00:00",
+  "7af250c0652f": "2026-12-31T02:31+00:00",
+  "01f57fa53fbe": "2026-12-31T02:31+00:00",
+  "ae9f1f677d88": "2026-12-31T02:31+00:00",
+  "f55ce357cdf1": "2026-12-31T02:31+00:00",
+  "5a8128a80774": "2026-12-31T02:31+00:00",
+  "8a000008c0d1": "2026-12-31T02:31+00:00",
+  "d228cf83cc2f": "2026-12-31T02:31+00:00",
+  "493388963a2c": "2026-12-31T02:31+00:00",
+  "0e93e661f019": "2026-12-31T02:31+00:00",
+  "e2758dc9ed25": "2026-12-31T02:31+00:00",
+  "5546176cda27": "2026-12-31T02:31+00:00",
+  "460d8eba2c1d": "2026-12-31T02:31+00:00",
+  "dd13cadbdab3": "2026-12-31T02:31+00:00"
  },
  "pendientes": [
-  {
-   "id": "7de23a3d56ed",
-   "titulo": "#EnVideo📹| El economista Agustín Berríos sostuvo que la economía creció con fuerza durante 2026, pese al doble terremoto del pasado #24Jun y al ruido político. Berríos proyectó una expansión mucho mayor para el próximo año gracias a las bases sentad",
-   "fuente": "Instagram",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9majQweGhTT1pqMTA2R2tsenMybUkzeVJzOGZUQnFlM1JWcnM2N191a3pKZm5OZHhVUEtSVmlPVDNFc0x4c0Q2R0ZhWFhhWGE5Z0htYXl3?oc=5",
-   "fecha": "2026-12-31T00:03+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Política económica",
-   "relacionados": []
-  },
   {
    "id": "4b5ba750b692",
    "titulo": "Colombia busca exportar pollo y huevos a EE. UU. y Venezuela",
@@ -1607,27 +1607,29 @@
  ],
  "cuota": {
   "fecha": "2026-12-31",
-  "llamadas": 2,
-  "notas": 10
+  "llamadas": 3,
+  "notas": 15
  },
  "ultima": {
-  "hora": "2026-12-31T01:35+00:00",
-  "titulares": 314,
-  "nuevos": 23,
+  "hora": "2026-12-31T02:31+00:00",
+  "titulares": 316,
+  "nuevos": 16,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "01:35:34 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "01:35:34 314 titulares recientes; 23 nuevos a evaluar; 7 pendientes",
-   "01:35:34 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "01:35:41 Titular (9): La canadiense New Stratus acordó explotar dos campos petrolíferos en Venezuela",
-   "01:35:41 Titular (8): Ítalo Atencio: Modalidad de «compra ahora y paga después» alcanzó el 40% de las ventas en ",
-   "01:35:42 Titular (7): CAF asegura que nueva etapa de cooperación con Venezuela impulsará inversiones",
-   "01:35:42 Titular (7): Delcy Rodríguez: gira petrolera de 2026 sin reconocimiento pleno",
-   "01:35:42 Titular (7): Profranquicias prevé llegada de empresas y marcas extranjeras a Venezuela en 2027 – Notici"
+   "02:31:35 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "02:31:35 Fuente con problema: GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "02:31:35 316 titulares recientes; 16 nuevos a evaluar; 10 pendientes",
+   "02:31:35 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "02:31:42 Titular (9): Reforma del ISLR elimina el impuesto a los grandes patrimonios",
+   "02:31:42 Titular (7): Petróleo tendría exceso de oferta en 2027, pero la tensión geopolítica amenaza con elevar ",
+   "02:31:42 Titular (7): Venezuela supera las 33 mil toneladas en exportaciones pesqueras durante 2026",
+   "02:31:43 Titular (6): Venezuela marca distancia de Cuba tras años de alianza política y económica",
+   "02:31:43 Titular (6): #EnVideo📹| El economista Agustín Berríos sostuvo que la economía creció con fuerza durante"
   ]
  }
 }
