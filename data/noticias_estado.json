@@ -1,12 +1,5 @@
 {
  "vistos": {
-  "ee46d0fc0910": "2026-12-28T06:13+00:00",
-  "9de7be2f76d8": "2026-12-28T06:13+00:00",
-  "caa4dee15570": "2026-12-28T06:13+00:00",
-  "8d7d43174f51": "2026-12-28T06:13+00:00",
-  "9f8407a6d8f5": "2026-12-28T06:13+00:00",
-  "15317b8356e9": "2026-12-28T06:13+00:00",
-  "a377b6fcd1e8": "2026-12-28T06:13+00:00",
   "532868260adc": "2026-12-28T07:47+00:00",
   "c169e76a7970": "2026-12-28T07:47+00:00",
   "46a869826384": "2026-12-28T07:47+00:00",
@@ -1568,27 +1561,31 @@
   "70e3ea898134": "2027-01-01T05:30+00:00",
   "433da5761eca": "2027-01-01T05:30+00:00",
   "535e1a13e385": "2027-01-01T05:30+00:00",
-  "527a7167e607": "2027-01-01T05:30+00:00"
+  "527a7167e607": "2027-01-01T05:30+00:00",
+  "6061b831d3f4": "2027-01-01T06:25+00:00",
+  "c4cf24c1d733": "2027-01-01T06:25+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2027-01-01",
-  "llamadas": 6,
+  "llamadas": 7,
   "notas": 15
  },
  "ultima": {
-  "hora": "2027-01-01T05:30+00:00",
-  "titulares": 272,
-  "nuevos": 11,
+  "hora": "2027-01-01T06:25+00:00",
+  "titulares": 252,
+  "nuevos": 2,
   "redactadas": 0,
   "avisos": 0,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "05:30:35 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "05:30:35 272 titulares recientes; 11 nuevos a evaluar; 0 pendientes",
-   "05:30:35 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "06:25:21 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "06:25:21 Fuente con problema: GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "06:25:21 252 titulares recientes; 2 nuevos a evaluar; 0 pendientes",
+   "06:25:21 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
