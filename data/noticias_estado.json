@@ -1,18 +1,5 @@
 {
  "vistos": {
-  "bd424d0e3f39": "2026-12-28T10:50+00:00",
-  "6b198076355d": "2026-12-28T10:50+00:00",
-  "7e69d79d31ab": "2026-12-28T10:50+00:00",
-  "85fb4b08f3a3": "2026-12-28T10:50+00:00",
-  "6aad0e115bba": "2026-12-28T10:50+00:00",
-  "0bb902a9df87": "2026-12-28T10:50+00:00",
-  "4c839243e7e1": "2026-12-28T10:50+00:00",
-  "dae83bc6f7e8": "2026-12-28T10:50+00:00",
-  "37dd34d3ee30": "2026-12-28T10:50+00:00",
-  "c6a9851894bd": "2026-12-28T10:50+00:00",
-  "b915126fa58a": "2026-12-28T10:50+00:00",
-  "495f06d72e4b": "2026-12-28T10:50+00:00",
-  "742b425b5bf8": "2026-12-28T10:50+00:00",
   "7a29d779e7ed": "2026-12-28T11:45+00:00",
   "6984123a597b": "2026-12-28T11:45+00:00",
   "abe636ff2cfe": "2026-12-28T11:45+00:00",
@@ -1572,28 +1559,36 @@
   "76c8d2367608": "2027-01-01T10:33+00:00",
   "1c0dd1e1e0fa": "2027-01-01T10:33+00:00",
   "dea91e13a97b": "2027-01-01T10:33+00:00",
-  "53ce4458fdbe": "2027-01-01T10:33+00:00"
+  "53ce4458fdbe": "2027-01-01T10:33+00:00",
+  "b3ad3413f6bf": "2027-01-01T11:28+00:00",
+  "4f23fb35cee5": "2027-01-01T11:28+00:00",
+  "968f06869557": "2027-01-01T11:28+00:00",
+  "c716d5444a86": "2027-01-01T11:28+00:00",
+  "75939223a272": "2027-01-01T11:28+00:00",
+  "14a3b5513e9f": "2027-01-01T11:28+00:00",
+  "8d6db6403595": "2027-01-01T11:28+00:00",
+  "c09257e08762": "2027-01-01T11:28+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2027-01-01",
-  "llamadas": 12,
-  "notas": 20
+  "llamadas": 13,
+  "notas": 21
  },
  "ultima": {
-  "hora": "2027-01-01T10:33+00:00",
-  "titulares": 263,
-  "nuevos": 9,
+  "hora": "2027-01-01T11:28+00:00",
+  "titulares": 261,
+  "nuevos": 8,
   "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "10:33:25 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "10:33:25 263 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
-   "10:33:25 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "10:33:34 Titular (7): Delcy Rodríguez proclama la convivencia en Venezuela y promete duplicar el PIB en cinco añ"
+   "11:28:25 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "11:28:25 261 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
+   "11:28:25 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "11:28:32 Titular (8): Seniat fija calendario 2027 de aporte a pensiones según RIF"
   ]
  }
 }

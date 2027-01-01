@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T10:33+00:00",
+ "generado": "2027-01-01T11:28+00:00",
  "notas": [
   {
    "id": "f99812afe9ab",
@@ -27,6 +27,20 @@
    "url": "https://www.20minutos.es/internacional/petroleo-venezolano-era-post-maduro-como-controla-eeuu-su-produccion-cuanto-dinero-deja-gobierno-delcy-rodriguez_7079076_0.html",
    "publicado": "2027-01-01T07:16+00:00",
    "generado": "2027-01-01T07:45+00:00",
+   "otros": []
+  },
+  {
+   "id": "75939223a272",
+   "tipo": "titular",
+   "titular": "Seniat fija calendario 2027 de aporte a pensiones según RIF",
+   "original": "Seniat fija calendario 2027 de aporte a pensiones según RIF",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 8,
+   "fuente": "Tenemos Noticias",
+   "url": "https://tenemosnoticias.com/nacionales/clasificadas-tenemosnoticias-com/seniat-fija-calendario-2027-de-aporte-a-pensiones-segun-rif/",
+   "publicado": "2027-01-01T04:43+00:00",
+   "generado": "2027-01-01T11:28+00:00",
    "otros": []
   },
   {
@@ -4247,20 +4261,6 @@
    "url": "https://www.diariolechero.cl/noticia/actualidad/2026/12/exportaciones-lacteas-equivalente-suben-87-hasta-noviembre",
    "publicado": "2026-12-28T21:01+00:00",
    "generado": "2026-12-29T14:29+00:00",
-   "otros": []
-  },
-  {
-   "id": "7d7c853646c2",
-   "tipo": "titular",
-   "titular": "Gobierno espera sumar más de 600 MW al sistema eléctrico a comienzos de 2027",
-   "original": "Gobierno espera sumar más de 600 MW al sistema eléctrico a comienzos de 2027",
-   "resumen": "Gobierno espera sumar mas de 600 MW al sistema eléctrico en enero de 2027 con apoyo de empresas extranjeras.",
-   "categoria": "Petróleo y energía",
-   "puntaje": 7,
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/gobierno-espera-sumar-mas-de-600-mw-al-sistema-electrico/",
-   "publicado": "2026-12-28T20:51+00:00",
-   "generado": "2026-12-28T21:22+00:00",
    "otros": []
   }
  ]
