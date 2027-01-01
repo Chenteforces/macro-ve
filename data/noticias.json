@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T13:15+00:00",
+ "generado": "2027-01-01T14:11+00:00",
  "notas": [
   {
    "id": "f99812afe9ab",
@@ -41,6 +41,20 @@
    "url": "https://tenemosnoticias.com/nacionales/clasificadas-tenemosnoticias-com/seniat-fija-calendario-2027-de-aporte-a-pensiones-segun-rif/",
    "publicado": "2027-01-01T04:43+00:00",
    "generado": "2027-01-01T11:28+00:00",
+   "otros": []
+  },
+  {
+   "id": "3f11401ad133",
+   "tipo": "titular",
+   "titular": "Presidenta Rodríguez ofreció balance de su gestión en su mensaje a la nación de Fin de Año",
+   "original": "Presidenta Rodríguez ofreció balance de su gestión en su mensaje a la nación de Fin de Año",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 6,
+   "fuente": "La Prensa de Monagas",
+   "url": "https://laprensademonagas.com/presidenta-rodriguez-ofrecio-balance-de-su-gestion-en-su-mensaje-a-la-nacion-de-fin-de-ano/",
+   "publicado": "2027-01-01T03:55+00:00",
+   "generado": "2027-01-01T14:11+00:00",
    "otros": []
   },
   {
@@ -4245,23 +4259,6 @@
    "publicado": "2026-12-28T21:27+00:00",
    "generado": "2026-12-29T04:58+00:00",
    "otros": []
-  },
-  {
-   "id": "5b4b08e27637",
-   "tipo": "titular",
-   "titular": "Venezuela lidera la proyección de crecimiento económico en Latinoamérica para 2026 según la Cepal",
-   "original": "Venezuela lidera la proyección de crecimiento económico en Latinoamérica para 2026 según la Cepal",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 8,
-   "fuente": "Noticias24hrs.com.ve",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZU5Zb2ZlWWpXNGZSdUJOTE1SYWlNaHFYQXQ5dUk4RzgtYXJySUNwc2RnX2Jnd2FmYUFmczRfY3ZLYXk5QVhJR1FfZkNOZmt0S1UwNG1ybnpLZnI5V0YtNk1MMXdfRWpaMThHekNBOHdvQkRLTVJsSUx4TlkzNkRaRlA0S1d3ZFFYakhXa3JzU0dhYnktaHhyc3RnSzZ3ZjFtVnRVWXRnRUdZNXQ5Y3JUWVJ3cHUyX3NJX2xnZGNrcUR4eDRXdjliR2hPRQ?oc=5",
-   "publicado": "2026-12-28T21:20+00:00",
-   "generado": "2026-12-29T06:23+00:00",
-   "otros": [
-    "Venezuela lidera las proyecciones de crecimiento económico de la Cepal para 2026 (El Cooperante)",
-    "Venezuela lidera crecimiento regional en 2026 según Cepal (El Periódico de Monagas)"
-   ]
   }
  ]
 }
