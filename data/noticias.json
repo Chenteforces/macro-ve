@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T21:09+00:00",
+ "generado": "2027-01-01T21:48+00:00",
  "notas": [
   {
    "id": "05332632ac5b",
@@ -83,6 +83,20 @@
    "url": "https://elcooperante.com/cavecom-e-apunta-a-un-2027-de-expansion-impulsado-por-el-delivery-y-el-credito-digital/",
    "publicado": "2027-01-01T17:59+00:00",
    "generado": "2027-01-01T19:01+00:00",
+   "otros": []
+  },
+  {
+   "id": "a1f6cf9266e6",
+   "tipo": "titular",
+   "titular": "Venezuela superó meta de producción de petróleo para 2026",
+   "original": "Venezuela superó meta de producción de petróleo para 2026",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "Extra News Mundo",
+   "url": "https://extranewsmundo.com/venezuela-petroleo-produccion-2026-pdvsa/",
+   "publicado": "2027-01-01T17:30+00:00",
+   "generado": "2027-01-01T21:48+00:00",
    "otros": []
   },
   {
@@ -4244,20 +4258,6 @@
    "url": "https://albertonews.com/principales/la-dea-traslada-a-florida-a-empresario-socio-de-alex-saab-acusado-de-lavar-dinero-de-sobornos-venezolanos/",
    "publicado": "2026-12-29T10:30+00:00",
    "generado": "2026-12-29T13:40+00:00",
-   "otros": []
-  },
-  {
-   "id": "5305a7b72a02",
-   "tipo": "titular",
-   "titular": "BNC en línea: BNCNET, pago móvil y cuentas en divisas",
-   "original": "BNC en línea: BNCNET, pago móvil y cuentas en divisas",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 6,
-   "fuente": "El Nacional",
-   "url": "https://www.elnacional.com/tecnoguia/fichas/bnc/",
-   "publicado": "2026-12-29T10:03+00:00",
-   "generado": "2026-12-29T10:48+00:00",
    "otros": []
   }
  ]

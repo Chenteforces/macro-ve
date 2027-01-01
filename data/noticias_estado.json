@@ -1,7 +1,5 @@
 {
  "vistos": {
-  "e93313c14547": "2026-12-28T21:22+00:00",
-  "7d7c853646c2": "2026-12-28T21:22+00:00",
   "50ae43c1bdff": "2026-12-28T22:11+00:00",
   "9923dfc66dff": "2026-12-28T22:11+00:00",
   "8993a746fd00": "2026-12-28T22:11+00:00",
@@ -1512,28 +1510,33 @@
   "a3c44ba6a023": "2027-01-01T21:09+00:00",
   "05332632ac5b": "2027-01-01T21:09+00:00",
   "dc277fa9647a": "2027-01-01T21:09+00:00",
-  "529cff47cf87": "2027-01-01T21:09+00:00"
+  "529cff47cf87": "2027-01-01T21:09+00:00",
+  "1f2ee929d27c": "2027-01-01T21:48+00:00",
+  "c213d4e91e95": "2027-01-01T21:48+00:00",
+  "7621e045e0c8": "2027-01-01T21:48+00:00",
+  "99d6526fbe01": "2027-01-01T21:48+00:00",
+  "a1f6cf9266e6": "2027-01-01T21:48+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2027-01-01",
-  "llamadas": 25,
-  "notas": 48
+  "llamadas": 26,
+  "notas": 49
  },
  "ultima": {
-  "hora": "2027-01-01T21:09+00:00",
-  "titulares": 270,
-  "nuevos": 11,
+  "hora": "2027-01-01T21:48+00:00",
+  "titulares": 267,
+  "nuevos": 5,
   "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "21:09:18 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "21:09:18 270 titulares recientes; 11 nuevos a evaluar; 0 pendientes",
-   "21:09:18 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "21:09:25 Titular (6): Tarifa del transporte público urbano sube a Bs. 265 desde el 1° de enero"
+   "21:48:33 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "21:48:33 267 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
+   "21:48:34 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "21:48:40 Titular (9): Venezuela superó meta de producción de petróleo para 2026"
   ]
  }
 }
