@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "d56c60d2fb46": "2026-12-27T23:49+00:00",
-  "974f8726c45c": "2026-12-27T23:49+00:00",
-  "45d3512e5be5": "2026-12-27T23:49+00:00",
-  "774782de5732": "2026-12-27T23:49+00:00",
-  "b6aeffe72394": "2026-12-27T23:49+00:00",
-  "179e7d5756eb": "2026-12-27T23:49+00:00",
-  "8d16a64a0f16": "2026-12-27T23:49+00:00",
-  "c954be8e7e77": "2026-12-27T23:49+00:00",
   "afe400c99184": "2026-12-28T00:55+00:00",
   "7c3136ac029b": "2026-12-28T00:55+00:00",
   "5f1fd3bbe821": "2026-12-28T00:55+00:00",
@@ -1522,32 +1514,39 @@
   "bf5d62fd1aa7": "2026-12-31T23:17+00:00",
   "5dcedb2b390c": "2026-12-31T23:17+00:00",
   "ec7f004a04b6": "2026-12-31T23:17+00:00",
-  "1a441e4a61f7": "2026-12-31T23:17+00:00"
+  "1a441e4a61f7": "2026-12-31T23:17+00:00",
+  "bf4f661ea1b0": "2027-01-01T00:02+00:00",
+  "f90b1621ed43": "2027-01-01T00:02+00:00",
+  "65a34cff8a57": "2027-01-01T00:02+00:00",
+  "b2d877e95f76": "2027-01-01T00:02+00:00",
+  "47b4751301a7": "2027-01-01T00:02+00:00",
+  "03bf1c7385ab": "2027-01-01T00:02+00:00",
+  "45079f8e8347": "2027-01-01T00:02+00:00",
+  "633914de1da3": "2027-01-01T00:02+00:00",
+  "c6169fe6344f": "2027-01-01T00:02+00:00"
  },
  "pendientes": [],
  "cuota": {
-  "fecha": "2026-12-31",
-  "llamadas": 29,
-  "notas": 108
+  "fecha": "2027-01-01",
+  "llamadas": 1,
+  "notas": 3
  },
  "ultima": {
-  "hora": "2026-12-31T23:17+00:00",
-  "titulares": 277,
-  "nuevos": 22,
-  "redactadas": 5,
+  "hora": "2027-01-01T00:02+00:00",
+  "titulares": 275,
+  "nuevos": 9,
+  "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "23:17:40 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "23:17:40 277 titulares recientes; 22 nuevos a evaluar; 2 pendientes",
-   "23:17:40 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "23:17:47 Titular (9): #Claves: Los aspectos más relevantes de la reforma del ISLR publicada en Gaceta Oficial",
-   "23:17:47 Titular (8): Abastecimiento| “Venezuela alcanzó el mayor crecimiento de América Latina con un 6.5%”: Pr",
-   "23:17:47 Titular (6): ÚLTIMA HORA | Economía, electricidad, vivienda, salarios y regreso de venezolanos: Preside",
-   "23:17:48 Titular (6): La inseguridad golpea al crecimiento económico, consumo e inflación",
-   "23:17:48 Titular (6): Gobierno anuncia incorporación de 200 MW de generación eléctrica para enero de 2027"
+   "00:02:14 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "00:02:14 275 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
+   "00:02:14 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "00:02:20 Titular (7): #EnVideo📹| El presidente de la Cámara Venezolana de Comercio Electrónico (CAVECOM-e), Rich",
+   "00:02:20 Titular (6): Venezuela proyecta ampliar la exportación pesquera con atún, el cangrejo azul y macroalgas",
+   "00:02:20 Titular (6): Sistema Patria pagó el complemento del Ingreso Integral de diciembre a jubilados"
   ]
  }
 }
