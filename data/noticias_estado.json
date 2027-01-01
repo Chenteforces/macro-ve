@@ -1,19 +1,5 @@
 {
  "vistos": {
-  "324102e24558": "2026-12-28T09:56+00:00",
-  "855bc394df46": "2026-12-28T09:56+00:00",
-  "f0cf95e65173": "2026-12-28T09:56+00:00",
-  "51b018b5aef5": "2026-12-28T09:56+00:00",
-  "517c74b64a61": "2026-12-28T09:56+00:00",
-  "e4a1033b8697": "2026-12-28T09:56+00:00",
-  "fb31b3ea3b47": "2026-12-28T09:56+00:00",
-  "0ce279b8f7af": "2026-12-28T09:56+00:00",
-  "0b0d661bec0f": "2026-12-28T09:56+00:00",
-  "9e01421d7d84": "2026-12-28T09:56+00:00",
-  "1349f80f56ef": "2026-12-28T09:56+00:00",
-  "d3076028b540": "2026-12-28T09:56+00:00",
-  "7ebf535813a5": "2026-12-28T09:56+00:00",
-  "b472a2caeac7": "2026-12-28T09:56+00:00",
   "bd424d0e3f39": "2026-12-28T10:50+00:00",
   "6b198076355d": "2026-12-28T10:50+00:00",
   "7e69d79d31ab": "2026-12-28T10:50+00:00",
@@ -1577,30 +1563,37 @@
   "b7ecf80cf4fe": "2027-01-01T09:36+00:00",
   "2b30c4d7a499": "2027-01-01T09:36+00:00",
   "f0c19990a949": "2027-01-01T09:36+00:00",
-  "750d3960a59d": "2027-01-01T09:36+00:00"
+  "750d3960a59d": "2027-01-01T09:36+00:00",
+  "0832e40ddd57": "2027-01-01T10:33+00:00",
+  "36f537b4a194": "2027-01-01T10:33+00:00",
+  "076adacf9999": "2027-01-01T10:33+00:00",
+  "f99812afe9ab": "2027-01-01T10:33+00:00",
+  "edf162fa8845": "2027-01-01T10:33+00:00",
+  "76c8d2367608": "2027-01-01T10:33+00:00",
+  "1c0dd1e1e0fa": "2027-01-01T10:33+00:00",
+  "dea91e13a97b": "2027-01-01T10:33+00:00",
+  "53ce4458fdbe": "2027-01-01T10:33+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2027-01-01",
-  "llamadas": 11,
-  "notas": 19
+  "llamadas": 12,
+  "notas": 20
  },
  "ultima": {
-  "hora": "2027-01-01T09:36+00:00",
-  "titulares": 248,
-  "nuevos": 5,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2027-01-01T10:33+00:00",
+  "titulares": 263,
+  "nuevos": 9,
+  "redactadas": 1,
+  "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'PDVSA OR petróleo Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "09:36:14 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "09:36:14 Fuente con problema: GN 'PDVSA OR petróleo Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "09:36:14 248 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
-   "09:36:14 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "09:36:15 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try "
+   "10:33:25 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "10:33:25 263 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
+   "10:33:25 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "10:33:34 Titular (7): Delcy Rodríguez proclama la convivencia en Venezuela y promete duplicar el PIB en cinco añ"
   ]
  }
 }

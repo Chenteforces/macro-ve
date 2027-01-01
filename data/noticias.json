@@ -1,6 +1,20 @@
 {
- "generado": "2027-01-01T07:45+00:00",
+ "generado": "2027-01-01T10:33+00:00",
  "notas": [
+  {
+   "id": "f99812afe9ab",
+   "tipo": "titular",
+   "titular": "Delcy Rodríguez proclama la convivencia en Venezuela y promete duplicar el PIB en cinco años",
+   "original": "Delcy Rodríguez proclama la convivencia en Venezuela y promete duplicar el PIB en cinco años",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 7,
+   "fuente": "Canarias en Pleno",
+   "url": "https://www.canariasenpleno.com/delcy-rodriguez-discurso-fin-ano/",
+   "publicado": "2027-01-01T09:44+00:00",
+   "generado": "2027-01-01T10:33+00:00",
+   "otros": []
+  },
   {
    "id": "ab8f2f9d65d0",
    "tipo": "titular",
@@ -4247,20 +4261,6 @@
    "url": "https://finanzasdigital.com/gobierno-espera-sumar-mas-de-600-mw-al-sistema-electrico/",
    "publicado": "2026-12-28T20:51+00:00",
    "generado": "2026-12-28T21:22+00:00",
-   "otros": []
-  },
-  {
-   "id": "9a2859609a18",
-   "tipo": "titular",
-   "titular": "David Morán Bohórquez: ¿Cuánto petróleo produce realmente Venezuela?",
-   "original": "David Morán Bohórquez: ¿Cuánto petróleo produce realmente Venezuela?",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "LaPatilla.com",
-   "url": "https://lapatilla.com/2026/12/28/david-moran-bohorquez-cuanto-petroleo-produce-realmente-venezuela/",
-   "publicado": "2026-12-28T20:47+00:00",
-   "generado": "2026-12-28T22:55+00:00",
    "otros": []
   }
  ]
