@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T11:28+00:00",
+ "generado": "2027-01-01T13:15+00:00",
  "notas": [
   {
    "id": "f99812afe9ab",
@@ -448,6 +448,20 @@
    "otros": []
   },
   {
+   "id": "4ff520791dad",
+   "tipo": "titular",
+   "titular": "Planilla AR-I 2027 en Venezuela: quién la entrega antes del 15 de enero y qué cambia con la ley nueva",
+   "original": "Planilla AR-I 2027 en Venezuela: quién la entrega antes del 15 de enero y qué cambia con la ley nueva",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 7,
+   "fuente": "Criptoinforme",
+   "url": "https://criptoinforme.com/legal/planilla-ari-2027-venezuela-fecha-sueldo-ley-nueva/",
+   "publicado": "2026-12-31T19:01+00:00",
+   "generado": "2027-01-01T13:15+00:00",
+   "otros": []
+  },
+  {
    "id": "3974746dc987",
    "tipo": "titular",
    "titular": "Así cierra la jornada en el mercado de valores en la última semana de 2026",
@@ -559,6 +573,20 @@
    "url": "https://elcooperante.com/asobanca-emitio-alerta-preventiva-ante-aumento-de-ciberataques-y-suplantacion-con-ia/",
    "publicado": "2026-12-31T17:24+00:00",
    "generado": "2027-01-01T01:03+00:00",
+   "otros": []
+  },
+  {
+   "id": "efa9437b94a8",
+   "tipo": "titular",
+   "titular": "Embajador de Alemania destaca apertura institucional de Venezuela, alianzas con Siemens Energy y medidas de indultos al cierre de 2026",
+   "original": "Embajador de Alemania destaca apertura institucional de Venezuela, alianzas con Siemens Energy y medidas de indultos al cierre de 2026",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "Confirmado",
+   "url": "https://confirmado.com.ve/embajador-de-alemania-destaca-apertura-institucional-de-venezuela-alianzas-con-siemens-energy-y-medidas-de-indultos-al-cierre-de-2026/",
+   "publicado": "2026-12-31T17:20+00:00",
+   "generado": "2027-01-01T13:15+00:00",
    "otros": []
   },
   {
@@ -4234,34 +4262,6 @@
     "Venezuela lidera las proyecciones de crecimiento económico de la Cepal para 2026 (El Cooperante)",
     "Venezuela lidera crecimiento regional en 2026 según Cepal (El Periódico de Monagas)"
    ]
-  },
-  {
-   "id": "a81d723b2acd",
-   "tipo": "titular",
-   "titular": "Diputado Héctor Sulbarán perfila el 2027 como una oportunidad para estimular la inversión en Venezuela",
-   "original": "Diputado Héctor Sulbarán perfila el 2027 como una oportunidad para estimular la inversión en Venezuela",
-   "resumen": "El parlamentario destacó la necesidad de incorporar a las pequeñas y medianas empresas nacionales a las cadenas de valor, fortalecer los mecanismos de financiamiento y renovar la infraestructura eléctrica e industrial. T",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "El Nacional",
-   "url": "https://www.elnacional.com/2026/12/diputado-hector-sulbaran-perfila-el-2027-como-una-oportunidad-para-estimular-la-inversion-en-venezuela/",
-   "publicado": "2026-12-28T21:09+00:00",
-   "generado": "2026-12-28T23:37+00:00",
-   "otros": []
-  },
-  {
-   "id": "3f4d7060008a",
-   "tipo": "titular",
-   "titular": "Exportaciones lácteas equivalente suben 8,7% hasta noviembre",
-   "original": "Exportaciones lácteas equivalente suben 8,7% hasta noviembre",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 7,
-   "fuente": "Diario Lechero",
-   "url": "https://www.diariolechero.cl/noticia/actualidad/2026/12/exportaciones-lacteas-equivalente-suben-87-hasta-noviembre",
-   "publicado": "2026-12-28T21:01+00:00",
-   "generado": "2026-12-29T14:29+00:00",
-   "otros": []
   }
  ]
 }

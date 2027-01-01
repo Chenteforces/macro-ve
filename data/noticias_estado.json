@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "4c5a98ee9328": "2026-12-28T12:33+00:00",
-  "91c3f4785eb1": "2026-12-28T12:33+00:00",
-  "c3b3c9a43129": "2026-12-28T12:33+00:00",
-  "b0cb8140c429": "2026-12-28T12:33+00:00",
-  "ade703c01b57": "2026-12-28T12:33+00:00",
-  "6e14ec1d7d46": "2026-12-28T12:33+00:00",
-  "91ef1ec3a783": "2026-12-28T12:33+00:00",
-  "1642e58eadbb": "2026-12-28T12:33+00:00",
-  "fe5e6eb8c4ce": "2026-12-28T12:33+00:00",
-  "1c5076f375dd": "2026-12-28T12:33+00:00",
   "953ed099948d": "2026-12-28T13:48+00:00",
   "8cd4da18e09f": "2026-12-28T13:48+00:00",
   "607d69f99e4d": "2026-12-28T13:48+00:00",
@@ -1556,27 +1546,47 @@
   "c09257e08762": "2027-01-01T11:28+00:00",
   "0a685ce089e5": "2027-01-01T12:13+00:00",
   "128bc70909d6": "2027-01-01T12:13+00:00",
-  "7bd8d75de2dd": "2027-01-01T12:13+00:00"
+  "7bd8d75de2dd": "2027-01-01T12:13+00:00",
+  "7067a6640d6e": "2027-01-01T13:15+00:00",
+  "5f796fbdb287": "2027-01-01T13:15+00:00",
+  "eca7711bdabf": "2027-01-01T13:15+00:00",
+  "ae061a5d4bcc": "2027-01-01T13:15+00:00",
+  "60af9f43820a": "2027-01-01T13:15+00:00",
+  "3511b5eb0c90": "2027-01-01T13:15+00:00",
+  "37b0e006e972": "2027-01-01T13:15+00:00",
+  "ed53226665c4": "2027-01-01T13:15+00:00",
+  "25d88aec8de1": "2027-01-01T13:15+00:00",
+  "476e5c4ff0f0": "2027-01-01T13:15+00:00",
+  "8546c36dec4f": "2027-01-01T13:15+00:00",
+  "2c254bb149e3": "2027-01-01T13:15+00:00",
+  "b6755c7497d0": "2027-01-01T13:15+00:00",
+  "51039251e390": "2027-01-01T13:15+00:00",
+  "070f7ee50b09": "2027-01-01T13:15+00:00",
+  "4ff520791dad": "2027-01-01T13:15+00:00",
+  "753789046890": "2027-01-01T13:15+00:00",
+  "efa9437b94a8": "2027-01-01T13:15+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2027-01-01",
-  "llamadas": 14,
-  "notas": 21
+  "llamadas": 15,
+  "notas": 23
  },
  "ultima": {
-  "hora": "2027-01-01T12:13+00:00",
-  "titulares": 258,
-  "nuevos": 3,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2027-01-01T13:15+00:00",
+  "titulares": 267,
+  "nuevos": 18,
+  "redactadas": 2,
+  "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "12:13:28 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "12:13:28 258 titulares recientes; 3 nuevos a evaluar; 0 pendientes",
-   "12:13:28 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "13:15:28 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "13:15:28 267 titulares recientes; 18 nuevos a evaluar; 0 pendientes",
+   "13:15:28 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "13:15:37 Titular (7): Planilla AR-I 2027 en Venezuela: quién la entrega antes del 15 de enero y qué cambia con l",
+   "13:15:37 Titular (7): Embajador de Alemania destaca apertura institucional de Venezuela, alianzas con Siemens En"
   ]
  }
 }
