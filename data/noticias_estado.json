@@ -1,32 +1,5 @@
 {
  "vistos": {
-  "14b23b8825f4": "2026-12-28T19:57+00:00",
-  "ff4d771e7b69": "2026-12-28T19:57+00:00",
-  "6d2e0f6ca52e": "2026-12-28T19:57+00:00",
-  "2d6eedaac698": "2026-12-28T19:57+00:00",
-  "ca2330f6b80c": "2026-12-28T19:57+00:00",
-  "99fe72907f1c": "2026-12-28T19:57+00:00",
-  "7a2fff6ddd2f": "2026-12-28T19:57+00:00",
-  "f72af11368f0": "2026-12-28T19:57+00:00",
-  "fb13d2a13901": "2026-12-28T19:57+00:00",
-  "5a3ae39411d4": "2026-12-28T19:57+00:00",
-  "2f42102f2c1b": "2026-12-28T19:57+00:00",
-  "f67138b63937": "2026-12-28T19:57+00:00",
-  "26909adf43c0": "2026-12-28T19:57+00:00",
-  "5dee501f0f5e": "2026-12-28T19:57+00:00",
-  "305ef771c19b": "2026-12-28T19:57+00:00",
-  "fdef3207ef54": "2026-12-28T19:57+00:00",
-  "a709fc128e5d": "2026-12-28T19:57+00:00",
-  "e738efd8c643": "2026-12-28T19:57+00:00",
-  "c0ca1d119919": "2026-12-28T19:57+00:00",
-  "5041c826f01d": "2026-12-28T19:57+00:00",
-  "d98e73310c92": "2026-12-28T19:57+00:00",
-  "8d25add56117": "2026-12-28T19:57+00:00",
-  "b371906a7d3e": "2026-12-28T19:57+00:00",
-  "bc784e503fdf": "2026-12-28T19:57+00:00",
-  "c6f3e5e6ea79": "2026-12-28T19:57+00:00",
-  "1ee35723b4cd": "2026-12-28T19:57+00:00",
-  "69917b1718e2": "2026-12-28T19:57+00:00",
   "b330b6ba2983": "2026-12-28T20:38+00:00",
   "758b372aed44": "2026-12-28T20:38+00:00",
   "56ac52bb8cff": "2026-12-28T20:38+00:00",
@@ -1537,45 +1510,42 @@
   "0603b7f90841": "2027-01-01T19:45+00:00",
   "23f9c5355bca": "2027-01-01T19:45+00:00",
   "8e04e306915f": "2027-01-01T19:45+00:00",
-  "3c556a8d4b3b": "2027-01-01T19:45+00:00"
+  "3c556a8d4b3b": "2027-01-01T19:45+00:00",
+  "4ab978623492": "2027-01-01T20:22+00:00",
+  "e3eb37cff248": "2027-01-01T20:22+00:00",
+  "73be7ab65215": "2027-01-01T20:22+00:00",
+  "88c4ada25f94": "2027-01-01T20:22+00:00",
+  "e95886e33411": "2027-01-01T20:22+00:00",
+  "66f9b5cc1dc9": "2027-01-01T20:22+00:00",
+  "9f28b24d59e1": "2027-01-01T20:22+00:00",
+  "dc70b80448c6": "2027-01-01T20:22+00:00",
+  "a5c9b7a4a628": "2027-01-01T20:22+00:00",
+  "03bb9f8c453b": "2027-01-01T20:22+00:00",
+  "516b10977b68": "2027-01-01T20:22+00:00",
+  "95b247028029": "2027-01-01T20:22+00:00",
+  "b1aea60f95a7": "2027-01-01T20:22+00:00"
  },
- "pendientes": [
-  {
-   "id": "d069dfc59409",
-   "titulo": "Riesgos del mercado en 2027: IA y petróleo a 30 dólares",
-   "fuente": "Criptotendencias",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWEdyR1o4b25mNkY3WjlMbDNIS092MnRGUUdPUHEwZmgwRmYyWXpuMUdfd3N6MmtsUlRqNzZwR3FiQnR3ajZwZ1ctRWNyOWxwQy1zRXJyWkZFNE9qM0xieExxX21iUk05eG5faDMxUlYwelkxeWxWRDhjMGFzLUFxNQ?oc=5",
-   "fecha": "2027-01-01T18:54+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Petróleo y energía",
-   "relacionados": []
-  }
- ],
+ "pendientes": [],
  "cuota": {
   "fecha": "2027-01-01",
-  "llamadas": 23,
-  "notas": 45
+  "llamadas": 24,
+  "notas": 47
  },
  "ultima": {
-  "hora": "2027-01-01T19:45+00:00",
-  "titulares": 282,
-  "nuevos": 22,
-  "redactadas": 5,
+  "hora": "2027-01-01T20:22+00:00",
+  "titulares": 281,
+  "nuevos": 13,
+  "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "19:45:27 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "19:45:27 282 titulares recientes; 22 nuevos a evaluar; 0 pendientes",
-   "19:45:27 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "19:45:34 Titular (10): Datos clave: Repsol acuerda desarrollar bloques en Venezuela, completa un plan de casi €3 ",
-   "19:45:35 Titular (9): Venezuela lidera las proyecciones de crecimiento económico en Latinoamérica para 2027 con ",
-   "19:45:35 Titular (9): Entra en vigencia nueva forma de calcular la unidad tributaria",
-   "19:45:35 Titular (7): Docentes venezolanos terminaron 2026 con salarios inferiores a un dólar y más de 50 manife",
-   "19:45:36 Titular (7): Farmacéuticas venezolanas podrán solicitar licencias para sustancias controladas desde el "
+   "20:22:51 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "20:22:51 281 titulares recientes; 13 nuevos a evaluar; 1 pendientes",
+   "20:22:51 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "20:22:58 Titular (9): Venezuela igualó récord como el segundo proveedor petrolero de Estados Unidos",
+   "20:22:58 Titular (6): Riesgos del mercado en 2027: IA y petróleo a 30 dólares"
   ]
  }
 }
