@@ -1,12 +1,5 @@
 {
  "vistos": {
-  "cdbc362646c2": "2026-12-28T05:03+00:00",
-  "f5c91ccf347a": "2026-12-28T05:03+00:00",
-  "2cbe058be37e": "2026-12-28T05:03+00:00",
-  "e0d51793295d": "2026-12-28T05:03+00:00",
-  "e2e05f20ebeb": "2026-12-28T05:03+00:00",
-  "a216d3bfdd41": "2026-12-28T05:03+00:00",
-  "73ba9d9c0a20": "2026-12-28T05:03+00:00",
   "ee46d0fc0910": "2026-12-28T06:13+00:00",
   "9de7be2f76d8": "2026-12-28T06:13+00:00",
   "caa4dee15570": "2026-12-28T06:13+00:00",
@@ -1564,29 +1557,38 @@
   "2014171484a7": "2027-01-01T04:29+00:00",
   "bd7cd3569f76": "2027-01-01T04:29+00:00",
   "aa4cab9ee6ec": "2027-01-01T04:29+00:00",
-  "a231e7b87d38": "2027-01-01T04:29+00:00"
+  "a231e7b87d38": "2027-01-01T04:29+00:00",
+  "a43ffdf0d955": "2027-01-01T05:30+00:00",
+  "bc313ebedec0": "2027-01-01T05:30+00:00",
+  "cfb6650b1276": "2027-01-01T05:30+00:00",
+  "dc432b071a08": "2027-01-01T05:30+00:00",
+  "15bc22972a40": "2027-01-01T05:30+00:00",
+  "380d50dd87e0": "2027-01-01T05:30+00:00",
+  "26481bcf0030": "2027-01-01T05:30+00:00",
+  "70e3ea898134": "2027-01-01T05:30+00:00",
+  "433da5761eca": "2027-01-01T05:30+00:00",
+  "535e1a13e385": "2027-01-01T05:30+00:00",
+  "527a7167e607": "2027-01-01T05:30+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2027-01-01",
-  "llamadas": 5,
+  "llamadas": 6,
   "notas": 15
  },
  "ultima": {
-  "hora": "2027-01-01T04:29+00:00",
-  "titulares": 281,
-  "nuevos": 9,
-  "redactadas": 2,
-  "avisos": 1,
+  "hora": "2027-01-01T05:30+00:00",
+  "titulares": 272,
+  "nuevos": 11,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "04:29:23 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "04:29:23 281 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
-   "04:29:23 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "04:29:30 Titular (7): Inflación de diciembre: estiman que el IPC rondaría el 1,5%, el menor registro para ese me",
-   "04:29:30 Titular (6): Delcy Rodríguez afirma que «la recuperación económica es imparable» y fija metas para 2027"
+   "05:30:35 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "05:30:35 272 titulares recientes; 11 nuevos a evaluar; 0 pendientes",
+   "05:30:35 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
