@@ -1,15 +1,5 @@
 {
  "vistos": {
-  "d7b0935df751": "2026-12-28T23:37+00:00",
-  "e969b181e914": "2026-12-28T23:37+00:00",
-  "c4618e02b535": "2026-12-28T23:37+00:00",
-  "9951d184cb85": "2026-12-28T23:37+00:00",
-  "f5a8ff3cf42a": "2026-12-28T23:37+00:00",
-  "2208583e1ba5": "2026-12-28T23:37+00:00",
-  "5b972060635b": "2026-12-28T23:37+00:00",
-  "dd4bcbd4b756": "2026-12-28T23:37+00:00",
-  "e71708a0c828": "2026-12-28T23:37+00:00",
-  "c5d7182ab9bb": "2026-12-28T23:37+00:00",
   "a4fffad4bee0": "2026-12-29T00:33+00:00",
   "317e811a745f": "2026-12-29T00:33+00:00",
   "0b7dadb1be25": "2026-12-29T00:33+00:00",
@@ -1471,44 +1461,47 @@
   "f6964a25deaa": "2027-01-01T22:33+00:00",
   "e161ec43292e": "2027-01-01T22:33+00:00",
   "d3f67b2fa6e4": "2027-01-01T22:33+00:00",
-  "b7c9c0c6ed16": "2027-01-01T22:33+00:00"
+  "b7c9c0c6ed16": "2027-01-01T22:33+00:00",
+  "bea252d2b270": "2027-01-01T23:52+00:00",
+  "5107788c55b9": "2027-01-01T23:52+00:00",
+  "76149761d760": "2027-01-01T23:52+00:00",
+  "b572bb3bf56b": "2027-01-01T23:52+00:00",
+  "a3a6491c0bfd": "2027-01-01T23:52+00:00",
+  "dbde88d4283d": "2027-01-01T23:52+00:00",
+  "ac6e8d75b659": "2027-01-01T23:52+00:00",
+  "3943d11776da": "2027-01-01T23:52+00:00",
+  "fb9293bb9a02": "2027-01-01T23:52+00:00",
+  "995d1e8a1c41": "2027-01-01T23:52+00:00",
+  "c1759b0acfdd": "2027-01-01T23:52+00:00",
+  "e2dfc7e11a90": "2027-01-01T23:52+00:00",
+  "c4af75500c46": "2027-01-01T23:52+00:00",
+  "461b78e72a62": "2027-01-01T23:52+00:00",
+  "1ff1f25ebddd": "2027-01-01T23:52+00:00",
+  "136dba350da5": "2027-01-01T23:52+00:00",
+  "023926d6258e": "2027-01-01T23:52+00:00",
+  "58ad62c3d42a": "2027-01-01T23:52+00:00",
+  "c180137c8d3f": "2027-01-01T23:52+00:00",
+  "45f8a9b22a0b": "2027-01-01T23:52+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2027-01-01",
-  "llamadas": 27,
+  "llamadas": 28,
   "notas": 51
  },
  "ultima": {
-  "hora": "2027-01-01T23:16+00:00",
-  "titulares": 20,
-  "nuevos": 0,
+  "hora": "2027-01-01T23:52+00:00",
+  "titulares": 260,
+  "nuevos": 20,
   "redactadas": 0,
   "avisos": 0,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'economía Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN 'BCV Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN 'PDVSA OR petróleo Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN 'inflación Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN 'Venezuela bancos OR crédito OR encaje': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN 'Venezuela exportaciones OR importaciones OR aranceles': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN 'Venezuela inversión OR empresas OR SENIAT': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "23:17:19 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "23:17:19 Fuente con problema: GN 'economía Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "23:17:19 Fuente con problema: GN 'BCV Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "23:17:19 Fuente con problema: GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "23:17:19 Fuente con problema: GN 'PDVSA OR petróleo Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "23:17:19 Fuente con problema: GN 'inflación Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "23:17:19 Fuente con problema: GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "23:17:19 Fuente con problema: GN 'Venezuela bancos OR crédito OR encaje': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "23:17:19 Fuente con problema: GN 'Venezuela exportaciones OR importaciones OR aranceles': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "23:17:19 Fuente con problema: GN 'Venezuela inversión OR empresas OR SENIAT': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "23:17:19 20 titulares recientes; 0 nuevos a evaluar; 0 pendientes"
+   "23:52:13 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "23:52:13 260 titulares recientes; 20 nuevos a evaluar; 0 pendientes",
+   "23:52:13 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
