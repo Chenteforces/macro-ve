@@ -1,6 +1,34 @@
 {
- "generado": "2027-01-01T03:21+00:00",
+ "generado": "2027-01-01T04:29+00:00",
  "notas": [
+  {
+   "id": "a38fa719ce7c",
+   "tipo": "titular",
+   "titular": "Inflación de diciembre: estiman que el IPC rondaría el 1,5%, el menor registro para ese mes en una década",
+   "original": "Inflación de diciembre: estiman que el IPC rondaría el 1,5%, el menor registro para ese mes en una década",
+   "resumen": "",
+   "categoria": "Precios",
+   "puntaje": 7,
+   "fuente": "Noticias de Bariloche",
+   "url": "https://www.noticiasdebariloche.com.ar/inflacion-de-diciembre-estiman-que-el-ipc-rondaria-el-15-el-menor-registro-para-ese-mes-en-una-decada/",
+   "publicado": "2027-01-01T03:52+00:00",
+   "generado": "2027-01-01T04:29+00:00",
+   "otros": []
+  },
+  {
+   "id": "ff0b8f2068b2",
+   "tipo": "titular",
+   "titular": "Delcy Rodríguez afirma que «la recuperación económica es imparable» y fija metas para 2027",
+   "original": "Delcy Rodríguez afirma que «la recuperación económica es imparable» y fija metas para 2027",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 6,
+   "fuente": "El Informador Venezuela",
+   "url": "https://elinformadorve.com/31/12/2026/actualidad/delcy-rodriguez-afirma-que-la-recuperacion-economica-es-imparable-y-fija-metas-para-2027/",
+   "publicado": "2027-01-01T03:01+00:00",
+   "generado": "2027-01-01T04:29+00:00",
+   "otros": []
+  },
   {
    "id": "e0ff29dfebe9",
    "tipo": "titular",
@@ -4238,36 +4266,6 @@
    "otros": [
     "AVEX celebra retorno de Venezuela al SGP europeo rumbo a rebajas arancelarias (Finanzas Digital)"
    ]
-  },
-  {
-   "id": "83bdf008fac9",
-   "tipo": "titular",
-   "titular": "(VENEZUELA) PRESIDENTA PROMULGA LEY DE REMISIÓN Y AMNISTÍA TRIBUTRIA Y REFORMA DEL CÓDIGO IRGÁNICO TRIBUTARIO",
-   "original": "(VENEZUELA) PRESIDENTA PROMULGA LEY DE REMISIÓN Y AMNISTÍA TRIBUTRIA Y REFORMA DEL CÓDIGO IRGÁNICO TRIBUTARIO",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 9,
-   "fuente": "Venezolana de Información",
-   "url": "https://venezolanadeinformacion.com/2026/12/venezuela-presidenta-promulga-ley-de-remision-y-amnistia-tributria-y-reforma-del-codigo-irganico-tributario/",
-   "publicado": "2026-12-28T20:14+00:00",
-   "generado": "2026-12-28T20:38+00:00",
-   "otros": [
-    "Delcy Rodríguez promulga Ley de Amnistía de Obligaciones Fiscales y reformas tributarias (Primera Edición Col)"
-   ]
-  },
-  {
-   "id": "52ca7c1aa973",
-   "tipo": "titular",
-   "titular": "Comercio en Valencia creció un 4,8 % durante 2026",
-   "original": "Comercio en Valencia creció un 4,8 % durante 2026",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "Mundo UR",
-   "url": "https://mundour.com/2026/12/28/comercio-en-valencia-crecio-un-48-durante-2026/",
-   "publicado": "2026-12-28T19:57+00:00",
-   "generado": "2026-12-28T20:38+00:00",
-   "otros": []
   }
  ]
 }

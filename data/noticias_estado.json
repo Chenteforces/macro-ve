@@ -1,9 +1,5 @@
 {
  "vistos": {
-  "afff0ebddcfd": "2026-12-28T03:54+00:00",
-  "4a671c83ff05": "2026-12-28T03:54+00:00",
-  "db1720e6e161": "2026-12-28T03:54+00:00",
-  "d68ace739d42": "2026-12-28T03:54+00:00",
   "cdbc362646c2": "2026-12-28T05:03+00:00",
   "f5c91ccf347a": "2026-12-28T05:03+00:00",
   "2cbe058be37e": "2026-12-28T05:03+00:00",
@@ -1559,31 +1555,38 @@
   "919e72f55b10": "2027-01-01T03:21+00:00",
   "95e45a4ebd67": "2027-01-01T03:21+00:00",
   "574a93002457": "2027-01-01T03:21+00:00",
-  "f6f8ed6803ea": "2027-01-01T03:21+00:00"
+  "f6f8ed6803ea": "2027-01-01T03:21+00:00",
+  "5c6429ba6686": "2027-01-01T04:29+00:00",
+  "9e3657ee7080": "2027-01-01T04:29+00:00",
+  "a38fa719ce7c": "2027-01-01T04:29+00:00",
+  "4e610424e6f9": "2027-01-01T04:29+00:00",
+  "ff0b8f2068b2": "2027-01-01T04:29+00:00",
+  "2014171484a7": "2027-01-01T04:29+00:00",
+  "bd7cd3569f76": "2027-01-01T04:29+00:00",
+  "aa4cab9ee6ec": "2027-01-01T04:29+00:00",
+  "a231e7b87d38": "2027-01-01T04:29+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2027-01-01",
-  "llamadas": 4,
-  "notas": 13
+  "llamadas": 5,
+  "notas": 15
  },
  "ultima": {
-  "hora": "2027-01-01T03:21+00:00",
-  "titulares": 283,
-  "nuevos": 16,
-  "redactadas": 4,
+  "hora": "2027-01-01T04:29+00:00",
+  "titulares": 281,
+  "nuevos": 9,
+  "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "03:22:01 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "03:22:01 283 titulares recientes; 16 nuevos a evaluar; 0 pendientes",
-   "03:22:01 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "03:22:08 Titular (9): #EnFotos📷| Presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, presentó ",
-   "03:22:08 Titular (8): Reestructuración de deuda e inflación marcan agenda de 2027",
-   "03:22:08 Titular (8): Cierra el 2026 con nueva Unidad Tributaria: Aquí los detalles",
-   "03:22:09 Titular (7): Delcy Rodríguez centra mensaje de fin de año en la economía e invita a migrantes a regresa"
+   "04:29:23 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "04:29:23 281 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
+   "04:29:23 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "04:29:30 Titular (7): Inflación de diciembre: estiman que el IPC rondaría el 1,5%, el menor registro para ese me",
+   "04:29:30 Titular (6): Delcy Rodríguez afirma que «la recuperación económica es imparable» y fija metas para 2027"
   ]
  }
 }
