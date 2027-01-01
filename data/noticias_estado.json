@@ -1,17 +1,5 @@
 {
  "vistos": {
-  "79350b9296ad": "2026-12-28T02:01+00:00",
-  "e8eae454aea1": "2026-12-28T02:01+00:00",
-  "10f1fe3ed92c": "2026-12-28T02:01+00:00",
-  "e9a3d7309dc3": "2026-12-28T02:01+00:00",
-  "3d1b8cf07be8": "2026-12-28T02:01+00:00",
-  "837083853ecf": "2026-12-28T02:01+00:00",
-  "006410b76661": "2026-12-28T02:01+00:00",
-  "97056b760e64": "2026-12-28T02:01+00:00",
-  "bdd90e0f8b3c": "2026-12-28T02:01+00:00",
-  "a47f78c112ba": "2026-12-28T02:01+00:00",
-  "3e8734f4a2a2": "2026-12-28T02:01+00:00",
-  "230a0e04ca16": "2026-12-28T02:01+00:00",
   "97d4dc31d2b1": "2026-12-28T02:52+00:00",
   "d3c550d3de2d": "2026-12-28T02:52+00:00",
   "bdc5ca49a003": "2026-12-28T02:52+00:00",
@@ -1534,30 +1522,54 @@
   "60a5499995de": "2027-01-01T01:03+00:00",
   "a8a422e40f4a": "2027-01-01T01:03+00:00",
   "15be7efd71ed": "2027-01-01T01:03+00:00",
-  "bd56fc55ee7e": "2027-01-01T01:03+00:00"
+  "bd56fc55ee7e": "2027-01-01T01:03+00:00",
+  "d8784ab04003": "2027-01-01T02:17+00:00",
+  "fea9a1a09dd7": "2027-01-01T02:17+00:00",
+  "43892cecda6b": "2027-01-01T02:17+00:00",
+  "f85fc3c43d8f": "2027-01-01T02:17+00:00",
+  "dd58078f6bfe": "2027-01-01T02:17+00:00",
+  "cd06b577664b": "2027-01-01T02:17+00:00",
+  "9ba64e273d87": "2027-01-01T02:17+00:00",
+  "38a49dce9807": "2027-01-01T02:17+00:00",
+  "565d0b63f00d": "2027-01-01T02:17+00:00",
+  "996a13c2c13d": "2027-01-01T02:17+00:00",
+  "79239742a57b": "2027-01-01T02:17+00:00",
+  "d68a7a5dfbb5": "2027-01-01T02:17+00:00",
+  "ac5d6f555292": "2027-01-01T02:17+00:00",
+  "31dfcf74f1a2": "2027-01-01T02:17+00:00",
+  "0a1d97d75f6d": "2027-01-01T02:17+00:00",
+  "727900d3ad15": "2027-01-01T02:17+00:00",
+  "9726ccaf85a5": "2027-01-01T02:17+00:00",
+  "09d4bfecd32c": "2027-01-01T02:17+00:00",
+  "e35c94157f0e": "2027-01-01T02:17+00:00",
+  "511fe43674a2": "2027-01-01T02:17+00:00",
+  "c121761bb826": "2027-01-01T02:17+00:00",
+  "dea6aac6f283": "2027-01-01T02:17+00:00",
+  "bdd857381400": "2027-01-01T02:17+00:00",
+  "38255e4c6844": "2027-01-01T02:17+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2027-01-01",
-  "llamadas": 2,
-  "notas": 6
+  "llamadas": 3,
+  "notas": 9
  },
  "ultima": {
-  "hora": "2027-01-01T01:03+00:00",
-  "titulares": 279,
-  "nuevos": 19,
+  "hora": "2027-01-01T02:17+00:00",
+  "titulares": 282,
+  "nuevos": 24,
   "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "01:03:30 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "01:03:30 279 titulares recientes; 19 nuevos a evaluar; 0 pendientes",
-   "01:03:30 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "01:03:37 Titular (7): #EnVideo📹| \"Nuestra meta es duplicar y triplicar el producto interno bruto (PIB) en 5 años",
-   "01:03:37 Titular (7): Asobanca emitió alerta preventiva ante aumento de ciberataques y suplantación con IA",
-   "01:03:38 Titular (7): Venezuela busca 660MW térmicos hasta marzo y evalúa nuevas líneas de transmisión"
+   "02:17:47 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "02:17:47 282 titulares recientes; 24 nuevos a evaluar; 0 pendientes",
+   "02:17:47 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "02:17:54 Titular (8): Encuesta privada proyecta 1,6% de inflación para diciembre y el Gobierno cerraría el año p",
+   "02:17:55 Titular (8): Reino Unido descarta intervenir en devolución de oro venezolano retenido en el Banco de In",
+   "02:17:55 Titular (6): Dólar BCV hoy, 31 de diciembre: Bs. 950,65 y USDT a 1.117,99"
   ]
  }
 }
