@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "532868260adc": "2026-12-28T07:47+00:00",
-  "c169e76a7970": "2026-12-28T07:47+00:00",
-  "46a869826384": "2026-12-28T07:47+00:00",
-  "efba71751a60": "2026-12-28T07:47+00:00",
-  "32f417dcae5d": "2026-12-28T07:47+00:00",
-  "dd2acef750d3": "2026-12-28T07:47+00:00",
-  "164567d00cce": "2026-12-28T07:47+00:00",
-  "9b6f5f9935a7": "2026-12-28T07:47+00:00",
   "324102e24558": "2026-12-28T09:56+00:00",
   "855bc394df46": "2026-12-28T09:56+00:00",
   "f0cf95e65173": "2026-12-28T09:56+00:00",
@@ -1577,33 +1569,30 @@
   "ab62daa3fd2a": "2027-01-01T07:45+00:00",
   "dfd4f0096a90": "2027-01-01T07:45+00:00",
   "89e15411093a": "2027-01-01T07:45+00:00",
-  "caa4dee15570": "2027-01-01T07:45+00:00"
+  "caa4dee15570": "2027-01-01T07:45+00:00",
+  "08538e10e6e5": "2027-01-01T08:37+00:00",
+  "3219a7dcdf3b": "2027-01-01T08:37+00:00",
+  "e77e3d13bb99": "2027-01-01T08:37+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2027-01-01",
-  "llamadas": 8,
+  "llamadas": 9,
   "notas": 19
  },
  "ultima": {
-  "hora": "2027-01-01T07:45+00:00",
-  "titulares": 230,
-  "nuevos": 14,
-  "redactadas": 4,
-  "avisos": 1,
+  "hora": "2027-01-01T08:37+00:00",
+  "titulares": 260,
+  "nuevos": 3,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'economía Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "07:45:50 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "07:45:50 Fuente con problema: GN 'economía Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "07:45:50 230 titulares recientes; 14 nuevos a evaluar; 0 pendientes",
-   "07:45:50 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "07:45:57 Titular (8): El petróleo venezolano en la era post-Maduro: cómo controla EEUU su producción y cuánto di",
-   "07:45:57 Titular (8): #EnVideo📹| Presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, comunicó ",
-   "07:45:57 Titular (7): ¿Los pensionados pagan ISLR en Venezuela con la ley nueva?",
-   "07:45:57 Titular (7): Cashea extiende sus beneficios para todo 2027: detalles"
+   "08:38:00 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "08:38:00 260 titulares recientes; 3 nuevos a evaluar; 0 pendientes",
+   "08:38:00 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
