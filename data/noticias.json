@@ -1,6 +1,36 @@
 {
- "generado": "2027-01-01T15:00+00:00",
+ "generado": "2027-01-01T16:42+00:00",
  "notas": [
+  {
+   "id": "219d60a3874b",
+   "tipo": "titular",
+   "titular": "Rodríguez: En 2027 habrá mejores ingresos para los trabajadores \"sin la corrosión de la inflación\"",
+   "original": "Rodríguez: En 2027 habrá mejores ingresos para los trabajadores \"sin la corrosión de la inflación\"",
+   "resumen": "",
+   "categoria": "Precios",
+   "puntaje": 7,
+   "fuente": "Banca y Negocios",
+   "url": "https://www.bancaynegocios.com/rodriguez-en-2027-habra-mejores-ingresos-para-los-trabajadores-sin-la-corrosion-de-la-inflacion/",
+   "publicado": "2027-01-01T16:16+00:00",
+   "generado": "2027-01-01T16:42+00:00",
+   "otros": [
+    "Presidenta Rodríguez promete ajustes salariales indexados y consolidar la recuperación eléctrica en 2027 (La Prensa de Monagas)"
+   ]
+  },
+  {
+   "id": "9f1e34be4c59",
+   "tipo": "titular",
+   "titular": "Venezuela estrena 2027 con la economía en crecimiento y el reto de mejorar la electricidad y el salario",
+   "original": "Venezuela estrena 2027 con la economía en crecimiento y el reto de mejorar la electricidad y el salario",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 6,
+   "fuente": "Extra News Mundo",
+   "url": "https://extranewsmundo.com/venezuela-estrena-2027-con-la-economia-en/",
+   "publicado": "2027-01-01T14:52+00:00",
+   "generado": "2027-01-01T16:42+00:00",
+   "otros": []
+  },
   {
    "id": "fd581b36f502",
    "tipo": "titular",
@@ -27,6 +57,20 @@
    "url": "https://eltiempove.com/apagones-y-caida-petrolera-frenaron-la-expansion-economica-de-venezuela-en-2026-segun-jose-guerra/",
    "publicado": "2027-01-01T14:15+00:00",
    "generado": "2027-01-01T15:00+00:00",
+   "otros": []
+  },
+  {
+   "id": "44c874b67a78",
+   "tipo": "titular",
+   "titular": "#Proyecciones: 2027, el reto de convertir las buenas perspectivas en mejores realidades",
+   "original": "#Proyecciones: 2027, el reto de convertir las buenas perspectivas en mejores realidades",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 7,
+   "fuente": "Banca y Negocios",
+   "url": "https://www.bancaynegocios.com/proyecciones-2027-el-reto-de-convertir-las-buenas-perspectivas-en-mejores-realidades/",
+   "publicado": "2027-01-01T14:01+00:00",
+   "generado": "2027-01-01T16:42+00:00",
    "otros": []
   },
   {
@@ -286,6 +330,20 @@
     "El petróleo venezolano, casi un año después de la captura de Maduro durante la operación de EE. UU. (Canal 9 Bío Bío Televisión)",
     "Qué pasó con el petróleo de Venezuela tras la operación de EEUU, a casi un año de la captura de Maduro (BioBioChile)"
    ]
+  },
+  {
+   "id": "9492d94bef94",
+   "tipo": "titular",
+   "titular": "EE. UU. resalta los «resultados decisivos» de Trump en Venezuela durante 2026",
+   "original": "EE. UU. resalta los «resultados decisivos» de Trump en Venezuela durante 2026",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "El Cooperante",
+   "url": "https://elcooperante.com/ee-uu-resalta-los-resultados-decisivos-de-trump-en-venezuela-durante-2026/",
+   "publicado": "2026-12-31T22:09+00:00",
+   "generado": "2027-01-01T16:42+00:00",
+   "otros": []
   },
   {
    "id": "93b126ac2050",
@@ -4200,62 +4258,6 @@
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNei1uSThrVFhxZ1h3SW0xWFh4ZEJzLVpfVjE5SWlScmN4SGpfZVlkak9uaDlJaXNWYWxzcUJzNzFpX1BIOGxSVUxjMWhmLUhxdGNpZE1tZ05CaXU3SlJyTHRDNGk0NkRHbkQ2WE1lVGNFVEYtbTFPMFpNc2MzWFRNQml0dG5EVDh4bGFBWUE4ZDJlQQ?oc=5",
    "publicado": "2026-12-28T22:06+00:00",
    "generado": "2026-12-28T22:55+00:00",
-   "otros": []
-  },
-  {
-   "id": "9923dfc66dff",
-   "tipo": "titular",
-   "titular": "Clabe Capital: fondo agropecuario emite 3,8M acciones",
-   "original": "Clabe Capital: fondo agropecuario emite 3,8M acciones",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "El Ecosistema Startup",
-   "url": "https://ecosistemastartup.com/clabe-capital-fondo-agropecuario-emite-38m-acciones/",
-   "publicado": "2026-12-28T21:51+00:00",
-   "generado": "2026-12-28T22:11+00:00",
-   "otros": []
-  },
-  {
-   "id": "48df23d5f9d7",
-   "tipo": "titular",
-   "titular": "Dólar BCV hoy 29 de diciembre: tasa de hoy y la de mañana",
-   "original": "Dólar BCV hoy 29 de diciembre: tasa de hoy y la de mañana",
-   "resumen": "",
-   "categoria": "Cambiario",
-   "puntaje": 9,
-   "fuente": "Criptoinforme",
-   "url": "https://criptoinforme.com/mercado/dolar-bcv-hoy-29-diciembre-2026/",
-   "publicado": "2026-12-28T21:39+00:00",
-   "generado": "2026-12-28T22:55+00:00",
-   "otros": []
-  },
-  {
-   "id": "4fbcae24762c",
-   "tipo": "titular",
-   "titular": "El petróleo Brent cae 0,72 % hasta los 90,15 dólares entre dudas sobre el diálogo entre EE UU e Irán",
-   "original": "El petróleo Brent cae 0,72 % hasta los 90,15 dólares entre dudas sobre el diálogo entre EE UU e Irán",
-   "resumen": "El crudo europeo retrocedió en el mercado de futuros de Londres en medio de la incertidumbre sobre las negociaciones entre Washington y Teherán y los ataques contra buques petroleros en el estrecho de Ormuz. La AIE prevé",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "El Nacional",
-   "url": "https://www.elnacional.com/2026/12/el-petroleo-brent-cae-un-072-hasta-los-9015-dolares-entre-dudas-sobre-el-dialogo-entre-ee-uu-e-iran/",
-   "publicado": "2026-12-28T21:35+00:00",
-   "generado": "2026-12-30T02:32+00:00",
-   "otros": []
-  },
-  {
-   "id": "0f9f51e84a56",
-   "tipo": "titular",
-   "titular": "El petróleo Brent cae un 0,72 % hasta los 90,15 dólares entre dudas sobre el diálogo entre EE UU e Irán",
-   "original": "El petróleo Brent cae un 0,72 % hasta los 90,15 dólares entre dudas sobre el diálogo entre EE UU e Irán",
-   "resumen": "El crudo europeo retrocedió en el mercado de futuros de Londres en medio de la incertidumbre sobre las negociaciones entre Washington y Teherán y los ataques contra buques petroleros en el estrecho de Ormuz. La AIE prevé",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "El Nacional",
-   "url": "https://www.elnacional.com/2026/12/el-petroleo-brent-cae-un-072-hasta-los-9015-dolares-entre-dudas-sobre-el-dialogo-entre-ee-uu-e-iran/",
-   "publicado": "2026-12-28T21:35+00:00",
-   "generado": "2026-12-28T22:11+00:00",
    "otros": []
   }
  ]
