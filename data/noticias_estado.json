@@ -1,24 +1,5 @@
 {
  "vistos": {
-  "ffcb20fc5ab4": "2026-12-28T18:12+00:00",
-  "d3eb91be30e3": "2026-12-28T18:12+00:00",
-  "4f2ceb187711": "2026-12-28T18:12+00:00",
-  "587d9be0d4d4": "2026-12-28T18:12+00:00",
-  "11dff749d492": "2026-12-28T18:12+00:00",
-  "c2ff9c05af58": "2026-12-28T18:12+00:00",
-  "465a0e0b67dc": "2026-12-28T18:12+00:00",
-  "36e7d8245668": "2026-12-28T18:12+00:00",
-  "4487e1e4368d": "2026-12-28T18:12+00:00",
-  "d942a6338aec": "2026-12-28T18:12+00:00",
-  "117b8757e2ad": "2026-12-28T18:12+00:00",
-  "a01d09f7def2": "2026-12-28T18:12+00:00",
-  "cd98d5ec9275": "2026-12-28T18:12+00:00",
-  "7d7aa6c09c3f": "2026-12-28T18:12+00:00",
-  "28606f3c8b72": "2026-12-28T18:12+00:00",
-  "65ebd1fc61bd": "2026-12-28T18:12+00:00",
-  "e6fe979ec8b3": "2026-12-28T18:12+00:00",
-  "9340b031135d": "2026-12-28T18:12+00:00",
-  "f0d067b57a55": "2026-12-28T18:12+00:00",
   "c18156a0cdc2": "2026-12-28T19:09+00:00",
   "d694fee9835e": "2026-12-28T19:09+00:00",
   "38cab2d1b999": "2026-12-28T19:09+00:00",
@@ -1556,57 +1537,42 @@
   "3991a2443449": "2027-01-01T18:03+00:00",
   "0a4f05a7ab93": "2027-01-01T18:03+00:00",
   "f15c44bc739c": "2027-01-01T18:03+00:00",
-  "ba8b74935ca5": "2027-01-01T18:03+00:00"
+  "ba8b74935ca5": "2027-01-01T18:03+00:00",
+  "aa90483ac34d": "2027-01-01T19:01+00:00",
+  "a1eceb3adcd2": "2027-01-01T19:01+00:00",
+  "08641e4ea090": "2027-01-01T19:01+00:00",
+  "762242172f41": "2027-01-01T19:01+00:00"
  },
- "pendientes": [
-  {
-   "id": "ae3083fa5c07",
-   "titulo": "Cavecom-e apunta a un 2027 de expansión impulsado por el delivery y el crédito digital",
-   "fuente": "El Cooperante",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd2IxeldFZDNZaktLcmpLMV9hcWtLYjhNWmpsdzNqT0tMT21naUxHeFVLWjdVOUgxTEs3Z0hQQmVfbkRJMFBPZE9nV1ZqUGVfSXJqV09aQmp4RkJHNUYxNEE3TDRNbWZhRHc2b2RGRXQ3eWxiZWlldk5RSDV2ek1jRVZZRlF5c2hSYzRGNVYyMV9jUlNxVEw4cFFXd2ROWG5icnZ4WTNvaVM5cG13YlhlcVZB?oc=5",
-   "fecha": "2027-01-01T17:59+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Finanzas y banca",
-   "relacionados": []
-  },
-  {
-   "id": "a77a454babd6",
-   "titulo": "Gaceta Oficial N° 43.530: Sumario",
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/gaceta-oficial-43530/",
-   "fecha": "2027-01-01T15:09+00:00",
-   "resumen": "En Gaceta Oficial N° 43.530 de fecha 28 de diciembre de 2026, se publicaron los siguientes decretos, providencias y resoluciones",
-   "gn": false,
-   "puntaje": 7,
-   "categoria": "Fiscal",
-   "relacionados": []
-  }
- ],
+ "pendientes": [],
  "cuota": {
   "fecha": "2027-01-01",
-  "llamadas": 21,
-  "notas": 37
+  "llamadas": 22,
+  "notas": 40
  },
  "ultima": {
-  "hora": "2027-01-01T18:03+00:00",
-  "titulares": 285,
-  "nuevos": 19,
-  "redactadas": 5,
+  "hora": "2027-01-01T19:01+00:00",
+  "titulares": 159,
+  "nuevos": 4,
+  "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'economía Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "GN 'Venezuela inversión OR empresas OR SENIAT': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "18:03:38 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "18:03:38 285 titulares recientes; 19 nuevos a evaluar; 0 pendientes",
-   "18:03:38 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "18:03:45 Titular (10): Gaceta Oficial Extraordinaria Nº 7.122: Ley de Impuesto Sobre la Renta",
-   "18:03:45 Titular (10): Gaceta Oficial Extraordinaria Nº 7.121: Ley de Remisión de Deudas Tributarias y Amnistía p",
-   "18:03:45 Titular (10): Gaceta Oficial Extraordinaria Nº 7.120: Código Orgánico Tributario",
-   "18:03:45 Titular (9): Precios del petróleo se disparan ante posibles nuevos ataques de Trump contra Irán",
-   "18:03:45 Titular (8): Delcy Rodríguez promete mejorar los ingresos y llevar la inflación a dos dígitos en 2027"
+   "19:01:38 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "19:01:38 Fuente con problema: GN 'economía Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "19:01:38 Fuente con problema: GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "19:01:38 Fuente con problema: GN 'Venezuela bancos OR crédito OR encaje': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "19:01:38 Fuente con problema: GN 'Venezuela inversión OR empresas OR SENIAT': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "19:01:38 159 titulares recientes; 4 nuevos a evaluar; 2 pendientes",
+   "19:01:39 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "19:01:47 Titular (8): Petróleo cierra 2026 con su precio más alto en más de una década",
+   "19:01:47 Titular (7): Cavecom-e apunta a un 2027 de expansión impulsado por el delivery y el crédito digital",
+   "19:01:47 Titular (7): Gaceta Oficial N° 43.530: Sumario"
   ]
  }
 }

@@ -1,6 +1,20 @@
 {
- "generado": "2027-01-01T18:03+00:00",
+ "generado": "2027-01-01T19:01+00:00",
  "notas": [
+  {
+   "id": "ae3083fa5c07",
+   "tipo": "titular",
+   "titular": "Cavecom-e apunta a un 2027 de expansión impulsado por el delivery y el crédito digital",
+   "original": "Cavecom-e apunta a un 2027 de expansión impulsado por el delivery y el crédito digital",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "El Cooperante",
+   "url": "https://elcooperante.com/cavecom-e-apunta-a-un-2027-de-expansion-impulsado-por-el-delivery-y-el-credito-digital/",
+   "publicado": "2027-01-01T17:59+00:00",
+   "generado": "2027-01-01T19:01+00:00",
+   "otros": []
+  },
   {
    "id": "6d5189251260",
    "tipo": "titular",
@@ -71,6 +85,20 @@
    "url": "https://finanzasdigital.com/gaceta-oficial-extraordinaria-7120/",
    "publicado": "2027-01-01T15:57+00:00",
    "generado": "2027-01-01T18:03+00:00",
+   "otros": []
+  },
+  {
+   "id": "a77a454babd6",
+   "tipo": "titular",
+   "titular": "Gaceta Oficial N° 43.530: Sumario",
+   "original": "Gaceta Oficial N° 43.530: Sumario",
+   "resumen": "En Gaceta Oficial N° 43.530 de fecha 28 de diciembre de 2026, se publicaron los siguientes decretos, providencias y resoluciones",
+   "categoria": "Fiscal",
+   "puntaje": 7,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/gaceta-oficial-43530/",
+   "publicado": "2027-01-01T15:09+00:00",
+   "generado": "2027-01-01T19:01+00:00",
    "otros": []
   },
   {
@@ -368,6 +396,20 @@
    "url": "https://www.laiguana.tv/articulos/1679827-vivienda-salarios-regreso-venezolanos-delcy-rodriguez-mensaje-de-fin-de-ano/",
    "publicado": "2026-12-31T23:02+00:00",
    "generado": "2026-12-31T23:17+00:00",
+   "otros": []
+  },
+  {
+   "id": "08641e4ea090",
+   "tipo": "titular",
+   "titular": "Petróleo cierra 2026 con su precio más alto en más de una década",
+   "original": "Petróleo cierra 2026 con su precio más alto en más de una década",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "El Sol de México",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObkkxcDVqZXlETUkzaXU5N1R5ZjlqYW9fRWp6Q3h5aUVjR1hSV254UnczWDcwNE42aFQwYXc0U2x3LXdPS0c5WFZVZXo1b2Y2V0JNSHEyanFCWjFBdFpKeHZjWGpCRXhVVHRuM1BRaGlWMkdHTV9IeXROSWh2RmZSSDRSSXVnejZwam5idEJvVk5wcUI1ZFFQQXVxM2lNQTVLaUZuRGJVRk4zNm90NmpSM2Z1R0txQ3BZbWtBUHJqZDJnZXNBNVZLcQ?oc=5",
+   "publicado": "2026-12-31T22:42+00:00",
+   "generado": "2027-01-01T19:01+00:00",
    "otros": []
   },
   {
@@ -4216,48 +4258,6 @@
    "url": "https://diarioelregionaldelzulia.com/bcv-oferta-de-divisas-totalizo-us19-87970-millones-hasta-el-18-de-diciembre/",
    "publicado": "2026-12-29T00:44+00:00",
    "generado": "2026-12-29T07:50+00:00",
-   "otros": []
-  },
-  {
-   "id": "b876f691e8cd",
-   "tipo": "titular",
-   "titular": "Presidenta Delcy Rodríguez firmó ejecútese a las leyes que reforman el sistema tributario",
-   "original": "Presidenta Delcy Rodríguez firmó ejecútese a las leyes que reforman el sistema tributario",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 10,
-   "fuente": "El Regional del Zulia",
-   "url": "https://diarioelregionaldelzulia.com/delcy-rodriguez-firmo-ejecutese-a-leyes-que-reforman-el-sistema-tributario/",
-   "publicado": "2026-12-29T00:37+00:00",
-   "generado": "2026-12-29T08:52+00:00",
-   "otros": []
-  },
-  {
-   "id": "77bce190d1c2",
-   "tipo": "titular",
-   "titular": "Proyectan oportunidades de inversión para Ciudad Guayana en 2027",
-   "original": "Proyectan oportunidades de inversión para Ciudad Guayana en 2027",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "Radio Miraflores",
-   "url": "https://radiomiraflores.net.ve/proyectan-oportunidades-de-inversion-para-ciudad-guayana-en-2027/",
-   "publicado": "2026-12-29T00:16+00:00",
-   "generado": "2026-12-29T00:33+00:00",
-   "otros": []
-  },
-  {
-   "id": "2d38f36a7914",
-   "tipo": "titular",
-   "titular": "VIDEO | Delcy Rodríguez promulga la reforma tributaria en Venezuela: Ley de Remisión, cambios en el ISLR y eliminación de parafiscales #28Dic",
-   "original": "VIDEO | Delcy Rodríguez promulga la reforma tributaria en Venezuela: Ley de Remisión, cambios en el ISLR y eliminación de parafiscales #28Dic",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 9,
-   "fuente": "El Impulso",
-   "url": "https://www.elimpulso.com/2026/12/28/video-delcy-rodriguez-promulga-la-reforma-tributaria-en-venezuela-ley-de-remision-cambios-en-el-islr-y-eliminacion-de-parafiscales-28dic/",
-   "publicado": "2026-12-29T00:05+00:00",
-   "generado": "2026-12-29T22:09+00:00",
    "otros": []
   }
  ]
