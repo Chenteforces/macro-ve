@@ -1,13 +1,5 @@
 {
  "vistos": {
-  "afe400c99184": "2026-12-28T00:55+00:00",
-  "7c3136ac029b": "2026-12-28T00:55+00:00",
-  "5f1fd3bbe821": "2026-12-28T00:55+00:00",
-  "3586ebce7a29": "2026-12-28T00:55+00:00",
-  "de28216c1b22": "2026-12-28T00:55+00:00",
-  "12a03ad28ccd": "2026-12-28T00:55+00:00",
-  "2049c5e025fe": "2026-12-28T00:55+00:00",
-  "dc6d736bb250": "2026-12-28T00:55+00:00",
   "79350b9296ad": "2026-12-28T02:01+00:00",
   "e8eae454aea1": "2026-12-28T02:01+00:00",
   "10f1fe3ed92c": "2026-12-28T02:01+00:00",
@@ -1523,30 +1515,49 @@
   "03bf1c7385ab": "2027-01-01T00:02+00:00",
   "45079f8e8347": "2027-01-01T00:02+00:00",
   "633914de1da3": "2027-01-01T00:02+00:00",
-  "c6169fe6344f": "2027-01-01T00:02+00:00"
+  "c6169fe6344f": "2027-01-01T00:02+00:00",
+  "5ca5e6d7c0f4": "2027-01-01T01:03+00:00",
+  "c1562f45e3c9": "2027-01-01T01:03+00:00",
+  "d2619ae54cdc": "2027-01-01T01:03+00:00",
+  "570d16100f2d": "2027-01-01T01:03+00:00",
+  "6c33b5734110": "2027-01-01T01:03+00:00",
+  "42dc85467b20": "2027-01-01T01:03+00:00",
+  "869aff3ff33f": "2027-01-01T01:03+00:00",
+  "1459517abbc7": "2027-01-01T01:03+00:00",
+  "9ca6160cfc44": "2027-01-01T01:03+00:00",
+  "54e2f0c48570": "2027-01-01T01:03+00:00",
+  "feb322f8d9d7": "2027-01-01T01:03+00:00",
+  "9ebf947674cf": "2027-01-01T01:03+00:00",
+  "7ef9feebfffd": "2027-01-01T01:03+00:00",
+  "084e3a68f923": "2027-01-01T01:03+00:00",
+  "3067ced12f1e": "2027-01-01T01:03+00:00",
+  "60a5499995de": "2027-01-01T01:03+00:00",
+  "a8a422e40f4a": "2027-01-01T01:03+00:00",
+  "15be7efd71ed": "2027-01-01T01:03+00:00",
+  "bd56fc55ee7e": "2027-01-01T01:03+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2027-01-01",
-  "llamadas": 1,
-  "notas": 3
+  "llamadas": 2,
+  "notas": 6
  },
  "ultima": {
-  "hora": "2027-01-01T00:02+00:00",
-  "titulares": 275,
-  "nuevos": 9,
+  "hora": "2027-01-01T01:03+00:00",
+  "titulares": 279,
+  "nuevos": 19,
   "redactadas": 3,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "00:02:14 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "00:02:14 275 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
-   "00:02:14 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "00:02:20 Titular (7): #EnVideo📹| El presidente de la Cámara Venezolana de Comercio Electrónico (CAVECOM-e), Rich",
-   "00:02:20 Titular (6): Venezuela proyecta ampliar la exportación pesquera con atún, el cangrejo azul y macroalgas",
-   "00:02:20 Titular (6): Sistema Patria pagó el complemento del Ingreso Integral de diciembre a jubilados"
+   "01:03:30 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "01:03:30 279 titulares recientes; 19 nuevos a evaluar; 0 pendientes",
+   "01:03:30 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "01:03:37 Titular (7): #EnVideo📹| \"Nuestra meta es duplicar y triplicar el producto interno bruto (PIB) en 5 años",
+   "01:03:37 Titular (7): Asobanca emitió alerta preventiva ante aumento de ciberataques y suplantación con IA",
+   "01:03:38 Titular (7): Venezuela busca 660MW térmicos hasta marzo y evalúa nuevas líneas de transmisión"
   ]
  }
 }

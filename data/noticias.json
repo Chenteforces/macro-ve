@@ -1,6 +1,20 @@
 {
- "generado": "2027-01-01T00:02+00:00",
+ "generado": "2027-01-01T01:03+00:00",
  "notas": [
+  {
+   "id": "d2619ae54cdc",
+   "tipo": "titular",
+   "titular": "#EnVideo📹| \"Nuestra meta es duplicar y triplicar el producto interno bruto (PIB) en 5 años y 10 años, que se refleje en cada hogar venezolano\", destacó la presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez. La jefa de Estado enfatizó su d",
+   "original": "#EnVideo📹| \"Nuestra meta es duplicar y triplicar el producto interno bruto (PIB) en 5 años y 10 años, que se refleje en cada hogar venezolano\", destacó la presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez. La jefa de Estado enfatizó su d",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 7,
+   "fuente": "Instagram",
+   "url": "https://www.instagram.com/reel/DhoiimHsp_r/",
+   "publicado": "2027-01-01T00:44+00:00",
+   "generado": "2027-01-01T01:03+00:00",
+   "otros": []
+  },
   {
    "id": "553ea9ec3fdb",
    "tipo": "titular",
@@ -377,6 +391,20 @@
    "otros": []
   },
   {
+   "id": "084e3a68f923",
+   "tipo": "titular",
+   "titular": "Asobanca emitió alerta preventiva ante aumento de ciberataques y suplantación con IA",
+   "original": "Asobanca emitió alerta preventiva ante aumento de ciberataques y suplantación con IA",
+   "resumen": "",
+   "categoria": "Finanzas y banca",
+   "puntaje": 7,
+   "fuente": "El Cooperante",
+   "url": "https://elcooperante.com/asobanca-emitio-alerta-preventiva-ante-aumento-de-ciberataques-y-suplantacion-con-ia/",
+   "publicado": "2026-12-31T17:24+00:00",
+   "generado": "2027-01-01T01:03+00:00",
+   "otros": []
+  },
+  {
    "id": "a35088e73269",
    "tipo": "titular",
    "titular": "Gobierno Nacional ampliará incentivo tributario para exportadores colombianos",
@@ -672,6 +700,20 @@
    "url": "https://efe.com/economia/2026-12-31/venezuela-reabierta-mundo-retos-economicos-ano-captura-de-maduro/",
    "publicado": "2026-12-31T13:03+00:00",
    "generado": "2026-12-31T22:36+00:00",
+   "otros": []
+  },
+  {
+   "id": "15be7efd71ed",
+   "tipo": "titular",
+   "titular": "Venezuela busca 660MW térmicos hasta marzo y evalúa nuevas líneas de transmisión",
+   "original": "Venezuela busca 660MW térmicos hasta marzo y evalúa nuevas líneas de transmisión",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 7,
+   "fuente": "BNamericas",
+   "url": "https://www.bnamericas.com/es/noticias/venezuela-busca-660mw-termicos-hasta-marzo-y-evalua-nuevas-lineas-de-transmision",
+   "publicado": "2026-12-31T13:01+00:00",
+   "generado": "2027-01-01T01:03+00:00",
    "otros": []
   },
   {
@@ -4225,48 +4267,6 @@
    "otros": [
     "Delcy Rodríguez promulga la reforma tributaria elimina parafiscales (Finanzas Digital)"
    ]
-  },
-  {
-   "id": "b9867ca9aeb1",
-   "tipo": "titular",
-   "titular": "American Airlines suspende vuelos entre Miami y Venezuela por el cierre del espacio aéreo en Cuba",
-   "original": "American Airlines suspende vuelos entre Miami y Venezuela por el cierre del espacio aéreo en Cuba",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 6,
-   "fuente": "Globovisión",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR2poNkZxZ1pLR2dmc1RNSHVaUUdsMjRkTzA4bTRvX2ViekZEUmQwdEs1U0JvM3lYRlhPTGVROE9CVkdYOTRJUE9kMmVtVmlQYVMtOFNYclBzTjFlUS1NQlJBY1ZIdzRjRFlWcnBBTS1takxtckZfM05XZGRVNjUxcVVXa083NGtrUTdtVTNDX1BmVDctYVFVRGYwWndyYmlYVEI5dHR3bGRiRm5IQ2pSRkI1SHdoQ1E4YlpyNmhndnlENmUwU1ZCLUk0VWF5aDlkM3IwOEc3MA?oc=5",
-   "publicado": "2026-12-28T18:56+00:00",
-   "generado": "2026-12-28T21:22+00:00",
-   "otros": []
-  },
-  {
-   "id": "cc4d9de6953e",
-   "tipo": "titular",
-   "titular": "Venezuela está \"condenada\" a crecer en 2027 pero apenas en 2028 los ciudadanos lo sentirán en el bolsillo",
-   "original": "Venezuela está \"condenada\" a crecer en 2027 pero apenas en 2028 los ciudadanos lo sentirán en el bolsillo",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 7,
-   "fuente": "El Carabobeño",
-   "url": "https://www.el-carabobeno.com/venezuela-esta-condenada-a-crecer-en-2027-pero-apenas-en-2028-los-ciudadanos-lo-sentiran-en-el-bolsillo/",
-   "publicado": "2026-12-28T18:50+00:00",
-   "generado": "2026-12-28T19:09+00:00",
-   "otros": []
-  },
-  {
-   "id": "dc9c04e27c3d",
-   "tipo": "titular",
-   "titular": "El comercio informal de comida: un salvavidas que mantiene a flote, pero no lleva a tierra firme",
-   "original": "El comercio informal de comida: un salvavidas que mantiene a flote, pero no lleva a tierra firme",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 6,
-   "fuente": "El Tiempo - Informando al pueblo oriental",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZnM3djRjLTRFRjFCQ0JFcng2Njk1WlFVbDl4NjVUYzNjOTNBWW84dnhtUnFlTFNiME5ObEFZalFWaW9RWXQxTlVQLTduWnFLNmhLUzJ1TVJkYkJPcUN2THpyRU1FUUlCZjN4RGt2bGpubWFjUzU3cFk3cVBacXdwdnZLOGgyZGFscTVvbUtGUlVMVjlIMGR3TWpQVHdEZko4dWZRSWxja1prOElUNVZnWUJnQ054VGpvMkE?oc=5",
-   "publicado": "2026-12-28T18:35+00:00",
-   "generado": "2026-12-28T21:22+00:00",
-   "otros": []
   }
  ]
 }
