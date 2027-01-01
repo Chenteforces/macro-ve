@@ -1,6 +1,51 @@
 {
- "generado": "2027-01-01T02:17+00:00",
+ "generado": "2027-01-01T03:21+00:00",
  "notas": [
+  {
+   "id": "e0ff29dfebe9",
+   "tipo": "titular",
+   "titular": "Delcy Rodríguez centra mensaje de fin de año en la economía e invita a migrantes a regresar a Venezuela",
+   "original": "Delcy Rodríguez centra mensaje de fin de año en la economía e invita a migrantes a regresar a Venezuela",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 7,
+   "fuente": "El Carabobeño",
+   "url": "https://www.el-carabobeno.com/delcy-rodriguez-centra-mensaje-de-fin-de-ano-en-la-economia-e-invita-a-migrantes-a-regresar-a-venezuela/",
+   "publicado": "2027-01-01T02:36+00:00",
+   "generado": "2027-01-01T03:21+00:00",
+   "otros": [
+    "Delcy Rodríguez eleva su mensaje de fin de año: estas son sus proyecciones económicas (2001 Online)",
+    "\"La recuperación económica es imparable\": Presidenta Delcy Rodríguez en su mensaje de fin de año (La iguana TV)"
+   ]
+  },
+  {
+   "id": "7c733552e91b",
+   "tipo": "titular",
+   "titular": "#EnFotos📷| Presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, presentó su balance de 2026, en el que destacó un crecimiento económico de 22 trimestres consecutivos, una producción petrolera superior al millón 300 mil barriles diario",
+   "original": "#EnFotos📷| Presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, presentó su balance de 2026, en el que destacó un crecimiento económico de 22 trimestres consecutivos, una producción petrolera superior al millón 300 mil barriles diario",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 9,
+   "fuente": "Instagram",
+   "url": "https://www.instagram.com/p/Dhousy3kVDz/",
+   "publicado": "2027-01-01T02:28+00:00",
+   "generado": "2027-01-01T03:21+00:00",
+   "otros": []
+  },
+  {
+   "id": "3c41ee8ca312",
+   "tipo": "titular",
+   "titular": "Reestructuración de deuda e inflación marcan agenda de 2027",
+   "original": "Reestructuración de deuda e inflación marcan agenda de 2027",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 8,
+   "fuente": "Radio Nacional de Venezuela - RNV",
+   "url": "https://rnv.gob.ve/reestructuracion-deuda-e-inflacion-marcan-agenda-2027/",
+   "publicado": "2027-01-01T01:10+00:00",
+   "generado": "2027-01-01T03:21+00:00",
+   "otros": []
+  },
   {
    "id": "d2619ae54cdc",
    "tipo": "titular",
@@ -503,6 +548,20 @@
    "otros": [
     "Venezuela despide el 2026 con más de 100 convenios petroleros y el crudo sobre 1,3 millones de barriles (Notiprensa Digital)"
    ]
+  },
+  {
+   "id": "574a93002457",
+   "tipo": "titular",
+   "titular": "Cierra el 2026 con nueva Unidad Tributaria: Aquí los detalles",
+   "original": "Cierra el 2026 con nueva Unidad Tributaria: Aquí los detalles",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 8,
+   "fuente": "La Verdad de Monagas",
+   "url": "https://laverdaddemonagas.com/2026/12/31/nueva-unidad-tributaria/",
+   "publicado": "2026-12-31T15:56+00:00",
+   "generado": "2027-01-01T03:21+00:00",
+   "otros": []
   },
   {
    "id": "a20a05773d4c",
@@ -4208,62 +4267,6 @@
    "url": "https://mundour.com/2026/12/28/comercio-en-valencia-crecio-un-48-durante-2026/",
    "publicado": "2026-12-28T19:57+00:00",
    "generado": "2026-12-28T20:38+00:00",
-   "otros": []
-  },
-  {
-   "id": "69fdb5dd23b4",
-   "tipo": "titular",
-   "titular": "Economistas y oposición demandan mejoras salariales urgentes por pérdida del poder de compra",
-   "original": "Economistas y oposición demandan mejoras salariales urgentes por pérdida del poder de compra",
-   "resumen": "",
-   "categoria": "Precios",
-   "puntaje": 7,
-   "fuente": "El Informador Venezuela",
-   "url": "https://elinformadorve.com/28/12/2026/actualidad/economistas-y-oposicion-demandan-mejoras-salariales-urgentes-por-perdida-del-poder-de-compra/",
-   "publicado": "2026-12-28T19:55+00:00",
-   "generado": "2026-12-28T23:37+00:00",
-   "otros": []
-  },
-  {
-   "id": "6d2e0f6ca52e",
-   "tipo": "titular",
-   "titular": "Gobierno espera incorporar 150 megavatios en Termozulia este martes #29Dic",
-   "original": "Gobierno espera incorporar 150 megavatios en Termozulia este martes #29Dic",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 6,
-   "fuente": "Mundo UR",
-   "url": "https://mundour.com/2026/12/28/gobierno-espera-incorporar-150-megavatios-en-termozulia-este-martes-29dic/",
-   "publicado": "2026-12-28T19:47+00:00",
-   "generado": "2026-12-28T19:57+00:00",
-   "otros": []
-  },
-  {
-   "id": "26909adf43c0",
-   "tipo": "titular",
-   "titular": "Cuba, Irán y Qatar: por qué Daniel Montamat ve una oportunidad para el petróleo y el gas de Vaca Muerta",
-   "original": "Cuba, Irán y Qatar: por qué Daniel Montamat ve una oportunidad para el petróleo y el gas de Vaca Muerta",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 6,
-   "fuente": "Shale24",
-   "url": "https://www.shale24.com/oil-gas/cuba-iran-qatar-daniel-montamat-ve-una-oportunidad-petroleo-gas-vaca-muerta-n2404",
-   "publicado": "2026-12-28T19:15+00:00",
-   "generado": "2026-12-28T19:57+00:00",
-   "otros": []
-  },
-  {
-   "id": "9951d184cb85",
-   "tipo": "titular",
-   "titular": "Moody’s ve “baja” probabilidad de que el PIB crezca más de 2,75% en 2027 y que el desempleo baje del 9%",
-   "original": "Moody’s ve “baja” probabilidad de que el PIB crezca más de 2,75% en 2027 y que el desempleo baje del 9%",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 8,
-   "fuente": "La Tercera",
-   "url": "https://www.latercera.com/pulso/noticia/moodys-ve-baja-probabilidad-de-que-el-pib-crezca-mas-de-275-en-2027-y-que-el-desempleo-baje-del-9/",
-   "publicado": "2026-12-28T19:12+00:00",
-   "generado": "2026-12-28T23:37+00:00",
    "otros": []
   }
  ]
