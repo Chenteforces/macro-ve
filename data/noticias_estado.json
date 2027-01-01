@@ -1,36 +1,5 @@
 {
  "vistos": {
-  "50ae43c1bdff": "2026-12-28T22:11+00:00",
-  "9923dfc66dff": "2026-12-28T22:11+00:00",
-  "8993a746fd00": "2026-12-28T22:11+00:00",
-  "6a820a621cfc": "2026-12-28T22:11+00:00",
-  "d7558d13b757": "2026-12-28T22:11+00:00",
-  "0f9f51e84a56": "2026-12-28T22:11+00:00",
-  "6abfb8d4c4aa": "2026-12-28T22:11+00:00",
-  "f7c4db5e42d0": "2026-12-28T22:11+00:00",
-  "63be06a09fd1": "2026-12-28T22:11+00:00",
-  "07c67300bfb8": "2026-12-28T22:11+00:00",
-  "a81d723b2acd": "2026-12-28T22:11+00:00",
-  "82b317808988": "2026-12-28T22:11+00:00",
-  "a58db35bba09": "2026-12-28T22:11+00:00",
-  "2bee29b9c40a": "2026-12-28T22:11+00:00",
-  "0a69d5a8034c": "2026-12-28T22:11+00:00",
-  "53dbd9664ff8": "2026-12-28T22:11+00:00",
-  "4e6fef24bb3a": "2026-12-28T22:11+00:00",
-  "69fdb5dd23b4": "2026-12-28T22:11+00:00",
-  "5c6313a420e2": "2026-12-28T22:11+00:00",
-  "37e5a2f932ef": "2026-12-28T22:11+00:00",
-  "714df0ba130b": "2026-12-28T22:11+00:00",
-  "4424e9aa063c": "2026-12-28T22:11+00:00",
-  "1af217f7df07": "2026-12-28T22:11+00:00",
-  "f73e4b92f62e": "2026-12-28T22:11+00:00",
-  "a6df886824e1": "2026-12-28T22:11+00:00",
-  "65e41b5ede87": "2026-12-28T22:11+00:00",
-  "af62251e7c77": "2026-12-28T22:11+00:00",
-  "5b8ffaa218c5": "2026-12-28T22:11+00:00",
-  "f3d4d5cbe737": "2026-12-28T22:11+00:00",
-  "ec24f9cfc0e7": "2026-12-28T22:11+00:00",
-  "4ed978b8706e": "2026-12-28T22:11+00:00",
   "d1e57f336f9f": "2026-12-28T22:55+00:00",
   "c1505c46cbe5": "2026-12-28T22:55+00:00",
   "881a22c16ee7": "2026-12-28T22:55+00:00",
@@ -1515,28 +1484,40 @@
   "c213d4e91e95": "2027-01-01T21:48+00:00",
   "7621e045e0c8": "2027-01-01T21:48+00:00",
   "99d6526fbe01": "2027-01-01T21:48+00:00",
-  "a1f6cf9266e6": "2027-01-01T21:48+00:00"
+  "a1f6cf9266e6": "2027-01-01T21:48+00:00",
+  "e0f2549c7c04": "2027-01-01T22:33+00:00",
+  "a75f0ee5d55f": "2027-01-01T22:33+00:00",
+  "daf17a031d93": "2027-01-01T22:33+00:00",
+  "14bbc6e8d17d": "2027-01-01T22:33+00:00",
+  "e028305429c5": "2027-01-01T22:33+00:00",
+  "46ff59a37762": "2027-01-01T22:33+00:00",
+  "1db358209d86": "2027-01-01T22:33+00:00",
+  "f6964a25deaa": "2027-01-01T22:33+00:00",
+  "e161ec43292e": "2027-01-01T22:33+00:00",
+  "d3f67b2fa6e4": "2027-01-01T22:33+00:00",
+  "b7c9c0c6ed16": "2027-01-01T22:33+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2027-01-01",
-  "llamadas": 26,
-  "notas": 49
+  "llamadas": 27,
+  "notas": 51
  },
  "ultima": {
-  "hora": "2027-01-01T21:48+00:00",
-  "titulares": 267,
-  "nuevos": 5,
-  "redactadas": 1,
+  "hora": "2027-01-01T22:33+00:00",
+  "titulares": 265,
+  "nuevos": 11,
+  "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "21:48:33 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "21:48:33 267 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
-   "21:48:34 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "21:48:40 Titular (9): Venezuela superó meta de producción de petróleo para 2026"
+   "22:33:25 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "22:33:25 265 titulares recientes; 11 nuevos a evaluar; 0 pendientes",
+   "22:33:25 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "22:33:31 Titular (7): Programa Emprender Juntos supera mil millones en financiamientos",
+   "22:33:31 Titular (6): Sistema Patria cierra 2026 con batería de bonos para empleados y jubilados de la Administr"
   ]
  }
 }
