@@ -1,27 +1,5 @@
 {
  "vistos": {
-  "b330b6ba2983": "2026-12-28T20:38+00:00",
-  "758b372aed44": "2026-12-28T20:38+00:00",
-  "56ac52bb8cff": "2026-12-28T20:38+00:00",
-  "b9469658e1d6": "2026-12-28T20:38+00:00",
-  "7c0806c95870": "2026-12-28T20:38+00:00",
-  "3e4ac2f43d4f": "2026-12-28T20:38+00:00",
-  "11a17aa1b6ab": "2026-12-28T20:38+00:00",
-  "0f2915bf08c1": "2026-12-28T20:38+00:00",
-  "83bdf008fac9": "2026-12-28T20:38+00:00",
-  "13293584ce15": "2026-12-28T20:38+00:00",
-  "7349c56dcd75": "2026-12-28T20:38+00:00",
-  "44c76da9a7e2": "2026-12-28T20:38+00:00",
-  "dfa6b3785939": "2026-12-28T20:38+00:00",
-  "52ca7c1aa973": "2026-12-28T20:38+00:00",
-  "29dd6009dea7": "2026-12-28T20:38+00:00",
-  "4856a29e00cd": "2026-12-28T20:38+00:00",
-  "e0de0c9b3fc1": "2026-12-28T20:38+00:00",
-  "55d289716ae5": "2026-12-28T20:38+00:00",
-  "3f58aeeb51a0": "2026-12-28T20:38+00:00",
-  "314cf89361e0": "2026-12-28T20:38+00:00",
-  "6630274a381c": "2026-12-28T20:38+00:00",
-  "1cb6895e13c6": "2026-12-28T20:38+00:00",
   "e93313c14547": "2026-12-28T21:22+00:00",
   "7d7c853646c2": "2026-12-28T21:22+00:00",
   "50ae43c1bdff": "2026-12-28T22:11+00:00",
@@ -1523,29 +1501,39 @@
   "03bb9f8c453b": "2027-01-01T20:22+00:00",
   "516b10977b68": "2027-01-01T20:22+00:00",
   "95b247028029": "2027-01-01T20:22+00:00",
-  "b1aea60f95a7": "2027-01-01T20:22+00:00"
+  "b1aea60f95a7": "2027-01-01T20:22+00:00",
+  "9a5f65c6c60f": "2027-01-01T21:09+00:00",
+  "36056e068155": "2027-01-01T21:09+00:00",
+  "ddf30cb9082a": "2027-01-01T21:09+00:00",
+  "2f4ba36dfef8": "2027-01-01T21:09+00:00",
+  "89a665e06e2f": "2027-01-01T21:09+00:00",
+  "fa0508f5a35f": "2027-01-01T21:09+00:00",
+  "b07afa4b31a8": "2027-01-01T21:09+00:00",
+  "a3c44ba6a023": "2027-01-01T21:09+00:00",
+  "05332632ac5b": "2027-01-01T21:09+00:00",
+  "dc277fa9647a": "2027-01-01T21:09+00:00",
+  "529cff47cf87": "2027-01-01T21:09+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2027-01-01",
-  "llamadas": 24,
-  "notas": 47
+  "llamadas": 25,
+  "notas": 48
  },
  "ultima": {
-  "hora": "2027-01-01T20:22+00:00",
-  "titulares": 281,
-  "nuevos": 13,
-  "redactadas": 2,
+  "hora": "2027-01-01T21:09+00:00",
+  "titulares": 270,
+  "nuevos": 11,
+  "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "20:22:51 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "20:22:51 281 titulares recientes; 13 nuevos a evaluar; 1 pendientes",
-   "20:22:51 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "20:22:58 Titular (9): Venezuela igualó récord como el segundo proveedor petrolero de Estados Unidos",
-   "20:22:58 Titular (6): Riesgos del mercado en 2027: IA y petróleo a 30 dólares"
+   "21:09:18 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "21:09:18 270 titulares recientes; 11 nuevos a evaluar; 0 pendientes",
+   "21:09:18 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "21:09:25 Titular (6): Tarifa del transporte público urbano sube a Bs. 265 desde el 1° de enero"
   ]
  }
 }
