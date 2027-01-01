@@ -1,6 +1,48 @@
 {
- "generado": "2027-01-01T14:11+00:00",
+ "generado": "2027-01-01T15:00+00:00",
  "notas": [
+  {
+   "id": "fd581b36f502",
+   "tipo": "titular",
+   "titular": "Venezuela se prepara para exportar briquetas de hierro a nuevos mercados asiáticos este año",
+   "original": "Venezuela se prepara para exportar briquetas de hierro a nuevos mercados asiáticos este año",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 8,
+   "fuente": "Banca y Negocios",
+   "url": "https://www.bancaynegocios.com/venezuela-se-prepara-para-exportar-briquetas-de-hierro-a-nuevos-mercados-asiaticos-este-ano/",
+   "publicado": "2027-01-01T14:51+00:00",
+   "generado": "2027-01-01T15:00+00:00",
+   "otros": []
+  },
+  {
+   "id": "63bbed20fba2",
+   "tipo": "titular",
+   "titular": "Apagones y caída petrolera frenaron la expansión económica de Venezuela en 2026, según José Guerra",
+   "original": "Apagones y caída petrolera frenaron la expansión económica de Venezuela en 2026, según José Guerra",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 7,
+   "fuente": "El Tiempo - Informando al pueblo oriental",
+   "url": "https://eltiempove.com/apagones-y-caida-petrolera-frenaron-la-expansion-economica-de-venezuela-en-2026-segun-jose-guerra/",
+   "publicado": "2027-01-01T14:15+00:00",
+   "generado": "2027-01-01T15:00+00:00",
+   "otros": []
+  },
+  {
+   "id": "4e33ee9fce2b",
+   "tipo": "titular",
+   "titular": "Lo que exige Europa para seguir comprando cacao venezolano",
+   "original": "Lo que exige Europa para seguir comprando cacao venezolano",
+   "resumen": "",
+   "categoria": "Comercio exterior",
+   "puntaje": 7,
+   "fuente": "ultimasnoticias.com.ve",
+   "url": "https://ultimasnoticias.com.ve/puro-chocolate/lo-que-exige-europa-para-seguir-comprando-cacao-venezolano/",
+   "publicado": "2027-01-01T13:11+00:00",
+   "generado": "2027-01-01T15:00+00:00",
+   "otros": []
+  },
   {
    "id": "f99812afe9ab",
    "tipo": "titular",
@@ -128,6 +170,20 @@
    "url": "https://rnv.gob.ve/reestructuracion-deuda-e-inflacion-marcan-agenda-2027/",
    "publicado": "2027-01-01T01:10+00:00",
    "generado": "2027-01-01T03:21+00:00",
+   "otros": []
+  },
+  {
+   "id": "6829f10f5c95",
+   "tipo": "titular",
+   "titular": "Consecomercio estima crecimiento económico de 6,4 % en Venezuela para el cierre de 2026",
+   "original": "Consecomercio estima crecimiento económico de 6,4 % en Venezuela para el cierre de 2026",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "La Prensa de Monagas",
+   "url": "https://laprensademonagas.com/consecomercio-estima-crecimiento-economico-de-64-en-venezuela-para-el-cierre-de-2026/",
+   "publicado": "2027-01-01T00:50+00:00",
+   "generado": "2027-01-01T15:00+00:00",
    "otros": []
   },
   {
@@ -4200,64 +4256,6 @@
    "url": "https://www.elnacional.com/2026/12/el-petroleo-brent-cae-un-072-hasta-los-9015-dolares-entre-dudas-sobre-el-dialogo-entre-ee-uu-e-iran/",
    "publicado": "2026-12-28T21:35+00:00",
    "generado": "2026-12-28T22:11+00:00",
-   "otros": []
-  },
-  {
-   "id": "6abfb8d4c4aa",
-   "tipo": "titular",
-   "titular": "#EnVideo📹| El experto petrolero Carlos Ellis aseguró que Venezuela cierra 2026 tras cumplir sus metas de producción, destacando la superación de 1 millón 303 mil barriles diarios y reconociendo la labor de los trabajadores e instituciones del sector. De car",
-   "original": "#EnVideo📹| El experto petrolero Carlos Ellis aseguró que Venezuela cierra 2026 tras cumplir sus metas de producción, destacando la superación de 1 millón 303 mil barriles diarios y reconociendo la labor de los trabajadores e instituciones del sector. De car",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "Instagram",
-   "url": "https://www.instagram.com/reel/DhgetVvy3PQ/",
-   "publicado": "2026-12-28T21:35+00:00",
-   "generado": "2026-12-28T22:11+00:00",
-   "otros": []
-  },
-  {
-   "id": "f7c4db5e42d0",
-   "tipo": "titular",
-   "titular": "Venezuela encabeza listado de proyección económica para América Latina",
-   "original": "Venezuela encabeza listado de proyección económica para América Latina",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 7,
-   "fuente": "Radio Miraflores",
-   "url": "https://radiomiraflores.net.ve/venezuela-encabeza-listado-de-proyeccion-economica-para-america-latina/",
-   "publicado": "2026-12-28T21:31+00:00",
-   "generado": "2026-12-28T23:37+00:00",
-   "otros": [
-    "Venezuela lidera crecimiento económico en la región en 2026 (Radio Nacional de Venezuela - RNV)"
-   ]
-  },
-  {
-   "id": "63be06a09fd1",
-   "tipo": "titular",
-   "titular": "Fondo de inversión privado amplía el financiamiento a productores en 22 estados de Venezuela",
-   "original": "Fondo de inversión privado amplía el financiamiento a productores en 22 estados de Venezuela",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 8,
-   "fuente": "Bloomberg Línea",
-   "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/fondo-de-inversion-privado-amplia-el-financiamiento-a-productores-en-22-estados-de-venezuela/",
-   "publicado": "2026-12-28T21:28+00:00",
-   "generado": "2026-12-28T22:11+00:00",
-   "otros": []
-  },
-  {
-   "id": "07c67300bfb8",
-   "tipo": "titular",
-   "titular": "Venezuela podría ser uno de los mayores triunfos de Trump fuera de EE. UU.",
-   "original": "Venezuela podría ser uno de los mayores triunfos de Trump fuera de EE. UU.",
-   "resumen": "",
-   "categoria": "Internacional",
-   "puntaje": 6,
-   "fuente": "Revista Mercado",
-   "url": "https://revistamercado.do/money-invest/internacional-economia/elecciones-venezuela-2027-trump/",
-   "publicado": "2026-12-28T21:27+00:00",
-   "generado": "2026-12-29T04:58+00:00",
    "otros": []
   }
  ]
