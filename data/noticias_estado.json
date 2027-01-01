@@ -1547,31 +1547,40 @@
   "9492d94bef94": "2027-01-01T16:42+00:00",
   "5adae4490c42": "2027-01-01T16:42+00:00",
   "af0c9c18934d": "2027-01-01T16:42+00:00",
-  "75afb5a077fa": "2027-01-01T16:42+00:00"
+  "75afb5a077fa": "2027-01-01T16:42+00:00",
+  "e2c7261fad49": "2027-01-01T17:25+00:00",
+  "9201f6dcf939": "2027-01-01T17:25+00:00",
+  "a978af80e9be": "2027-01-01T17:25+00:00",
+  "92415efa70e0": "2027-01-01T17:25+00:00",
+  "36c70714dd85": "2027-01-01T17:25+00:00",
+  "183e6b62a1e9": "2027-01-01T17:25+00:00",
+  "f307dc3480de": "2027-01-01T17:25+00:00",
+  "d4cc0a21b112": "2027-01-01T17:25+00:00",
+  "d87b9ae46937": "2027-01-01T17:25+00:00",
+  "187f8f6ed0a1": "2027-01-01T17:25+00:00",
+  "6fee871f92d0": "2027-01-01T17:25+00:00",
+  "0758cfd8ea87": "2027-01-01T17:25+00:00",
+  "992f73d7426f": "2027-01-01T17:25+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2027-01-01",
-  "llamadas": 19,
+  "llamadas": 20,
   "notas": 32
  },
  "ultima": {
-  "hora": "2027-01-01T16:42+00:00",
-  "titulares": 287,
-  "nuevos": 26,
-  "redactadas": 4,
-  "avisos": 1,
+  "hora": "2027-01-01T17:25+00:00",
+  "titulares": 285,
+  "nuevos": 13,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "16:42:35 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "16:42:35 287 titulares recientes; 26 nuevos a evaluar; 0 pendientes",
-   "16:42:35 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "16:42:43 Titular (8): EE. UU. resalta los «resultados decisivos» de Trump en Venezuela durante 2026",
-   "16:42:43 Titular (7): Rodríguez: En 2027 habrá mejores ingresos para los trabajadores \"sin la corrosión de la in",
-   "16:42:43 Titular (7): #Proyecciones: 2027, el reto de convertir las buenas perspectivas en mejores realidades",
-   "16:42:44 Titular (6): Venezuela estrena 2027 con la economía en crecimiento y el reto de mejorar la electricidad"
+   "17:25:07 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "17:25:07 285 titulares recientes; 13 nuevos a evaluar; 0 pendientes",
+   "17:25:07 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
