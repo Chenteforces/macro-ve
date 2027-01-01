@@ -1,6 +1,48 @@
 {
- "generado": "2027-01-01T19:01+00:00",
+ "generado": "2027-01-01T19:45+00:00",
  "notas": [
+  {
+   "id": "25806974e737",
+   "tipo": "titular",
+   "titular": "Docentes venezolanos terminaron 2026 con salarios inferiores a un dólar y más de 50 manifestaciones",
+   "original": "Docentes venezolanos terminaron 2026 con salarios inferiores a un dólar y más de 50 manifestaciones",
+   "resumen": "",
+   "categoria": "Precios",
+   "puntaje": 7,
+   "fuente": "El Nacional",
+   "url": "https://www.elnacional.com/2027/01/docentes-venezolanos-terminaron-2026-con-salarios-inferiores-a-un-dolar-y-mas-de-50-manifestaciones/",
+   "publicado": "2027-01-01T19:26+00:00",
+   "generado": "2027-01-01T19:45+00:00",
+   "otros": []
+  },
+  {
+   "id": "2d2e6dd1a20e",
+   "tipo": "titular",
+   "titular": "Venezuela lidera las proyecciones de crecimiento económico en Latinoamérica para 2027 con un 7,0%, según el FMI",
+   "original": "Venezuela lidera las proyecciones de crecimiento económico en Latinoamérica para 2027 con un 7,0%, según el FMI",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 9,
+   "fuente": "EL UNIVERSAL",
+   "url": "https://www.eluniversal.com/economia/248378/venezuela-lidera-las-proyecciones-de-crecimiento-economico-en-latinoamerica-para-2027-con-un-70-el",
+   "publicado": "2027-01-01T19:18+00:00",
+   "generado": "2027-01-01T19:45+00:00",
+   "otros": []
+  },
+  {
+   "id": "c9934e18ef95",
+   "tipo": "titular",
+   "titular": "Farmacéuticas venezolanas podrán solicitar licencias para sustancias controladas desde el 4 de enero",
+   "original": "Farmacéuticas venezolanas podrán solicitar licencias para sustancias controladas desde el 4 de enero",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "El Nacional",
+   "url": "https://www.elnacional.com/2027/01/farmaceuticas-venezolanas-podran-solicitar-licencias-para-sustancias-controladas-desde-el-4-de-enero/",
+   "publicado": "2027-01-01T18:31+00:00",
+   "generado": "2027-01-01T19:45+00:00",
+   "otros": []
+  },
   {
    "id": "ae3083fa5c07",
    "tipo": "titular",
@@ -71,6 +113,20 @@
    "url": "https://finanzasdigital.com/gaceta-oficial-extraordinaria-7121/",
    "publicado": "2027-01-01T16:06+00:00",
    "generado": "2027-01-01T18:03+00:00",
+   "otros": []
+  },
+  {
+   "id": "e2e1c1ed6150",
+   "tipo": "titular",
+   "titular": "Entra en vigencia nueva forma de calcular la unidad tributaria",
+   "original": "Entra en vigencia nueva forma de calcular la unidad tributaria",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 9,
+   "fuente": "Tenemos Noticias",
+   "url": "https://tenemosnoticias.com/nacionales/noticiasaldiayalahora-co/entra-en-vigencia-nueva-forma-de-calcular-la-unidad-tributaria/",
+   "publicado": "2027-01-01T16:04+00:00",
+   "generado": "2027-01-01T19:45+00:00",
    "otros": []
   },
   {
@@ -197,6 +253,20 @@
    "url": "https://www.20minutos.es/internacional/petroleo-venezolano-era-post-maduro-como-controla-eeuu-su-produccion-cuanto-dinero-deja-gobierno-delcy-rodriguez_7079076_0.html",
    "publicado": "2027-01-01T07:16+00:00",
    "generado": "2027-01-01T07:45+00:00",
+   "otros": []
+  },
+  {
+   "id": "8e04e306915f",
+   "tipo": "titular",
+   "titular": "Datos clave: Repsol acuerda desarrollar bloques en Venezuela, completa un plan de casi €3 mil millones y asigna casi €3.7 mil millones",
+   "original": "Datos clave: Repsol acuerda desarrollar bloques en Venezuela, completa un plan de casi €3 mil millones y asigna casi €3.7 mil millones",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 10,
+   "fuente": "TradingView",
+   "url": "https://es.tradingview.com/news/tradingview:9dcc11881dd0d:0/",
+   "publicado": "2027-01-01T06:00+00:00",
+   "generado": "2027-01-01T19:45+00:00",
    "otros": []
   },
   {
@@ -4188,76 +4258,6 @@
    "url": "https://www.costadelsolfm.org/2026/12/einstein-millan-arcia-mensaje-de-fin-de-ano-entorno-inversion-y-produccion-petrolera/",
    "publicado": "2026-12-29T08:36+00:00",
    "generado": "2026-12-29T08:52+00:00",
-   "otros": []
-  },
-  {
-   "id": "128f7a7cff7f",
-   "tipo": "titular",
-   "titular": "Una filial de Keo Capital es designada agente comercializador de petróleo y gas en Venezuela",
-   "original": "Una filial de Keo Capital es designada agente comercializador de petróleo y gas en Venezuela",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "MarketScreener España",
-   "url": "https://es.marketscreener.com/noticias/una-filial-de-keo-capital-es-designada-agente-comercializador-de-petr-leo-y-gas-en-venezuela-ce7959d8d981f021",
-   "publicado": "2026-12-29T05:08+00:00",
-   "generado": "2026-12-29T06:23+00:00",
-   "otros": []
-  },
-  {
-   "id": "e6b5c73a4392",
-   "tipo": "titular",
-   "titular": "ARCA Sociedad Titularizadora C.A. | Oferta Pública de Títulos de Participación. Emisión 2026 Serie VII",
-   "original": "ARCA Sociedad Titularizadora C.A. | Oferta Pública de Títulos de Participación. Emisión 2026 Serie VII",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 7,
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/clasificado/arca-sociedad-titularizadora-aviso-oferta-publica-emision-2026-serie-vii/",
-   "publicado": "2026-12-29T04:31+00:00",
-   "generado": "2026-12-29T06:23+00:00",
-   "otros": []
-  },
-  {
-   "id": "c381124a9743",
-   "tipo": "titular",
-   "titular": "Consecomercio llama a respetar la tasa oficial del BCV y advierte riesgos legales – Noticias de Barquisimeto",
-   "original": "Consecomercio llama a respetar la tasa oficial del BCV y advierte riesgos legales – Noticias de Barquisimeto",
-   "resumen": "",
-   "categoria": "Cambiario",
-   "puntaje": 8,
-   "fuente": "Promar TV",
-   "url": "https://www.promar.tv/2026/12/08/consecomercio-llama-a-respetar-la-tasa-oficial-del-bcv-y-advierte-riesgos-legales/",
-   "publicado": "2026-12-29T02:22+00:00",
-   "generado": "2026-12-29T02:58+00:00",
-   "otros": []
-  },
-  {
-   "id": "29c364727d4e",
-   "tipo": "titular",
-   "titular": "Venezuela diversificó su economía y proyecta crecimiento petrolero en 2027",
-   "original": "Venezuela diversificó su economía y proyecta crecimiento petrolero en 2027",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "MIPPCI",
-   "url": "https://mippci.gob.ve/venezuela-diversifico-su-economia-y-proyecta-crecimi/",
-   "publicado": "2026-12-29T02:02+00:00",
-   "generado": "2026-12-29T06:23+00:00",
-   "otros": []
-  },
-  {
-   "id": "d1cbaed85c27",
-   "tipo": "titular",
-   "titular": "BCV: Oferta de divisas totalizó US$19.879,70 millones hasta el 18 de diciembre",
-   "original": "BCV: Oferta de divisas totalizó US$19.879,70 millones hasta el 18 de diciembre",
-   "resumen": "",
-   "categoria": "Cambiario",
-   "puntaje": 9,
-   "fuente": "El Regional del Zulia",
-   "url": "https://diarioelregionaldelzulia.com/bcv-oferta-de-divisas-totalizo-us19-87970-millones-hasta-el-18-de-diciembre/",
-   "publicado": "2026-12-29T00:44+00:00",
-   "generado": "2026-12-29T07:50+00:00",
    "otros": []
   }
  ]
