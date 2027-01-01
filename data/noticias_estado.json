@@ -1572,27 +1572,35 @@
   "caa4dee15570": "2027-01-01T07:45+00:00",
   "08538e10e6e5": "2027-01-01T08:37+00:00",
   "3219a7dcdf3b": "2027-01-01T08:37+00:00",
-  "e77e3d13bb99": "2027-01-01T08:37+00:00"
+  "e77e3d13bb99": "2027-01-01T08:37+00:00",
+  "75ab83ab3b43": "2027-01-01T09:36+00:00",
+  "b7ecf80cf4fe": "2027-01-01T09:36+00:00",
+  "2b30c4d7a499": "2027-01-01T09:36+00:00",
+  "f0c19990a949": "2027-01-01T09:36+00:00",
+  "750d3960a59d": "2027-01-01T09:36+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2027-01-01",
-  "llamadas": 9,
+  "llamadas": 11,
   "notas": 19
  },
  "ultima": {
-  "hora": "2027-01-01T08:37+00:00",
-  "titulares": 260,
-  "nuevos": 3,
+  "hora": "2027-01-01T09:36+00:00",
+  "titulares": 248,
+  "nuevos": 5,
   "redactadas": 0,
   "avisos": 0,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'PDVSA OR petróleo Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "08:38:00 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "08:38:00 260 titulares recientes; 3 nuevos a evaluar; 0 pendientes",
-   "08:38:00 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "09:36:14 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "09:36:14 Fuente con problema: GN 'PDVSA OR petróleo Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "09:36:14 248 titulares recientes; 5 nuevos a evaluar; 0 pendientes",
+   "09:36:14 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "09:36:15 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try "
   ]
  }
 }
