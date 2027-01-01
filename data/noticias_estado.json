@@ -1,19 +1,5 @@
 {
  "vistos": {
-  "7a29d779e7ed": "2026-12-28T11:45+00:00",
-  "6984123a597b": "2026-12-28T11:45+00:00",
-  "abe636ff2cfe": "2026-12-28T11:45+00:00",
-  "51a33864be8f": "2026-12-28T11:45+00:00",
-  "3bfb289429dc": "2026-12-28T11:45+00:00",
-  "b7a4c97ae291": "2026-12-28T11:45+00:00",
-  "0240247579b3": "2026-12-28T11:45+00:00",
-  "47503fc1ca8e": "2026-12-28T11:45+00:00",
-  "707e620ce63f": "2026-12-28T11:45+00:00",
-  "f1639155742e": "2026-12-28T11:45+00:00",
-  "483aa6af9a2a": "2026-12-28T11:45+00:00",
-  "70dfbf266bed": "2026-12-28T11:45+00:00",
-  "530a0bfef595": "2026-12-28T11:45+00:00",
-  "d527e2b40a53": "2026-12-28T11:45+00:00",
   "4c5a98ee9328": "2026-12-28T12:33+00:00",
   "91c3f4785eb1": "2026-12-28T12:33+00:00",
   "c3b3c9a43129": "2026-12-28T12:33+00:00",
@@ -1567,28 +1553,30 @@
   "75939223a272": "2027-01-01T11:28+00:00",
   "14a3b5513e9f": "2027-01-01T11:28+00:00",
   "8d6db6403595": "2027-01-01T11:28+00:00",
-  "c09257e08762": "2027-01-01T11:28+00:00"
+  "c09257e08762": "2027-01-01T11:28+00:00",
+  "0a685ce089e5": "2027-01-01T12:13+00:00",
+  "128bc70909d6": "2027-01-01T12:13+00:00",
+  "7bd8d75de2dd": "2027-01-01T12:13+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2027-01-01",
-  "llamadas": 13,
+  "llamadas": 14,
   "notas": 21
  },
  "ultima": {
-  "hora": "2027-01-01T11:28+00:00",
-  "titulares": 261,
-  "nuevos": 8,
-  "redactadas": 1,
-  "avisos": 1,
+  "hora": "2027-01-01T12:13+00:00",
+  "titulares": 258,
+  "nuevos": 3,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "11:28:25 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "11:28:25 261 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
-   "11:28:25 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "11:28:32 Titular (8): Seniat fija calendario 2027 de aporte a pensiones según RIF"
+   "12:13:28 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "12:13:28 258 titulares recientes; 3 nuevos a evaluar; 0 pendientes",
+   "12:13:28 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
