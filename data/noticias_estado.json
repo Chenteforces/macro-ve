@@ -1,28 +1,5 @@
 {
  "vistos": {
-  "86ee69aa252c": "2026-12-28T17:29+00:00",
-  "9e975994906a": "2026-12-28T17:29+00:00",
-  "f43c4557a960": "2026-12-28T17:29+00:00",
-  "ace14ee95b6f": "2026-12-28T17:29+00:00",
-  "f9b88b274b5b": "2026-12-28T17:29+00:00",
-  "77f62afaf6d7": "2026-12-28T17:29+00:00",
-  "451dc22c09bf": "2026-12-28T17:29+00:00",
-  "803118c5b8ea": "2026-12-28T17:29+00:00",
-  "813e1f402384": "2026-12-28T17:29+00:00",
-  "a8c17f281ef9": "2026-12-28T17:29+00:00",
-  "ef30c4e429c9": "2026-12-28T17:29+00:00",
-  "649633e9d77c": "2026-12-28T17:29+00:00",
-  "339063a38305": "2026-12-28T17:29+00:00",
-  "f1ccbd66d655": "2026-12-28T17:29+00:00",
-  "d79b536eb048": "2026-12-28T17:29+00:00",
-  "79dc6b829160": "2026-12-28T17:29+00:00",
-  "a46c8380ef70": "2026-12-28T17:29+00:00",
-  "ed124dad6d17": "2026-12-28T17:29+00:00",
-  "3831db06dae8": "2026-12-28T17:29+00:00",
-  "eee29ac64a01": "2026-12-28T17:29+00:00",
-  "410399d45f87": "2026-12-28T17:29+00:00",
-  "a03caeeee2e3": "2026-12-28T17:29+00:00",
-  "62224276c7bf": "2026-12-28T17:29+00:00",
   "ffcb20fc5ab4": "2026-12-28T18:12+00:00",
   "d3eb91be30e3": "2026-12-28T18:12+00:00",
   "4f2ceb187711": "2026-12-28T18:12+00:00",
@@ -1560,27 +1537,76 @@
   "187f8f6ed0a1": "2027-01-01T17:25+00:00",
   "6fee871f92d0": "2027-01-01T17:25+00:00",
   "0758cfd8ea87": "2027-01-01T17:25+00:00",
-  "992f73d7426f": "2027-01-01T17:25+00:00"
+  "992f73d7426f": "2027-01-01T17:25+00:00",
+  "89e41ea19bbd": "2027-01-01T18:03+00:00",
+  "ae3083fa5c07": "2027-01-01T18:03+00:00",
+  "c0c926054ef4": "2027-01-01T18:03+00:00",
+  "d82377d7eeb8": "2027-01-01T18:03+00:00",
+  "c78577cb89ea": "2027-01-01T18:03+00:00",
+  "5e8226ca51f7": "2027-01-01T18:03+00:00",
+  "532737d863bc": "2027-01-01T18:03+00:00",
+  "6d5189251260": "2027-01-01T18:03+00:00",
+  "ef752adcf057": "2027-01-01T18:03+00:00",
+  "d8636b5a5fe9": "2027-01-01T18:03+00:00",
+  "fa544169d45d": "2027-01-01T18:03+00:00",
+  "08123734fb1c": "2027-01-01T18:03+00:00",
+  "d0219fa2a875": "2027-01-01T18:03+00:00",
+  "d56cd5ae927b": "2027-01-01T18:03+00:00",
+  "a77a454babd6": "2027-01-01T18:03+00:00",
+  "3991a2443449": "2027-01-01T18:03+00:00",
+  "0a4f05a7ab93": "2027-01-01T18:03+00:00",
+  "f15c44bc739c": "2027-01-01T18:03+00:00",
+  "ba8b74935ca5": "2027-01-01T18:03+00:00"
  },
- "pendientes": [],
+ "pendientes": [
+  {
+   "id": "ae3083fa5c07",
+   "titulo": "Cavecom-e apunta a un 2027 de expansión impulsado por el delivery y el crédito digital",
+   "fuente": "El Cooperante",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd2IxeldFZDNZaktLcmpLMV9hcWtLYjhNWmpsdzNqT0tMT21naUxHeFVLWjdVOUgxTEs3Z0hQQmVfbkRJMFBPZE9nV1ZqUGVfSXJqV09aQmp4RkJHNUYxNEE3TDRNbWZhRHc2b2RGRXQ3eWxiZWlldk5RSDV2ek1jRVZZRlF5c2hSYzRGNVYyMV9jUlNxVEw4cFFXd2ROWG5icnZ4WTNvaVM5cG13YlhlcVZB?oc=5",
+   "fecha": "2027-01-01T17:59+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 7,
+   "categoria": "Finanzas y banca",
+   "relacionados": []
+  },
+  {
+   "id": "a77a454babd6",
+   "titulo": "Gaceta Oficial N° 43.530: Sumario",
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/gaceta-oficial-43530/",
+   "fecha": "2027-01-01T15:09+00:00",
+   "resumen": "En Gaceta Oficial N° 43.530 de fecha 28 de diciembre de 2026, se publicaron los siguientes decretos, providencias y resoluciones",
+   "gn": false,
+   "puntaje": 7,
+   "categoria": "Fiscal",
+   "relacionados": []
+  }
+ ],
  "cuota": {
   "fecha": "2027-01-01",
-  "llamadas": 20,
-  "notas": 32
+  "llamadas": 21,
+  "notas": 37
  },
  "ultima": {
-  "hora": "2027-01-01T17:25+00:00",
+  "hora": "2027-01-01T18:03+00:00",
   "titulares": 285,
-  "nuevos": 13,
-  "redactadas": 0,
-  "avisos": 0,
+  "nuevos": 19,
+  "redactadas": 5,
+  "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "17:25:07 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "17:25:07 285 titulares recientes; 13 nuevos a evaluar; 0 pendientes",
-   "17:25:07 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "18:03:38 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "18:03:38 285 titulares recientes; 19 nuevos a evaluar; 0 pendientes",
+   "18:03:38 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "18:03:45 Titular (10): Gaceta Oficial Extraordinaria Nº 7.122: Ley de Impuesto Sobre la Renta",
+   "18:03:45 Titular (10): Gaceta Oficial Extraordinaria Nº 7.121: Ley de Remisión de Deudas Tributarias y Amnistía p",
+   "18:03:45 Titular (10): Gaceta Oficial Extraordinaria Nº 7.120: Código Orgánico Tributario",
+   "18:03:45 Titular (9): Precios del petróleo se disparan ante posibles nuevos ataques de Trump contra Irán",
+   "18:03:45 Titular (8): Delcy Rodríguez promete mejorar los ingresos y llevar la inflación a dos dígitos en 2027"
   ]
  }
 }

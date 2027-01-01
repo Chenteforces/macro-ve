@@ -1,6 +1,20 @@
 {
- "generado": "2027-01-01T16:42+00:00",
+ "generado": "2027-01-01T18:03+00:00",
  "notas": [
+  {
+   "id": "6d5189251260",
+   "tipo": "titular",
+   "titular": "Delcy Rodríguez promete mejorar los ingresos y llevar la inflación a dos dígitos en 2027",
+   "original": "Delcy Rodríguez promete mejorar los ingresos y llevar la inflación a dos dígitos en 2027",
+   "resumen": "Delcy Rodríguez promete mejorar los ingresos y llevar la inflación a dos dígitos en 2027, apoyada en la producción petrolera crecimiento PIB.",
+   "categoria": "Política económica",
+   "puntaje": 8,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/delcy-rodriguez-promete-mejorar-los-ingresos-y-llevar-la-inflacion-a-dos-digitos-en-2027/",
+   "publicado": "2027-01-01T17:24+00:00",
+   "generado": "2027-01-01T18:03+00:00",
+   "otros": []
+  },
   {
    "id": "219d60a3874b",
    "tipo": "titular",
@@ -16,6 +30,48 @@
    "otros": [
     "Presidenta Rodríguez promete ajustes salariales indexados y consolidar la recuperación eléctrica en 2027 (La Prensa de Monagas)"
    ]
+  },
+  {
+   "id": "fa544169d45d",
+   "tipo": "titular",
+   "titular": "Gaceta Oficial Extraordinaria Nº 7.122: Ley de Impuesto Sobre la Renta",
+   "original": "Gaceta Oficial Extraordinaria Nº 7.122: Ley de Impuesto Sobre la Renta",
+   "resumen": "Gaceta Oficial Extraordinaria 7.122: reforma de la Ley de Impuesto Sobre la Renta, nuevas disposiciones tributarias y derogación del Impuesto a los Grandes Patrimonios.",
+   "categoria": "Fiscal",
+   "puntaje": 10,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/gaceta-oficial-extraordinaria-7122/",
+   "publicado": "2027-01-01T16:15+00:00",
+   "generado": "2027-01-01T18:03+00:00",
+   "otros": []
+  },
+  {
+   "id": "08123734fb1c",
+   "tipo": "titular",
+   "titular": "Gaceta Oficial Extraordinaria Nº 7.121: Ley de Remisión de Deudas Tributarias y Amnistía para la Regularización de Obligaciones Fiscales",
+   "original": "Gaceta Oficial Extraordinaria Nº 7.121: Ley de Remisión de Deudas Tributarias y Amnistía para la Regularización de Obligaciones Fiscales",
+   "resumen": "Gaceta Oficial Extraordinaria 7.121: Ley de Remisión de Deudas Tributarias y Amnistía para la Regularización de Obligaciones Fiscales en Venezuela.",
+   "categoria": "Fiscal",
+   "puntaje": 10,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/gaceta-oficial-extraordinaria-7121/",
+   "publicado": "2027-01-01T16:06+00:00",
+   "generado": "2027-01-01T18:03+00:00",
+   "otros": []
+  },
+  {
+   "id": "d0219fa2a875",
+   "tipo": "titular",
+   "titular": "Gaceta Oficial Extraordinaria Nº 7.120: Código Orgánico Tributario",
+   "original": "Gaceta Oficial Extraordinaria Nº 7.120: Código Orgánico Tributario",
+   "resumen": "Gaceta Oficial Extraordinaria 7.120 del 28 de diciembre de 2026: reforma del Código Orgánico Tributario y sus principales disposiciones.",
+   "categoria": "Fiscal",
+   "puntaje": 10,
+   "fuente": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/gaceta-oficial-extraordinaria-7120/",
+   "publicado": "2027-01-01T15:57+00:00",
+   "generado": "2027-01-01T18:03+00:00",
+   "otros": []
   },
   {
    "id": "9f1e34be4c59",
@@ -214,6 +270,20 @@
    "url": "https://rnv.gob.ve/reestructuracion-deuda-e-inflacion-marcan-agenda-2027/",
    "publicado": "2027-01-01T01:10+00:00",
    "generado": "2027-01-01T03:21+00:00",
+   "otros": []
+  },
+  {
+   "id": "f15c44bc739c",
+   "tipo": "titular",
+   "titular": "Precios del petróleo se disparan ante posibles nuevos ataques de Trump contra Irán",
+   "original": "Precios del petróleo se disparan ante posibles nuevos ataques de Trump contra Irán",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 9,
+   "fuente": "La Prensa de Monagas",
+   "url": "https://laprensademonagas.com/precios-del-petroleo-se-disparan-ante-posibles-nuevos-ataques-de-trump-contra-iran/",
+   "publicado": "2027-01-01T00:50+00:00",
+   "generado": "2027-01-01T18:03+00:00",
    "otros": []
   },
   {
@@ -4188,76 +4258,6 @@
    "url": "https://www.elimpulso.com/2026/12/28/video-delcy-rodriguez-promulga-la-reforma-tributaria-en-venezuela-ley-de-remision-cambios-en-el-islr-y-eliminacion-de-parafiscales-28dic/",
    "publicado": "2026-12-29T00:05+00:00",
    "generado": "2026-12-29T22:09+00:00",
-   "otros": []
-  },
-  {
-   "id": "8a9bede63381",
-   "tipo": "titular",
-   "titular": "Estas son las empresas estadounidenses que firmaron acuerdos con Venezuela durante 2026",
-   "original": "Estas son las empresas estadounidenses que firmaron acuerdos con Venezuela durante 2026",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "2001 Online",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONzE1YTFlSmxIMlBrNjN2YXlHSlJHTHNTc3Q1OTl2azRURVF0em5NdGtOOXRrekxoQ2pmNWdxUDVQYTlGcmdGM2RkaXFlMzZFdmlQdEhMQUNfTWxDMUdYVzkwRTdTTElxTDhXUEwtRFVmLVVXbFMwMjhudndnTnRQbjVpSWFhVjBzczZzSnJsVW9vU0RZY0RaTEZfeEU4VEtNMU9USkV3Q0xmcGNrZFJhQllyYURpdWlYZ0VLTlhzdlBjVG9CckRScGFtc0VhNUh4RWh2RVQ4Yw?oc=5",
-   "publicado": "2026-12-28T23:38+00:00",
-   "generado": "2026-12-29T00:33+00:00",
-   "otros": []
-  },
-  {
-   "id": "7c4088098af2",
-   "tipo": "titular",
-   "titular": "Clabe Capital levanta fondos en la BVC para financiar a 4.000 pequeños productores agropecuarios",
-   "original": "Clabe Capital levanta fondos en la BVC para financiar a 4.000 pequeños productores agropecuarios",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 8,
-   "fuente": "Banca y Negocios",
-   "url": "https://www.bancaynegocios.com/clabe-capital-levanta-fondos-en-la-bvc-para-financiar-a-4-000-pequenos-productores-agropecuarios/",
-   "publicado": "2026-12-28T22:57+00:00",
-   "generado": "2026-12-29T22:09+00:00",
-   "otros": []
-  },
-  {
-   "id": "50ae43c1bdff",
-   "tipo": "titular",
-   "titular": "¿Prestaciones sociales en euros? La propuesta sindical para destrabar acuerdos laborales",
-   "original": "¿Prestaciones sociales en euros? La propuesta sindical para destrabar acuerdos laborales",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 7,
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/prestaciones-sociales-en-euros-propuesta-sindical/",
-   "publicado": "2026-12-28T22:08+00:00",
-   "generado": "2026-12-28T22:11+00:00",
-   "otros": []
-  },
-  {
-   "id": "2f15b7f98610",
-   "tipo": "titular",
-   "titular": "Dólar BCV rompió la barrera de los 950 bolívares y exprime aún más el bolsillo de los venezolanos",
-   "original": "Dólar BCV rompió la barrera de los 950 bolívares y exprime aún más el bolsillo de los venezolanos",
-   "resumen": "",
-   "categoria": "Cambiario",
-   "puntaje": 9,
-   "fuente": "LaPatilla.com",
-   "url": "https://lapatilla.com/2026/12/28/dolar-bcv-rompio-la-barrera-de-los-950-bolivares-y-exprime-aun-mas-el-bolsillo-de-los-venezolanos/",
-   "publicado": "2026-12-28T22:06+00:00",
-   "generado": "2026-12-28T22:55+00:00",
-   "otros": []
-  },
-  {
-   "id": "6e061cb3ef01",
-   "tipo": "titular",
-   "titular": "Dólar BCV abre la última semana del año en alza: Así se cotizó este 28Dic",
-   "original": "Dólar BCV abre la última semana del año en alza: Así se cotizó este 28Dic",
-   "resumen": "",
-   "categoria": "Cambiario",
-   "puntaje": 9,
-   "fuente": "Alnavío",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNei1uSThrVFhxZ1h3SW0xWFh4ZEJzLVpfVjE5SWlScmN4SGpfZVlkak9uaDlJaXNWYWxzcUJzNzFpX1BIOGxSVUxjMWhmLUhxdGNpZE1tZ05CaXU3SlJyTHRDNGk0NkRHbkQ2WE1lVGNFVEYtbTFPMFpNc2MzWFRNQml0dG5EVDh4bGFBWUE4ZDJlQQ?oc=5",
-   "publicado": "2026-12-28T22:06+00:00",
-   "generado": "2026-12-28T22:55+00:00",
    "otros": []
   }
  ]
