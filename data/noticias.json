@@ -1,6 +1,20 @@
 {
- "generado": "2027-01-01T04:29+00:00",
+ "generado": "2027-01-01T07:45+00:00",
  "notas": [
+  {
+   "id": "ab8f2f9d65d0",
+   "tipo": "titular",
+   "titular": "El petróleo venezolano en la era post-Maduro: cómo controla EEUU su producción y cuánto dinero deja al gobierno de Delcy Rodríguez",
+   "original": "El petróleo venezolano en la era post-Maduro: cómo controla EEUU su producción y cuánto dinero deja al gobierno de Delcy Rodríguez",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "20 Minutos",
+   "url": "https://www.20minutos.es/internacional/petroleo-venezolano-era-post-maduro-como-controla-eeuu-su-produccion-cuanto-dinero-deja-gobierno-delcy-rodriguez_7079076_0.html",
+   "publicado": "2027-01-01T07:16+00:00",
+   "generado": "2027-01-01T07:45+00:00",
+   "otros": []
+  },
   {
    "id": "a38fa719ce7c",
    "tipo": "titular",
@@ -86,6 +100,20 @@
    "url": "https://www.instagram.com/reel/DhoiimHsp_r/",
    "publicado": "2027-01-01T00:44+00:00",
    "generado": "2027-01-01T01:03+00:00",
+   "otros": []
+  },
+  {
+   "id": "8fa6dcd63167",
+   "tipo": "titular",
+   "titular": "#EnVideo📹| Presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, comunicó que, de acuerdo a los informes oficiales de la CEPAL, la nación alcanzó un crecimiento de 22 trimestres consecutivos en ascenso. Asimismo, afirmó que del 99 %",
+   "original": "#EnVideo📹| Presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, comunicó que, de acuerdo a los informes oficiales de la CEPAL, la nación alcanzó un crecimiento de 22 trimestres consecutivos en ascenso. Asimismo, afirmó que del 99 %",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 8,
+   "fuente": "Instagram",
+   "url": "https://www.instagram.com/reel/DhodIXYyfNN/",
+   "publicado": "2026-12-31T23:55+00:00",
+   "generado": "2027-01-01T07:45+00:00",
    "otros": []
   },
   {
@@ -348,6 +376,20 @@
    "otros": [
     "Venezuela cierra 2026 con más de 100 acuerdos petroleros (Diario Primicia)"
    ]
+  },
+  {
+   "id": "dfd4f0096a90",
+   "tipo": "titular",
+   "titular": "¿Los pensionados pagan ISLR en Venezuela con la ley nueva?",
+   "original": "¿Los pensionados pagan ISLR en Venezuela con la ley nueva?",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 7,
+   "fuente": "Criptoinforme",
+   "url": "https://criptoinforme.com/legal/pensionados-venezuela-impuesto-sobre-la-renta-ley-nueva-2027/",
+   "publicado": "2026-12-31T19:31+00:00",
+   "generado": "2027-01-01T07:45+00:00",
+   "otros": []
   },
   {
    "id": "b01b504de1b1",
@@ -899,6 +941,20 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT1NkckdOOGpCbTFhZFdCQTdGRVd6X0dWLVo0SEdaR2ZhR1I2b0trZWQzaFF4X1RJbVdGWldtajV6ZzVtRWN4bDNoSWFWejNkTzJvNWJKQ2IyMjR1Qnk1RFFIbmg5d0ZzamdJNXIwZEhsUEFhTnFuQmNTc3dJVG4ta0t1VUFsV25PUXlFdElXZ3NlSnBXSXlCRnF2UFVFa1RLZnpVYUlNNkM5aVdCa3c5a2pxYnJJWnF1Qld3amJHUm4?oc=5",
    "publicado": "2026-12-31T12:03+00:00",
    "generado": "2026-12-31T18:10+00:00",
+   "otros": []
+  },
+  {
+   "id": "89e15411093a",
+   "tipo": "titular",
+   "titular": "Cashea extiende sus beneficios para todo 2027: detalles",
+   "original": "Cashea extiende sus beneficios para todo 2027: detalles",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "2001 Online",
+   "url": "https://2001online.com/nacionales/cashea-extiende-sus-beneficios-para-todo-2027-detalles-20261231074700",
+   "publicado": "2026-12-31T11:54+00:00",
+   "generado": "2027-01-01T07:45+00:00",
    "otros": []
   },
   {
@@ -4206,66 +4262,6 @@
    "publicado": "2026-12-28T20:47+00:00",
    "generado": "2026-12-28T22:55+00:00",
    "otros": []
-  },
-  {
-   "id": "758b372aed44",
-   "tipo": "titular",
-   "titular": "American Airlines suspendió preventivamente vuelos entre Venezuela y EEUU",
-   "original": "American Airlines suspendió preventivamente vuelos entre Venezuela y EEUU",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 6,
-   "fuente": "Banca y Negocios",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU1lUNXJjaS1fVUZZWWRIUTVzYmdFeG1QLXNqbWFfdjQ5LXRrQ3dvbXBpTnNoTEhuTExhSlJoTnJjZTc0djFPS3RjN3NOTmxRY2tHUm1HUy1JdmRmZEw3MnhrSl91R0ZlcHpTQ28zdmo0UDROV1l1WHdHNDIwRnpPOGVOcHVDTE0zaVgtZWVSM2llUHFsNTgwX2NUNVB4X2ViN1o1Y3E3d1E?oc=5",
-   "publicado": "2026-12-28T20:32+00:00",
-   "generado": "2026-12-28T21:22+00:00",
-   "otros": [
-    "American Airlines canceló vuelos entre Miami y Venezuela por cierre aéreo cubano (Cactus24)"
-   ]
-  },
-  {
-   "id": "56ac52bb8cff",
-   "tipo": "titular",
-   "titular": "Mercado farmacéutico registra séptimo año de crecimiento",
-   "original": "Mercado farmacéutico registra séptimo año de crecimiento",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 7,
-   "fuente": "El Periódico de Monagas",
-   "url": "https://elperiodicodemonagas.com.ve/economia/mercado-farmaceutico-registra-septimo-ano-de-crecimiento/",
-   "publicado": "2026-12-28T20:31+00:00",
-   "generado": "2026-12-28T20:38+00:00",
-   "otros": []
-  },
-  {
-   "id": "7c0806c95870",
-   "tipo": "titular",
-   "titular": "Venezuela proyecta alza en producción petrolera para 2027...",
-   "original": "Venezuela proyecta alza en producción petrolera para 2027...",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "MIPPCI",
-   "url": "https://mippci.gob.ve/venezuela-proyecta-alza-en-produccion-petrolera-para/",
-   "publicado": "2026-12-28T20:25+00:00",
-   "generado": "2026-12-28T20:38+00:00",
-   "otros": []
-  },
-  {
-   "id": "3e4ac2f43d4f",
-   "tipo": "titular",
-   "titular": "AVEX celebra retorno de Venezuela al SGP europeo",
-   "original": "AVEX celebra retorno de Venezuela al SGP europeo",
-   "resumen": "AVEX celebra retorno de venezuela al sgp europeo con reducciones arancelarias desde enero de 2027 y proyección de 20% más en exportaciones.",
-   "categoria": "Comercio exterior",
-   "puntaje": 8,
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/avex-celebra-retorno-de-venezuela-al-sgp-europeo/",
-   "publicado": "2026-12-28T20:22+00:00",
-   "generado": "2026-12-28T20:38+00:00",
-   "otros": [
-    "AVEX celebra retorno de Venezuela al SGP europeo rumbo a rebajas arancelarias (Finanzas Digital)"
-   ]
   }
  ]
 }
