@@ -1,11 +1,5 @@
 {
  "vistos": {
-  "4eb4950264c7": "2026-12-29T07:50+00:00",
-  "f45014fd90f4": "2026-12-29T07:50+00:00",
-  "a8b0f4633ee2": "2026-12-29T07:50+00:00",
-  "d1cbaed85c27": "2026-12-29T07:50+00:00",
-  "c107537ff8af": "2026-12-29T07:50+00:00",
-  "871ec84b81d0": "2026-12-29T07:50+00:00",
   "fd02b76b084d": "2026-12-29T08:52+00:00",
   "0b5f78533451": "2026-12-29T08:52+00:00",
   "3dfc03a6b9b1": "2026-12-29T08:52+00:00",
@@ -1492,28 +1486,37 @@
   "5badc3e84378": "2027-01-02T06:51+00:00",
   "8922256a4ca8": "2027-01-02T06:51+00:00",
   "2e29d4953d29": "2027-01-02T06:51+00:00",
-  "807814c79e95": "2027-01-02T06:51+00:00"
+  "807814c79e95": "2027-01-02T06:51+00:00",
+  "a8e9c9636c41": "2027-01-02T07:50+00:00",
+  "bf8701c46b56": "2027-01-02T07:50+00:00",
+  "c0469a9da3dd": "2027-01-02T07:50+00:00",
+  "50c8ffbbbe48": "2027-01-02T07:50+00:00",
+  "9eff92082f37": "2027-01-02T07:50+00:00",
+  "0eef8f050fad": "2027-01-02T07:50+00:00",
+  "7c9f8910248e": "2027-01-02T07:50+00:00",
+  "6865811789af": "2027-01-02T07:50+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2027-01-02",
-  "llamadas": 8,
-  "notas": 25
+  "llamadas": 10,
+  "notas": 26
  },
  "ultima": {
-  "hora": "2027-01-02T06:51+00:00",
-  "titulares": 250,
-  "nuevos": 6,
+  "hora": "2027-01-02T07:50+00:00",
+  "titulares": 254,
+  "nuevos": 8,
   "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "06:51:25 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "06:51:25 250 titulares recientes; 6 nuevos a evaluar; 0 pendientes",
-   "06:51:25 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "06:51:32 Titular (7): Argentina: la inflación de 2026 cerraría otra vez por encima del 30% y las expectativas de"
+   "07:50:25 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "07:50:25 254 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
+   "07:50:25 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "07:50:26 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "07:50:33 Titular (8): Ministro de Petróleo dice que el problema de gasolina no es de distribución sino de logíst"
   ]
  }
 }

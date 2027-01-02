@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T06:51+00:00",
+ "generado": "2027-01-02T07:50+00:00",
  "notas": [
   {
    "id": "a4ca914b1e62",
@@ -211,6 +211,20 @@
    "url": "https://caribepeninsular.mx/venezuela-a-un-ano-de-la-intervencion-estadounidense-economia-fracturada-y-transicion-tutelada/",
    "publicado": "2027-01-01T20:43+00:00",
    "generado": "2027-01-02T03:29+00:00",
+   "otros": []
+  },
+  {
+   "id": "0eef8f050fad",
+   "tipo": "titular",
+   "titular": "Ministro de Petróleo dice que el problema de gasolina no es de distribución sino de logística",
+   "original": "Ministro de Petróleo dice que el problema de gasolina no es de distribución sino de logística",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 8,
+   "fuente": "El Nacional",
+   "url": "https://www.elnacional.com/venezuela/ministro-de-petroleo-problema-de-gasolina-no-es-de-distribucion/?utm_source=minutoaminuto_amp&utm_medium=recirculation&utm_campaign=ultimo-minuto",
+   "publicado": "2027-01-01T20:30+00:00",
+   "generado": "2027-01-02T07:50+00:00",
    "otros": []
   },
   {
@@ -4246,20 +4260,6 @@
    "url": "https://www.ciudadvalencia.com.ve/reduccion-aranceles-europeos/",
    "publicado": "2026-12-29T15:45+00:00",
    "generado": "2026-12-29T16:21+00:00",
-   "otros": []
-  },
-  {
-   "id": "269569ea1570",
-   "tipo": "titular",
-   "titular": "Fedecámaras Monagas propone convertir Zona Industrial de Maturín en planta termoeléctrica",
-   "original": "Fedecámaras Monagas propone convertir Zona Industrial de Maturín en planta termoeléctrica",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 6,
-   "fuente": "Mundo UR",
-   "url": "https://mundour.com/2026/12/29/fedecamaras-monagas-propone-convertir-zona-industrial-de-maturin-en-planta-termoelectrica/",
-   "publicado": "2026-12-29T15:37+00:00",
-   "generado": "2026-12-30T03:36+00:00",
    "otros": []
   }
  ]
