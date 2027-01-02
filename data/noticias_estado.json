@@ -1445,44 +1445,70 @@
   "7b21803be05c": "2027-01-02T12:47+00:00",
   "a7a3d9dd3de6": "2027-01-02T12:47+00:00",
   "66683d1472b9": "2027-01-02T12:47+00:00",
-  "f28dcc30aa69": "2027-01-02T12:47+00:00"
+  "f28dcc30aa69": "2027-01-02T12:47+00:00",
+  "44294130e827": "2027-01-02T14:21+00:00",
+  "eea2cea79c08": "2027-01-02T14:21+00:00",
+  "17f5247aee35": "2027-01-02T14:21+00:00",
+  "bf0a77439ead": "2027-01-02T14:21+00:00",
+  "5a07cb3ead5d": "2027-01-02T14:21+00:00",
+  "47503fc1ca8e": "2027-01-02T14:21+00:00",
+  "8d569787f410": "2027-01-02T14:21+00:00",
+  "3e1ec5de809c": "2027-01-02T14:21+00:00",
+  "fa02cf92cff5": "2027-01-02T14:21+00:00",
+  "3b16e3222b3c": "2027-01-02T14:21+00:00",
+  "a33a2cb0c91a": "2027-01-02T14:21+00:00",
+  "48d9c1e1d25b": "2027-01-02T14:21+00:00",
+  "3243d3320fb3": "2027-01-02T14:21+00:00",
+  "be9c55f0de1b": "2027-01-02T14:21+00:00",
+  "5aeb5b150c72": "2027-01-02T14:21+00:00",
+  "fcb3aac47f3f": "2027-01-02T14:21+00:00",
+  "b01b6128788f": "2027-01-02T14:21+00:00",
+  "2af3a7d6f908": "2027-01-02T14:21+00:00",
+  "7bd28fc1801c": "2027-01-02T14:21+00:00",
+  "783ac89bc5a3": "2027-01-02T14:21+00:00",
+  "3a96de05a5b4": "2027-01-02T14:21+00:00",
+  "846259bb8199": "2027-01-02T14:21+00:00",
+  "e140f624eaf8": "2027-01-02T14:21+00:00",
+  "669ef4c6e82f": "2027-01-02T14:21+00:00"
  },
- "pendientes": [],
+ "pendientes": [
+  {
+   "id": "669ef4c6e82f",
+   "titulo": "Delcy Rodríguez centra su primer mensaje de fin de año en lo económico",
+   "fuente": "elsiglocomve",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdFdKY2p4aWFEWG5IcFFyUWthWmtJVFZMVmRSZlQ0bjk2SUZxQTFYMEgtMXF5SXVoSDlOMUs4eXl5cG1uZTR0MGhUODB5djRxSFlxRUtPbnpqZDJaVFE3VlRuVVRjT2lES1ZsdC1xUWlJUmEzWF93Z2Q4c01vUDVUT2Vvb3FYd29VeGc?oc=5",
+   "fecha": "2027-01-01T17:51+00:00",
+   "resumen": "",
+   "gn": true,
+   "puntaje": 6,
+   "categoria": "Política económica",
+   "relacionados": []
+  }
+ ],
  "cuota": {
   "fecha": "2027-01-02",
-  "llamadas": 17,
-  "notas": 30
+  "llamadas": 19,
+  "notas": 35
  },
  "ultima": {
-  "hora": "2027-01-02T13:43+00:00",
-  "titulares": 12,
-  "nuevos": 0,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2027-01-02T14:21+00:00",
+  "titulares": 230,
+  "nuevos": 24,
+  "redactadas": 5,
+  "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'economía Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN 'BCV Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN 'PDVSA OR petróleo Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN 'inflación Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN 'Venezuela bancos OR crédito OR encaje': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN 'Venezuela exportaciones OR importaciones OR aranceles': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "GN 'Venezuela inversión OR empresas OR SENIAT': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "13:44:14 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "13:44:14 Fuente con problema: GN 'economía Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "13:44:14 Fuente con problema: GN 'BCV Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "13:44:14 Fuente con problema: GN '\"dólar oficial\" OR \"tipo de cambio\" Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "13:44:14 Fuente con problema: GN 'PDVSA OR petróleo Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "13:44:14 Fuente con problema: GN 'inflación Venezuela': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "13:44:14 Fuente con problema: GN 'Venezuela sanciones OR OFAC OR licencia petrolera': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "13:44:14 Fuente con problema: GN 'Venezuela bancos OR crédito OR encaje': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "13:44:14 Fuente con problema: GN 'Venezuela exportaciones OR importaciones OR aranceles': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "13:44:14 Fuente con problema: GN 'Venezuela inversión OR empresas OR SENIAT': 503 Server Error: Service Unavailable for url: https://news.google.com/rss/searc",
-   "13:44:14 12 titulares recientes; 0 nuevos a evaluar; 0 pendientes"
+   "14:21:24 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "14:21:24 230 titulares recientes; 24 nuevos a evaluar; 0 pendientes",
+   "14:21:24 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "14:21:25 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+   "14:21:32 Titular (8): Producción petrolera: ¿llegará Venezuela a 1,5M en 2027?",
+   "14:21:32 Titular (7): Bloomberg Law: Fabricante de café venezolano demanda a empresa en EEUU por plagio de la ma",
+   "14:21:32 Titular (7): CloudSEK: roban accesos a WhatsApp Business y los mensajes falsos pueden salir de la cuent",
+   "14:21:32 Titular (7): ¡AMENAZA PARA EL MUNDO ENTERO! La UE alerta que la escalada en Oriente Medio pone en riesg",
+   "14:21:33 Titular (6): ¿Qué tendría que pasar para que 2027 sea un buen año para la economía venezolana?"
   ]
  }
 }
