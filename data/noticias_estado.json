@@ -1,21 +1,5 @@
 {
  "vistos": {
-  "957637a3a2d9": "2026-12-29T10:48+00:00",
-  "576d40845dae": "2026-12-29T10:48+00:00",
-  "f6eec4311029": "2026-12-29T10:48+00:00",
-  "4c86f48f0e57": "2026-12-29T10:48+00:00",
-  "35aa5d25b899": "2026-12-29T10:48+00:00",
-  "f0396264adf6": "2026-12-29T10:48+00:00",
-  "6fe5acbaa8e6": "2026-12-29T10:48+00:00",
-  "6119b3106a32": "2026-12-29T10:48+00:00",
-  "5305a7b72a02": "2026-12-29T10:48+00:00",
-  "9972315d33eb": "2026-12-29T10:48+00:00",
-  "0027cded4ba7": "2026-12-29T10:48+00:00",
-  "0f352c88e3c3": "2026-12-29T10:48+00:00",
-  "f748ffa87108": "2026-12-29T10:48+00:00",
-  "6f99aed04704": "2026-12-29T10:48+00:00",
-  "53a95c292d3e": "2026-12-29T10:48+00:00",
-  "da8b7c2e388a": "2026-12-29T10:48+00:00",
   "79d06b8dafcd": "2026-12-29T11:43+00:00",
   "490e7b7e194c": "2026-12-29T11:43+00:00",
   "0616008d04de": "2026-12-29T11:43+00:00",
@@ -1488,27 +1472,36 @@
   "a1758fad192e": "2027-01-02T10:07+00:00",
   "23007ae00f95": "2027-01-02T10:07+00:00",
   "881359c7f924": "2027-01-02T10:07+00:00",
-  "756d8b6837f0": "2027-01-02T10:07+00:00"
+  "756d8b6837f0": "2027-01-02T10:07+00:00",
+  "ae96118b4e86": "2027-01-02T10:48+00:00",
+  "e6c3b10d0555": "2027-01-02T10:48+00:00",
+  "8fd9fb0a74e7": "2027-01-02T10:48+00:00",
+  "fcd018a0e909": "2027-01-02T10:48+00:00",
+  "cbdb2ba0bb43": "2027-01-02T10:48+00:00",
+  "a6d265885acf": "2027-01-02T10:48+00:00",
+  "8eb9fb976e5d": "2027-01-02T10:48+00:00",
+  "31e6a43a34c4": "2027-01-02T10:48+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2027-01-02",
-  "llamadas": 13,
-  "notas": 27
+  "llamadas": 14,
+  "notas": 28
  },
  "ultima": {
-  "hora": "2027-01-02T10:07+00:00",
-  "titulares": 243,
-  "nuevos": 7,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2027-01-02T10:48+00:00",
+  "titulares": 238,
+  "nuevos": 8,
+  "redactadas": 1,
+  "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "10:07:35 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "10:07:35 243 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
-   "10:07:35 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "10:48:29 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "10:48:29 238 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
+   "10:48:29 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "10:48:35 Titular (7): Clabe Capital levanta fondos en la bolsa de valores para financiar a 4 mil productores del"
   ]
  }
 }

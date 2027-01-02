@@ -1,6 +1,20 @@
 {
- "generado": "2027-01-02T09:21+00:00",
+ "generado": "2027-01-02T10:48+00:00",
  "notas": [
+  {
+   "id": "a6d265885acf",
+   "tipo": "titular",
+   "titular": "Clabe Capital levanta fondos en la bolsa de valores para financiar a 4 mil productores del campo en el país",
+   "original": "Clabe Capital levanta fondos en la bolsa de valores para financiar a 4 mil productores del campo en el país",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 7,
+   "fuente": "Diario Última Hora Digital",
+   "url": "https://www.diarioultimahoradigital.com.ve/2027/01/02/clabe-capital-levanta-fondos-en-la-bolsa-de-valores-para-financiar-a-4-mil-productores-del-campo-en-el-pais/",
+   "publicado": "2027-01-02T10:12+00:00",
+   "generado": "2027-01-02T10:48+00:00",
+   "otros": []
+  },
   {
    "id": "72369e6453d7",
    "tipo": "titular",
@@ -4244,22 +4258,6 @@
    "otros": [
     "(VENEZUELA) A TRAVÉS DEL SISTEMA PATRIA COMIENZA PAGO DE LA SEGUNDA PARTE DEL INGRESO INTEGRAL DE LOS TRABAJADORES (Venezolana de Información)",
     "Comienza el pago de la segunda parte del Ingreso Integral de diciembre: Conoce el monto (Notitarde)"
-   ]
-  },
-  {
-   "id": "ad3410b62299",
-   "tipo": "titular",
-   "titular": "Casi 450 dólares al cambio: comienza la entrega del último bono especial de diciembre",
-   "original": "Casi 450 dólares al cambio: comienza la entrega del último bono especial de diciembre",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 6,
-   "fuente": "Cactus24",
-   "url": "https://cactus24.com.ve/casi-450-dolares-al-cambio-comienza-la-entrega-del-ultimo-bono-especial-de-diciembre/",
-   "publicado": "2026-12-29T16:03+00:00",
-   "generado": "2026-12-29T17:19+00:00",
-   "otros": [
-    "Cobran hasta 1.039 dólares a tasa BCV en Patria: activan bono este 29 de diciembre (2001 Online)"
    ]
   }
  ]
