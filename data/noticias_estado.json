@@ -1,12 +1,5 @@
 {
  "vistos": {
-  "bc049e68264e": "2026-12-29T09:49+00:00",
-  "94cc2a617ac8": "2026-12-29T09:49+00:00",
-  "fefcf907b53a": "2026-12-29T09:49+00:00",
-  "8c6c7cc5044f": "2026-12-29T09:49+00:00",
-  "5b113ae99b52": "2026-12-29T09:49+00:00",
-  "03280c21b64e": "2026-12-29T09:49+00:00",
-  "ebba74337912": "2026-12-29T09:49+00:00",
   "957637a3a2d9": "2026-12-29T10:48+00:00",
   "576d40845dae": "2026-12-29T10:48+00:00",
   "f6eec4311029": "2026-12-29T10:48+00:00",
@@ -1488,28 +1481,34 @@
   "ce2a6eb1bc70": "2027-01-02T08:40+00:00",
   "6a9f68d931bb": "2027-01-02T09:21+00:00",
   "72369e6453d7": "2027-01-02T09:21+00:00",
-  "8f7f487ece09": "2027-01-02T09:21+00:00"
+  "8f7f487ece09": "2027-01-02T09:21+00:00",
+  "5916d5b2cd91": "2027-01-02T10:07+00:00",
+  "8704b4be4ff3": "2027-01-02T10:07+00:00",
+  "dc44802e8e83": "2027-01-02T10:07+00:00",
+  "a1758fad192e": "2027-01-02T10:07+00:00",
+  "23007ae00f95": "2027-01-02T10:07+00:00",
+  "881359c7f924": "2027-01-02T10:07+00:00",
+  "756d8b6837f0": "2027-01-02T10:07+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2027-01-02",
-  "llamadas": 12,
+  "llamadas": 13,
   "notas": 27
  },
  "ultima": {
-  "hora": "2027-01-02T09:21+00:00",
-  "titulares": 242,
-  "nuevos": 3,
-  "redactadas": 1,
-  "avisos": 1,
+  "hora": "2027-01-02T10:07+00:00",
+  "titulares": 243,
+  "nuevos": 7,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "09:21:31 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "09:21:31 242 titulares recientes; 3 nuevos a evaluar; 0 pendientes",
-   "09:21:31 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "09:21:37 Titular (7): A un año de la caída de Maduro EU es el gran ganador"
+   "10:07:35 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "10:07:35 243 titulares recientes; 7 nuevos a evaluar; 0 pendientes",
+   "10:07:35 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
