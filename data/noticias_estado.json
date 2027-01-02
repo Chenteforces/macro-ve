@@ -1494,29 +1494,29 @@
   "9eff92082f37": "2027-01-02T07:50+00:00",
   "0eef8f050fad": "2027-01-02T07:50+00:00",
   "7c9f8910248e": "2027-01-02T07:50+00:00",
-  "6865811789af": "2027-01-02T07:50+00:00"
+  "6865811789af": "2027-01-02T07:50+00:00",
+  "b66c3342bfab": "2027-01-02T08:40+00:00",
+  "ce2a6eb1bc70": "2027-01-02T08:40+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2027-01-02",
-  "llamadas": 10,
+  "llamadas": 11,
   "notas": 26
  },
  "ultima": {
-  "hora": "2027-01-02T07:50+00:00",
-  "titulares": 254,
-  "nuevos": 8,
-  "redactadas": 1,
-  "avisos": 1,
+  "hora": "2027-01-02T08:40+00:00",
+  "titulares": 246,
+  "nuevos": 2,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "07:50:25 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "07:50:25 254 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
-   "07:50:25 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "07:50:26 IA gemini-3.5-flash-lite: 503 [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-   "07:50:33 Titular (8): Ministro de Petróleo dice que el problema de gasolina no es de distribución sino de logíst"
+   "08:40:13 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "08:40:13 246 titulares recientes; 2 nuevos a evaluar; 0 pendientes",
+   "08:40:13 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
