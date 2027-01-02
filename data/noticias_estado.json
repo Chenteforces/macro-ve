@@ -1480,28 +1480,31 @@
   "cbdb2ba0bb43": "2027-01-02T10:48+00:00",
   "a6d265885acf": "2027-01-02T10:48+00:00",
   "8eb9fb976e5d": "2027-01-02T10:48+00:00",
-  "31e6a43a34c4": "2027-01-02T10:48+00:00"
+  "31e6a43a34c4": "2027-01-02T10:48+00:00",
+  "be87021b5031": "2027-01-02T11:28+00:00",
+  "172e16819f30": "2027-01-02T11:28+00:00",
+  "e3b6609e85a8": "2027-01-02T11:28+00:00",
+  "a2b15c0141f9": "2027-01-02T11:28+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2027-01-02",
-  "llamadas": 14,
+  "llamadas": 15,
   "notas": 28
  },
  "ultima": {
-  "hora": "2027-01-02T10:48+00:00",
-  "titulares": 238,
-  "nuevos": 8,
-  "redactadas": 1,
-  "avisos": 1,
+  "hora": "2027-01-02T11:28+00:00",
+  "titulares": 237,
+  "nuevos": 4,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "10:48:29 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "10:48:29 238 titulares recientes; 8 nuevos a evaluar; 0 pendientes",
-   "10:48:29 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "10:48:35 Titular (7): Clabe Capital levanta fondos en la bolsa de valores para financiar a 4 mil productores del"
+   "11:28:56 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "11:28:56 237 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
+   "11:28:56 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
