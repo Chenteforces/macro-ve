@@ -1,6 +1,20 @@
 {
- "generado": "2027-01-02T04:21+00:00",
+ "generado": "2027-01-02T05:58+00:00",
  "notas": [
+  {
+   "id": "0cca535a1ad7",
+   "tipo": "titular",
+   "titular": "Entra en vigencia reforma del Código Orgánico Tributario en Venezuela",
+   "original": "Entra en vigencia reforma del Código Orgánico Tributario en Venezuela",
+   "resumen": "",
+   "categoria": "Fiscal",
+   "puntaje": 9,
+   "fuente": "Yvke Mundial",
+   "url": "https://radiomundial.com.ve/entra-en-vigencia-reforma-del-codigo-organico-tributario-en-venezuela/",
+   "publicado": "2027-01-02T05:26+00:00",
+   "generado": "2027-01-02T05:58+00:00",
+   "otros": []
+  },
   {
    "id": "93c175f441e1",
    "tipo": "titular",
@@ -99,6 +113,20 @@
    "url": "https://www.laiguana.tv/articulos/1680863-generacion-termoelectrica-venezuela-cerro-2026/",
    "publicado": "2027-01-01T23:41+00:00",
    "generado": "2027-01-02T01:52+00:00",
+   "otros": []
+  },
+  {
+   "id": "b80483e81e60",
+   "tipo": "titular",
+   "titular": "La Unión Europea prohibió las importaciones de gas natural licuado ruso: qué impacto tendrá en el mercado energético",
+   "original": "La Unión Europea prohibió las importaciones de gas natural licuado ruso: qué impacto tendrá en el mercado energético",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 6,
+   "fuente": "FM Universo 97.3",
+   "url": "https://www.universoturadio.com.ar/articulo/la-union-europea-prohibio-las-importaciones-de-gas-natural-licuado-ruso-que-impacto-tendra-en-el-mercado-energetico.php",
+   "publicado": "2027-01-01T23:32+00:00",
+   "generado": "2027-01-02T05:58+00:00",
    "otros": []
   },
   {
@@ -284,6 +312,20 @@
    "otros": []
   },
   {
+   "id": "670c0fe38fa7",
+   "tipo": "titular",
+   "titular": "Cámara de Turismo de Lara apuesta a diversos proyectos para impulsar el sector en 2027",
+   "original": "Cámara de Turismo de Lara apuesta a diversos proyectos para impulsar el sector en 2027",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 6,
+   "fuente": "Mundo UR",
+   "url": "https://mundour.com/2027/01/01/camara-de-turismo-de-lara-apuesta-a-diversos-proyectos-para-impulsar-el-sector-en-2027/",
+   "publicado": "2027-01-01T17:58+00:00",
+   "generado": "2027-01-02T05:58+00:00",
+   "otros": []
+  },
+  {
    "id": "a1f6cf9266e6",
    "tipo": "titular",
    "titular": "Venezuela superó meta de producción de petróleo para 2026",
@@ -423,6 +465,20 @@
    "url": "https://finanzasdigital.com/gaceta-oficial-extraordinaria-7120/",
    "publicado": "2027-01-01T15:57+00:00",
    "generado": "2027-01-01T18:03+00:00",
+   "otros": []
+  },
+  {
+   "id": "c4866a87f3b5",
+   "tipo": "titular",
+   "titular": "A casi un año de la caída de Maduro, Venezuela sigue sin elecciones y con una inflación del 258%",
+   "original": "A casi un año de la caída de Maduro, Venezuela sigue sin elecciones y con una inflación del 258%",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 8,
+   "fuente": "La Papa Noticias",
+   "url": "https://www.lapapa.com.ar/nota/50166/a-casi-un-ano-de-la-caida-de-maduro-venezuela-sigue-sin-elecciones-y-con-una-inflacion-del-258",
+   "publicado": "2027-01-01T15:37+00:00",
+   "generado": "2027-01-02T05:58+00:00",
    "otros": []
   },
   {
@@ -4204,62 +4260,6 @@
    "url": "https://www.ciudadvalencia.com.ve/pagos-moviles-en-venezuela/",
    "publicado": "2026-12-29T15:26+00:00",
    "generado": "2026-12-29T16:21+00:00",
-   "otros": []
-  },
-  {
-   "id": "ca1ae8007d64",
-   "tipo": "titular",
-   "titular": "Caja Venezolana de Valores reporta intento de vulneración de sus sistemas",
-   "original": "Caja Venezolana de Valores reporta intento de vulneración de sus sistemas",
-   "resumen": "Caja Venezolana de Valores reporta intento de vulneracion de sus sistemas web y API, aplicando medidas que ralentizan la custodia.",
-   "categoria": "Finanzas y banca",
-   "puntaje": 7,
-   "fuente": "Finanzas Digital",
-   "url": "https://finanzasdigital.com/caja-venezolana-de-valores-reporta-intento-de-vulneracion-de-sus-sistemas/",
-   "publicado": "2026-12-29T15:20+00:00",
-   "generado": "2026-12-29T16:21+00:00",
-   "otros": []
-  },
-  {
-   "id": "7694d67636fe",
-   "tipo": "titular",
-   "titular": "Venezuela busca alcanzar producción de 1,5 millones de barriles diarios de petróleo a finales de 2027",
-   "original": "Venezuela busca alcanzar producción de 1,5 millones de barriles diarios de petróleo a finales de 2027",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "Rumbo Minero",
-   "url": "https://www.rumbominero.com/otros-paises/venezuela-busca-alcanzar-produccion-de-15-millones-de-barriles-diarios-de-petroleo-a-finales-de-2027/",
-   "publicado": "2026-12-29T15:12+00:00",
-   "generado": "2026-12-29T15:24+00:00",
-   "otros": []
-  },
-  {
-   "id": "035e212e0160",
-   "tipo": "titular",
-   "titular": "AVEX estima que las exportaciones no petroleras superen los 3.000 millones de dólares en 2026",
-   "original": "AVEX estima que las exportaciones no petroleras superen los 3.000 millones de dólares en 2026",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 8,
-   "fuente": "El Cooperante",
-   "url": "https://elcooperante.com/avex-estima-que-las-exportaciones-no-petroleras-superen-los-3-000-millones-de-dolares-en-2026/",
-   "publicado": "2026-12-29T15:04+00:00",
-   "generado": "2026-12-29T15:24+00:00",
-   "otros": []
-  },
-  {
-   "id": "8002e9a0af56",
-   "tipo": "titular",
-   "titular": "Sector de bebidas gaseosas de Venezuela trabaja al 20% de su capacidad y puede abastecer el mercado",
-   "original": "Sector de bebidas gaseosas de Venezuela trabaja al 20% de su capacidad y puede abastecer el mercado",
-   "resumen": "",
-   "categoria": "Empresas e inversión",
-   "puntaje": 6,
-   "fuente": "Food News Latam",
-   "url": "https://foodnewslatam.com/sector-de-bebidas-gaseosas-de-venezuela-trabaja-al-20-de-su-capacidad-y-puede-abastecer-el-mercado/",
-   "publicado": "2026-12-29T14:58+00:00",
-   "generado": "2026-12-29T17:19+00:00",
    "otros": []
   }
  ]

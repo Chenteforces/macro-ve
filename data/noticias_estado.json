@@ -1490,29 +1490,42 @@
   "a1cc1ebe4460": "2027-01-02T05:15+00:00",
   "a9511180a6e8": "2027-01-02T05:15+00:00",
   "08ebb00513ab": "2027-01-02T05:15+00:00",
-  "e3f1b1f75dd7": "2027-01-02T05:15+00:00"
+  "e3f1b1f75dd7": "2027-01-02T05:15+00:00",
+  "ddfefa60d06c": "2027-01-02T05:58+00:00",
+  "165e454bd1ef": "2027-01-02T05:58+00:00",
+  "a0766996a010": "2027-01-02T05:58+00:00",
+  "638b424d2fd1": "2027-01-02T05:58+00:00",
+  "0cca535a1ad7": "2027-01-02T05:58+00:00",
+  "f31b4c26a504": "2027-01-02T05:58+00:00",
+  "f4d88b71dfee": "2027-01-02T05:58+00:00",
+  "39f5db3d6369": "2027-01-02T05:58+00:00",
+  "b80483e81e60": "2027-01-02T05:58+00:00",
+  "670c0fe38fa7": "2027-01-02T05:58+00:00",
+  "c4866a87f3b5": "2027-01-02T05:58+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2027-01-02",
-  "llamadas": 6,
-  "notas": 20
+  "llamadas": 7,
+  "notas": 24
  },
  "ultima": {
-  "hora": "2027-01-02T05:15+00:00",
-  "titulares": 233,
-  "nuevos": 12,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2027-01-02T05:58+00:00",
+  "titulares": 255,
+  "nuevos": 11,
+  "redactadas": 4,
+  "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'Venezuela inversión OR empresas OR SENIAT': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "05:15:58 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "05:15:58 Fuente con problema: GN 'Venezuela inversión OR empresas OR SENIAT': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "05:15:58 233 titulares recientes; 12 nuevos a evaluar; 0 pendientes",
-   "05:15:59 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "05:58:47 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "05:58:47 255 titulares recientes; 11 nuevos a evaluar; 0 pendientes",
+   "05:58:47 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "05:58:57 Titular (9): Entra en vigencia reforma del Código Orgánico Tributario en Venezuela",
+   "05:58:57 Titular (8): A casi un año de la caída de Maduro, Venezuela sigue sin elecciones y con una inflación de",
+   "05:58:57 Titular (6): La Unión Europea prohibió las importaciones de gas natural licuado ruso: qué impacto tendr",
+   "05:58:58 Titular (6): Cámara de Turismo de Lara apuesta a diversos proyectos para impulsar el sector en 2027"
   ]
  }
 }
