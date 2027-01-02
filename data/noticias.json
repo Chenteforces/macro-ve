@@ -1,6 +1,20 @@
 {
- "generado": "2027-01-02T07:50+00:00",
+ "generado": "2027-01-02T09:21+00:00",
  "notas": [
+  {
+   "id": "72369e6453d7",
+   "tipo": "titular",
+   "titular": "A un año de la caída de Maduro EU es el gran ganador",
+   "original": "A un año de la caída de Maduro EU es el gran ganador",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 7,
+   "fuente": "El Universal",
+   "url": "https://www.eluniversal.com.mx/mundo/a-un-ano-de-la-caida-de-maduro-eu-es-el-gran-ganador/",
+   "publicado": "2027-01-02T09:04+00:00",
+   "generado": "2027-01-02T09:21+00:00",
+   "otros": []
+  },
   {
    "id": "a4ca914b1e62",
    "tipo": "titular",
@@ -4247,20 +4261,6 @@
    "otros": [
     "Cobran hasta 1.039 dólares a tasa BCV en Patria: activan bono este 29 de diciembre (2001 Online)"
    ]
-  },
-  {
-   "id": "85988a27532f",
-   "tipo": "titular",
-   "titular": "¿Qué pasará con la producción nacional tras la reducción de aranceles europeos?",
-   "original": "¿Qué pasará con la producción nacional tras la reducción de aranceles europeos?",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 7,
-   "fuente": "Ciudad Valencia",
-   "url": "https://www.ciudadvalencia.com.ve/reduccion-aranceles-europeos/",
-   "publicado": "2026-12-29T15:45+00:00",
-   "generado": "2026-12-29T16:21+00:00",
-   "otros": []
   }
  ]
 }

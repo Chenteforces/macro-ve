@@ -1,16 +1,5 @@
 {
  "vistos": {
-  "fd02b76b084d": "2026-12-29T08:52+00:00",
-  "0b5f78533451": "2026-12-29T08:52+00:00",
-  "3dfc03a6b9b1": "2026-12-29T08:52+00:00",
-  "554c879ba2f8": "2026-12-29T08:52+00:00",
-  "d4e0638ddbfb": "2026-12-29T08:52+00:00",
-  "b876f691e8cd": "2026-12-29T08:52+00:00",
-  "2592c650a7f3": "2026-12-29T08:52+00:00",
-  "6305f887159b": "2026-12-29T08:52+00:00",
-  "a65ec6a6e5ed": "2026-12-29T08:52+00:00",
-  "7905eefe9f32": "2026-12-29T08:52+00:00",
-  "e00f9497232c": "2026-12-29T08:52+00:00",
   "bc049e68264e": "2026-12-29T09:49+00:00",
   "94cc2a617ac8": "2026-12-29T09:49+00:00",
   "fefcf907b53a": "2026-12-29T09:49+00:00",
@@ -1496,27 +1485,31 @@
   "7c9f8910248e": "2027-01-02T07:50+00:00",
   "6865811789af": "2027-01-02T07:50+00:00",
   "b66c3342bfab": "2027-01-02T08:40+00:00",
-  "ce2a6eb1bc70": "2027-01-02T08:40+00:00"
+  "ce2a6eb1bc70": "2027-01-02T08:40+00:00",
+  "6a9f68d931bb": "2027-01-02T09:21+00:00",
+  "72369e6453d7": "2027-01-02T09:21+00:00",
+  "8f7f487ece09": "2027-01-02T09:21+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2027-01-02",
-  "llamadas": 11,
-  "notas": 26
+  "llamadas": 12,
+  "notas": 27
  },
  "ultima": {
-  "hora": "2027-01-02T08:40+00:00",
-  "titulares": 246,
-  "nuevos": 2,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2027-01-02T09:21+00:00",
+  "titulares": 242,
+  "nuevos": 3,
+  "redactadas": 1,
+  "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "08:40:13 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "08:40:13 246 titulares recientes; 2 nuevos a evaluar; 0 pendientes",
-   "08:40:13 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "09:21:31 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "09:21:31 242 titulares recientes; 3 nuevos a evaluar; 0 pendientes",
+   "09:21:31 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "09:21:37 Titular (7): A un año de la caída de Maduro EU es el gran ganador"
   ]
  }
 }
