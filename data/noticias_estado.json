@@ -1,16 +1,5 @@
 {
  "vistos": {
-  "35eda8adac4f": "2026-12-29T12:31+00:00",
-  "c66a175de9ac": "2026-12-29T12:31+00:00",
-  "a7a7b9d12d8a": "2026-12-29T12:31+00:00",
-  "4609ca741de1": "2026-12-29T12:31+00:00",
-  "5f14147d80d4": "2026-12-29T12:31+00:00",
-  "2cc522e46577": "2026-12-29T12:31+00:00",
-  "98d61a5da844": "2026-12-29T12:31+00:00",
-  "c0f8e4450895": "2026-12-29T12:31+00:00",
-  "c64aa91d210c": "2026-12-29T12:31+00:00",
-  "04627c2b4fb8": "2026-12-29T12:31+00:00",
-  "3ae532fcb44a": "2026-12-29T12:31+00:00",
   "48d48e2ef717": "2026-12-29T13:40+00:00",
   "52df6c50485b": "2026-12-29T13:40+00:00",
   "dc144194d5e3": "2026-12-29T13:40+00:00",
@@ -1477,31 +1466,33 @@
   "e4a9ddab8a74": "2027-01-02T12:01+00:00",
   "9853a60f4bdd": "2027-01-02T12:01+00:00",
   "930c900e10c9": "2027-01-02T12:01+00:00",
-  "6a99a5ad34d1": "2027-01-02T12:01+00:00"
+  "6a99a5ad34d1": "2027-01-02T12:01+00:00",
+  "7b21803be05c": "2027-01-02T12:47+00:00",
+  "a7a3d9dd3de6": "2027-01-02T12:47+00:00",
+  "66683d1472b9": "2027-01-02T12:47+00:00",
+  "f28dcc30aa69": "2027-01-02T12:47+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2027-01-02",
-  "llamadas": 16,
+  "llamadas": 17,
   "notas": 30
  },
  "ultima": {
-  "hora": "2027-01-02T12:01+00:00",
-  "titulares": 218,
-  "nuevos": 9,
-  "redactadas": 2,
-  "avisos": 1,
+  "hora": "2027-01-02T12:47+00:00",
+  "titulares": 206,
+  "nuevos": 4,
+  "redactadas": 0,
+  "avisos": 0,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
+   "GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "12:01:40 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "12:01:40 Fuente con problema: GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
-   "12:01:40 218 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
-   "12:01:40 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "12:01:46 Titular (9): Unidad tributaria en Venezuela aumentó 23,6 veces al quedar atada al euro y ahora superó l",
-   "12:01:46 Titular (6): Venezuela un año Maduro: Delcy Rodríguez gobierna sin elecciones y las empresas españolas "
+   "12:47:27 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "12:47:27 Fuente con problema: GN 'BCV Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "12:47:27 206 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
+   "12:47:27 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
   ]
  }
 }
