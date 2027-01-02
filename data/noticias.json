@@ -1,6 +1,50 @@
 {
- "generado": "2027-01-01T22:33+00:00",
+ "generado": "2027-01-02T00:49+00:00",
  "notas": [
+  {
+   "id": "0b8158888cef",
+   "tipo": "titular",
+   "titular": "¡ADVERTENCIA FULMINANTE! Trump amenaza con «aniquilar» a Irán mientras reportan nuevas explosiones en el país",
+   "original": "¡ADVERTENCIA FULMINANTE! Trump amenaza con «aniquilar» a Irán mientras reportan nuevas explosiones en el país",
+   "resumen": "",
+   "categoria": "Petróleo y energía",
+   "puntaje": 7,
+   "fuente": "Howl.link",
+   "url": "https://t.co/YrovOmwano",
+   "publicado": "2027-01-02T00:17+00:00",
+   "generado": "2027-01-02T00:49+00:00",
+   "otros": [
+    "Venezuela encabeza proyección de crecimiento económico en la región para 2027, según el FMI De acuerdo con los datos publicados por el Fondo Monetario Internacional (FMI), en su informe World Economic Outlook, Venezuela encabeza las proyeccione (Instagram)"
+   ]
+  },
+  {
+   "id": "b152f5c5d71e",
+   "tipo": "titular",
+   "titular": "#EnVideo📹| Presidenta Delcy Rodríguez informó que Venezuela superó las 450 mil cirugías gratuitas y avanza en la rehabilitación de 50 hospitales. En materia diplomática y financiera, destacó la reanudación de relaciones con Estados Unidos, la elevación",
+   "original": "#EnVideo📹| Presidenta Delcy Rodríguez informó que Venezuela superó las 450 mil cirugías gratuitas y avanza en la rehabilitación de 50 hospitales. En materia diplomática y financiera, destacó la reanudación de relaciones con Estados Unidos, la elevación",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 7,
+   "fuente": "Instagram",
+   "url": "https://www.instagram.com/reel/DhrEWxbMGA6/",
+   "publicado": "2027-01-02T00:16+00:00",
+   "generado": "2027-01-02T00:49+00:00",
+   "otros": []
+  },
+  {
+   "id": "7d7c853646c2",
+   "tipo": "titular",
+   "titular": "Gobierno espera sumar más de 600 MW al sistema eléctrico a comienzos de 2027",
+   "original": "Gobierno espera sumar más de 600 MW al sistema eléctrico a comienzos de 2027",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 7,
+   "fuente": "La Noticia de Barinas",
+   "url": "https://lanoticiadebarinas.com/2027/01/gobierno-espera-sumar-mas-de-600-mw-al-sistema-electrico-a-comienzos-de-2027/",
+   "publicado": "2027-01-02T00:06+00:00",
+   "generado": "2027-01-02T00:49+00:00",
+   "otros": []
+  },
   {
    "id": "05332632ac5b",
    "tipo": "titular",
@@ -309,6 +353,20 @@
    "url": "https://ultimasnoticias.com.ve/puro-chocolate/lo-que-exige-europa-para-seguir-comprando-cacao-venezolano/",
    "publicado": "2027-01-01T13:11+00:00",
    "generado": "2027-01-01T15:00+00:00",
+   "otros": []
+  },
+  {
+   "id": "558685a92fc1",
+   "tipo": "titular",
+   "titular": "Delcy Rodríguez, al despedir 2026, destaca acuerdos económicos y omite a Nicolás Maduro",
+   "original": "Delcy Rodríguez, al despedir 2026, destaca acuerdos económicos y omite a Nicolás Maduro",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 8,
+   "fuente": "Efecto Cocuyo",
+   "url": "https://efectococuyo.com/politica/delcy-rodriguez-destaca-acuerdos-economicos-y-omite-a-nicolas-maduro/",
+   "publicado": "2027-01-01T09:56+00:00",
+   "generado": "2027-01-02T00:49+00:00",
    "otros": []
   },
   {
@@ -4202,62 +4260,6 @@
    "url": "https://www.cibercuba.com/noticias/2026-12-29-u1-e13-s27061-nid349466-trump-dice-petroleo-venezolano-cubre-varias-veces-costo",
    "publicado": "2026-12-29T12:42+00:00",
    "generado": "2026-12-29T13:40+00:00",
-   "otros": []
-  },
-  {
-   "id": "2d588683bbec",
-   "tipo": "titular",
-   "titular": "Edmundo González alertó que el presupuesto de 2027 está alejado de la realidad social del país",
-   "original": "Edmundo González alertó que el presupuesto de 2027 está alejado de la realidad social del país",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 8,
-   "fuente": "El Aragueño",
-   "url": "https://elaragueno.com.ve/edmundo-gonzalez-alerto-que-el-presupuesto-de-2027-esta-alejado-de-la-realidad-social-del-pais/",
-   "publicado": "2026-12-29T12:33+00:00",
-   "generado": "2026-12-29T15:24+00:00",
-   "otros": []
-  },
-  {
-   "id": "c66a175de9ac",
-   "tipo": "titular",
-   "titular": "Venezuela oficializa reforma tributaria que alcanza a criptomonedas",
-   "original": "Venezuela oficializa reforma tributaria que alcanza a criptomonedas",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 9,
-   "fuente": "CriptoNoticias",
-   "url": "https://www.criptonoticias.com/regulacion/venezuela-reforma-tributaria-criptomonedas/",
-   "publicado": "2026-12-29T12:14+00:00",
-   "generado": "2026-12-29T12:31+00:00",
-   "otros": []
-  },
-  {
-   "id": "4609ca741de1",
-   "tipo": "titular",
-   "titular": "El círculo de Trump se disputa los negocios petroleros de Venezuela mientras la población espera beneficios económicos",
-   "original": "El círculo de Trump se disputa los negocios petroleros de Venezuela mientras la población espera beneficios económicos",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "AlbertoNews",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORDZjUGRhTnE3MUpSZWx3NTh0TE1YWFp4Q1NLRkt6Y0txekxuRXNkQXlDTmhHS3dCMWFIX3Jxc0VPaGIyRXpnUFVQWktSR0RqMm5XNEx1eXNZZWdYUUZCM0pyYjMwd2d6b1VuYW43NzQ2WE43cGJCTUZ4NHBENDVZc2wtQ2pCbkRNdUw5RHZxUWFrYjg4dnQ0cXlPY19tTTNZUDdFTHBpUHdtTVlzeWdkUmpqNGJtLUgzNWhMNVYxLWdkMXE3cHl0N285ZGdNMU5ZRmNyQTlONnJKYzN5MHNUYjZFNUVrdkl3Q2M4?oc=5",
-   "publicado": "2026-12-29T11:55+00:00",
-   "generado": "2026-12-29T12:31+00:00",
-   "otros": []
-  },
-  {
-   "id": "5f14147d80d4",
-   "tipo": "titular",
-   "titular": "¿Cuál es el motor para la integración económica entre Colombia y Venezuela?",
-   "original": "¿Cuál es el motor para la integración económica entre Colombia y Venezuela?",
-   "resumen": "",
-   "categoria": "Comercio exterior",
-   "puntaje": 7,
-   "fuente": "Caracol Radio",
-   "url": "https://caracol.com.co/2026/12/28/cual-es-el-motor-para-la-integracion-economica-entre-colombia-y-venezuela/?outputType=amp",
-   "publicado": "2026-12-29T10:32+00:00",
-   "generado": "2026-12-29T12:31+00:00",
    "otros": []
   }
  ]

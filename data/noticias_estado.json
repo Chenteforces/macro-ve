@@ -1,19 +1,5 @@
 {
  "vistos": {
-  "a4fffad4bee0": "2026-12-29T00:33+00:00",
-  "317e811a745f": "2026-12-29T00:33+00:00",
-  "0b7dadb1be25": "2026-12-29T00:33+00:00",
-  "77bce190d1c2": "2026-12-29T00:33+00:00",
-  "7ff0e42e1320": "2026-12-29T00:33+00:00",
-  "8a9bede63381": "2026-12-29T00:33+00:00",
-  "99518e7037b7": "2026-12-29T00:33+00:00",
-  "9233d076a1a4": "2026-12-29T00:33+00:00",
-  "16bd2e38b06e": "2026-12-29T00:33+00:00",
-  "78998266d2fd": "2026-12-29T00:33+00:00",
-  "72c072762ef6": "2026-12-29T00:33+00:00",
-  "85668e0e74ad": "2026-12-29T00:33+00:00",
-  "5b9b3a3b74f5": "2026-12-29T00:33+00:00",
-  "e96e0ae5e4f8": "2026-12-29T00:33+00:00",
   "1fbb339b3959": "2026-12-29T02:58+00:00",
   "c381124a9743": "2026-12-29T02:58+00:00",
   "8cd98c5c4c20": "2026-12-29T02:58+00:00",
@@ -1481,27 +1467,42 @@
   "023926d6258e": "2027-01-01T23:52+00:00",
   "58ad62c3d42a": "2027-01-01T23:52+00:00",
   "c180137c8d3f": "2027-01-01T23:52+00:00",
-  "45f8a9b22a0b": "2027-01-01T23:52+00:00"
+  "45f8a9b22a0b": "2027-01-01T23:52+00:00",
+  "b6c42ff4204d": "2027-01-02T00:49+00:00",
+  "5f818360778b": "2027-01-02T00:49+00:00",
+  "0b8158888cef": "2027-01-02T00:49+00:00",
+  "b152f5c5d71e": "2027-01-02T00:49+00:00",
+  "7d7c853646c2": "2027-01-02T00:49+00:00",
+  "0fb517f0ceff": "2027-01-02T00:49+00:00",
+  "e8584a494402": "2027-01-02T00:49+00:00",
+  "379e4c3020bf": "2027-01-02T00:49+00:00",
+  "7ed051de5fb4": "2027-01-02T00:49+00:00",
+  "a8b172352335": "2027-01-02T00:49+00:00",
+  "558685a92fc1": "2027-01-02T00:49+00:00"
  },
  "pendientes": [],
  "cuota": {
-  "fecha": "2027-01-01",
-  "llamadas": 28,
-  "notas": 51
+  "fecha": "2027-01-02",
+  "llamadas": 1,
+  "notas": 4
  },
  "ultima": {
-  "hora": "2027-01-01T23:52+00:00",
-  "titulares": 260,
-  "nuevos": 20,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2027-01-02T00:49+00:00",
+  "titulares": 254,
+  "nuevos": 11,
+  "redactadas": 4,
+  "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "23:52:13 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "23:52:13 260 titulares recientes; 20 nuevos a evaluar; 0 pendientes",
-   "23:52:13 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "00:49:53 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "00:49:53 254 titulares recientes; 11 nuevos a evaluar; 0 pendientes",
+   "00:49:53 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "00:49:59 Titular (8): Delcy Rodríguez, al despedir 2026, destaca acuerdos económicos y omite a Nicolás Maduro",
+   "00:50:00 Titular (7): ¡ADVERTENCIA FULMINANTE! Trump amenaza con «aniquilar» a Irán mientras reportan nuevas exp",
+   "00:50:00 Titular (7): #EnVideo📹| Presidenta Delcy Rodríguez informó que Venezuela superó las 450 mil cirugías gr",
+   "00:50:00 Titular (7): Gobierno espera sumar más de 600 MW al sistema eléctrico a comienzos de 2027"
   ]
  }
 }
