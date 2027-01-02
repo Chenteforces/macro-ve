@@ -1496,33 +1496,22 @@
   "afb7147b5079": "2027-01-02T01:52+00:00",
   "d40d4bdfb5b7": "2027-01-02T01:52+00:00",
   "e61376f3e4fb": "2027-01-02T01:52+00:00",
-  "4e7c6f6771dd": "2027-01-02T01:52+00:00"
+  "4e7c6f6771dd": "2027-01-02T01:52+00:00",
+  "070a06dcf33d": "2027-01-02T02:44+00:00",
+  "f2e839fec0a5": "2027-01-02T02:44+00:00",
+  "a5373749b475": "2027-01-02T02:44+00:00",
+  "e7d6ade375ef": "2027-01-02T02:44+00:00",
+  "327eb0a3524b": "2027-01-02T02:44+00:00",
+  "11886a197f82": "2027-01-02T02:44+00:00",
+  "c988802c3a37": "2027-01-02T02:44+00:00",
+  "2bdf393a6211": "2027-01-02T02:44+00:00",
+  "2ade56514567": "2027-01-02T02:44+00:00",
+  "2c5c8293ee6e": "2027-01-02T02:44+00:00",
+  "b14154ee1d00": "2027-01-02T02:44+00:00",
+  "3a9be5bc3189": "2027-01-02T02:44+00:00",
+  "3faa9c69374a": "2027-01-02T02:44+00:00"
  },
  "pendientes": [
-  {
-   "id": "afb7147b5079",
-   "titulo": "Impulsan plan maestro sostenible y nuevo aeropuerto en isla La Tortuga",
-   "fuente": "MIPPCI",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BblJEbUpLbUhUYkRSRXVKTUYtR2dwalRUa0hiZlBJMGNJXzBqUkROYkRmWllaNjNydzJndk54R2NMM1NPQm95Z0pBc1NfNE1jT1loaGFWdkZka09sMVNOMWRRMnpHal9TVUVBYTZXanB3OGF1bnE3Wi01NUI3VU0?oc=5",
-   "fecha": "2027-01-01T15:04+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 7,
-   "categoria": "Empresas e inversión",
-   "relacionados": []
-  },
-  {
-   "id": "9dedc9590368",
-   "titulo": "Los Salarios mínimos de América Latina al comenzar 2027",
-   "fuente": "Emisora Costa del Sol 93.1 FM",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNTJPeWVsc0V3V012NWVRVGZMRjd4V0NNUl94M1hnaXpBX2dQMGZGTkxndF9vbl8taENhR0x3VnNtcGdyeTJNc1VIbVRELUg1RzliZzFCTjRueVhZcjdLMXA2eUpzQWVNeVRwV3VETXRBMEEtWXpZVldJU0Z4SDBGelBKRGV1MXRDRVJ4TVFId1J6Ukc1UkNiclVn?oc=5",
-   "fecha": "2027-01-01T16:00+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Internacional",
-   "relacionados": []
-  },
   {
    "id": "e61376f3e4fb",
    "titulo": "Alejandro Betancourt conectó a Delcy Rodríguez con la Casa Blanca la noche de la captura de Maduro",
@@ -1538,27 +1527,27 @@
  ],
  "cuota": {
   "fecha": "2027-01-02",
-  "llamadas": 2,
-  "notas": 9
+  "llamadas": 3,
+  "notas": 14
  },
  "ultima": {
-  "hora": "2027-01-02T01:52+00:00",
-  "titulares": 256,
-  "nuevos": 18,
+  "hora": "2027-01-02T02:44+00:00",
+  "titulares": 257,
+  "nuevos": 13,
   "redactadas": 5,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "01:52:28 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "01:52:28 256 titulares recientes; 18 nuevos a evaluar; 0 pendientes",
-   "01:52:28 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "01:52:34 Titular (9): El hombre más rico de Asia apuesta por desarrollar un campo petrolero de 7.5 mil millones ",
-   "01:52:34 Titular (8): ¡SALARIOS E INFLACIÓN! Delcy Rodríguez anuncia que ajustes salariales serán indexados y pr",
-   "01:52:35 Titular (8): Barril de petróleo Brent supera los 60 dólares por primera vez en más de un año",
-   "01:52:35 Titular (7): Generación termoeléctrica en Venezuela cerró 2026 en 3.383 MW: Su nivel más alto desde 202",
-   "01:52:35 Titular (7): Cashea mantiene los Días del Club todo 2027: más cuotas y menos inicial del 1 al 6 y del 1"
+   "02:44:17 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "02:44:17 257 titulares recientes; 13 nuevos a evaluar; 3 pendientes",
+   "02:44:17 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "02:44:24 Titular (9): Trump presume de que EE. UU. «ganó la guerra en Venezuela en 48 minutos» y se aseguró 65 m",
+   "02:44:24 Titular (9): Reforma del Código Orgánico Tributario con nuevas reglas",
+   "02:44:24 Titular (7): Perú cierra el 2026 con una inflación de 7,10 %, la más alta desde 2022",
+   "02:44:24 Titular (7): Impulsan plan maestro sostenible y nuevo aeropuerto en isla La Tortuga",
+   "02:44:25 Titular (6): Los Salarios mínimos de América Latina al comenzar 2027"
   ]
  }
 }
