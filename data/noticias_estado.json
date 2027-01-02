@@ -1,21 +1,5 @@
 {
  "vistos": {
-  "79d06b8dafcd": "2026-12-29T11:43+00:00",
-  "490e7b7e194c": "2026-12-29T11:43+00:00",
-  "0616008d04de": "2026-12-29T11:43+00:00",
-  "b5859cb097a9": "2026-12-29T11:43+00:00",
-  "cf2f3ee14a91": "2026-12-29T11:43+00:00",
-  "07a373e4ea9b": "2026-12-29T11:43+00:00",
-  "6594f6df63ea": "2026-12-29T11:43+00:00",
-  "68c3bcee651a": "2026-12-29T11:43+00:00",
-  "2bd5f6b6aa0a": "2026-12-29T11:43+00:00",
-  "ef4d83a5d011": "2026-12-29T11:43+00:00",
-  "2735317939fc": "2026-12-29T11:43+00:00",
-  "c1226802358d": "2026-12-29T11:43+00:00",
-  "1f104b6794f7": "2026-12-29T11:43+00:00",
-  "12e0f679900b": "2026-12-29T11:43+00:00",
-  "0f16fbcbcaa2": "2026-12-29T11:43+00:00",
-  "23981e746087": "2026-12-29T11:43+00:00",
   "35eda8adac4f": "2026-12-29T12:31+00:00",
   "c66a175de9ac": "2026-12-29T12:31+00:00",
   "a7a7b9d12d8a": "2026-12-29T12:31+00:00",
@@ -1484,27 +1468,40 @@
   "be87021b5031": "2027-01-02T11:28+00:00",
   "172e16819f30": "2027-01-02T11:28+00:00",
   "e3b6609e85a8": "2027-01-02T11:28+00:00",
-  "a2b15c0141f9": "2027-01-02T11:28+00:00"
+  "a2b15c0141f9": "2027-01-02T11:28+00:00",
+  "933ee5d924f2": "2027-01-02T12:01+00:00",
+  "ce4d9360d8d7": "2027-01-02T12:01+00:00",
+  "108196f1df5e": "2027-01-02T12:01+00:00",
+  "145383e5bc20": "2027-01-02T12:01+00:00",
+  "8c75a0b06de8": "2027-01-02T12:01+00:00",
+  "e4a9ddab8a74": "2027-01-02T12:01+00:00",
+  "9853a60f4bdd": "2027-01-02T12:01+00:00",
+  "930c900e10c9": "2027-01-02T12:01+00:00",
+  "6a99a5ad34d1": "2027-01-02T12:01+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2027-01-02",
-  "llamadas": 15,
-  "notas": 28
+  "llamadas": 16,
+  "notas": 30
  },
  "ultima": {
-  "hora": "2027-01-02T11:28+00:00",
-  "titulares": 237,
-  "nuevos": 4,
-  "redactadas": 0,
-  "avisos": 0,
+  "hora": "2027-01-02T12:01+00:00",
+  "titulares": 218,
+  "nuevos": 9,
+  "redactadas": 2,
+  "avisos": 1,
   "fuentes_con_error": [
-   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
+   "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?"
   ],
   "log": [
-   "11:28:56 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "11:28:56 237 titulares recientes; 4 nuevos a evaluar; 0 pendientes",
-   "11:28:56 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest"
+   "12:01:40 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "12:01:40 Fuente con problema: GN 'inflación Venezuela': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?",
+   "12:01:40 218 titulares recientes; 9 nuevos a evaluar; 0 pendientes",
+   "12:01:40 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "12:01:46 Titular (9): Unidad tributaria en Venezuela aumentó 23,6 veces al quedar atada al euro y ahora superó l",
+   "12:01:46 Titular (6): Venezuela un año Maduro: Delcy Rodríguez gobierna sin elecciones y las empresas españolas "
   ]
  }
 }

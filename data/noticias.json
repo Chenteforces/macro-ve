@@ -1,6 +1,34 @@
 {
- "generado": "2027-01-02T10:48+00:00",
+ "generado": "2027-01-02T12:01+00:00",
  "notas": [
+  {
+   "id": "e4a9ddab8a74",
+   "tipo": "titular",
+   "titular": "Unidad tributaria en Venezuela aumentó 23,6 veces al quedar atada al euro y ahora superó los 1.000 bolívares",
+   "original": "Unidad tributaria en Venezuela aumentó 23,6 veces al quedar atada al euro y ahora superó los 1.000 bolívares",
+   "resumen": "La reforma del Código Orgánico Tributario, vigente desde el 31 de diciembre de 2026, vinculó el cálculo de la unidad tributaria con la moneda extranjera de mayor cotización oficial del BCV. Su valor de referencia se ubic",
+   "categoria": "Fiscal",
+   "puntaje": 9,
+   "fuente": "El Nacional",
+   "url": "https://www.elnacional.com/2027/01/unidad-tributaria-en-venezuela-aumento-236-veces-y-ahora-supero-los-1-000-bolivares/",
+   "publicado": "2027-01-02T11:39+00:00",
+   "generado": "2027-01-02T12:01+00:00",
+   "otros": []
+  },
+  {
+   "id": "9853a60f4bdd",
+   "tipo": "titular",
+   "titular": "Venezuela un año Maduro: Delcy Rodríguez gobierna sin elecciones y las empresas españolas siguen sin garantías",
+   "original": "Venezuela un año Maduro: Delcy Rodríguez gobierna sin elecciones y las empresas españolas siguen sin garantías",
+   "resumen": "",
+   "categoria": "Empresas e inversión",
+   "puntaje": 6,
+   "fuente": "www.moncloa.com",
+   "url": "https://www.moncloa.com/2027/01/02/venezuela-ano-maduro-sin-elecciones-3498235/",
+   "publicado": "2027-01-02T11:29+00:00",
+   "generado": "2027-01-02T12:01+00:00",
+   "otros": []
+  },
   {
    "id": "a6d265885acf",
    "tipo": "titular",
@@ -4228,37 +4256,6 @@
    "publicado": "2026-12-29T17:00+00:00",
    "generado": "2026-12-29T22:49+00:00",
    "otros": []
-  },
-  {
-   "id": "df4bd458438b",
-   "tipo": "titular",
-   "titular": "Aarón Olmos advierte sobre el desafío salarial de Venezuela para 2027",
-   "original": "Aarón Olmos advierte sobre el desafío salarial de Venezuela para 2027",
-   "resumen": "",
-   "categoria": "Política económica",
-   "puntaje": 7,
-   "fuente": "VPITV",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sNFlyRGVwWVB2SW82aDlrMzJ4OXlCd2RYSVRSVEs4LUZNMVVFUTdXMklzdzZ3TXgyOTZudFQyaThvdzhGU0xMOXNKVFhiaHhqbmNEV2ZocHlWU0xDT3V6Znh2N0k3SG5rSHRXRG12QVlhemhqRVFQbjdURWFIZw?oc=5",
-   "publicado": "2026-12-29T16:38+00:00",
-   "generado": "2026-12-29T18:11+00:00",
-   "otros": []
-  },
-  {
-   "id": "f4c112d72770",
-   "tipo": "titular",
-   "titular": "(VENEZUELA) BARCAZA POWERSHIP DE 80MW LLEGÓ AL ESTADO ZULIA",
-   "original": "(VENEZUELA) BARCAZA POWERSHIP DE 80MW LLEGÓ AL ESTADO ZULIA",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 8,
-   "fuente": "Venezolana de Información",
-   "url": "https://venezolanadeinformacion.com/2026/12/venezuela-barcaza-powership-de-80mw-llego-al-estado-zulia/",
-   "publicado": "2026-12-29T16:34+00:00",
-   "generado": "2026-12-29T17:19+00:00",
-   "otros": [
-    "(VENEZUELA) A TRAVÉS DEL SISTEMA PATRIA COMIENZA PAGO DE LA SEGUNDA PARTE DEL INGRESO INTEGRAL DE LOS TRABAJADORES (Venezolana de Información)",
-    "Comienza el pago de la segunda parte del Ingreso Integral de diciembre: Conoce el monto (Notitarde)"
-   ]
   }
  ]
 }
