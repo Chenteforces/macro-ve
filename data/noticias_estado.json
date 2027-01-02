@@ -1487,29 +1487,37 @@
   "3faa9c69374a": "2027-01-02T02:44+00:00",
   "76dbee48f361": "2027-01-02T03:29+00:00",
   "b986f9113be5": "2027-01-02T03:29+00:00",
-  "8c41057d750f": "2027-01-02T03:29+00:00"
+  "8c41057d750f": "2027-01-02T03:29+00:00",
+  "6eef44389754": "2027-01-02T04:21+00:00",
+  "93c175f441e1": "2027-01-02T04:21+00:00",
+  "b1dba61c6067": "2027-01-02T04:21+00:00",
+  "28819eb190a2": "2027-01-02T04:21+00:00",
+  "22ffc31ea6cf": "2027-01-02T04:21+00:00",
+  "bb90014f13af": "2027-01-02T04:21+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2027-01-02",
-  "llamadas": 4,
-  "notas": 16
+  "llamadas": 5,
+  "notas": 20
  },
  "ultima": {
-  "hora": "2027-01-02T03:29+00:00",
-  "titulares": 254,
-  "nuevos": 3,
-  "redactadas": 2,
+  "hora": "2027-01-02T04:21+00:00",
+  "titulares": 251,
+  "nuevos": 6,
+  "redactadas": 4,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "03:29:31 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "03:29:31 254 titulares recientes; 3 nuevos a evaluar; 1 pendientes",
-   "03:29:31 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "03:29:39 Titular (8): Venezuela a un año de la intervención estadounidense: economía fracturada y transición tut",
-   "03:29:39 Titular (6): Alejandro Betancourt conectó a Delcy Rodríguez con la Casa Blanca la noche de la captura d"
+   "04:21:52 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "04:21:52 251 titulares recientes; 6 nuevos a evaluar; 0 pendientes",
+   "04:21:52 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "04:21:58 Titular (7): Fedecámaras y ONU presentan manual para que pequeñas empresas exporten",
+   "04:21:58 Titular (7): Venezuela: protestas contra salarios de miseria y bajas pensiones",
+   "04:21:58 Titular (7): Ansa: Consumo per cápita de proteínas y harinas aumentó en Venezuela durante 2026",
+   "04:21:59 Titular (6): ¿Mejorará la economía digital en Venezuela para 2027? El revelador pronóstico de Cavecom-e"
   ]
  }
 }
