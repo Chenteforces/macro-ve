@@ -1,30 +1,5 @@
 {
  "vistos": {
-  "1fbb339b3959": "2026-12-29T02:58+00:00",
-  "c381124a9743": "2026-12-29T02:58+00:00",
-  "8cd98c5c4c20": "2026-12-29T02:58+00:00",
-  "0330e372239d": "2026-12-29T02:58+00:00",
-  "b859036428bf": "2026-12-29T02:58+00:00",
-  "340400b420ec": "2026-12-29T02:58+00:00",
-  "4a1a54230a5c": "2026-12-29T02:58+00:00",
-  "682f414355cd": "2026-12-29T02:58+00:00",
-  "c644eeafdb77": "2026-12-29T02:58+00:00",
-  "a4c253ed3a9c": "2026-12-29T02:58+00:00",
-  "9af685253ceb": "2026-12-29T02:58+00:00",
-  "cdd13c8f3bed": "2026-12-29T02:58+00:00",
-  "01ad84efaec1": "2026-12-29T02:58+00:00",
-  "b93e6c0b6669": "2026-12-29T02:58+00:00",
-  "e86a6b5fc335": "2026-12-29T02:58+00:00",
-  "7e560b115687": "2026-12-29T02:58+00:00",
-  "e70f3901c807": "2026-12-29T02:58+00:00",
-  "8e81d752aaad": "2026-12-29T02:58+00:00",
-  "a2563800a225": "2026-12-29T02:58+00:00",
-  "c6ea5ee53f98": "2026-12-29T02:58+00:00",
-  "6c784f9ebc80": "2026-12-29T02:58+00:00",
-  "8e27cfd59d02": "2026-12-29T02:58+00:00",
-  "32893b4da888": "2026-12-29T02:58+00:00",
-  "0ea5298ad3f4": "2026-12-29T02:58+00:00",
-  "39465d29b5d5": "2026-12-29T02:58+00:00",
   "4cc412286828": "2026-12-29T04:58+00:00",
   "1156211c13a8": "2026-12-29T04:58+00:00",
   "cc63af54f9b6": "2026-12-29T04:58+00:00",
@@ -1509,45 +1484,32 @@
   "2c5c8293ee6e": "2027-01-02T02:44+00:00",
   "b14154ee1d00": "2027-01-02T02:44+00:00",
   "3a9be5bc3189": "2027-01-02T02:44+00:00",
-  "3faa9c69374a": "2027-01-02T02:44+00:00"
+  "3faa9c69374a": "2027-01-02T02:44+00:00",
+  "76dbee48f361": "2027-01-02T03:29+00:00",
+  "b986f9113be5": "2027-01-02T03:29+00:00",
+  "8c41057d750f": "2027-01-02T03:29+00:00"
  },
- "pendientes": [
-  {
-   "id": "e61376f3e4fb",
-   "titulo": "Alejandro Betancourt conectó a Delcy Rodríguez con la Casa Blanca la noche de la captura de Maduro",
-   "fuente": "Minuto60",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSWpBcGtVS0RkZmFDX2NnSEdDM0RNVmltRnVKTlE0ckNjb1VUYWZ6Z0hWTi1ybFhZQ1o5RmF6b3BGdnFiX3B2cGJWby1ibHNrQ19TUWhhTnVXRTRCMVBlM1VseDd3Um5lcTBOcVdKUnhUbUlfRF9kaC1XS2F3WVdVZEptMlVlbW91QjJyeXRhaTI1UDJocUdvVw?oc=5",
-   "fecha": "2027-01-01T07:55+00:00",
-   "resumen": "",
-   "gn": true,
-   "puntaje": 6,
-   "categoria": "Política económica",
-   "relacionados": []
-  }
- ],
+ "pendientes": [],
  "cuota": {
   "fecha": "2027-01-02",
-  "llamadas": 3,
-  "notas": 14
+  "llamadas": 4,
+  "notas": 16
  },
  "ultima": {
-  "hora": "2027-01-02T02:44+00:00",
-  "titulares": 257,
-  "nuevos": 13,
-  "redactadas": 5,
+  "hora": "2027-01-02T03:29+00:00",
+  "titulares": 254,
+  "nuevos": 3,
+  "redactadas": 2,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "02:44:17 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "02:44:17 257 titulares recientes; 13 nuevos a evaluar; 3 pendientes",
-   "02:44:17 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "02:44:24 Titular (9): Trump presume de que EE. UU. «ganó la guerra en Venezuela en 48 minutos» y se aseguró 65 m",
-   "02:44:24 Titular (9): Reforma del Código Orgánico Tributario con nuevas reglas",
-   "02:44:24 Titular (7): Perú cierra el 2026 con una inflación de 7,10 %, la más alta desde 2022",
-   "02:44:24 Titular (7): Impulsan plan maestro sostenible y nuevo aeropuerto en isla La Tortuga",
-   "02:44:25 Titular (6): Los Salarios mínimos de América Latina al comenzar 2027"
+   "03:29:31 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "03:29:31 254 titulares recientes; 3 nuevos a evaluar; 1 pendientes",
+   "03:29:31 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "03:29:39 Titular (8): Venezuela a un año de la intervención estadounidense: economía fracturada y transición tut",
+   "03:29:39 Titular (6): Alejandro Betancourt conectó a Delcy Rodríguez con la Casa Blanca la noche de la captura d"
   ]
  }
 }

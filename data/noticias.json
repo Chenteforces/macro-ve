@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T02:44+00:00",
+ "generado": "2027-01-02T03:29+00:00",
  "notas": [
   {
    "id": "b0f8345b255d",
@@ -127,6 +127,20 @@
    "url": "https://ultimasnoticias.com.ve/actualidad/peru-cierra-el-2026-con-una-inflacion-de-710-la-mas-alta-desde-2022/",
    "publicado": "2027-01-01T21:22+00:00",
    "generado": "2027-01-02T02:44+00:00",
+   "otros": []
+  },
+  {
+   "id": "8c41057d750f",
+   "tipo": "titular",
+   "titular": "Venezuela a un año de la intervención estadounidense: economía fracturada y transición tutelada",
+   "original": "Venezuela a un año de la intervención estadounidense: economía fracturada y transición tutelada",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 8,
+   "fuente": "Caribe Peninsular",
+   "url": "https://caribepeninsular.mx/venezuela-a-un-ano-de-la-intervencion-estadounidense-economia-fracturada-y-transicion-tutelada/",
+   "publicado": "2027-01-01T20:43+00:00",
+   "generado": "2027-01-02T03:29+00:00",
    "otros": []
   },
   {
@@ -507,6 +521,20 @@
    "url": "https://www.canariasenpleno.com/delcy-rodriguez-discurso-fin-ano/",
    "publicado": "2027-01-01T09:44+00:00",
    "generado": "2027-01-01T10:33+00:00",
+   "otros": []
+  },
+  {
+   "id": "e61376f3e4fb",
+   "tipo": "titular",
+   "titular": "Alejandro Betancourt conectó a Delcy Rodríguez con la Casa Blanca la noche de la captura de Maduro",
+   "original": "Alejandro Betancourt conectó a Delcy Rodríguez con la Casa Blanca la noche de la captura de Maduro",
+   "resumen": "",
+   "categoria": "Política económica",
+   "puntaje": 6,
+   "fuente": "Minuto60",
+   "url": "https://www.minuto60.com/mundo/alejandro-betancourt-delcy-rodriguez-llamada-casa-blanca/20802",
+   "publicado": "2027-01-01T07:55+00:00",
+   "generado": "2027-01-02T03:29+00:00",
    "otros": []
   },
   {
@@ -4232,34 +4260,6 @@
    "url": "https://foodnewslatam.com/empresas-polar-se-expande-a-ecuador-con-su-producto-p-a-n/",
    "publicado": "2026-12-29T14:52+00:00",
    "generado": "2026-12-29T16:21+00:00",
-   "otros": []
-  },
-  {
-   "id": "d1368e9c8871",
-   "tipo": "titular",
-   "titular": "Venezuela: quién debe declarar criptomonedas ante el Seniat",
-   "original": "Venezuela: quién debe declarar criptomonedas ante el Seniat",
-   "resumen": "",
-   "categoria": "Fiscal",
-   "puntaje": 8,
-   "fuente": "Criptoinforme",
-   "url": "https://criptoinforme.com/legal/venezuela-ley-islr-declarar-criptomonedas-patrimonio-quien-debe/",
-   "publicado": "2026-12-29T14:48+00:00",
-   "generado": "2026-12-29T15:24+00:00",
-   "otros": []
-  },
-  {
-   "id": "4421e529014c",
-   "tipo": "titular",
-   "titular": "KEO Energy comercializará crudo de PetroUrdaneta mediante acuerdo de intercambio con Pdvsa",
-   "original": "KEO Energy comercializará crudo de PetroUrdaneta mediante acuerdo de intercambio con Pdvsa",
-   "resumen": "",
-   "categoria": "Petróleo y energía",
-   "puntaje": 9,
-   "fuente": "Banca y Negocios",
-   "url": "https://www.bancaynegocios.com/keo-energy-comercializara-crudo-de-petrourdaneta-mediante-acuerdo-de-intercambio-con-pdvsa/",
-   "publicado": "2026-12-29T14:46+00:00",
-   "generado": "2026-12-29T15:24+00:00",
    "otros": []
   }
  ]
