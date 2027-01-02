@@ -1,20 +1,5 @@
 {
  "vistos": {
-  "a53a9fc24c66": "2026-12-29T06:23+00:00",
-  "aa4b44ceda2d": "2026-12-29T06:23+00:00",
-  "34c72fe5a9b9": "2026-12-29T06:23+00:00",
-  "5d7a7da00dc4": "2026-12-29T06:23+00:00",
-  "128f7a7cff7f": "2026-12-29T06:23+00:00",
-  "652679da5bd6": "2026-12-29T06:23+00:00",
-  "908e91f7eae7": "2026-12-29T06:23+00:00",
-  "ff874329b29e": "2026-12-29T06:23+00:00",
-  "e6b5c73a4392": "2026-12-29T06:23+00:00",
-  "2bf7414eaffe": "2026-12-29T06:23+00:00",
-  "29c364727d4e": "2026-12-29T06:23+00:00",
-  "5b4b08e27637": "2026-12-29T06:23+00:00",
-  "d97fc0297b93": "2026-12-29T06:23+00:00",
-  "96ae303ee5d0": "2026-12-29T06:23+00:00",
-  "4b398dc6a0df": "2026-12-29T06:23+00:00",
   "4eb4950264c7": "2026-12-29T07:50+00:00",
   "f45014fd90f4": "2026-12-29T07:50+00:00",
   "a8b0f4633ee2": "2026-12-29T07:50+00:00",
@@ -1501,31 +1486,34 @@
   "39f5db3d6369": "2027-01-02T05:58+00:00",
   "b80483e81e60": "2027-01-02T05:58+00:00",
   "670c0fe38fa7": "2027-01-02T05:58+00:00",
-  "c4866a87f3b5": "2027-01-02T05:58+00:00"
+  "c4866a87f3b5": "2027-01-02T05:58+00:00",
+  "ef23946783a2": "2027-01-02T06:51+00:00",
+  "a4ca914b1e62": "2027-01-02T06:51+00:00",
+  "5badc3e84378": "2027-01-02T06:51+00:00",
+  "8922256a4ca8": "2027-01-02T06:51+00:00",
+  "2e29d4953d29": "2027-01-02T06:51+00:00",
+  "807814c79e95": "2027-01-02T06:51+00:00"
  },
  "pendientes": [],
  "cuota": {
   "fecha": "2027-01-02",
-  "llamadas": 7,
-  "notas": 24
+  "llamadas": 8,
+  "notas": 25
  },
  "ultima": {
-  "hora": "2027-01-02T05:58+00:00",
-  "titulares": 255,
-  "nuevos": 11,
-  "redactadas": 4,
+  "hora": "2027-01-02T06:51+00:00",
+  "titulares": 250,
+  "nuevos": 6,
+  "redactadas": 1,
   "avisos": 1,
   "fuentes_con_error": [
    "Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without"
   ],
   "log": [
-   "05:58:47 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
-   "05:58:47 255 titulares recientes; 11 nuevos a evaluar; 0 pendientes",
-   "05:58:47 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
-   "05:58:57 Titular (9): Entra en vigencia reforma del Código Orgánico Tributario en Venezuela",
-   "05:58:57 Titular (8): A casi un año de la caída de Maduro, Venezuela sigue sin elecciones y con una inflación de",
-   "05:58:57 Titular (6): La Unión Europea prohibió las importaciones de gas natural licuado ruso: qué impacto tendr",
-   "05:58:58 Titular (6): Cámara de Turismo de Lara apuesta a diversos proyectos para impulsar el sector en 2027"
+   "06:51:25 Fuente con problema: Banca y Negocios: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+   "06:51:25 250 titulares recientes; 6 nuevos a evaluar; 0 pendientes",
+   "06:51:25 Modelos IA: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-flash-lite, gemini-flash-lite-latest",
+   "06:51:32 Titular (7): Argentina: la inflación de 2026 cerraría otra vez por encima del 30% y las expectativas de"
   ]
  }
 }

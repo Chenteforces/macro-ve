@@ -1,6 +1,20 @@
 {
- "generado": "2027-01-02T05:58+00:00",
+ "generado": "2027-01-02T06:51+00:00",
  "notas": [
+  {
+   "id": "a4ca914b1e62",
+   "tipo": "titular",
+   "titular": "Argentina: la inflación de 2026 cerraría otra vez por encima del 30% y las expectativas de los hogares se deterioran",
+   "original": "Argentina: la inflación de 2026 cerraría otra vez por encima del 30% y las expectativas de los hogares se deterioran",
+   "resumen": "",
+   "categoria": "Internacional",
+   "puntaje": 7,
+   "fuente": "Prensa Mercosur",
+   "url": "https://prensamercosur.org/2027/01/02/argentina-la-inflacion-de-2026-cerraria-otra-vez-por-encima-del-30-y-las-expectativas-de-los-hogares-se-deterioran/",
+   "publicado": "2027-01-02T06:22+00:00",
+   "generado": "2027-01-02T06:51+00:00",
+   "otros": []
+  },
   {
    "id": "0cca535a1ad7",
    "tipo": "titular",
@@ -4246,20 +4260,6 @@
    "url": "https://mundour.com/2026/12/29/fedecamaras-monagas-propone-convertir-zona-industrial-de-maturin-en-planta-termoelectrica/",
    "publicado": "2026-12-29T15:37+00:00",
    "generado": "2026-12-30T03:36+00:00",
-   "otros": []
-  },
-  {
-   "id": "2c49b64dd845",
-   "tipo": "titular",
-   "titular": "¡9 mil pagos móviles por minuto!: Así se movió el comercio electrónico en Venezuela en 2026",
-   "original": "¡9 mil pagos móviles por minuto!: Así se movió el comercio electrónico en Venezuela en 2026",
-   "resumen": "",
-   "categoria": "Finanzas y banca",
-   "puntaje": 7,
-   "fuente": "Ciudad Valencia",
-   "url": "https://www.ciudadvalencia.com.ve/pagos-moviles-en-venezuela/",
-   "publicado": "2026-12-29T15:26+00:00",
-   "generado": "2026-12-29T16:21+00:00",
    "otros": []
   }
  ]
